@@ -37223,5 +37223,114 @@
         "publicaEmBR": "30/11 às 14h31"
       }
     }
+  },
+  "kw-teste-3-truques-caseiros-que-realmente-cortam-a-conta-de-luz": {
+    "midias": {
+      "video": {
+        "id": "cbc62902-c67b-4c47-8d9c-ae01f0b30e7a",
+        "name": "IPTcFIQgZC.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/IPTcFIQgZC.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "d1312d4c-d72e-498f-807f-0b1b24e18ce3",
+        "name": "BZN39meTaj.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/BZN39meTaj.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "a6039ac1-fed0-4551-96df-6b91734a09d7",
+        "name": "rhCUN0ww55.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/rhCUN0ww55.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-11-30T22:00:00.000Z",
+    "publicaEmBR": "30/11 às 19h00",
+    "agendadoEm": "2026-11-29T22:10:49.019Z",
+    "atualizadoEm": "2026-11-29T22:10:53.435Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmx2e810c00bpmpd5qs7v2k7l",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-11-30T22:00:00.000Z",
+        "publicaEmBR": "30/11 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 734,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmx2e81g300bqmpd5u1yj3zby",
+        "canal": "finmoovi",
+        "publicaEm": "2026-11-30T22:12:00.000Z",
+        "publicaEmBR": "30/11 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 245,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmx2e820400brmpd5vt1b5ifl",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-11-30T22:26:00.000Z",
+        "publicaEmBR": "30/11 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 505,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmx2e82hs00bsmpd5feltiix7",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-11-30T22:43:00.000Z",
+        "publicaEmBR": "30/11 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 507,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmx2e82w700btmpd5bb7nll1n",
+        "canal": "finmoovi",
+        "publicaEm": "2026-11-30T22:58:00.000Z",
+        "publicaEmBR": "30/11 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 110,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmx2e83mq00bumpd5zbkuep2w",
+        "canal": "finmoovi",
+        "publicaEm": "2026-11-30T23:31:00.000Z",
+        "publicaEmBR": "30/11 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 463,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmx2e842000bvmpd51aj5ytjv",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-11-30T23:47:00.000Z",
+        "publicaEmBR": "30/11 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 68,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmx2e84ed00bwmpd5fdx4eoqp",
+        "tipo": "vídeo",
+        "publicaEm": "2026-11-30T22:05:00.000Z",
+        "publicaEmBR": "30/11 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmx2e84kg00bxmpd583kgwpp8",
+        "tipo": "vídeo",
+        "publicaEm": "2026-11-30T22:31:00.000Z",
+        "publicaEmBR": "30/11 às 19h31"
+      }
+    }
   }
 }
