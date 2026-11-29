@@ -1,0 +1,234 @@
+{
+  "slug": "exportacao",
+  "term": "exportação",
+  "category": "basico",
+  "keyword": "exportar",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você vendeu artesanato pra fora e sabe *quanto sobrou no seu bolso*?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você vendeu artesanato pra fora e sabe quanto sobrou no seu bolso? Quase ninguém sabe, porque o dinheiro chega em dólar. Exportar é vender pra quem mora em outro país.",
+      "durationSec": 11.5,
+      "shots": [
+        {
+          "anchor": "artesanato",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Quase ninguém sabe"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "dólar",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "mora",
+          "visual": {
+            "type": "statement",
+            "text": "Exportar = vender pra fora"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O dólar chega e o banco troca por real. Você olha o total e esquece o material, o frete e a taxa.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "troca",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "total",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "material",
+          "visual": {
+            "type": "list",
+            "text": "Material · Frete · Taxa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Esse esquecimento me custou caro. Entrou mil reais, mas material, frete e taxa levaram quinhentos. Metade nem era minha.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "custou",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "Entrou",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.000"
+          }
+        },
+        {
+          "anchor": "levaram",
+          "visual": {
+            "type": "number",
+            "text": "- R$ 500"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Metade",
+          "visual": {
+            "type": "statement",
+            "text": "Metade não era minha"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Aí eu joguei tudo no FinMoovi e ele botou o que entrou de um lado e os gastos do outro. Sobrou quinhentos.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "fluxo",
+            "note": "Entradas de um lado, gastos do outro"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "gastos",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 500"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto sobra das suas vendas pra fora? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Da sua exportação, sobra no bolso só o que você separa e confere. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "bolso",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "separa",
+          "visual": {
+            "type": "statement",
+            "text": "Separa. Confere."
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        },
+        {
+          "anchor": "outros",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra quanto sobra das suas vendas",
+    "target": "app"
+  },
+  "totalDurationSec": 49.3
+}
