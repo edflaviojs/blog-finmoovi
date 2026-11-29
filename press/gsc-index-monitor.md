@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-11-28T16:38:44.718Z
+Gerado em: 2026-11-29T16:52:04.716Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **543/1235** URLs indexadas
-- **226** não indexadas
-- **466** com erro na inspeção
-- **222** página(s) de conteúdo fora do índice há ≥7 dias
+- **886/1235** URLs indexadas
+- **349** não indexadas
+- **0** com erro na inspeção
+- **346** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,8 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 222
-- Discovered - currently not indexed: 4
+- Crawled - currently not indexed: 343
+- Discovered - currently not indexed: 3
+- URL is unknown to Google: 3
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -45,7 +46,6 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026/` — Crawled - currently not indexed (desde 2026-11-17)
 - `https://blog.finmoovi.com/posts/como-organizar-seu-dinheiro-com-um-app-facil-de-usar/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-pequenas-acoes-podem-mudar-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-11-09)
-- `https://blog.finmoovi.com/posts/como-presentear-no-dia-dos-pais-gastando-pouco-7-ideias-que/` — Crawled - currently not indexed (desde 2026-11-07)
 - `https://blog.finmoovi.com/posts/como-reduzir-gastos-fixos-mensais-de-forma-eficaz/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/como-transformar-a-bagunca-das-contas-em-controle-visual-em/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em/` — Crawled - currently not indexed (desde 2026-11-15)
@@ -71,3 +71,4 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-julho-2026/` — Crawled - currently not indexed (desde 2026-11-14)
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
+- `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
