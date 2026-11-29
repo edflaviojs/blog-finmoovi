@@ -4273,8 +4273,106 @@
           "titulo": "FINALIZAÇÃO"
         }
       ]
+    },
+    {
+      "videoId": "d4xfG3tX2_8",
+      "title": "Alfabetização Financeira em 20 Minutos (O Que a Escola Não Te Ensinou)",
+      "channel": "Canal do Primo João",
+      "duracaoSeg": 1326,
+      "idioma": "pt",
+      "viewsPerDay": 2700,
+      "vistoEm": "2026-11-29",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "A aula de dinheiro que faltou"
+        },
+        {
+          "seg": 88,
+          "titulo": "Os R$ 15 mil da rescisão do Toninho"
+        },
+        {
+          "seg": 254,
+          "titulo": "Aumento, gerente, cunhado e bet"
+        },
+        {
+          "seg": 390,
+          "titulo": "Bruto e líquido, inflação e juros"
+        },
+        {
+          "seg": 607,
+          "titulo": "As 5 coisas que a escola não ensina"
+        },
+        {
+          "seg": 804,
+          "titulo": "Passo a passo: reserva e cartão"
+        },
+        {
+          "seg": 997,
+          "titulo": "Três histórias do interior"
+        },
+        {
+          "seg": 1119,
+          "titulo": "Quanto tempo leva"
+        },
+        {
+          "seg": 1190,
+          "titulo": "Os erros que fazem desistir"
+        },
+        {
+          "seg": 1324,
+          "titulo": "A conta do Toninho refeita"
+        }
+      ]
+    },
+    {
+      "videoId": "fKrOP0-oZVY",
+      "title": "CRIE APP FINANCEIRO CONECTADO COM SEU BANCO NO CLAUDE | 3 PASSOS",
+      "channel": "José Morais | Guarda Lucro",
+      "duracaoSeg": 582,
+      "idioma": "pt",
+      "viewsPerDay": 146,
+      "vistoEm": "2026-11-29",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O que você vai criar nesta aula"
+        },
+        {
+          "seg": 49,
+          "titulo": "Arquitetura do aplicativo e origens de dados"
+        },
+        {
+          "seg": 148,
+          "titulo": "Passo 1: conectar a Belvo à sua conta bancária"
+        },
+        {
+          "seg": 219,
+          "titulo": "Conectar a Belvo ao Claude (conector MCP)"
+        },
+        {
+          "seg": 256,
+          "titulo": "Passo 2: o prompt do aplicativo"
+        },
+        {
+          "seg": 471,
+          "titulo": "O prompt completo de 41 páginas"
+        },
+        {
+          "seg": 514,
+          "titulo": "Passo 3: deixar o aplicativo com a sua cara"
+        },
+        {
+          "seg": 549,
+          "titulo": "Agente Harv: dicas sobre o seu relatório"
+        },
+        {
+          "seg": 568,
+          "titulo": "Encerramento"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-11-28T12:35:07.695Z",
-  "total": 75
+  "atualizadoEm": "2026-11-29T12:48:03.876Z",
+  "total": 77
 }
