@@ -1,0 +1,118 @@
+{
+  "slug": "loop-limpar-o-nome-nao-vai-acreditar",
+  "formato": "loop16",
+  "term": "Limpar o nome",
+  "category": "vida",
+  "keyword": "NOME",
+  "valor": "R$ 380",
+  "situacao": "limpar-o-nome",
+  "gancho": "nao-vai-acreditar",
+  "ganchoFamilia": "não vai acreditar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "buraco",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você não vai acreditar, mas fui recusado na frente de todos.",
+      "durationSec": 4.08,
+      "shots": [
+        {
+          "anchor": "acreditar",
+          "visual": {
+            "type": "statement",
+            "text": "Recusado na frente de todos"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "recusado",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Era dívida velha, R$ 380, que sujou o meu nome.",
+      "durationSec": 3.71,
+      "shots": [
+        {
+          "anchor": "dívida",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "velha",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 380"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Fui lá, paguei, e comigo ficou tudo limpo.",
+      "durationSec": 2.97,
+      "shots": [
+        {
+          "anchor": "paguei",
+          "visual": {
+            "type": "statement",
+            "text": "Fui lá e resolvi"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje, na frente de todos, minha compra passou. Você não vai acreditar.",
+      "durationSec": 4.45,
+      "shots": [
+        {
+          "anchor": "frente",
+          "visual": {
+            "type": "statement",
+            "text": "A compra passou"
+          }
+        },
+        {
+          "anchor": "todos",
+          "visual": {
+            "type": "statement",
+            "text": "Recusado na frente de todos"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
