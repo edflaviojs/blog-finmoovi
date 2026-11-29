@@ -1,0 +1,118 @@
+{
+  "slug": "loop-ipva-e-iptu-faca-isso",
+  "formato": "loop16",
+  "term": "IPVA e IPTU de janeiro",
+  "category": "vida",
+  "keyword": "JANEIRO",
+  "valor": "R$ 1.600",
+  "situacao": "ipva-e-iptu",
+  "gancho": "faca-isso",
+  "ganchoFamilia": "faça isso",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "avalanche",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você quer janeiro sem susto, FAÇA ISSO. Comigo chegaram os carnês.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "janeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Janeiro sem susto? Faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "susto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando vi, mil e seiscentos reais tinham ido embora.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "seiscentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.600 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, foi tipo avalanche. Agora eu separo um pouquinho, caladinho.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "avalanche",
+          "visual": {
+            "type": "statement",
+            "text": "Virou avalanche"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "separo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então janeiro sem susto é fazer isso antes dos carnês chegarem.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "janeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Antes dos carnês chegarem"
+          }
+        },
+        {
+          "anchor": "susto",
+          "visual": {
+            "type": "statement",
+            "text": "Janeiro sem susto? Faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
