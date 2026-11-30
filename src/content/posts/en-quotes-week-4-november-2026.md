@@ -25,61 +25,60 @@ seo:
 
 *Source: AwesomeAPI — rates as of 11/23/2026*
 
-**Resumo da Semana no Mercado Financeiro Brasileiro (16 / 11 / 2026 – 23 / 11 / 2026)**  
+**Weekly Summary of the Brazilian Financial Market (11/16/2026 – 11/23/2026)**  
 
 ---
 
-## 1. Dólar e Euro: como se comportaram na semana  
+## 1. Dollar and Euro: how they behaved during the week  
 
-O dólar fechou a semana cotado em **R$ 5,95**. Não temos dados de variação intra‑semana, mas o preço se manteve próximo desse patamar ao longo dos últimos dias úteis. Já o euro ficou em **R$ 6,53**. Assim como o real‑dólar, a cotação do euro não apresentou mudanças bruscas que mereçam destaque; o nível ficou estável dentro da faixa que o mercado tem observado nas últimas semanas.  
+The dollar closed the week quoted at **R$ 5.95**. We don’t have intra‑week variation data, but the price stayed close to this level over the last business days. The euro was at **R$ 6.53**. Like the real‑dollar pair, the euro quote did not show sharp changes worth highlighting; the level remained stable within the range the market has been observing in recent weeks.  
 
-![1. Dólar e Euro: como se comportaram na semana  ](/images/posts/en-quotes-week-4-november-2026-inline-1.webp)
+![1. Dollar and Euro: how they behaved during the week](/images/posts/en-quotes-week-4-november-2026-inline-1.webp)
 
 
 
-Para quem tem despesas em [moeda](/en/glossario/en-moeda) estrangeira – seja viagem, compra de produtos importados ou investimentos no exterior – a mensagem principal é de estabilidade relativa. Não houve surpresas que exigissem uma reação rápida, mas vale ficar de olho nos próximos comunicados de política monetária dos grandes bancos centrais, já que eles costumam influenciar a demanda por dólares e euros aqui no Brasil.
-
----
-
-## 2. Selic e o impacto nos investimentos  
-
-A taxa [Selic](/en/glossario/en-selic) permanece em **13,75% ao ano**, conforme o último comunicado do Copom em 12 / 09 / 2026. Esse patamar ainda é o mais alto dos últimos anos e tem duas implicações práticas para o investidor comum:  
-
-* **Renda fixa:** Títulos públicos ([Tesouro Selic](/en/posts/en-tesouro-direto-for-beginners), Tesouro IPCA+) e CDBs de bancos que acompanham a Selic continuam oferecendo rentabilidades próximas ao custo de oportunidade do dinheiro. Se você busca segurança e liquidez, a Selic alta ainda protege seu capital contra a inflação, mas o rendimento real pode ser apertado.  
-
-* **Renda variável:** O custo de financiamento para empresas permanece elevado, o que pode frear a expansão de alguns setores. Por outro lado, investidores que buscam dividendos de empresas consolidadas podem encontrar oportunidades, já que o preço das ações tende a refletir a taxa de juros mais alta.  
-
-A inflação medida pelo IPCA acumulado em 12 meses está em **4,63%**, também conforme os últimos números divulgados. Esse número indica que, apesar da Selic alta, a pressão inflacionária está sob controle, o que ajuda a manter o poder de compra da renda fixa.
+For anyone with expenses in foreign **currency** (/en/glossario/en-moeda) – whether travel, imported goods, or overseas investments – the main message is relative stability. There were no surprises that required a quick reaction, but it’s worth keeping an eye on upcoming monetary policy announcements from the major central banks, as they usually influence demand for dollars and euros here in Brazil.
 
 ---
 
-## 3. Dica prática para o investidor individual  
+## 2. Selic and its impact on investments  
 
-**Use um app de controle de investimentos que acompanhe várias moedas.** O FinMoovi, por exemplo, permite que você registre seus ativos em real, dólar e euro em um único painel. Assim, quando precisar comparar a rentabilidade de um [CDB](/en/glossario/en-cdb) atrelado ao [CDI](/en/glossario/en-cdi) com um fundo de ações que paga dividendos em dólares, tudo fica visível em tempo real.  
+The [Selic](/en/glossario/en-selic) rate remains at **13.75% per year**, according to the latest Copom statement on 09/12/2026. This level is still the highest in recent years and has two practical implications for the average investor:  
 
-![3. Dica prática para o investidor individual  ](/images/posts/en-quotes-week-4-november-2026-inline-3.webp)
+* **Fixed income:** Public bonds ([Tesouro Selic](/en/posts/en-tesouro-direto-for-beginners), Tesouro IPCA+) and bank CDBs that track the Selic continue to offer returns close to the opportunity cost of money. If you’re looking for safety and liquidity, the high Selic still protects your capital against inflation, but the real return can be tight.  
 
+* **Equities:** The cost of financing for companies stays high, which can slow the expansion of some sectors. On the other hand, investors seeking dividends from established companies may find opportunities, as stock prices tend to reflect the higher interest rate.  
 
-
-Além de facilitar o acompanhamento, o FinMoovi envia alertas quando a cotação do dólar ou do euro ultrapassa o patamar que você definiu. Isso ajuda a decidir o melhor momento para comprar moeda estrangeira ou para proteger sua carteira com [hedge](/en/glossario/en-hedge) simples, sem precisar ficar checando sites diferentes várias vezes ao dia.
+Inflation measured by the IPCA over the past 12 months is **4.63%**, also according to the latest released figures. This number shows that, despite the high Selic, inflationary pressure is under control, which helps preserve the purchasing power of fixed‑income returns.
 
 ---
 
-## 4. O que observar na próxima semana  
+## 3. Practical tip for the individual investor  
 
-* **Decisões de política monetária externa:** Embora não possamos citar números específicos, fique atento às reuniões do Federal Reserve, do Banco Central Europeu e do Banco da Inglaterra. Qualquer mudança de postura pode gerar fluxo de capitais que afete o real‑dólar e o real‑euro.  
+**Use an investment‑tracking app that follows multiple currencies.** FinMoovi, for example, lets you record your assets in real, dollar and euro on a single dashboard. So, when you need to compare the return of a [CDB](/en/glossario/en-cdb) linked to the [CDI](/en/glossario/en-cdi) with a stock fund that pays dividends in dollars, everything is visible in real time.  
 
-* **Indicadores de atividade econômica doméstica:** Dados como produção industrial, vendas no varejo e confiança do consumidor costumam influenciar a percepção de risco no país e, consequentemente, a demanda por ativos de renda fixa e variável.  
+![3. Practical tip for the individual investor](/images/posts/en-quotes-week-4-november-2026-inline-3.webp)
 
-* **Movimentos de risco nos mercados globais:** Eventos geopolíticos ou oscilações nos preços de commodities (como petróleo e soja) podem mudar o apetite por risco dos investidores e repercutir nas bolsas brasileiras.  
 
-* **Revisão de metas de inflação:** Mesmo que o IPCA esteja em **4,63%**, a meta oficial de inflação ainda é um ponto de referência para o Banco Central. Qualquer sinal de que a inflação está se aproximando da meta pode mudar a expectativa de futuro da Selic, o que impactará diretamente a rentabilidade dos títulos de renda fixa.  
 
-Em resumo, a semana foi marcada por estabilidade nas cotações de dólar e euro e pela manutenção da Selic em **13,75% ao ano**. Para quem ainda não tem um controle centralizado das finanças, vale a pena experimentar o FinMoovi e garantir que todas as moedas e ativos estejam sob a mesma lente. Assim, você consegue reagir mais rápido a qualquer mudança e manter sua carteira alinhada aos seus objetivos.  
+Besides making monitoring easier, FinMoovi sends alerts when the dollar or euro rate crosses the threshold you set. This helps you decide the best moment to buy foreign currency or to protect your portfolio with a simple [hedge](/en/glossario/en-hedge), without having to check different sites multiple times a day.
 
-*Bom investimento e até a próxima análise!*
+---
+
+## 4. What to watch next week  
+
+* **External monetary policy decisions:** While we can’t cite specific numbers, stay tuned to meetings of the Federal Reserve, the European Central Bank and the Bank of England. Any shift in stance can trigger capital flows that affect the real‑dollar and real‑euro pairs.  
+
+* **Domestic economic activity indicators:** Data such as industrial production, retail sales and consumer confidence usually influence the country’s risk perception and, consequently, demand for fixed‑income and equity assets.  
+
+* **Risk moves in global markets:** Geopolitical events or swings in commodity prices (like oil and soy) can change investors’ risk appetite and reverberate on Brazilian exchanges.  
+
+* **Inflation target revisions:** Even though the IPCA is at **4.63%**, the official inflation target remains a reference point for the Central Bank. Any sign that inflation is approaching the target could change expectations for the future Selic, directly impacting the return of fixed‑income securities.  
+
+In short, the week was marked by stability in dollar and euro quotes and by the Selic staying at **13.75% per year**. If you still don’t have a centralized way to control your finances, it’s worth trying FinMoovi to ensure all currencies and assets are under the same lens. That way you can react faster to any change and keep your portfolio aligned with your goals.  
+
+*Happy investing and see you in the next analysis!*
 
 
 ---
 **Ready to track your investments? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you'll have a clear view of where your money is going.**
-
