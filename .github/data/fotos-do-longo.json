@@ -205,6 +205,36 @@
         "pista": "peguei a caneta que tava em",
         "movimento": "aproxima-lento"
       }
+    ],
+    "habitos-para-economizar-dinheiro": [
+      {
+        "ficheiro": "manus/pequenos-gastos-como-recuperar/susto.jpg",
+        "significado": "o susto de olhar a conta",
+        "tipo": "foto",
+        "pistas": [
+          "voce ja parou pra somar quanto"
+        ],
+        "usadoEm": [
+          "pequenos-gastos-como-recuperar",
+          "habitos-para-economizar-dinheiro"
+        ],
+        "pista": "quanto voce acha que sai da",
+        "movimento": "aproxima"
+      },
+      {
+        "ficheiro": "manus/pequenos-gastos-como-recuperar/virada.jpg",
+        "significado": "a saída que se abre",
+        "tipo": "foto",
+        "pistas": [
+          "eu peguei um papel e escrevi"
+        ],
+        "usadoEm": [
+          "pequenos-gastos-como-recuperar",
+          "habitos-para-economizar-dinheiro"
+        ],
+        "pista": "daqueles que a gente nem sente",
+        "movimento": "aproxima-lento"
+      }
     ]
   }
 }

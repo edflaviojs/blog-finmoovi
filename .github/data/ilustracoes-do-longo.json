@@ -365,6 +365,32 @@
         "cena": "62",
         "figura": "corda-bamba"
       }
+    ],
+    "habitos-para-economizar-dinheiro": [
+      {
+        "cena": "13",
+        "figura": "ralo"
+      },
+      {
+        "cena": "24",
+        "figura": "escorregao"
+      },
+      {
+        "cena": "25",
+        "figura": "bolha"
+      },
+      {
+        "cena": "39",
+        "figura": "guarda-chuva"
+      },
+      {
+        "cena": "54",
+        "figura": "balde-furado"
+      },
+      {
+        "cena": "60",
+        "figura": "ratoeira"
+      }
     ]
   }
 }

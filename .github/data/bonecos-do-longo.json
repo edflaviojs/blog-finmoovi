@@ -528,6 +528,72 @@
         "cena": "63",
         "boneco": "super-heroi"
       }
+    ],
+    "habitos-para-economizar-dinheiro": [
+      {
+        "cena": "2",
+        "boneco": "escorregar-banana"
+      },
+      {
+        "cena": "5",
+        "boneco": "mesa-faturas"
+      },
+      {
+        "cena": "12",
+        "boneco": "contar-moedas"
+      },
+      {
+        "cena": "16",
+        "boneco": "relogio"
+      },
+      {
+        "cena": "28",
+        "boneco": "ombros"
+      },
+      {
+        "cena": "37",
+        "boneco": "susto"
+      },
+      {
+        "cena": "40",
+        "boneco": "sentar-derrotado"
+      },
+      {
+        "cena": "43",
+        "boneco": "morder-unhas"
+      },
+      {
+        "cena": "47",
+        "boneco": "ideia"
+      },
+      {
+        "cena": "49",
+        "boneco": "pensando"
+      },
+      {
+        "cena": "52",
+        "boneco": "apontar"
+      },
+      {
+        "cena": "55",
+        "boneco": "proteger"
+      },
+      {
+        "cena": "65",
+        "boneco": "suspiro-alivio"
+      },
+      {
+        "cena": "67",
+        "boneco": "comemorar"
+      },
+      {
+        "cena": "69",
+        "boneco": "super-heroi"
+      },
+      {
+        "cena": "72",
+        "boneco": "peso-leve"
+      }
     ]
   }
 }
