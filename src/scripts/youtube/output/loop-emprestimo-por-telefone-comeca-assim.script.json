@@ -1,0 +1,118 @@
+{
+  "slug": "loop-emprestimo-por-telefone-comeca-assim",
+  "formato": "loop16",
+  "term": "O empréstimo que o banco ofereceu",
+  "category": "vida",
+  "keyword": "EMPRÉSTIMO",
+  "valor": "R$ 5.000",
+  "situacao": "emprestimo-por-telefone",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "areia-movedica",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a dizer não? Começa assim. O banco me ligou.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "O banco me ligou"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "dizer",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Ofereceu cinco mil reais na hora. Eu aceitei, caladinho, sem contar em casa.",
+      "durationSec": 4.49,
+      "shots": [
+        {
+          "anchor": "Ofereceu",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 5.000 na hora"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que quanto mais eu mexia, mais afundava.",
+      "durationSec": 2.76,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "statement",
+            "text": "Mexia mais, afundava mais"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "mexia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Agora o banco liga e eu sei dizer não. Começa assim, desligando.",
+      "durationSec": 4.15,
+      "shots": [
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "statement",
+            "text": "Banco liga? Diga não"
+          }
+        },
+        {
+          "anchor": "dizer",
+          "visual": {
+            "type": "statement",
+            "text": "O banco me ligou"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

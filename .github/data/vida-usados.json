@@ -1324,5 +1324,11 @@
     "gancho": "e-serio-que",
     "turno": "manha",
     "em": "2026-11-30T15:56:45.138Z"
+  },
+  {
+    "situacao": "emprestimo-por-telefone",
+    "gancho": "comeca-assim",
+    "turno": "noite",
+    "em": "2026-11-30T15:59:55.822Z"
   }
 ]
