@@ -278,19 +278,13 @@
         "CDI",
         "Selic"
       ],
-      "geoRefs": [
-        "no Brasil",
-        "brasileiras"
-      ],
+      "geoRefs": [],
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
         "IPCA"
       ],
-      "ptLeftovers": [
-        "ações",
-        "investimentos"
-      ]
+      "ptLeftovers": []
     }
   },
   {
@@ -3281,6 +3275,21 @@
   },
   {
     "file": "en-how-to-plan-your-christmas-shopping-early-and-dodge-money.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "en-how-to-plan-your-finances-for-2026-in-5-simple-steps.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
@@ -7781,6 +7790,21 @@
   },
   {
     "file": "es-como-planificar-las-compras-de-navidad-con-antelacion-y.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-como-planificar-tus-finanzas-para-2026-en-5-pasos-simples.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
