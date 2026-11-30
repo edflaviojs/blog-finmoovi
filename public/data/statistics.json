@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T19:34:25.907Z",
+  "updatedAt": "2026-11-30T20:34:59.436Z",
   "selic": {
     "value": "13.75",
     "unit": "% a.a.",
@@ -13,31 +13,31 @@
     "url": "https://www.ibge.gov.br"
   },
   "cdi": {
-    "value": "0.66",
+    "value": "0.92",
     "unit": "% a.a.",
     "source": "Banco Central do Brasil",
     "url": "https://www.bcb.gov.br"
   },
   "usdBrl": {
-    "value": "5.8889",
+    "value": "5.5430",
     "unit": "BRL",
     "source": "Banco Central do Brasil (PTAX)",
     "url": "https://www.bcb.gov.br"
   },
   "eurBrl": {
-    "value": "6.5269",
+    "value": "6.0682",
     "unit": "BRL",
     "source": "ExchangeRate API",
     "url": "https://www.exchangerate-api.com"
   },
   "poupanca": {
-    "value": "0.6701",
+    "value": "0.6452",
     "unit": "% a.m.",
     "source": "Banco Central do Brasil",
     "url": "https://www.bcb.gov.br"
   },
   "desemprego": {
-    "value": "5.2",
+    "value": "5.1",
     "unit": "%",
     "source": "IBGE (PNAD Contínua)",
     "url": "https://www.ibge.gov.br"
