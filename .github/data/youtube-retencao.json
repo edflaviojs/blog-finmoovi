@@ -1,31 +1,25 @@
 {
-  "medidoEm": "2026-11-23T19:41:19.415Z",
+  "medidoEm": "2026-11-30T20:41:14.795Z",
   "resumo": {
-    "videosMedidos": 340,
-    "comAudiencia": 197,
+    "videosMedidos": 362,
+    "comAudiencia": 193,
     "comCurva": 22,
-    "viewsTotais": 3939,
-    "percentagemMediaDoCanal": 2.286062944162437,
+    "viewsTotais": 3966,
+    "percentagemMediaDoCanal": 1.0078419689119171,
     "metadeSaiAosSegundos": 14.318181818181818,
-    "ficamAte3s": 1.1201772727272727,
-    "ficamAte50pc": 0.44153636363636367,
-    "ficamAteAoFim": 0.26986363636363636
+    "ficamAte3s": 1.1179681818181817,
+    "ficamAte50pc": 0.43806363636363643,
+    "ficamAteAoFim": 0.2667090909090909
   },
   "aviso": {
     "minimo": 0.7,
     "visualizacoesMinimas": 10,
     "abaixo": [
       {
-        "slug": "loop-presente-de-natal-comeca-assim",
-        "videoId": "s-rlTP43-Ls",
+        "slug": "loop-escola-ano-que-vem-depois-de-anos",
+        "videoId": "JmQ_LLb5c48",
         "percentagemMedia": 0,
-        "views": 15
-      },
-      {
-        "slug": "loop-seguro-venceu-ninguem-fala",
-        "videoId": "cexKFOlWnEY",
-        "percentagemMedia": 0,
-        "views": 21
+        "views": 20
       },
       {
         "slug": "loop-entrada-do-carro-ta-perdendo",
@@ -58,10 +52,10 @@
         "views": 56
       },
       {
-        "slug": "viral-byYCL8Tlwg8",
-        "videoId": "pwFjYuWMHHY",
-        "percentagemMedia": 0.1149,
-        "views": 14
+        "slug": "kw-5-erros-que-te-impedem-de-guardar-r-1-000-por-mes",
+        "videoId": "IOu-1rmj6uw",
+        "percentagemMedia": 0.1183,
+        "views": 12
       },
       {
         "slug": "viral-jxIC4Ton9-8",
@@ -88,28 +82,16 @@
         "views": 20
       },
       {
-        "slug": "loop-viagem-fim-de-ano-se-parar",
-        "videoId": "ygRFrW5Vr-0",
-        "percentagemMedia": 0.2216,
-        "views": 34
-      },
-      {
-        "slug": "loop-ipva-e-iptu-ta-perdendo",
-        "videoId": "_DH3-cY7f-w",
-        "percentagemMedia": 0.2425,
-        "views": 12
+        "slug": "kw-anuidade-alta",
+        "videoId": "L4Q9CaKBr4g",
+        "percentagemMedia": 0.24710000000000001,
+        "views": 66
       },
       {
         "slug": "loop-dez-vezes-sem-juros-nao-vai-acreditar",
         "videoId": "FXFNufT1ko8",
         "percentagemMedia": 0.2529,
         "views": 28
-      },
-      {
-        "slug": "loop-conta-so-das-contas-nunca-faca",
-        "videoId": "r0tUJMm96Bc",
-        "percentagemMedia": 0.2595,
-        "views": 26
       },
       {
         "slug": "kw-limite-no-nubank-ate-onde-vai",
@@ -142,34 +124,10 @@
         "views": 110
       },
       {
-        "slug": "loop-primeiro-guardado-se-parar",
-        "videoId": "ZzyMe7K9Sqw",
-        "percentagemMedia": 0.31579999999999997,
-        "views": 10
-      },
-      {
-        "slug": "kw-erro-ao-usar-amortizacao-price-r-200-mil-a-mais-no-financiam",
-        "videoId": "hP5qcbpdiVo",
-        "percentagemMedia": 0.3221,
-        "views": 16
-      },
-      {
-        "slug": "loop-conta-de-luz-faca-isso",
-        "videoId": "a_E3fIPO3Xk",
-        "percentagemMedia": 0.33,
-        "views": 14
-      },
-      {
-        "slug": "gasto-fixo",
-        "videoId": "Y3J7psGxt-c",
-        "percentagemMedia": 0.3301,
-        "views": 31
-      },
-      {
-        "slug": "kw-financiamento-de-moto-vale-a-pena",
-        "videoId": "y_UG8M_4CXI",
-        "percentagemMedia": 0.3488,
-        "views": 43
+        "slug": "loop-pagar-o-minimo-depois-de-anos",
+        "videoId": "Nxl-tAm06Mg",
+        "percentagemMedia": 0.3123,
+        "views": 133
       },
       {
         "slug": "loop-viagem-fim-de-ano-nao-vai-acreditar",
@@ -184,28 +142,40 @@
         "views": 40
       },
       {
+        "slug": "loop-decimo-terceiro-nunca-faca",
+        "videoId": "3o8ptbjjv3g",
+        "percentagemMedia": 0.37060000000000004,
+        "views": 27
+      },
+      {
+        "slug": "loop-carro-quebrou-ninguem-fala",
+        "videoId": "MWdxfFy8Nug",
+        "percentagemMedia": 0.3714,
+        "views": 19
+      },
+      {
+        "slug": "loop-primeiro-guardado-nunca-faca",
+        "videoId": "20bcdnrHxg4",
+        "percentagemMedia": 0.37329999999999997,
+        "views": 14
+      },
+      {
         "slug": "loop-geladeira-nova-comeca-assim",
         "videoId": "UU8Yb6UXe-Y",
         "percentagemMedia": 0.3784,
         "views": 18
       },
       {
+        "slug": "loop-remedio-todo-mes-ninguem-fala",
+        "videoId": "6C9VD4es4A4",
+        "percentagemMedia": 0.3912,
+        "views": 31
+      },
+      {
         "slug": "loop-ipva-e-iptu-e-serio-que",
         "videoId": "2lt_gow62xQ",
         "percentagemMedia": 0.3967,
         "views": 65
-      },
-      {
-        "slug": "loop-trocar-divida-cara-faca-isso",
-        "videoId": "Ya838OB0Ntc",
-        "percentagemMedia": 0.40950000000000003,
-        "views": 32
-      },
-      {
-        "slug": "loop-geladeira-nova-faca-isso",
-        "videoId": "ZrthVsw6J6s",
-        "percentagemMedia": 0.4232,
-        "views": 33
       },
       {
         "slug": "loop-escola-ano-que-vem-comeca-assim",
@@ -220,16 +190,34 @@
         "views": 44
       },
       {
+        "slug": "loop-reserva-emergencia-ta-perdendo",
+        "videoId": "0ygPIS1pxYM",
+        "percentagemMedia": 0.4476,
+        "views": 132
+      },
+      {
         "slug": "aplicacao-financeira",
         "videoId": "JlIWqKb8Qv8",
         "percentagemMedia": 0.4551,
         "views": 12
       },
       {
-        "slug": "loop-aniversario-do-filho-ta-perdendo",
-        "videoId": "ueC1BbBzpJg",
-        "percentagemMedia": 0.4966,
+        "slug": "kw-cartao-virtual-vale-a-pena",
+        "videoId": "0W0Qlr71MyE",
+        "percentagemMedia": 0.4559,
+        "views": 51
+      },
+      {
+        "slug": "loop-dividir-sem-brigar-comeca-assim",
+        "videoId": "VbtDXoEDo6c",
+        "percentagemMedia": 0.467,
         "views": 19
+      },
+      {
+        "slug": "loop-dez-vezes-sem-juros-faca-isso",
+        "videoId": "5Hd13lmHwoA",
+        "percentagemMedia": 0.4875,
+        "views": 62
       },
       {
         "slug": "loop-saque-no-cartao-voces-viram",
@@ -244,6 +232,18 @@
         "views": 149
       },
       {
+        "slug": "amortizacao",
+        "videoId": "HUcFsJHCr7w",
+        "percentagemMedia": 0.5132,
+        "views": 10
+      },
+      {
+        "slug": "juros-compostos",
+        "videoId": "KtnTi_fctWs",
+        "percentagemMedia": 0.5136999999999999,
+        "views": 15
+      },
+      {
         "slug": "loop-reforma-banheiro-nunca-faca",
         "videoId": "95AHmVN3esk",
         "percentagemMedia": 0.5155,
@@ -254,12 +254,6 @@
         "videoId": "N9-kotGrm50",
         "percentagemMedia": 0.5172,
         "views": 22
-      },
-      {
-        "slug": "loop-ipva-e-iptu-nunca-faca",
-        "videoId": "fSjAOqhGD3E",
-        "percentagemMedia": 0.5173,
-        "views": 39
       },
       {
         "slug": "loop-material-escolar-comeca-assim",
@@ -280,6 +274,24 @@
         "views": 22
       },
       {
+        "slug": "loop-vender-o-parado-e-serio-que",
+        "videoId": "FsWBNQLQSbs",
+        "percentagemMedia": 0.5354,
+        "views": 21
+      },
+      {
+        "slug": "fgts",
+        "videoId": "EueyLUWWnkA",
+        "percentagemMedia": 0.5531,
+        "views": 25
+      },
+      {
+        "slug": "viral-4t_8St6xhPE",
+        "videoId": "NofbVRcGXpo",
+        "percentagemMedia": 0.5563,
+        "views": 14
+      },
+      {
         "slug": "loop-dentista-das-criancas-e-serio-que",
         "videoId": "T62DgMGRpz8",
         "percentagemMedia": 0.5667,
@@ -298,15 +310,21 @@
         "views": 20
       },
       {
-        "slug": "kw-3-erros-que-te-fazem-pagar-r-200-a-mais-na-conta-de-luz",
-        "videoId": "wxRHeYmqFNU",
-        "percentagemMedia": 0.6003000000000001,
-        "views": 50
+        "slug": "loop-trocar-divida-cara-ta-perdendo",
+        "videoId": "WAm6MZFTQwY",
+        "percentagemMedia": 0.6135,
+        "views": 15
       },
       {
-        "slug": "viral-xB7XJCP7LG8",
-        "videoId": "srJhf0JPsKw",
-        "percentagemMedia": 0.601,
+        "slug": "loop-dinheiro-so-seu-ta-perdendo",
+        "videoId": "2qyG3OEtA7s",
+        "percentagemMedia": 0.6167,
+        "views": 23
+      },
+      {
+        "slug": "loop-pagar-o-minimo-aconteceu-comigo",
+        "videoId": "PrCitJbL-w4",
+        "percentagemMedia": 0.617,
         "views": 10
       },
       {
@@ -316,10 +334,10 @@
         "views": 19
       },
       {
-        "slug": "loop-gas-acabou-nunca-faca",
-        "videoId": "nirzYs7-TIQ",
-        "percentagemMedia": 0.6259,
-        "views": 86
+        "slug": "loop-plano-de-saude-subiu-ninguem-fala",
+        "videoId": "GVtEczdKfWs",
+        "percentagemMedia": 0.6313,
+        "views": 12
       },
       {
         "slug": "kw-5-erros-que-aumentam-seu-saldo-devedor",
@@ -328,26 +346,26 @@
         "views": 45
       },
       {
+        "slug": "futuros",
+        "videoId": "WArlxgOw5R0",
+        "percentagemMedia": 0.6541,
+        "views": 21
+      },
+      {
         "slug": "loop-sair-do-aluguel-e-serio-que",
         "videoId": "B-fuYEH5CfA",
         "percentagemMedia": 0.6697,
         "views": 65
       },
       {
-        "slug": "loop-aniversario-do-filho-voces-viram",
-        "videoId": "cp8NHFE5jZ8",
-        "percentagemMedia": 0.6829999999999999,
-        "views": 118
-      },
-      {
-        "slug": "loop-aposentadoria-por-conta-se-parar",
-        "videoId": "hPOR6Gpp_5k",
-        "percentagemMedia": 0.696,
-        "views": 79
+        "slug": "loop-reforma-banheiro-se-parar",
+        "videoId": "0xXemMB9l7g",
+        "percentagemMedia": 0.6925,
+        "views": 441
       }
     ],
-    "julgados": 90,
-    "semAudiencia": 232
+    "julgados": 85,
+    "semAudiencia": 258
   },
   "avisoPorFormato": {
     "short": {
@@ -355,16 +373,10 @@
       "visualizacoesMinimas": 10,
       "abaixo": [
         {
-          "slug": "loop-presente-de-natal-comeca-assim",
-          "videoId": "s-rlTP43-Ls",
+          "slug": "loop-escola-ano-que-vem-depois-de-anos",
+          "videoId": "JmQ_LLb5c48",
           "percentagemMedia": 0,
-          "views": 15
-        },
-        {
-          "slug": "loop-seguro-venceu-ninguem-fala",
-          "videoId": "cexKFOlWnEY",
-          "percentagemMedia": 0,
-          "views": 21
+          "views": 20
         },
         {
           "slug": "loop-entrada-do-carro-ta-perdendo",
@@ -397,10 +409,10 @@
           "views": 56
         },
         {
-          "slug": "viral-byYCL8Tlwg8",
-          "videoId": "pwFjYuWMHHY",
-          "percentagemMedia": 0.1149,
-          "views": 14
+          "slug": "kw-5-erros-que-te-impedem-de-guardar-r-1-000-por-mes",
+          "videoId": "IOu-1rmj6uw",
+          "percentagemMedia": 0.1183,
+          "views": 12
         },
         {
           "slug": "viral-jxIC4Ton9-8",
@@ -427,28 +439,16 @@
           "views": 20
         },
         {
-          "slug": "loop-viagem-fim-de-ano-se-parar",
-          "videoId": "ygRFrW5Vr-0",
-          "percentagemMedia": 0.2216,
-          "views": 34
-        },
-        {
-          "slug": "loop-ipva-e-iptu-ta-perdendo",
-          "videoId": "_DH3-cY7f-w",
-          "percentagemMedia": 0.2425,
-          "views": 12
+          "slug": "kw-anuidade-alta",
+          "videoId": "L4Q9CaKBr4g",
+          "percentagemMedia": 0.24710000000000001,
+          "views": 66
         },
         {
           "slug": "loop-dez-vezes-sem-juros-nao-vai-acreditar",
           "videoId": "FXFNufT1ko8",
           "percentagemMedia": 0.2529,
           "views": 28
-        },
-        {
-          "slug": "loop-conta-so-das-contas-nunca-faca",
-          "videoId": "r0tUJMm96Bc",
-          "percentagemMedia": 0.2595,
-          "views": 26
         },
         {
           "slug": "kw-limite-no-nubank-ate-onde-vai",
@@ -481,34 +481,10 @@
           "views": 110
         },
         {
-          "slug": "loop-primeiro-guardado-se-parar",
-          "videoId": "ZzyMe7K9Sqw",
-          "percentagemMedia": 0.31579999999999997,
-          "views": 10
-        },
-        {
-          "slug": "kw-erro-ao-usar-amortizacao-price-r-200-mil-a-mais-no-financiam",
-          "videoId": "hP5qcbpdiVo",
-          "percentagemMedia": 0.3221,
-          "views": 16
-        },
-        {
-          "slug": "loop-conta-de-luz-faca-isso",
-          "videoId": "a_E3fIPO3Xk",
-          "percentagemMedia": 0.33,
-          "views": 14
-        },
-        {
-          "slug": "gasto-fixo",
-          "videoId": "Y3J7psGxt-c",
-          "percentagemMedia": 0.3301,
-          "views": 31
-        },
-        {
-          "slug": "kw-financiamento-de-moto-vale-a-pena",
-          "videoId": "y_UG8M_4CXI",
-          "percentagemMedia": 0.3488,
-          "views": 43
+          "slug": "loop-pagar-o-minimo-depois-de-anos",
+          "videoId": "Nxl-tAm06Mg",
+          "percentagemMedia": 0.3123,
+          "views": 133
         },
         {
           "slug": "loop-viagem-fim-de-ano-nao-vai-acreditar",
@@ -523,28 +499,40 @@
           "views": 40
         },
         {
+          "slug": "loop-decimo-terceiro-nunca-faca",
+          "videoId": "3o8ptbjjv3g",
+          "percentagemMedia": 0.37060000000000004,
+          "views": 27
+        },
+        {
+          "slug": "loop-carro-quebrou-ninguem-fala",
+          "videoId": "MWdxfFy8Nug",
+          "percentagemMedia": 0.3714,
+          "views": 19
+        },
+        {
+          "slug": "loop-primeiro-guardado-nunca-faca",
+          "videoId": "20bcdnrHxg4",
+          "percentagemMedia": 0.37329999999999997,
+          "views": 14
+        },
+        {
           "slug": "loop-geladeira-nova-comeca-assim",
           "videoId": "UU8Yb6UXe-Y",
           "percentagemMedia": 0.3784,
           "views": 18
         },
         {
+          "slug": "loop-remedio-todo-mes-ninguem-fala",
+          "videoId": "6C9VD4es4A4",
+          "percentagemMedia": 0.3912,
+          "views": 31
+        },
+        {
           "slug": "loop-ipva-e-iptu-e-serio-que",
           "videoId": "2lt_gow62xQ",
           "percentagemMedia": 0.3967,
           "views": 65
-        },
-        {
-          "slug": "loop-trocar-divida-cara-faca-isso",
-          "videoId": "Ya838OB0Ntc",
-          "percentagemMedia": 0.40950000000000003,
-          "views": 32
-        },
-        {
-          "slug": "loop-geladeira-nova-faca-isso",
-          "videoId": "ZrthVsw6J6s",
-          "percentagemMedia": 0.4232,
-          "views": 33
         },
         {
           "slug": "loop-escola-ano-que-vem-comeca-assim",
@@ -559,16 +547,34 @@
           "views": 44
         },
         {
+          "slug": "loop-reserva-emergencia-ta-perdendo",
+          "videoId": "0ygPIS1pxYM",
+          "percentagemMedia": 0.4476,
+          "views": 132
+        },
+        {
           "slug": "aplicacao-financeira",
           "videoId": "JlIWqKb8Qv8",
           "percentagemMedia": 0.4551,
           "views": 12
         },
         {
-          "slug": "loop-aniversario-do-filho-ta-perdendo",
-          "videoId": "ueC1BbBzpJg",
-          "percentagemMedia": 0.4966,
+          "slug": "kw-cartao-virtual-vale-a-pena",
+          "videoId": "0W0Qlr71MyE",
+          "percentagemMedia": 0.4559,
+          "views": 51
+        },
+        {
+          "slug": "loop-dividir-sem-brigar-comeca-assim",
+          "videoId": "VbtDXoEDo6c",
+          "percentagemMedia": 0.467,
           "views": 19
+        },
+        {
+          "slug": "loop-dez-vezes-sem-juros-faca-isso",
+          "videoId": "5Hd13lmHwoA",
+          "percentagemMedia": 0.4875,
+          "views": 62
         },
         {
           "slug": "loop-saque-no-cartao-voces-viram",
@@ -583,6 +589,18 @@
           "views": 149
         },
         {
+          "slug": "amortizacao",
+          "videoId": "HUcFsJHCr7w",
+          "percentagemMedia": 0.5132,
+          "views": 10
+        },
+        {
+          "slug": "juros-compostos",
+          "videoId": "KtnTi_fctWs",
+          "percentagemMedia": 0.5136999999999999,
+          "views": 15
+        },
+        {
           "slug": "loop-reforma-banheiro-nunca-faca",
           "videoId": "95AHmVN3esk",
           "percentagemMedia": 0.5155,
@@ -593,12 +611,6 @@
           "videoId": "N9-kotGrm50",
           "percentagemMedia": 0.5172,
           "views": 22
-        },
-        {
-          "slug": "loop-ipva-e-iptu-nunca-faca",
-          "videoId": "fSjAOqhGD3E",
-          "percentagemMedia": 0.5173,
-          "views": 39
         },
         {
           "slug": "loop-material-escolar-comeca-assim",
@@ -619,6 +631,24 @@
           "views": 22
         },
         {
+          "slug": "loop-vender-o-parado-e-serio-que",
+          "videoId": "FsWBNQLQSbs",
+          "percentagemMedia": 0.5354,
+          "views": 21
+        },
+        {
+          "slug": "fgts",
+          "videoId": "EueyLUWWnkA",
+          "percentagemMedia": 0.5531,
+          "views": 25
+        },
+        {
+          "slug": "viral-4t_8St6xhPE",
+          "videoId": "NofbVRcGXpo",
+          "percentagemMedia": 0.5563,
+          "views": 14
+        },
+        {
           "slug": "loop-dentista-das-criancas-e-serio-que",
           "videoId": "T62DgMGRpz8",
           "percentagemMedia": 0.5667,
@@ -637,15 +667,21 @@
           "views": 20
         },
         {
-          "slug": "kw-3-erros-que-te-fazem-pagar-r-200-a-mais-na-conta-de-luz",
-          "videoId": "wxRHeYmqFNU",
-          "percentagemMedia": 0.6003000000000001,
-          "views": 50
+          "slug": "loop-trocar-divida-cara-ta-perdendo",
+          "videoId": "WAm6MZFTQwY",
+          "percentagemMedia": 0.6135,
+          "views": 15
         },
         {
-          "slug": "viral-xB7XJCP7LG8",
-          "videoId": "srJhf0JPsKw",
-          "percentagemMedia": 0.601,
+          "slug": "loop-dinheiro-so-seu-ta-perdendo",
+          "videoId": "2qyG3OEtA7s",
+          "percentagemMedia": 0.6167,
+          "views": 23
+        },
+        {
+          "slug": "loop-pagar-o-minimo-aconteceu-comigo",
+          "videoId": "PrCitJbL-w4",
+          "percentagemMedia": 0.617,
           "views": 10
         },
         {
@@ -655,10 +691,10 @@
           "views": 19
         },
         {
-          "slug": "loop-gas-acabou-nunca-faca",
-          "videoId": "nirzYs7-TIQ",
-          "percentagemMedia": 0.6259,
-          "views": 86
+          "slug": "loop-plano-de-saude-subiu-ninguem-fala",
+          "videoId": "GVtEczdKfWs",
+          "percentagemMedia": 0.6313,
+          "views": 12
         },
         {
           "slug": "kw-5-erros-que-aumentam-seu-saldo-devedor",
@@ -667,26 +703,26 @@
           "views": 45
         },
         {
+          "slug": "futuros",
+          "videoId": "WArlxgOw5R0",
+          "percentagemMedia": 0.6541,
+          "views": 21
+        },
+        {
           "slug": "loop-sair-do-aluguel-e-serio-que",
           "videoId": "B-fuYEH5CfA",
           "percentagemMedia": 0.6697,
           "views": 65
         },
         {
-          "slug": "loop-aniversario-do-filho-voces-viram",
-          "videoId": "cp8NHFE5jZ8",
-          "percentagemMedia": 0.6829999999999999,
-          "views": 118
-        },
-        {
-          "slug": "loop-aposentadoria-por-conta-se-parar",
-          "videoId": "hPOR6Gpp_5k",
-          "percentagemMedia": 0.696,
-          "views": 79
+          "slug": "loop-reforma-banheiro-se-parar",
+          "videoId": "0xXemMB9l7g",
+          "percentagemMedia": 0.6925,
+          "views": 441
         }
       ],
-      "julgados": 90,
-      "semAudiencia": 232
+      "julgados": 85,
+      "semAudiencia": 258
     },
     "longo": {
       "minimo": 0.4,
@@ -697,320 +733,328 @@
           "videoId": "WaXL2ST00eE",
           "percentagemMedia": 0.23070000000000002,
           "views": 53
-        },
-        {
-          "slug": "vriak9lBI48",
-          "videoId": "vriak9lBI48",
-          "percentagemMedia": 0.2587,
-          "views": 63
         }
       ],
-      "julgados": 2,
-      "semAudiencia": 16
+      "julgados": 1,
+      "semAudiencia": 18
     }
   },
   "longos": {
-    "medidos": 18,
+    "medidos": 19,
     "foraDoRegisto": 3,
     "erro": null
   },
   "ganchos": [
     {
       "familia": "aconteceu comigo",
-      "n": 19,
-      "comAudiencia": 10,
-      "medianaRetencao": 0.8155000000000001,
-      "medianaViews": 2,
-      "media": 0.7451700000000001
-    },
-    {
-      "familia": "e se parar",
-      "n": 18,
+      "n": 21,
       "comAudiencia": 13,
-      "medianaRetencao": 0.696,
-      "medianaViews": 8,
-      "media": 0.5968000000000001
+      "medianaRetencao": 0.7120000000000001,
+      "medianaViews": 2,
+      "media": 0.6006923076923076
     },
     {
       "familia": "é sério que",
       "n": 19,
-      "comAudiencia": 9,
-      "medianaRetencao": 0.5667,
-      "medianaViews": 0,
-      "media": 0.6281333333333333
-    },
-    {
-      "familia": "vocês viram",
-      "n": 19,
-      "comAudiencia": 13,
-      "medianaRetencao": 0.499,
-      "medianaViews": 5,
-      "media": 16.35453846153846
-    },
-    {
-      "familia": "nunca faça",
-      "n": 19,
-      "comAudiencia": 8,
-      "medianaRetencao": 0.48829999999999996,
-      "medianaViews": 0,
-      "media": 0.5077875000000001
-    },
-    {
-      "familia": "faça isso",
-      "n": 18,
-      "comAudiencia": 14,
-      "medianaRetencao": 0.43365,
-      "medianaViews": 9.5,
-      "media": 0.5375428571428572
-    },
-    {
-      "familia": "ninguém fala",
-      "n": 18,
-      "comAudiencia": 11,
-      "medianaRetencao": 0.42710000000000004,
-      "medianaViews": 3,
-      "media": 0.5377000000000001
-    },
-    {
-      "familia": "começa assim",
-      "n": 19,
       "comAudiencia": 12,
-      "medianaRetencao": 0.40954999999999997,
-      "medianaViews": 3,
-      "media": 4.632983333333333
+      "medianaRetencao": 0.6182,
+      "medianaViews": 5,
+      "media": 0.767775
     },
     {
       "familia": "tá perdendo",
       "n": 19,
+      "comAudiencia": 10,
+      "medianaRetencao": 0.5305500000000001,
+      "medianaViews": 3,
+      "media": 0.45038
+    },
+    {
+      "familia": "e se parar",
+      "n": 20,
+      "comAudiencia": 12,
+      "medianaRetencao": 0.49750000000000005,
+      "medianaViews": 2.5,
+      "media": 0.5324833333333333
+    },
+    {
+      "familia": "faça isso",
+      "n": 20,
       "comAudiencia": 11,
-      "medianaRetencao": 0.2425,
-      "medianaViews": 4,
-      "media": 0.38635454545454545
+      "medianaRetencao": 0.44409999999999994,
+      "medianaViews": 2.5,
+      "media": 0.4157181818181818
+    },
+    {
+      "familia": "começa assim",
+      "n": 19,
+      "comAudiencia": 14,
+      "medianaRetencao": 0.40954999999999997,
+      "medianaViews": 8,
+      "media": 1.8512214285714284
+    },
+    {
+      "familia": "ninguém fala",
+      "n": 21,
+      "comAudiencia": 9,
+      "medianaRetencao": 0.3912,
+      "medianaViews": 0,
+      "media": 0.4903777777777778
+    },
+    {
+      "familia": "nunca faça",
+      "n": 20,
+      "comAudiencia": 8,
+      "medianaRetencao": 0.37195,
+      "medianaViews": 0,
+      "media": 0.38094999999999996
+    },
+    {
+      "familia": "vocês viram",
+      "n": 20,
+      "comAudiencia": 10,
+      "medianaRetencao": 0.33394999999999997,
+      "medianaViews": 1,
+      "media": 0.45289
     },
     {
       "familia": "depois de anos",
-      "n": 17,
-      "comAudiencia": 9,
-      "medianaRetencao": 0.1222,
-      "medianaViews": 3,
-      "media": 0.4040888888888889
+      "n": 18,
+      "comAudiencia": 12,
+      "medianaRetencao": 0.23585,
+      "medianaViews": 7,
+      "media": 0.5571499999999999
     },
     {
       "familia": "não vai acreditar",
-      "n": 16,
-      "comAudiencia": 10,
-      "medianaRetencao": 0.10779999999999999,
+      "n": 18,
+      "comAudiencia": 12,
+      "medianaRetencao": 0,
       "medianaViews": 3.5,
-      "media": 0.37155
+      "media": 0.309625
     }
   ],
   "capas": {
     "estado": "ok",
     "janela": {
-      "de": "2026-11-03T08:00:00Z",
-      "ate": "2026-11-22T08:00:00Z"
+      "de": "2026-11-12T08:00:00Z",
+      "ate": "2026-11-29T08:00:00Z"
     },
     "dias": 28,
     "escala": "fracção (ex.: 0,0086 = 0,86%)",
     "totais": {
-      "impressoes": 4192,
-      "ctr": 0.007633587786259542
+      "impressoes": 4762,
+      "ctr": 0.006719865602687947
     },
     "videos": [
       {
         "id": "NX02-uwvWUM",
         "titulo": "NATAL: R$ 1.100 que viraram fumaça",
         "formato": "short",
-        "impressoes": 347,
-        "ctr": 0.002881844380403458
+        "impressoes": 591,
+        "ctr": 0.00338409475465313
+      },
+      {
+        "id": "uary9YWz_uI",
+        "titulo": "CARRO: R$ 8.000 para a entrada sem pressa",
+        "formato": "short",
+        "impressoes": 372,
+        "ctr": 0
       },
       {
         "id": "frSii7IPYFo",
         "titulo": "MATERIAL: R$ 550 no material escolar",
         "formato": "short",
-        "impressoes": 333,
-        "ctr": 0.003003003003003003
+        "impressoes": 343,
+        "ctr": 0.0029154518950437317
       },
       {
         "id": "2QVWg7mp0T8",
         "titulo": "EMPRÉSTIMO: R$ 5.000 que me fizeram afundar",
         "formato": "short",
-        "impressoes": 309,
-        "ctr": 0.019417475728155338
+        "impressoes": 312,
+        "ctr": 0.019230769230769232
       },
       {
         "id": "ueC1BbBzpJg",
         "titulo": "ANIVERSÁRIO: R$ 800 que eu gastei",
         "formato": "short",
-        "impressoes": 230,
-        "ctr": 0
-      },
-      {
-        "id": "Sq99QOkDhW8",
-        "titulo": "ALUGUEL: R$ 1.500 e a decisão que mudou",
-        "formato": "short",
-        "impressoes": 192,
-        "ctr": 0
-      },
-      {
-        "id": "adDQhronZk8",
-        "titulo": "PARCELAMENTO simples nacional: evite esquecer parcelas",
-        "formato": "short",
-        "impressoes": 153,
+        "impressoes": 247,
         "ctr": 0
       },
       {
         "id": "yvFjHyw8UDU",
         "titulo": "TENTA economizar R$200? 5 erros que te sabotam",
         "formato": "short",
-        "impressoes": 138,
+        "impressoes": 167,
         "ctr": 0
       },
       {
         "id": "qFbozyW2WiQ",
         "titulo": "CASAL: R$ 3.200 dividindo contas sem briga",
         "formato": "short",
-        "impressoes": 107,
+        "impressoes": 160,
+        "ctr": 0
+      },
+      {
+        "id": "mIuqY5EGJSc",
+        "titulo": "VENDER: R$ 700 na garagem em um dia",
+        "formato": "short",
+        "impressoes": 148,
+        "ctr": 0
+      },
+      {
+        "id": "adDQhronZk8",
+        "titulo": "PARCELAMENTO simples nacional: evite esquecer parcelas",
+        "formato": "short",
+        "impressoes": 135,
+        "ctr": 0
+      },
+      {
+        "id": "Yz7EkrMhD6A",
+        "titulo": "GELADEIRA: R$ 2.600 por um domingo inesperado",
+        "formato": "short",
+        "impressoes": 123,
         "ctr": 0
       },
       {
         "id": "Hi-i_YHmCX0",
         "titulo": "PLANILHA: 30 dias e R$1.200 que somam",
         "formato": "short",
-        "impressoes": 105,
-        "ctr": 0.01904761904761905
-      },
-      {
-        "id": "EWptxWl3LAI",
-        "titulo": "RESERVA: R$ 600 por mês salvou meu apê",
-        "formato": "short",
-        "impressoes": 93,
-        "ctr": 0
-      },
-      {
-        "id": "uary9YWz_uI",
-        "titulo": "CARRO: R$ 8.000 para a entrada sem pressa",
-        "formato": "short",
-        "impressoes": 80,
-        "ctr": 0
-      },
-      {
-        "id": "Nxl-tAm06Mg",
-        "titulo": "MÍNIMO: R$ 90 e a fatura explode",
-        "formato": "short",
-        "impressoes": 75,
-        "ctr": 0
+        "impressoes": 115,
+        "ctr": 0.017391304347826087
       },
       {
         "id": "-F0yXyTHTfs",
         "titulo": "GÁS: R$ 130 no domingo que acabou",
         "formato": "short",
-        "impressoes": 73,
+        "impressoes": 90,
         "ctr": 0
       },
       {
-        "id": "ZrthVsw6J6s",
-        "titulo": "GELADEIRA: R$ 2.600 para dormir tranquilo",
+        "id": "3jDWrQiUP30",
+        "titulo": "VITALICIA: descubra quanto tempo sua conta aguenta",
         "formato": "short",
-        "impressoes": 72,
-        "ctr": 0.027777777777777776
-      },
-      {
-        "id": "mIuqY5EGJSc",
-        "titulo": "VENDER: R$ 700 na garagem em um dia",
-        "formato": "short",
-        "impressoes": 60,
+        "impressoes": 85,
         "ctr": 0
       },
       {
-        "id": "y_UG8M_4CXI",
-        "titulo": "MOTO: 24 parcelas de R$ 700 valem?",
+        "id": "KNmR7ENWcwk",
+        "titulo": "SAQUE: R$ 60 perdidos ao sacar à noite",
         "formato": "short",
-        "impressoes": 54,
+        "impressoes": 82,
+        "ctr": 0.04878048780487805
+      },
+      {
+        "id": "Ot_5iSFcXbk",
+        "titulo": "ASSINATURA: R$ 95 que ninguém usa",
+        "formato": "short",
+        "impressoes": 67,
+        "ctr": 0.04477611940298507
+      },
+      {
+        "id": "e9Dp7dILH_o",
+        "titulo": "VALORES da bolsa: entenda o que acontece",
+        "formato": "short",
+        "impressoes": 64,
+        "ctr": 0
+      },
+      {
+        "id": "EWptxWl3LAI",
+        "titulo": "RESERVA: R$ 600 por mês salvou meu apê",
+        "formato": "short",
+        "impressoes": 63,
+        "ctr": 0
+      },
+      {
+        "id": "JkyHqvtxnos",
+        "titulo": "ESCOLA: R$ 900 na matrícula do próximo ano",
+        "formato": "short",
+        "impressoes": 55,
+        "ctr": 0
+      },
+      {
+        "id": "CI5_DFn_Ix4",
+        "titulo": "ÁGUA: 3 erros que custam R$200",
+        "formato": "short",
+        "impressoes": 47,
+        "ctr": 0.02127659574468085
+      },
+      {
+        "id": "RkzCSCST37Y",
+        "titulo": "CONTA: R$ 2.100 na conta só para contas",
+        "formato": "short",
+        "impressoes": 43,
+        "ctr": 0
+      },
+      {
+        "id": "Sq99QOkDhW8",
+        "titulo": "ALUGUEL: R$ 1.500 e a decisão que mudou",
+        "formato": "short",
+        "impressoes": 43,
         "ctr": 0
       },
       {
         "id": "FWW39zLG9M8",
         "titulo": "JANEIRO: R$ 1.600 de IPVA e IPTU",
         "formato": "short",
-        "impressoes": 52,
+        "impressoes": 41,
         "ctr": 0
       },
       {
-        "id": "e9Dp7dILH_o",
-        "titulo": "VALORES da bolsa: entenda o que acontece",
+        "id": "y_UG8M_4CXI",
+        "titulo": "MOTO: 24 parcelas de R$ 700 valem?",
         "formato": "short",
-        "impressoes": 44,
+        "impressoes": 41,
         "ctr": 0
       },
       {
-        "id": "Ruh1g6hLeK0",
-        "titulo": "ASSINATURA: R$ 95 que ninguém cancela",
+        "id": "cXxPkzoupeU",
+        "titulo": "DESCONTO: R$ 150 ao pagar à vista",
         "formato": "short",
         "impressoes": 36,
         "ctr": 0
       },
       {
-        "id": "RkzCSCST37Y",
-        "titulo": "CONTA: R$ 2.100 na conta só para contas",
+        "id": "Nxl-tAm06Mg",
+        "titulo": "MÍNIMO: R$ 90 e a fatura explode",
         "formato": "short",
-        "impressoes": 35,
+        "impressoes": 34,
         "ctr": 0
       },
       {
-        "id": "T62DgMGRpz8",
-        "titulo": "DENTISTA: R$ 3.500 para aparelho da filha",
+        "id": "UwaolD-lxVw",
+        "titulo": "REFORMA R$ 1.400 e o azulejo solto",
         "formato": "short",
         "impressoes": 33,
         "ctr": 0
       },
       {
-        "id": "6xHWUxhr7q8",
-        "titulo": "VARIÁVEL: descubra quanto gasta no mês",
-        "formato": "short",
-        "impressoes": 33,
-        "ctr": 0.030303030303030304
-      },
-      {
-        "id": "Vn_RXRtgUI4",
-        "titulo": "SAQUE: R$ 60 perdidos no caixa à noite",
+        "id": "Iq3IoeU72T8",
+        "titulo": "CASAL: como dividir contas sem brigar",
         "formato": "short",
         "impressoes": 32,
         "ctr": 0
       },
       {
-        "id": "5AXSfq2sBiA",
-        "titulo": "ECONOMIA: descubra onde seu salário some",
+        "id": "LDQb4br8CiU",
+        "titulo": "REMÉDIO: R$ 260 que quase perdi",
         "formato": "short",
-        "impressoes": 30,
+        "impressoes": 32,
         "ctr": 0
       },
       {
-        "id": "vDT0Oyx5jkw",
-        "titulo": "GUARDAR dinheiro com envelope: pare de perder",
+        "id": "9M9bGk1msWE",
+        "titulo": "DELIVERY R$ 320 no domingo de pizza",
         "formato": "short",
-        "impressoes": 30,
+        "impressoes": 31,
         "ctr": 0
       },
       {
-        "id": "tfqsrUS6I0o",
-        "titulo": "GUARDAR R$200 por mês com 3 truques fáceis",
-        "formato": "short",
-        "impressoes": 29,
-        "ctr": 0
-      },
-      {
-        "id": "SwsMv5cPMiU",
-        "titulo": "ESCOLA: R$ 900 e a lição que aprendi",
+        "id": "2qyG3OEtA7s",
+        "titulo": "SEU: R$ 200 de liberdade em um domingo",
         "formato": "short",
         "impressoes": 28,
-        "ctr": 0
-      },
-      {
-        "id": "YoMNcQqXXCk",
-        "titulo": "TRUST: como proteger casa e poupança",
-        "formato": "short",
-        "impressoes": 27,
         "ctr": 0
       },
       {
@@ -1018,88 +1062,32 @@
         "titulo": "MÍNIMO: R$ 90 que virou bola de neve",
         "formato": "short",
         "impressoes": 26,
-        "ctr": 0.15384615384615385
+        "ctr": 0.11538461538461539
       },
       {
-        "id": "Iq3IoeU72T8",
-        "titulo": "CASAL: como dividir contas sem brigar",
-        "formato": "short",
-        "impressoes": 26,
-        "ctr": 0
-      },
-      {
-        "id": "NAoAHcU-tPc",
-        "titulo": "REFORMA: R$ 1.400 por azulejo solto",
-        "formato": "short",
-        "impressoes": 26,
-        "ctr": 0
-      },
-      {
-        "id": "nirzYs7-TIQ",
-        "titulo": "GÁS: R$ 130 no almoço que acabou",
+        "id": "vDT0Oyx5jkw",
+        "titulo": "GUARDAR dinheiro com envelope: pare de perder",
         "formato": "short",
         "impressoes": 25,
         "ctr": 0
       },
       {
-        "id": "22IuNxBt22s",
-        "titulo": "FATURA: R$ 1.900 que sumiu sem aviso",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0
-      },
-      {
-        "id": "9M9bGk1msWE",
-        "titulo": "DELIVERY R$ 320 no domingo de pizza",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0
-      },
-      {
-        "id": "GmF9X1XbaLk",
-        "titulo": "GUARDAR R$ 50 e não vê sumir",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0
-      },
-      {
-        "id": "TaBd9ed_Ztc",
-        "titulo": "GUARDADO: R$ 300 no fim do mês",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0.041666666666666664
-      },
-      {
-        "id": "inaSA4zE5bw",
-        "titulo": "MERCADO: R$ 640 que paguei no sábado",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0
-      },
-      {
-        "id": "MU5yDdMXJsU",
-        "titulo": "CAPITAIS explicado em 1 minuto",
-        "formato": "short",
-        "impressoes": 24,
-        "ctr": 0.16666666666666666
-      },
-      {
-        "id": "LDQb4br8CiU",
-        "titulo": "REMÉDIO: R$ 260 que quase perdi",
+        "id": "zodecbDoWHc",
+        "titulo": "IMPOSTO de renda: quanto sai do seu salário",
         "formato": "short",
         "impressoes": 23,
         "ctr": 0
       },
       {
-        "id": "n9VpISaZZlc",
-        "titulo": "METAS: 3 metas de R$500 no seu bolso",
+        "id": "95nXhtUHmVQ",
+        "titulo": "BANCÁRIO: quanto o banco ganha com seu dinheiro",
         "formato": "short",
         "impressoes": 23,
         "ctr": 0
       },
       {
-        "id": "OtjykACoezU",
-        "titulo": "CONTA: separar despesas e pagar tudo em dia",
+        "id": "bLrvm7dQLuw",
+        "titulo": "ECONOMIZAR R$ 1000 por mês cortando gastos esquecidos",
         "formato": "short",
         "impressoes": 22,
         "ctr": 0
@@ -1112,192 +1100,185 @@
         "ctr": 0
       },
       {
-        "id": "95nXhtUHmVQ",
-        "titulo": "BANCÁRIO: quanto o banco ganha com seu dinheiro",
+        "id": "QBhJvBniEzc",
+        "titulo": "TORNEIRA aberta custa R$ 360 por ano",
         "formato": "short",
         "impressoes": 20,
-        "ctr": 0
-      },
-      {
-        "id": "zodecbDoWHc",
-        "titulo": "IMPOSTO de renda: quanto sai do seu salário",
-        "formato": "short",
-        "impressoes": 20,
-        "ctr": 0
-      },
-      {
-        "id": "tcG4xylilRc",
-        "titulo": "Controle de gastos em 5 passos para sobrar dinheiro sem largar o lazer",
-        "formato": "longo",
-        "impressoes": 19,
-        "ctr": 0.10526315789473684
-      },
-      {
-        "id": "XUVPEBcZK68",
-        "titulo": "CARRO R$ 8.000 na entrada que consegui",
-        "formato": "short",
-        "impressoes": 19,
-        "ctr": 0
-      },
-      {
-        "id": "fS0k-WkRbNU",
-        "titulo": "ESPECIAL: R$ 210 perdidos no cheque especial",
-        "formato": "short",
-        "impressoes": 17,
-        "ctr": 0
-      },
-      {
-        "id": "2qyG3OEtA7s",
-        "titulo": "SEU: R$ 200 de liberdade em um domingo",
-        "formato": "short",
-        "impressoes": 17,
-        "ctr": 0
+        "ctr": 0.05
       },
       {
         "id": "HDdImgkLUcY",
         "titulo": "JUROS: 30% ao mês e R$ 500 perdidos",
         "formato": "short",
-        "impressoes": 17,
+        "impressoes": 20,
         "ctr": 0
       },
       {
-        "id": "xXAo46905Js",
-        "titulo": "CASAL: R$ 3.200 em contas sem brigar",
+        "id": "ZrthVsw6J6s",
+        "titulo": "GELADEIRA: R$ 2.600 para dormir tranquilo",
         "formato": "short",
-        "impressoes": 17,
+        "impressoes": 20,
+        "ctr": 0
+      },
+      {
+        "id": "OYv8y0X7ynA",
+        "titulo": "CONTA: R$200 a menos ao economizar água",
+        "formato": "short",
+        "impressoes": 18,
+        "ctr": 0
+      },
+      {
+        "id": "UKfLe3Ay_Hg",
+        "titulo": "APOSENTADORIA R$ 180 que perdi como autônomo",
+        "formato": "short",
+        "impressoes": 16,
+        "ctr": 0
+      },
+      {
+        "id": "22IuNxBt22s",
+        "titulo": "FATURA: R$ 1.900 que sumiu sem aviso",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "A6OrC_oJTZ0",
+        "titulo": "ATRASO: R$ 45 por multa de sábado",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "T62DgMGRpz8",
+        "titulo": "DENTISTA: R$ 3.500 para aparelho da filha",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "EzON1du8i0Q",
+        "titulo": "GUARDAR R$ 50: como tapar o furo",
+        "formato": "short",
+        "impressoes": 14,
+        "ctr": 0
+      },
+      {
+        "id": "FsWBNQLQSbs",
+        "titulo": "VENDER: R$ 700 em um dia",
+        "formato": "short",
+        "impressoes": 14,
+        "ctr": 0
+      },
+      {
+        "id": "nirzYs7-TIQ",
+        "titulo": "GÁS: R$ 130 no almoço que acabou",
+        "formato": "short",
+        "impressoes": 14,
+        "ctr": 0
+      },
+      {
+        "id": "inaSA4zE5bw",
+        "titulo": "MERCADO: R$ 640 que paguei no sábado",
+        "formato": "short",
+        "impressoes": 14,
+        "ctr": 0
+      },
+      {
+        "id": "OtjykACoezU",
+        "titulo": "CONTA: separar despesas e pagar tudo em dia",
+        "formato": "short",
+        "impressoes": 13,
+        "ctr": 0
+      },
+      {
+        "id": "9OT8Tg9rtCE",
+        "titulo": "PLANO: R$ 240 a mais no seu cartão",
+        "formato": "short",
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "BmbXSvvALTw",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "TaBd9ed_Ztc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "Heo2qpWt_Qg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "vADnCgLYWQE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "6xHWUxhr7q8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "HUcFsJHCr7w",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 11,
         "ctr": 0
       },
       {
         "id": "P28je0mRBi8",
         "titulo": null,
         "formato": null,
-        "impressoes": 16,
+        "impressoes": 11,
         "ctr": 0
       },
       {
-        "id": "wxRHeYmqFNU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 16,
-        "ctr": 0
-      },
-      {
-        "id": "UKfLe3Ay_Hg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 16,
-        "ctr": 0
-      },
-      {
-        "id": "oxAyeIqHBdE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 16,
-        "ctr": 0
-      },
-      {
-        "id": "LBKn4s1WCw4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 15,
-        "ctr": 0
-      },
-      {
-        "id": "bLrvm7dQLuw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 15,
-        "ctr": 0
-      },
-      {
-        "id": "cXxPkzoupeU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 15,
-        "ctr": 0
-      },
-      {
-        "id": "VbtDXoEDo6c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 15,
-        "ctr": 0.13333333333333333
-      },
-      {
-        "id": "fDpcU-hfFuY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "FsWBNQLQSbs",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "MWdxfFy8Nug",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "RJFM4oYdiD4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "LFhgTH_FKLI",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "kDAkBAAlG3o",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 14,
-        "ctr": 0
-      },
-      {
-        "id": "Ot_5iSFcXbk",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 13,
-        "ctr": 0
-      },
-      {
-        "id": "zM9gDFSKUSE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 13,
-        "ctr": 0.07692307692307693
-      },
-      {
-        "id": "hJQe7SwAbs8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
-        "ctr": 0
-      },
-      {
-        "id": "srJhf0JPsKw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
-        "ctr": 0
-      },
-      {
-        "id": "OYv8y0X7ynA",
+        "id": "NAoAHcU-tPc",
         "titulo": null,
         "formato": null,
         "impressoes": 11,
+        "ctr": 0
+      },
+      {
+        "id": "5AXSfq2sBiA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "SsVbYixEN4c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "CmaD-ffDvwQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "yttsSbKZ8g8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
         "ctr": 0
       },
       {
@@ -1308,126 +1289,105 @@
         "ctr": 0
       },
       {
-        "id": "PpSwyrVOoq4",
+        "id": "-dnPYUrfMRc",
         "titulo": null,
         "formato": null,
         "impressoes": 10,
-        "ctr": 0.1
-      },
-      {
-        "id": "nN2hjqiR8ok",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "vADnCgLYWQE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "hsUtCD2RudM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "KCGmsIOOOC4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "dcGHCd8AC50",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "kp52aJksmWc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "K-LYASGLHxA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "cp8NHFE5jZ8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "mjORPpfeQzs",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "a_E3fIPO3Xk",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "_J4A3qljaB8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "9OT8Tg9rtCE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
         "ctr": 0
       },
       {
         "id": "-lGphaDR6v4",
         "titulo": null,
         "formato": null,
-        "impressoes": 8,
+        "impressoes": 10,
         "ctr": 0
       },
       {
         "id": "CeFsV-HRMew",
         "titulo": null,
         "formato": null,
-        "impressoes": 8,
+        "impressoes": 10,
         "ctr": 0
       },
       {
-        "id": "jUf_SxFt_Jw",
+        "id": "kDAkBAAlG3o",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "hJQe7SwAbs8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "Vn_RXRtgUI4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "YHEOzYtuKYk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "kZ-hTxMh3B4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "wFJBOeKGsPg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "D8Vys28oB7k",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "swwKEhb6vWM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0.1111111111111111
+      },
+      {
+        "id": "6U3NHXg4iLA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "n9VpISaZZlc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "cp8NHFE5jZ8",
         "titulo": null,
         "formato": null,
         "impressoes": 8,
         "ctr": 0
       },
       {
-        "id": "qFWkhnbyNiU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "B-fuYEH5CfA",
+        "id": "LBKn4s1WCw4",
         "titulo": null,
         "formato": null,
         "impressoes": 8,
@@ -1441,11 +1401,39 @@
         "ctr": 0
       },
       {
-        "id": "REOufRkw5kA",
+        "id": "fS0k-WkRbNU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "SwsMv5cPMiU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "ryJMWBzEqfY",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "VbtDXoEDo6c",
         "titulo": null,
         "formato": null,
         "impressoes": 8,
         "ctr": 0.25
+      },
+      {
+        "id": "jUf_SxFt_Jw",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
       },
       {
         "id": "iwMaA3Dqg6o",
@@ -1455,77 +1443,126 @@
         "ctr": 0
       },
       {
-        "id": "yttsSbKZ8g8",
+        "id": "REOufRkw5kA",
         "titulo": null,
         "formato": null,
-        "impressoes": 8,
-        "ctr": 0
+        "impressoes": 7,
+        "ctr": 0.2857142857142857
       },
       {
-        "id": "yzQQ4y020hc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "CI5_DFn_Ix4",
+        "id": "0BwZ4U-g6nk",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "D8Vys28oB7k",
+        "id": "zM9gDFSKUSE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0.2857142857142857
+      },
+      {
+        "id": "dcGHCd8AC50",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "ryJMWBzEqfY",
+        "id": "z85NS2rPSUo",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "6U3NHXg4iLA",
+        "id": "NBQdETBAX4E",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "e-3UxOrBbxg",
+        "id": "fDpcU-hfFuY",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "5HMn_ILgaeQ",
+        "id": "nN2hjqiR8ok",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "-PJ3SVAcx1U",
+        "id": "tfqsrUS6I0o",
         "titulo": null,
         "formato": null,
         "impressoes": 7,
         "ctr": 0
       },
       {
-        "id": "RcQENBspYqY",
+        "id": "AQLw75OuHW8",
         "titulo": null,
         "formato": null,
-        "impressoes": 7,
+        "impressoes": 6,
         "ctr": 0
       },
       {
-        "id": "5oPhSeCeaFU",
+        "id": "XBJgjfzc8fE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "5Hd13lmHwoA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "L4Q9CaKBr4g",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "mjORPpfeQzs",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "Bm4HH3XQ7co",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "YoMNcQqXXCk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "PpSwyrVOoq4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "qFWkhnbyNiU",
         "titulo": null,
         "formato": null,
         "impressoes": 6,
@@ -1546,98 +1583,14 @@
         "ctr": 0
       },
       {
-        "id": "9Yp_zkERQB0",
+        "id": "e-3UxOrBbxg",
         "titulo": null,
         "formato": null,
         "impressoes": 6,
         "ctr": 0
       },
       {
-        "id": "LoeJxCAycYA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "ZjwwlidG5Xg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "oay7rBGNbyQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "0vWjiFuTroY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "DqEWGNCat7c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "jfhJ4HeEEJo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "HUcFsJHCr7w",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "FXFNufT1ko8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "Ik1Z_4CDkJA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "JM93ZIA_Upg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "zBOQpSNsZWY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "wUF7QxfG3eo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0.4
-      },
-      {
-        "id": "Heo2qpWt_Qg",
+        "id": "-PJ3SVAcx1U",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
@@ -1651,56 +1604,84 @@
         "ctr": 0
       },
       {
-        "id": "EF5FRfqxqKQ",
+        "id": "tcG4xylilRc",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "0ygPIS1pxYM",
+        "id": "hsUtCD2RudM",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "Ya838OB0Ntc",
+        "id": "B-fuYEH5CfA",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "dFIeWkBgRgo",
+        "id": "KCGmsIOOOC4",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "hPOR6Gpp_5k",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "orqEbKZYN08",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "QBhJvBniEzc",
+        "id": "HGS4NGVUQl4",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
         "ctr": 0
       },
       {
-        "id": "YdRTrFLmNC4",
+        "id": "oxAyeIqHBdE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "gtclXX0YwFo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "Skeq19QPBkE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "LoeJxCAycYA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "dYMFwDVzEnU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "p6RFQTzJ340",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "FXFNufT1ko8",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1714,14 +1695,14 @@
         "ctr": 0
       },
       {
-        "id": "NBQdETBAX4E",
+        "id": "WvmoFQ2zkQI",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
         "ctr": 0
       },
       {
-        "id": "5Hd13lmHwoA",
+        "id": "5oPhSeCeaFU",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1749,7 +1730,21 @@
         "ctr": 0
       },
       {
+        "id": "MWdxfFy8Nug",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
         "id": "lpzftbXWGPc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "xXAo46905Js",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1770,7 +1765,21 @@
         "ctr": 0
       },
       {
-        "id": "Bm4HH3XQ7co",
+        "id": "ZjwwlidG5Xg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "wUF7QxfG3eo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0.5
+      },
+      {
+        "id": "XUVPEBcZK68",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1784,66 +1793,10 @@
         "ctr": 0
       },
       {
-        "id": "XOCVmLuTxiI",
+        "id": "_J4A3qljaB8",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "ape5oa93_Co",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "fVNp2MlrW84",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "QuIHgjEltac",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "pm4lZZ4k8_o",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "4CfTKUgyAcE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "Y3J7psGxt-c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "WvmoFQ2zkQI",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 3,
-        "ctr": 0
-      },
-      {
-        "id": "Li-0BKBawOM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 3,
         "ctr": 0
       },
       {
@@ -1854,63 +1807,245 @@
         "ctr": 0
       },
       {
-        "id": "GZFtzkrcZDA",
+        "id": "Ik1Z_4CDkJA",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "58nudOsL44s",
+        "id": "ape5oa93_Co",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "ikMgK4rnawU",
+        "id": "472kfSszgA0",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "2TZT_K5k2qc",
+        "id": "9Yp_zkERQB0",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "LMIeL-v1tyU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "NLWgdFG22RQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "alLYtM_lWC8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
         "ctr": 0
       },
       {
         "id": "e0CAK0zsn3U",
         "titulo": null,
         "formato": null,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "7Yxwf2-D0y8",
+        "id": "fVNp2MlrW84",
         "titulo": null,
         "formato": null,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "KWrm2MYT2QU",
+        "id": "z3mYqCLP0hI",
         "titulo": null,
         "formato": null,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "UxqnL7-xI6o",
+        "id": "2Xo48mtZvhM",
         "titulo": null,
         "formato": null,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "L4Q9CaKBr4g",
+        "id": "PpRxWY5oeqo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "fSjAOqhGD3E",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "MU5yDdMXJsU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "Y3J7psGxt-c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "-WMQ2Eq5hic",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "JmQ_LLb5c48",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "gDhESgoQRCM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "o84hT-8NoEE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "EX-IlDW7ZjA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "IRUXAGs4_TM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "t149yUuDbxw",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "-C6z-4y6Dyg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "32HdE6zxnVs",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "KKmzl3KxvXY",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "xwEMAMr27Ck",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "yzQQ4y020hc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "Or34xzb57po",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "YdRTrFLmNC4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "3o8ptbjjv3g",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "GmF9X1XbaLk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "Li-0BKBawOM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "RJFM4oYdiD4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "a_E3fIPO3Xk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "wxRHeYmqFNU",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -1924,6 +2059,13 @@
         "ctr": 0
       },
       {
+        "id": "JM93ZIA_Upg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
         "id": "T5WjFs_zbnw",
         "titulo": null,
         "formato": null,
@@ -1931,7 +2073,7 @@
         "ctr": 0
       },
       {
-        "id": "472kfSszgA0",
+        "id": "zBOQpSNsZWY",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -1973,21 +2115,21 @@
         "ctr": 0
       },
       {
-        "id": "dYMFwDVzEnU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "gtclXX0YwFo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
         "id": "h_JymS9qRlA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "oay7rBGNbyQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "58nudOsL44s",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -2015,14 +2157,14 @@
         "ctr": 0
       },
       {
-        "id": "WGcNSMJ9rh0",
+        "id": "5HMn_ILgaeQ",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "p6RFQTzJ340",
+        "id": "WGcNSMJ9rh0",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -2036,154 +2178,133 @@
         "ctr": 0
       },
       {
-        "id": "Mw1uWYgZOiY",
+        "id": "DqEWGNCat7c",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "keM-b4qmlnM",
+        "id": "CPxwJQqnLB4",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "qaClDlqmsJM",
+        "id": "IMDXi2KDfPM",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "xwEMAMr27Ck",
+        "id": "IobLNhpk_ho",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "yJwmPPvp7fk",
+        "id": "rDYW-WK5-VA",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "AStHGn0_INc",
+        "id": "2lt_gow62xQ",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "Caus4r5_V3I",
+        "id": "It07lW03rbY",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "Hre36qRppdA",
+        "id": "v5brKJNaZsE",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "NC4Pi61FDPU",
+        "id": "BCuSkTIkBLk",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "S94DvB7yTZM",
+        "id": "WAm6MZFTQwY",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "WaXL2ST00eE",
+        "id": "X-N6Fk6TykE",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "kaYpyawVJcU",
+        "id": "_DH3-cY7f-w",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "m0AxwX5lEHs",
+        "id": "qiYflPsF8Yo",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "mDoIJkUKYMg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "mUHszoUZLe8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "vriak9lBI48",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
         "id": "25abddJTGNM",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "SZSGAxqmmm0",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "oi2Mj-JCXA4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "Or34xzb57po",
+        "id": "HFg0NNmx2xI",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "3o8ptbjjv3g",
+        "id": "K-LYASGLHxA",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "Skeq19QPBkE",
+        "id": "oJSXmhzVfLk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 1,
+        "ctr": 0
+      },
+      {
+        "id": "c5EUmRJJpJA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 1,
+        "ctr": 0
+      },
+      {
+        "id": "bTob_l7j9h4",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -2204,6 +2325,13 @@
         "ctr": 0
       },
       {
+        "id": "GZFtzkrcZDA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 1,
+        "ctr": 0
+      },
+      {
         "id": "Goxqvh0N2VQ",
         "titulo": null,
         "formato": null,
@@ -2211,119 +2339,42 @@
         "ctr": 0
       },
       {
-        "id": "HGS4NGVUQl4",
+        "id": "LFhgTH_FKLI",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "6YXcISESKdQ",
+        "id": "0vWjiFuTroY",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "pwFjYuWMHHY",
+        "id": "EF5FRfqxqKQ",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "11mXpjezPcg",
+        "id": "Mw1uWYgZOiY",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "QcSTOMDvjmo",
+        "id": "XOCVmLuTxiI",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "5CMkLi8Jtdc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "CmaD-ffDvwQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "JmQ_LLb5c48",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "Z1jkDU8ys8E",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "EX-IlDW7ZjA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "IOu-1rmj6uw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "qiYflPsF8Yo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "2lt_gow62xQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "rDYW-WK5-VA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "PpRxWY5oeqo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "TMLFVgnn-Xs",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "X-N6Fk6TykE",
+        "id": "ikMgK4rnawU",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -2342,6 +2393,10 @@
       "duracaoSeg": 71,
       "comentarios": 1,
       "gostos": 1,
+      "views": 15,
+      "minutosTotais": 5,
+      "duracaoMediaSeg": 36,
+      "percentagemMedia": 0.5136999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2394,6 +2449,10 @@
       "duracaoSeg": 60,
       "comentarios": 1,
       "gostos": 0,
+      "views": 10,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 30,
+      "percentagemMedia": 0.5132,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2424,10 +2483,6 @@
       "duracaoSeg": 57,
       "comentarios": 1,
       "gostos": 0,
-      "views": 9,
-      "minutosTotais": 3,
-      "duracaoMediaSeg": 44,
-      "percentagemMedia": 0.7855,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2441,10 +2496,6 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
-      "views": 5,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 42,
-      "percentagemMedia": 0.8355,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2458,10 +2509,6 @@
       "duracaoSeg": 41,
       "comentarios": 1,
       "gostos": 0,
-      "views": 10,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 24,
-      "percentagemMedia": 0.601,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2509,10 +2556,6 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
-      "views": 16,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 0.3221,
       "curva": {
         "pontos": 81,
         "aos3s": 1,
@@ -2578,10 +2621,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 53,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 1.3544,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2608,6 +2647,10 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 1,
+      "views": 441,
+      "minutosTotais": 13,
+      "duracaoMediaSeg": 9,
+      "percentagemMedia": 0.6925,
       "curva": {
         "pontos": 100,
         "aos3s": 1,
@@ -2630,10 +2673,6 @@
       "duracaoSeg": 52,
       "comentarios": 1,
       "gostos": 1,
-      "views": 17,
-      "minutosTotais": 56,
-      "duracaoMediaSeg": 671,
-      "percentagemMedia": 12.9171,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2694,10 +2733,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 1,
-      "views": 13,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 12,
-      "percentagemMedia": 0.8595,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2792,10 +2827,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 2,
-      "views": 61,
-      "minutosTotais": 66,
-      "duracaoMediaSeg": 993,
-      "percentagemMedia": 52.315799999999996,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2848,6 +2879,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 1,
+      "views": 26,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 41,
+      "percentagemMedia": 2.4343,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2895,6 +2930,10 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2908,10 +2947,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 5,
-      "minutosTotais": 55,
-      "duracaoMediaSeg": 3304,
-      "percentagemMedia": 206.5402,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2925,10 +2960,6 @@
       "duracaoSeg": 60,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2955,10 +2986,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -2972,10 +2999,6 @@
       "duracaoSeg": 54,
       "comentarios": 1,
       "gostos": 0,
-      "views": 269,
-      "minutosTotais": 29,
-      "duracaoMediaSeg": 211,
-      "percentagemMedia": 3.9168000000000003,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3066,6 +3089,10 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3079,6 +3106,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 6,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 5,
+      "percentagemMedia": 0.33770000000000006,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3092,6 +3123,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 9,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 6,
+      "percentagemMedia": 0.3874,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3105,6 +3140,10 @@
       "duracaoSeg": 54,
       "comentarios": 1,
       "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3131,6 +3170,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 15,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 10,
+      "percentagemMedia": 0.6135,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3161,6 +3204,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 76,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 12,
+      "percentagemMedia": 0.7872,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3221,6 +3268,10 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
+      "views": 19,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.467,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3234,10 +3285,6 @@
       "duracaoSeg": 49,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3251,10 +3298,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 15,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3285,6 +3328,10 @@
       "duracaoSeg": 56,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3324,6 +3371,10 @@
       "duracaoSeg": 37,
       "comentarios": 1,
       "gostos": 0,
+      "views": 14,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 20,
+      "percentagemMedia": 0.5563,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3337,8 +3388,12 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 4,
+      "percentagemMedia": 0.2306,
       "curva": null,
-      "erro": "Analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+      "erro": "sem dados suficientes (audiência pequena de mais)"
     },
     {
       "slug": "loop-vender-o-parado-voces-viram",
@@ -3389,10 +3444,6 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
-      "views": 20,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 24,
-      "percentagemMedia": 1.2421,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3406,6 +3457,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 5,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 31,
+      "percentagemMedia": 2.1,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3436,6 +3491,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 5,
+      "percentagemMedia": 0.3763,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3462,10 +3521,6 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 40,
-      "percentagemMedia": 0.7843000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3479,10 +3534,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3530,10 +3581,6 @@
       "duracaoSeg": 49,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3564,10 +3611,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 23,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 24,
-      "percentagemMedia": 1.5063,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3615,10 +3658,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
-      "views": 21,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3645,10 +3684,6 @@
       "duracaoSeg": 14,
       "comentarios": 1,
       "gostos": 0,
-      "views": 60,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 9,
-      "percentagemMedia": 0.7,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3662,10 +3697,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 38,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 1.2,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3709,6 +3740,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 1,
+      "views": 20,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3803,6 +3838,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 14,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 5,
+      "percentagemMedia": 0.37329999999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3816,10 +3855,6 @@
       "duracaoSeg": 47,
       "comentarios": 1,
       "gostos": 0,
-      "views": 14,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 5,
-      "percentagemMedia": 0.1149,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3901,10 +3936,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 34,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 3,
-      "percentagemMedia": 0.2216,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3918,10 +3949,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 1,
-      "views": 64,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 13,
-      "percentagemMedia": 0.7247,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3952,6 +3979,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 27,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 6,
+      "percentagemMedia": 0.37060000000000004,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3965,6 +3996,10 @@
       "duracaoSeg": 48,
       "comentarios": 1,
       "gostos": 1,
+      "views": 66,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 11,
+      "percentagemMedia": 0.24710000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3978,10 +4013,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 39,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 7,
-      "percentagemMedia": 0.5173,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4012,10 +4043,6 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
-      "views": 71,
-      "minutosTotais": 7,
-      "duracaoMediaSeg": 65,
-      "percentagemMedia": 1.294,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4107,6 +4134,10 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
+      "views": 51,
+      "minutosTotais": 3,
+      "duracaoMediaSeg": 23,
+      "percentagemMedia": 0.4559,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4142,6 +4173,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 7,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4189,6 +4224,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 29,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 15,
+      "percentagemMedia": 0.9652,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4219,10 +4258,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 9,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 5,
-      "percentagemMedia": 0.37770000000000004,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4236,6 +4271,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 12,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 10,
+      "percentagemMedia": 0.6313,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4249,6 +4288,10 @@
       "duracaoSeg": 56,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 4,
+      "percentagemMedia": 0.075,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4262,10 +4305,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4279,6 +4318,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 9,
+      "minutosTotais": 6,
+      "duracaoMediaSeg": 374,
+      "percentagemMedia": 22.011799999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4339,6 +4382,10 @@
       "duracaoSeg": 54,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.1532,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4352,10 +4399,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 2,
-      "percentagemMedia": 0.1222,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4369,6 +4412,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 4,
+      "percentagemMedia": 0.32,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4395,10 +4442,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 17,
+      "views": 20,
       "minutosTotais": 1,
       "duracaoMediaSeg": 15,
-      "percentagemMedia": 0.8953,
+      "percentagemMedia": 0.9235,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4515,10 +4562,6 @@
       "duracaoSeg": 58,
       "comentarios": 1,
       "gostos": 1,
-      "views": 43,
-      "minutosTotais": 3,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 0.3488,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4579,10 +4622,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4596,10 +4635,6 @@
       "duracaoSeg": 46,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4613,10 +4648,6 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4656,10 +4687,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 5,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 7,
-      "percentagemMedia": 0.4667,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4775,10 +4802,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 9,
-      "percentagemMedia": 0.6125,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4792,10 +4815,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4826,10 +4845,6 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 0,
-      "views": 11,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 14,
-      "percentagemMedia": 1.1462,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4843,6 +4858,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 8,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 10,
+      "percentagemMedia": 0.625,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4856,6 +4875,10 @@
       "duracaoSeg": 48,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 31,
+      "percentagemMedia": 0.6457999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4869,6 +4892,10 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 47,
+      "percentagemMedia": 0.9540000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4908,10 +4935,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 9,
-      "percentagemMedia": 0.5824,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4972,10 +4995,6 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
-      "views": 12,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 4,
-      "percentagemMedia": 0.2425,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5032,10 +5051,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5049,10 +5064,6 @@
       "duracaoSeg": 59,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 58,
-      "percentagemMedia": 0.9898,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5066,6 +5077,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 22,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 15,
+      "percentagemMedia": 0.9353,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5079,6 +5094,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 16,
+      "percentagemMedia": 0.9882,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5092,10 +5111,6 @@
       "duracaoSeg": 53,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 6,
-      "percentagemMedia": 0.1264,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5135,10 +5150,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 18,
-      "percentagemMedia": 1.0824,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5152,6 +5163,10 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 23,
+      "percentagemMedia": 0.469,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5195,10 +5210,6 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 11,
-      "percentagemMedia": 0.23800000000000002,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5212,10 +5223,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 1,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 21,
-      "percentagemMedia": 1.1421,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5246,10 +5253,6 @@
       "duracaoSeg": 47,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 35,
-      "percentagemMedia": 0.7447,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5263,6 +5266,10 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 14,
+      "percentagemMedia": 0.8294,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5276,6 +5283,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5319,10 +5330,6 @@
       "duracaoSeg": 46,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 21,
-      "percentagemMedia": 0.46090000000000003,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5353,6 +5360,10 @@
       "duracaoSeg": 16,
       "comentarios": 2,
       "gostos": 0,
+      "views": 21,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.5354,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5379,10 +5390,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 0,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5426,6 +5433,10 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5486,6 +5497,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 7,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.5489,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5530,7 +5545,7 @@
       "comentarios": 1,
       "gostos": 0,
       "curva": null,
-      "erro": "Analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+      "erro": "sem dados suficientes (audiência pequena de mais)"
     },
     {
       "slug": "loop-saque-no-cartao-ta-perdendo",
@@ -5589,6 +5604,10 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 0,
+      "views": 32,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 11,
+      "percentagemMedia": 0.8498,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5619,6 +5638,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
+      "views": 44,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 12,
+      "percentagemMedia": 0.861,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5679,10 +5702,6 @@
       "duracaoSeg": 48,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 15,
-      "percentagemMedia": 0.32439999999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5709,10 +5728,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 16,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 13,
-      "percentagemMedia": 0.7881,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5739,6 +5754,10 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
+      "views": 10,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 10,
+      "percentagemMedia": 0.617,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5752,6 +5771,10 @@
       "duracaoSeg": 55,
       "comentarios": 1,
       "gostos": 0,
+      "views": 1,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 61,
+      "percentagemMedia": 1.1128,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5808,10 +5831,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
-      "views": 10,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 6,
-      "percentagemMedia": 0.31579999999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5855,6 +5874,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 132,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.4476,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5868,10 +5891,6 @@
       "duracaoSeg": 56,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5885,6 +5904,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5898,6 +5921,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5924,10 +5951,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 1.0615999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5941,6 +5964,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 40,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 15,
+      "percentagemMedia": 0.8271999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5997,10 +6024,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 26,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 5,
-      "percentagemMedia": 0.2595,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6014,10 +6037,6 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
-      "views": 31,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 0.3301,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6031,6 +6050,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 31,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.3912,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6044,10 +6067,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 32,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 8,
-      "percentagemMedia": 0.40950000000000003,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6061,10 +6080,6 @@
       "duracaoSeg": 45,
       "comentarios": 1,
       "gostos": 0,
-      "views": 9,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 18,
-      "percentagemMedia": 0.41609999999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6112,6 +6127,10 @@
       "duracaoSeg": 43,
       "comentarios": 1,
       "gostos": 1,
+      "views": 21,
+      "minutosTotais": 3,
+      "duracaoMediaSeg": 28,
+      "percentagemMedia": 0.6541,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6125,10 +6144,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 86,
-      "minutosTotais": 3,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.6259,
       "curva": {
         "pontos": 100,
         "aos3s": 1.1,
@@ -6151,10 +6166,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 74,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 19,
-      "percentagemMedia": 1.1220999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6168,6 +6179,10 @@
       "duracaoSeg": 40,
       "comentarios": 1,
       "gostos": 0,
+      "views": 25,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 22,
+      "percentagemMedia": 0.5531,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6181,10 +6196,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 118,
-      "minutosTotais": 4,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.6829999999999999,
       "curva": {
         "pontos": 100,
         "aos3s": 1.1429,
@@ -6207,10 +6218,6 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 1,
-      "views": 6,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.6667000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6224,6 +6231,10 @@
       "duracaoSeg": 53,
       "comentarios": 1,
       "gostos": 1,
+      "views": 8,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 17,
+      "percentagemMedia": 0.32520000000000004,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6250,10 +6261,6 @@
       "duracaoSeg": 14,
       "comentarios": 1,
       "gostos": 1,
-      "views": 17,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 14,
-      "percentagemMedia": 1.0609,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6267,6 +6274,10 @@
       "duracaoSeg": 52,
       "comentarios": 1,
       "gostos": 1,
+      "views": 12,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 6,
+      "percentagemMedia": 0.1183,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6374,10 +6385,6 @@
       "duracaoSeg": 54,
       "comentarios": 1,
       "gostos": 0,
-      "views": 9,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 4,
-      "percentagemMedia": 0.0796,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6391,10 +6398,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 2,
-      "views": 59,
-      "minutosTotais": 4,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 0.775,
       "curva": {
         "pontos": 100,
         "aos3s": 1.2143000000000002,
@@ -6417,10 +6420,6 @@
       "duracaoSeg": 23,
       "comentarios": 1,
       "gostos": 1,
-      "views": 79,
-      "minutosTotais": 3,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 0.696,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6434,6 +6433,10 @@
       "duracaoSeg": 53,
       "comentarios": 1,
       "gostos": 2,
+      "views": 5,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 8,
+      "percentagemMedia": 0.1564,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6447,10 +6450,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6464,7 +6463,7 @@
       "duracaoSeg": 23,
       "comentarios": 1,
       "gostos": 0,
-      "views": 13,
+      "views": 14,
       "minutosTotais": 0,
       "duracaoMediaSeg": 16,
       "percentagemMedia": 0.7065,
@@ -6481,6 +6480,10 @@
       "duracaoSeg": 47,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6511,10 +6514,6 @@
       "duracaoSeg": 26,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6579,10 +6578,6 @@
       "duracaoSeg": 52,
       "comentarios": 1,
       "gostos": 1,
-      "views": 50,
-      "minutosTotais": 4,
-      "duracaoMediaSeg": 31,
-      "percentagemMedia": 0.6003000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6596,6 +6591,10 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6626,10 +6625,6 @@
       "duracaoSeg": 55,
       "comentarios": 1,
       "gostos": 1,
-      "views": 6,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6643,10 +6638,6 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
-      "views": 14,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 6,
-      "percentagemMedia": 0.33,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6660,10 +6651,6 @@
       "duracaoSeg": 24,
       "comentarios": 1,
       "gostos": 0,
-      "views": 33,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.4232,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6690,6 +6677,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 19,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 7,
+      "percentagemMedia": 0.3714,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6703,6 +6694,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6716,10 +6711,6 @@
       "duracaoSeg": 48,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6733,6 +6724,10 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
+      "views": 133,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 6,
+      "percentagemMedia": 0.3123,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6793,6 +6788,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 11,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 15,
+      "percentagemMedia": 0.7595000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6836,6 +6835,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 5,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6849,10 +6852,6 @@
       "duracaoSeg": 52,
       "comentarios": 1,
       "gostos": 0,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 6,
-      "percentagemMedia": 0.12050000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6917,6 +6916,10 @@
       "duracaoSeg": 24,
       "comentarios": 1,
       "gostos": 0,
+      "views": 62,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 11,
+      "percentagemMedia": 0.4875,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6977,10 +6980,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6994,10 +6993,6 @@
       "duracaoSeg": 51,
       "comentarios": 1,
       "gostos": 0,
-      "views": 5,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 8,
-      "percentagemMedia": 0.1624,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7011,6 +7006,10 @@
       "duracaoSeg": 22,
       "comentarios": 1,
       "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7058,10 +7057,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 41,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 22,
-      "percentagemMedia": 1.0490000000000002,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7088,10 +7083,6 @@
       "duracaoSeg": 62,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 9,
-      "percentagemMedia": 0.15,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7105,7 +7096,7 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 1,
-      "views": 99,
+      "views": 100,
       "minutosTotais": 7,
       "duracaoMediaSeg": 18,
       "percentagemMedia": 0.9634,
@@ -7148,10 +7139,6 @@
       "duracaoSeg": 59,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 21,
-      "percentagemMedia": 0.36950000000000005,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7165,10 +7152,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 19,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.4966,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7182,6 +7165,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 23,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 12,
+      "percentagemMedia": 0.6167,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7259,14 +7246,18 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 1,
+      "views": 221,
+      "minutosTotais": 7,
+      "duracaoMediaSeg": 14,
+      "percentagemMedia": 0.7831999999999999,
       "curva": {
         "pontos": 100,
-        "aos3s": 1.4375,
-        "aos25pc": 1.125,
-        "aos50pc": 0.6875,
-        "aos75pc": 0.5625,
-        "noFim": 0.625,
-        "metadeSaiEmRatio": 0.44,
+        "aos3s": 1.3888999999999998,
+        "aos25pc": 1.0556,
+        "aos50pc": 0.6111,
+        "aos75pc": 0.5,
+        "noFim": 0.5556,
+        "metadeSaiEmRatio": 0.43,
         "metadeSaiEmSegundos": 8
       },
       "erro": null
@@ -7281,10 +7272,6 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
-      "views": 8,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 5,
-      "percentagemMedia": 0.24760000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7298,10 +7285,10 @@
       "duracaoSeg": 59,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
+      "views": 3,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 35,
+      "percentagemMedia": 0.5992000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7315,10 +7302,10 @@
       "duracaoSeg": 15,
       "comentarios": 1,
       "gostos": 0,
-      "views": 2,
+      "views": 5,
       "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
+      "duracaoMediaSeg": 11,
+      "percentagemMedia": 0.7733,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7345,6 +7332,10 @@
       "duracaoSeg": 55,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 31,
+      "percentagemMedia": 0.5756,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7384,6 +7375,10 @@
       "duracaoSeg": 58,
       "comentarios": 1,
       "gostos": 0,
+      "views": 5,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7397,6 +7392,10 @@
       "duracaoSeg": 21,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7410,6 +7409,10 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7423,6 +7426,10 @@
       "duracaoSeg": 60,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7432,9 +7439,335 @@
       "formato": "short",
       "foraDoRegisto": false,
       "publicadoEm": "2026-11-22",
-      "privacidade": "private",
+      "privacidade": "public",
       "duracaoSeg": 20,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 8,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-seguro-venceu-se-parar",
+      "videoId": "SsVbYixEN4c",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-23",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 2,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "giro",
+      "videoId": "wFJBOeKGsPg",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-23",
+      "privacidade": "public",
+      "duracaoSeg": 51,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-fatura-maior-nao-vai-acreditar",
+      "videoId": "alLYtM_lWC8",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-24",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-reforma-banheiro-nao-vai-acreditar",
+      "videoId": "UwaolD-lxVw",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-24",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "renda-variavel",
+      "videoId": "swwKEhb6vWM",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-24",
+      "privacidade": "public",
+      "duracaoSeg": 64,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-saque-no-cartao-depois-de-anos",
+      "videoId": "KNmR7ENWcwk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-25",
+      "privacidade": "public",
+      "duracaoSeg": 20,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 7,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 13,
+      "percentagemMedia": 0.659,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-guardar-salario-curto-faca-isso",
+      "videoId": "EzON1du8i0Q",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-25",
+      "privacidade": "public",
+      "duracaoSeg": 22,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 5,
+      "percentagemMedia": 0.2455,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-teste-3-truques-caseiros-que-realmente-cortam-a-conta-de-luz",
+      "videoId": "IMDXi2KDfPM",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-25",
+      "privacidade": "public",
+      "duracaoSeg": 58,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-conta-de-luz-aconteceu-comigo",
+      "videoId": "kZ-hTxMh3B4",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-26",
+      "privacidade": "public",
+      "duracaoSeg": 20,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-geladeira-nova-aconteceu-comigo",
+      "videoId": "Yz7EkrMhD6A",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-26",
+      "privacidade": "public",
+      "duracaoSeg": 22,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-3-erros-que-custam-r-200-na-conta-de-agua",
+      "videoId": "AQLw75OuHW8",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-26",
+      "privacidade": "public",
+      "duracaoSeg": 65,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-carro-quebrou-se-parar",
+      "videoId": "2Xo48mtZvhM",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-27",
+      "privacidade": "public",
+      "duracaoSeg": 17,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-viagem-fim-de-ano-faca-isso",
+      "videoId": "XBJgjfzc8fE",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-27",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-sua-conta-de-luz-pode-cair-r-150-em-30-dias",
+      "videoId": "z3mYqCLP0hI",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-27",
+      "privacidade": "public",
+      "duracaoSeg": 56,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-pagar-o-minimo-nunca-faca",
+      "videoId": "LMIeL-v1tyU",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-28",
+      "privacidade": "public",
+      "duracaoSeg": 22,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-sair-do-aluguel-ninguem-fala",
+      "videoId": "af37BpWpXTQ",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-28",
+      "privacidade": "public",
+      "duracaoSeg": 18,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "orcamento-pessoal",
+      "videoId": "xqe0l438jfU",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-28",
+      "privacidade": "public",
+      "duracaoSeg": 52,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-dentista-das-criancas-ninguem-fala",
+      "videoId": "_sa4GB1k7rk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-28",
+      "privacidade": "public",
+      "duracaoSeg": 18,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-primeiro-guardado-ninguem-fala",
+      "videoId": "KXreBXQ7P9M",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-29",
+      "privacidade": "public",
+      "duracaoSeg": 16,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "exportacao",
+      "videoId": "WbEUgmW_IMY",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-29",
+      "privacidade": "public",
+      "duracaoSeg": 59,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-mercado-subindo-voces-viram",
+      "videoId": "BJs_CH9YvDM",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-30",
+      "privacidade": "private",
+      "duracaoSeg": 18,
       "comentarios": 0,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "renda-passiva-por-dia",
+      "videoId": "MlKWVKM1FfM",
+      "formato": "longo",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-24",
+      "privacidade": "public",
+      "duracaoSeg": 569,
+      "comentarios": 1,
       "gostos": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
@@ -7462,10 +7795,6 @@
       "duracaoSeg": 563,
       "comentarios": 1,
       "gostos": 0,
-      "views": 1,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7492,10 +7821,6 @@
       "duracaoSeg": 566,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 6,
-      "duracaoMediaSeg": 196,
-      "percentagemMedia": 0.3465,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7509,6 +7834,10 @@
       "duracaoSeg": 576,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 40,
+      "percentagemMedia": 0.0709,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7539,10 +7868,6 @@
       "duracaoSeg": 542,
       "comentarios": 1,
       "gostos": 0,
-      "views": 9,
-      "minutosTotais": 10,
-      "duracaoMediaSeg": 215,
-      "percentagemMedia": 0.39799999999999996,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7556,6 +7881,10 @@
       "duracaoSeg": 370,
       "comentarios": 1,
       "gostos": 0,
+      "views": 8,
+      "minutosTotais": 11,
+      "duracaoMediaSeg": 94,
+      "percentagemMedia": 0.2561,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7569,10 +7898,6 @@
       "duracaoSeg": 324,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 0.06280000000000001,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7586,6 +7911,10 @@
       "duracaoSeg": 314,
       "comentarios": 1,
       "gostos": 1,
+      "views": 8,
+      "minutosTotais": 5,
+      "duracaoMediaSeg": 87,
+      "percentagemMedia": 0.2786,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7612,6 +7941,10 @@
       "duracaoSeg": 370,
       "comentarios": 1,
       "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 12,
+      "percentagemMedia": 0.0331,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7651,6 +7984,10 @@
       "duracaoSeg": 384,
       "comentarios": 1,
       "gostos": 0,
+      "views": 4,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 27,
+      "percentagemMedia": 0.0706,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7664,10 +8001,6 @@
       "duracaoSeg": 388,
       "comentarios": 1,
       "gostos": 3,
-      "views": 40,
-      "minutosTotais": 56,
-      "duracaoMediaSeg": 84,
-      "percentagemMedia": 0.2187,
       "curva": {
         "pontos": 100,
         "aos3s": 0.975,
@@ -7690,6 +8023,10 @@
       "duracaoSeg": 377,
       "comentarios": 1,
       "gostos": 0,
+      "views": 16,
+      "minutosTotais": 17,
+      "duracaoMediaSeg": 66,
+      "percentagemMedia": 0.1773,
       "curva": {
         "pontos": 100,
         "aos3s": 1,
@@ -7712,10 +8049,6 @@
       "duracaoSeg": 372,
       "comentarios": 1,
       "gostos": 2,
-      "views": 63,
-      "minutosTotais": 99,
-      "duracaoMediaSeg": 96,
-      "percentagemMedia": 0.2587,
       "curva": {
         "pontos": 100,
         "aos3s": 0.9672,
@@ -7738,6 +8071,10 @@
       "duracaoSeg": 341,
       "comentarios": 1,
       "gostos": 2,
+      "views": 22,
+      "minutosTotais": 35,
+      "duracaoMediaSeg": 98,
+      "percentagemMedia": 0.2878,
       "curva": {
         "pontos": 100,
         "aos3s": 0.95,
