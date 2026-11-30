@@ -1,0 +1,118 @@
+{
+  "slug": "loop-trocar-divida-cara-e-serio-que",
+  "formato": "loop16",
+  "term": "Trocar dívida cara por barata",
+  "category": "vida",
+  "keyword": "DÍVIDA",
+  "valor": "R$ 4.000",
+  "situacao": "trocar-divida-cara",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "balanca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando de dívida barata? Comigo aconteceu.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Paguei a dívida errada"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "A cara crescia calada. Quando vi, eram quatro mil reais",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "crescia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "calada",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 4.000 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, agora ponho as duas na balança. Pago a mais pesada.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "ponho",
+          "visual": {
+            "type": "statement",
+            "text": "Agora peso as duas"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "balança",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Sabe a dívida barata que eu pagava primeiro? Ninguém falava dela.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "dívida",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala da barata"
+          }
+        },
+        {
+          "anchor": "barata",
+          "visual": {
+            "type": "statement",
+            "text": "Paguei a dívida errada"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
