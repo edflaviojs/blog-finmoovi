@@ -1,0 +1,222 @@
+{
+  "slug": "derivativos",
+  "term": "derivativos",
+  "category": "basico",
+  "keyword": "derivativo",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe o que é *derivativo* e por que ele mexe no preço do seu combustível?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "montanha-russa",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe o que é derivativo e por que ele mexe no preço do seu combustível? Derivativo é um contrato que trava um preço hoje, pra ninguém te surpreender amanhã.",
+      "durationSec": 11.5,
+      "shots": [
+        {
+          "anchor": "derivativo",
+          "visual": {
+            "type": "statement",
+            "text": "Derivativo: você conhece?"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "combustível",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          }
+        },
+        {
+          "anchor": "contrato",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "preço",
+          "visual": {
+            "type": "statement",
+            "text": "Preço travado hoje"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Amanhã a gasolina sobe e ninguém te avisa. Você abastece, paga mais, e o seu salário aperta.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "gasolina",
+          "visual": {
+            "type": "icon",
+            "icon": "fire"
+          }
+        },
+        {
+          "anchor": "sobe",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "abastece",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "salário",
+          "visual": {
+            "type": "statement",
+            "text": "Salário no aperto"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Eram trezentos de combustível e viraram quatrocentos. Em um ano, mil e duzentos reais do meu bolso.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300"
+          }
+        },
+        {
+          "anchor": "quatrocentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 400"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 1200,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei os doze meses no FinMoovi e ele marcou o combustível em vermelho, a linha que mais subiu.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "lancei",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "Doze meses lançados, combustível marcado em vermelho"
+          }
+        },
+        {
+          "anchor": "vermelho",
+          "visual": {
+            "type": "statement",
+            "text": "A linha que mais subiu"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver qual é a sua linha que sobe sem avisar? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "linha",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Derivativo trava o preço antes de subir. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "trava",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "subir",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é o seu dinheiro"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra qual linha sobe sem avisar",
+    "target": "app"
+  },
+  "totalDurationSec": 43.7
+}
