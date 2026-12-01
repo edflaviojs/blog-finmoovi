@@ -37604,5 +37604,114 @@
         "publicaEmBR": "01/12 às 14h31"
       }
     }
+  },
+  "kw-3-erros-que-custam-r-200-na-conta-de-agua": {
+    "midias": {
+      "video": {
+        "id": "2b9a634a-5395-4e8a-936b-a503a426ee4f",
+        "name": "jXVF50fG7r.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/jXVF50fG7r.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "dda24ff6-a73e-4ae4-813b-66f45ebcc05a",
+        "name": "LeIltci1yu.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/LeIltci1yu.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "b838a176-c541-454b-9869-6987a182d61b",
+        "name": "uJI6n90Owa.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/uJI6n90Owa.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-01T22:00:00.000Z",
+    "publicaEmBR": "01/12 às 19h00",
+    "agendadoEm": "2026-12-01T05:50:05.592Z",
+    "atualizadoEm": "2026-12-01T05:50:10.270Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmx4a2ie700dbmpd5tlaiw2af",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-01T22:00:00.000Z",
+        "publicaEmBR": "01/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 698,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmx4a2iy700dcmpd5r896owvt",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-01T22:12:00.000Z",
+        "publicaEmBR": "01/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 266,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmx4a2jfv00ddmpd5itr0gx45",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-01T22:26:00.000Z",
+        "publicaEmBR": "01/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 469,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmx4a2k0800dempd535zqb1d6",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-01T22:43:00.000Z",
+        "publicaEmBR": "01/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 422,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmx4a2kka00dfmpd5352jfexb",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-01T22:58:00.000Z",
+        "publicaEmBR": "01/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 139,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmx4a2le500dgmpd5f20ffvvj",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-01T23:31:00.000Z",
+        "publicaEmBR": "01/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 447,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmx4a2ltq00dhmpd5purngqzq",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-01T23:47:00.000Z",
+        "publicaEmBR": "01/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 97,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmx4a2m3s00dimpd5nhp2iwwj",
+        "tipo": "capa",
+        "publicaEm": "2026-12-01T22:05:00.000Z",
+        "publicaEmBR": "01/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmx4a2m8r00djmpd59vhfjsfh",
+        "tipo": "capa",
+        "publicaEm": "2026-12-01T22:31:00.000Z",
+        "publicaEmBR": "01/12 às 19h31"
+      }
+    }
   }
 }
