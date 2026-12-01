@@ -1,0 +1,118 @@
+{
+  "slug": "loop-conta-so-das-contas-ta-perdendo",
+  "formato": "loop16",
+  "term": "Uma conta só para as contas",
+  "category": "vida",
+  "keyword": "CONTA",
+  "valor": "R$ 2.100",
+  "situacao": "conta-so-das-contas",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "bifurcacao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda faz tudo na mesma conta, tá perdendo dinheiro.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "mesma",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo na mesma conta?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Comigo, dois mil e cem reais de boleto sumiram quando o salário caiu.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "Comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 2.100 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí separei. Conta dos boletos, e conta do mercado.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "separei",
+          "visual": {
+            "type": "statement",
+            "text": "Separei boleto e mercado"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "Conta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Agora tudo na mesma conta eu não deixo. Perco dinheiro.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "mesma",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo junto, perco dinheiro"
+          }
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo na mesma conta?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

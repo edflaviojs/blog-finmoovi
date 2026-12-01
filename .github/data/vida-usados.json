@@ -1330,5 +1330,11 @@
     "gancho": "comeca-assim",
     "turno": "noite",
     "em": "2026-11-30T15:59:55.822Z"
+  },
+  {
+    "situacao": "conta-so-das-contas",
+    "gancho": "ta-perdendo",
+    "turno": "manha",
+    "em": "2026-12-01T22:57:01.172Z"
   }
 ]
