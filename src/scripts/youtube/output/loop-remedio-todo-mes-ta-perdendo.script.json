@@ -1,0 +1,118 @@
+{
+  "slug": "loop-remedio-todo-mes-ta-perdendo",
+  "formato": "loop16",
+  "term": "O remédio de todo mês",
+  "category": "vida",
+  "keyword": "REMÉDIO",
+  "valor": "R$ 260",
+  "situacao": "remedio-todo-mes",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda faz isso, tá perdendo dinheiro. Comigo foi no remédio.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "perdendo",
+          "visual": {
+            "type": "statement",
+            "text": "Perdendo dinheiro no remédio"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando vi, duzentos e sessenta reais saíam caladinhos todo mês, e eu nem percebia.",
+      "durationSec": 4.95,
+      "shots": [
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "sessenta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 260 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Perguntei na farmácia e achei mais barato.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "Perguntei",
+          "visual": {
+            "type": "statement",
+            "text": "Perguntei, achei mais barato"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "farmácia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje não perco dinheiro no remédio. Você ainda faz isso?",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "perco",
+          "visual": {
+            "type": "statement",
+            "text": "Ainda faz isso?"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Perdendo dinheiro no remédio"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

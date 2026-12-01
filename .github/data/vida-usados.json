@@ -1336,5 +1336,11 @@
     "gancho": "ta-perdendo",
     "turno": "manha",
     "em": "2026-12-01T22:57:01.172Z"
+  },
+  {
+    "situacao": "remedio-todo-mes",
+    "gancho": "ta-perdendo",
+    "turno": "noite",
+    "em": "2026-12-01T23:00:24.421Z"
   }
 ]
