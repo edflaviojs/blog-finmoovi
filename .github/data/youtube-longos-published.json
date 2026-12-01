@@ -192,9 +192,15 @@
     ]
   },
   "habitos-para-economizar-dinheiro": {
-    "estado": "reservado",
+    "videoId": "0ooB737cpUY",
+    "uploadedAt": "2026-12-01T02:19:15.316Z",
     "publishAt": "2026-12-06T22:00:00.000Z",
-    "reservadoEm": "2026-12-01T01:35:38.566Z",
-    "corrida": "46554481422"
+    "titulo": "10 hábitos para economizar dinheiro todo mês sem precisar ganhar mais",
+    "capitulos": 7,
+    "legendas": [
+      "pt",
+      "en",
+      "es"
+    ]
   }
 }

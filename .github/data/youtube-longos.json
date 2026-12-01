@@ -454,7 +454,7 @@
         "controle de gastos",
         "dinheiro sobrar no mês"
       ],
-      "estado": "proposto",
+      "estado": "publicado",
       "viralRef": {
         "videoId": "fiXgdaPZ27I",
         "title": "10 Hábitos “Sem Graça” Que Estão Me Fazendo Economizar MUITO Dinheiro",
@@ -465,7 +465,9 @@
           "uma palavra em maiúsculas a marcar o tom"
         ]
       },
-      "propostoEm": "2026-11-22T12:09:20.505Z"
+      "propostoEm": "2026-11-22T12:09:20.505Z",
+      "publicadoEm": "2026-12-01T02:19:15.317Z",
+      "videoId": "0ooB737cpUY"
     }
   ]
 }
