@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["consórcio","financiamento","planejamento financeiro","FinMoovi","comparação de crédito","compra planejada","consórcio vs financiamento"]
 author: "FinMoovi"
 publishedAt: 2026-08-07
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "consorcio-vs-financiamento-qual-vale-mais-a-pena-em-2026"

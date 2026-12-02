@@ -20,7 +20,7 @@ seo:
 
 ## O que é “quantitative easing” e por que você já ouviu falar disso
 
-Você já percebeu que, de vez em quando, os preços dos produtos parecem subir sem explicação? Ou que o mercado de trabalho fica mais aquecido e os juros dos empréstimos mudam de forma inesperada? Essa instabilidade costuma estar ligada a uma política econômica chamada **quantitative easing (QE)**, ou “afrouxamento quantitativo”. Em termos simples, o QE é um jeito que os bancos centrais têm de colocar mais dinheiro na economia quando os juros já estão tão baixos que não dá mais para cortar mais. Eles fazem isso comprando ativos financeiros (principalmente títulos do governo) e, assim, “injetam” liquidez nos mercados. O objetivo é estimular o consumo, o investimento e evitar que a economia caia em recessão.
+Você já percebeu que, de vez em quando, os preços dos produtos parecem subir sem explicação? Ou que o mercado de trabalho fica mais aquecido e os juros dos empréstimos mudam de forma inesperada? Essa instabilidade costuma estar ligada a uma política econômica chamada **quantitative easing (QE)**, ou “afrouxamento quantitativo”. Em termos simples, o QE é um jeito que os bancos centrais têm de colocar mais dinheiro na [economia](/glossario/economia) quando os juros já estão tão baixos que não dá mais para cortar mais. Eles fazem isso comprando ativos financeiros (principalmente títulos do governo) e, assim, “injetam” liquidez nos mercados. O objetivo é estimular o consumo, o [investimento](/glossario/investimento) e evitar que a economia caia em recessão.
 
 ![O que é “quantitative easing” e por que você já ouviu falar disso](/images/glossario/quantitative-easing-inline-1.webp)
 
@@ -49,13 +49,13 @@ Quando o banco central decide usar QE, ele basicamente cria dinheiro do nada (di
 
 ### Riscos que podem aparecer na sua conta
 
-- **Inflação**: mais dinheiro circulando pode fazer os preços subirem, reduzindo o poder de compra. Imagine que o preço de um café por dia passe de “um lanche” para “dois lanches”.
+- **[Inflação](/glossario/inflacao)**: mais dinheiro circulando pode fazer os preços subirem, reduzindo o poder de compra. Imagine que o preço de um café por dia passe de “um lanche” para “dois lanches”.
 - **Desvalorização da moeda**: se a moeda perde valor, produtos importados ficam mais caros, o que afeta quem compra eletrônicos ou roupas de marcas internacionais.
 - **Bolhas de ativos**: quando o dinheiro procura retornos altos, pode inflar preços de ações ou imóveis além do que a economia realmente suporta.
 
 ## Como o FinMoovi ajuda você a entender e se proteger do QE
 
-O QE pode parecer um assunto distante, mas ele afeta diretamente o seu fluxo de caixa, suas metas de poupança e até a forma como você controla os gastos do dia a dia. É aí que o **FinMoovi** entra como aquele amigo que tem a solução na ponta dos dedos.
+O QE pode parecer um assunto distante, mas ele afeta diretamente o seu [fluxo de caixa](/glossario/fluxo-de-caixa), suas metas de poupança e até a forma como você controla os gastos do dia a dia. É aí que o **FinMoovi** entra como aquele amigo que tem a solução na ponta dos dedos.
 
 - **Captura inteligente**: tire uma foto da nota fiscal ou use a gravação de voz para registrar despesas. O app reconhece o valor e a categoria automaticamente, sem você precisar digitar nada.
 - **Multimoeda**: se você recebe ou gasta em diferentes moedas (por exemplo, salário em dólares e compras em euros), o FinMoovi converte tudo em tempo real, mostrando o impacto da variação cambial que o QE pode causar.
@@ -68,7 +68,7 @@ O QE pode parecer um assunto distante, mas ele afeta diretamente o seu fluxo de 
 
 ## Dicas práticas para lidar com os efeitos do QE no seu dia a dia
 
-**Dica prática:** mantenha uma reserva de emergência equivalente a três a seis meses de despesas (pense no custo de um aluguel + contas + alimentação). Assim, se a inflação subir e o poder de compra cair, você tem um colchão.
+**Dica prática:** mantenha uma [reserva de emergência](/ferramentas/calculadora-reserva) equivalente a três a seis meses de despesas (pense no custo de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) + contas + alimentação). Assim, se a inflação subir e o poder de compra cair, você tem um colchão.
 
 **Dica prática:** use o modo compras do FinMoovi para comparar preços antes de fazer grandes aquisições. Quando a moeda desvaloriza, o app mostra o custo real em sua moeda base, ajudando a decidir se vale a pena esperar por promoções.
 

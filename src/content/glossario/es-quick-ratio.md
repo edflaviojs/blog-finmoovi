@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué me preocupa no saber si mi negocio o mis finanzas personales pueden cubrir una emergencia?
 
-Te levantas, revisas tu cuenta y ves que el saldo apenas cubre el alquiler y la luz. Un gasto inesperado —una reparación del coche, una visita al médico— te hace temer que cualquier imprevisto te deje sin liquidez. Esa sensación de “no sé si podré pagar” es más común de lo que crees, y la respuesta está en un número sencillo: el quick ratio.
+Te levantas, revisas tu cuenta y ves que el saldo apenas cubre el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) y la luz. Un gasto inesperado —una reparación del coche, una visita al médico— te hace temer que cualquier imprevisto te deje sin liquidez. Esa sensación de “no sé si podré pagar” es más común de lo que crees, y la respuesta está en un número sencillo: el quick ratio.
 
 ![¿Por qué me preocupa no saber si mi negocio o mis finanzas personales pueden cubrir una emergencia?](/images/glossario/quick-ratio-inline-1.webp)
 
@@ -28,10 +28,10 @@ Te levantas, revisas tu cuenta y ves que el saldo apenas cubre el alquiler y la 
 
 ## Qué es el quick ratio y por qué importa
 
-El quick ratio, también llamado razón rápida, mide la capacidad de una empresa o de tus finanzas personales para pagar sus deudas a corto plazo usando solo los activos más líquidos. En lugar de contar todo lo que tienes (incluyendo inventario o bienes que tardan en venderse), solo se consideran:
+El quick ratio, también llamado razón rápida, mide la capacidad de una empresa o de tus [finanzas](/es/glossario/es-finanzas) personales para pagar sus deudas a corto plazo usando solo los activos más líquidos. En lugar de contar todo lo que tienes (incluyendo inventario o bienes que tardan en venderse), solo se consideran:
 
 - Efectivo y equivalentes (dinero en cuentas, ahorros de fácil acceso)
-- Valores negociables (acciones, bonos que puedes vender al instante)
+- Valores negociables ([acciones](/es/glossario/es-acciones), bonos que puedes vender al instante)
 - Cuentas por cobrar (dinero que te deben y que esperas recibir pronto)
 
 La fórmula es:
@@ -42,7 +42,7 @@ Los pasivos corrientes son todas las deudas que vencen en menos de un año: tarj
 
 ## Cómo calcularlo con ejemplos cotidianos
 
-Imagina que tu caja de ahorros equivale al precio de dos alquileres, tienes una inversión que podrías convertir en efectivo por el precio de un café al día y esperas recibir un reembolso de 500 € de una venta online. Tus deudas a corto plazo suman el equivalente a un alquiler y una factura de servicios. El cálculo sería:
+Imagina que tu caja de ahorros equivale al precio de dos alquileres, tienes una [inversión](/es/glossario/es-inversion) que podrías convertir en efectivo por el precio de un café al día y esperas recibir un reembolso de 500 € de una venta online. Tus deudas a corto plazo suman el equivalente a un alquiler y una factura de servicios. El cálculo sería:
 
 ![Cómo calcularlo con ejemplos cotidianos](/images/glossario/quick-ratio-inline-3.webp)
 
@@ -68,9 +68,9 @@ Con 1,69 estás en buena posición; podrías afrontar una emergencia sin vender 
 
 FinMoovi es como ese amigo que siempre te recuerda revisar tus finanzas, pero con tecnología de punta. Sus funciones clave encajan perfectamente con los pasos para controlar tu quick ratio:
 
-- **Captura inteligente**: tomas una foto del recibo de la venta pendiente o grabas una nota de voz y la app lo categoriza automáticamente como “cuenta por cobrar”.
+- **[Captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo)**: tomas una foto del recibo de la venta pendiente o grabas una nota de voz y la app lo categoriza automáticamente como “cuenta por cobrar”.
 - **Multimoneda**: si tienes ahorros en dólares, euros o cualquier otra moneda, FinMoovi los convierte al tipo de cambio del día, así siempre sabes cuánto valen en términos de tus gastos habituales.
-- **Flujo de caja e informes**: visualizas en tiempo real cuánto efectivo tienes, qué valores puedes liquidar y cuánto debes pagar este mes.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes**: visualizas en tiempo real cuánto efectivo tienes, qué valores puedes liquidar y cuánto debes pagar este mes.
 - **Planificación mensual y metas**: estableces una meta de “quick ratio ≥ 1,5” y la app te avisa cuando te acercas al límite.
 - **Tarjetas de crédito y facturas**: sincroniza tus tarjetas y la app muestra el saldo pendiente, evitando sorpresas.
 - **Modo compras**: añades productos a una lista y ves el total en tiempo real, ayudándote a no sobrepasar el efectivo disponible.

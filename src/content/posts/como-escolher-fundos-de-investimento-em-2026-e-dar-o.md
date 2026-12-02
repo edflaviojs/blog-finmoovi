@@ -13,6 +13,7 @@ tags:
   - "fluxo de caixa"
 author: "FinMoovi"
 publishedAt: 2026-08-04
+updatedAt: 2026-12-02
 readingTime: 6
 locale: "pt"
 translationKey: "como-escolher-fundos-de-investimento-em-2026-e-dar-o"

@@ -20,7 +20,7 @@ seo:
 
 ## What’s happening in your account?
 
-You just paid the electricity bill, the rent, and even tried to set aside a bit for the dream trip, but when you opened the bank statement you noticed the balance is almost zero. The “where did all the money go?” feeling is common, especially when we mix salary, credit cards, online purchases, and that little stash saved in different currencies. In the middle of this chaos, the word **equity** pops up in investment conversations, but you’re not sure if it has anything to do with your everyday life or only with people who talk about the stock market.
+You just paid the electricity bill, the rent, and even tried to set aside a bit for the dream trip, but when you opened the bank statement you noticed the balance is almost zero. The “where did all the money go?” feeling is common, especially when we mix salary, credit cards, online purchases, and that little stash saved in different currencies. In the middle of this chaos, the word **equity** pops up in [investment](/en/glossario/en-investment) conversations, but you’re not sure if it has anything to do with your everyday life or only with people who talk about the stock market.
 
 ![What’s happening in your account?](/images/glossario/equity-inline-1.webp)
 
@@ -28,7 +28,7 @@ You just paid the electricity bill, the rent, and even tried to set aside a bit 
 
 ## Understanding equity in simple terms
 
-Equity, or net worth, is basically the part of your wealth that truly belongs to you after subtracting everything you owe. Imagine you have:
+Equity, or [net worth](/en/glossario/en-net-worth), is basically the part of your wealth that truly belongs to you after subtracting everything you owe. Imagine you have:
 
 - A car valued at $20,000
 - An apartment worth $150,000
@@ -53,13 +53,13 @@ Even if you’ve never bought a share, the equity concept helps answer essential
 - **If I sold everything I own, how much would be left after paying all my debts?**  
 - **What is my real investment capacity?**
 
-These answers are the foundation for decisions like buying a home, upgrading the car, or starting an emergency‑fund investment. Without knowing your equity, you might end up over‑committing, like using a credit card to cover basic expenses and getting stuck with high interest.
+These answers are the foundation for decisions like buying a home, upgrading the car, or starting an emergency‑fund investment. Without knowing your equity, you might end up over‑committing, like using a [credit card](/en/posts/en-credit-card-vs-debit-card-which-is-worth-it-in-2026) to cover basic expenses and getting stuck with high interest.
 
 ## How FinMoovi puts the equity calculation in your pocket
 
-Most finance apps only record income and expenses, but FinMoovi goes further. It has a **smart capture** feature that lets you snap a receipt photo or record a voice note describing the purchase, and the app categorizes everything automatically. In addition, it works in **multi‑currency**, so you see everything in dollars, euros, or whichever currency you prefer, without having to convert manually.
+Most [finance apps](/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your) only record income and expenses, but FinMoovi goes further. It has a **smart capture** feature that lets you snap a receipt photo or record a voice note describing the purchase, and the app categorizes everything automatically. In addition, it works in **multi‑currency**, so you see everything in dollars, euros, or whichever currency you prefer, without having to convert manually.
 
-With this data, FinMoovi generates a **cash flow** report that shows what comes in, what goes out, and, crucially, how much of your wealth is debt‑free – that is, your equity. You can also set monthly goals, like “accumulate 10% of my equity in investments,” and track progress in real time.
+With this data, FinMoovi generates a **[cash flow](/en/glossario/en-cash-flow)** report that shows what comes in, what goes out, and, crucially, how much of your wealth is debt‑free – that is, your equity. You can also set monthly goals, like “accumulate 10% of my equity in investments,” and track progress in real time.
 
 ## Practical steps to improve your equity
 
@@ -67,7 +67,7 @@ With this data, FinMoovi generates a **cash flow** report that shows what comes 
 
 **Practical tip:** **Prioritize paying high‑interest debt**. If your credit card carries 15% annual interest, each extra payment reduces debt and boosts your equity faster than keeping the money in a savings account.
 
-**Practical tip:** **Allocate a fixed percentage of your income to grow equity**. For example, set aside 20% of your net income for investments or loan amortization. FinMoovi sends balance alerts and reminds you when that percentage hasn’t been reached yet.
+**Practical tip:** **Allocate a fixed percentage of your income to grow equity**. For example, set aside 20% of your net income for investments or loan [amortization](/en/glossario/en-amortization). FinMoovi sends balance alerts and reminds you when that percentage hasn’t been reached yet.
 
 ## Advanced strategies (but easy to apply)
 

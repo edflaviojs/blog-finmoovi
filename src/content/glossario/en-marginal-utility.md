@@ -28,13 +28,13 @@ Imagine that the first cup of coffee gives you a “energy boost” worth the pr
 
 ## How FinMoovi brings clarity to marginal utility
 
-FinMoovi has a feature that makes all the difference: **smart capture**. Just take a photo of the receipt or speak the amount you just paid, and the app automatically categorizes the expense – coffee, groceries, transport, etc. That way, you see in real time how much you’re spending in each category and can compare the marginal utility of each purchase.
+FinMoovi has a feature that makes all the difference: **smart capture**. Just take a photo of the receipt or speak the amount you just paid, and the app automatically categorizes the [expense](/en/glossario/en-expense) – coffee, groceries, transport, etc. That way, you see in real time how much you’re spending in each category and can compare the marginal utility of each purchase.
 
 In addition to smart capture, FinMoovi offers:
 
-- **Multi‑currency**: record expenses in different currencies (dollar, euro, real) without having to convert manually.  
-- **Cash flow and reports**: view inflows and outflows in simple charts.  
-- **Monthly planning and goals**: set how much you want to save for trips, emergencies or that wish‑list item.  
+- **[Multi‑currency](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026)**: record expenses in different currencies (dollar, euro, real) without having to convert manually.  
+- **[Cash flow](/en/glossario/en-cash-flow) and reports**: view inflows and outflows in simple charts.  
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals**: set how much you want to save for trips, emergencies or that wish‑list item.  
 - **Credit cards and accounts**: track bills and due dates.  
 - **Shopping mode**: create lists, see the total in real time and avoid surprises at checkout.  
 - **Balance alerts and reminders**: get notifications when you’re close to the limit you set.  
@@ -62,7 +62,7 @@ By logging each expense with a photo or voice note, you create a detailed histor
 
 ### 3. Set goals based on marginal utility
 
-If your goal is to save the equivalent of “one month’s rent” for an emergency fund, use FinMoovi’s goal feature. Every time an expense has low marginal utility, the app can suggest moving that amount to the goal. Thus, small daily adjustments turn into a sizable savings pool by year‑end.
+If your goal is to save the equivalent of “one month’s rent” for an [emergency fund](/en/glossario/en-emergency-fund), use FinMoovi’s goal feature. Every time an expense has low marginal utility, the app can suggest moving that amount to the goal. Thus, small daily adjustments turn into a sizable [savings](/en/glossario/en-savings) pool by year‑end.
 
 **Practical tip:** set up “low marginal utility” alerts – the app notifies you when you spend more than X% of your budget in categories where the extra benefit tends to be small (e.g., snacks, delivery apps).
 

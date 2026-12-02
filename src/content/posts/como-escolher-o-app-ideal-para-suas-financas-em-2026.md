@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["qual o melhor aplicativo para controle financeiro","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-08
+updatedAt: 2026-12-02
 readingTime: 6
 featured: true
 translationKey: "como-escolher-o-app-ideal-para-suas-financas-em-2026"

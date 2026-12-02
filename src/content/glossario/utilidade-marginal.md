@@ -20,7 +20,7 @@ seo:
 
 ## O que te faz dizer “não quero mais” quando a conta aumenta?
 
-Você já percebeu que, ao comprar aquele lanche extra no trabalho, o dinheiro parece desaparecer mais rápido? Ou que, depois de pagar a conta de luz, ainda falta para a reserva de emergência? Essa sensação de “não dá mais” costuma aparecer quando a gente gasta mais do que o necessário, mas não entende por quê. O ponto de partida para mudar isso está em um conceito simples, porém poderoso: **utilidade marginal**.
+Você já percebeu que, ao comprar aquele lanche extra no trabalho, o dinheiro parece desaparecer mais rápido? Ou que, depois de pagar a conta de luz, ainda falta para a [reserva de emergência](/ferramentas/calculadora-reserva)? Essa sensação de “não dá mais” costuma aparecer quando a gente gasta mais do que o necessário, mas não entende por quê. O ponto de partida para mudar isso está em um conceito simples, porém poderoso: **utilidade marginal**.
 
 ![O que te faz dizer “não quero mais” quando a conta aumenta?](/images/glossario/utilidade-marginal-inline-1.webp)
 
@@ -35,8 +35,8 @@ Em termos financeiros, isso significa que cada gasto adicional tem um “retorno
 ## Por que a utilidade marginal importa no seu bolso
 
 - **Decisões de compra mais conscientes:** Você passa a analisar se o próximo gasto realmente traz benefício suficiente.
-- **Controle de despesas:** Ao perceber que a utilidade marginal está caindo, você evita gastos desnecessários que drenam seu caixa.
-- **Planejamento de metas:** Saber onde a satisfação começa a estagnar ajuda a direcionar recursos para o que realmente importa (viagem, reserva de emergência, etc.).
+- **[Controle de despesas](/posts/6-melhores-apps-financeiros-para-freelancers-guia-pratico):** Ao perceber que a utilidade marginal está caindo, você evita gastos desnecessários que drenam seu caixa.
+- **Planejamento de metas:** Saber onde a satisfação começa a estagnar ajuda a direcionar recursos para o que realmente importa (viagem, [reserva de emergência](/glossario/reserva-de-emergencia), etc.).
 
 ![Por que a utilidade marginal importa no seu bolso](/images/glossario/utilidade-marginal-inline-3.webp)
 
@@ -56,7 +56,7 @@ Antes de confirmar qualquer compra, dê a si mesmo três minutos para pensar: �
 
 ### 3. Priorize gastos que mantêm a utilidade marginal alta
 
-- **Investimento em saúde:** Uma academia ou consulta médica tem utilidade marginal alta porque afeta seu bem‑estar a longo prazo.
+- **[Investimento](/glossario/investimento) em saúde:** Uma academia ou consulta médica tem utilidade marginal alta porque afeta seu bem‑estar a longo prazo.
 - **Educação:** Cursos e livros costumam manter a utilidade marginal alta, pois ampliam suas oportunidades.
 
 ## Ferramentas que facilitam a visualização da utilidade marginal
@@ -65,9 +65,9 @@ Aqui entra o **FinMoovi**, o app que funciona como aquele amigo que sempre tem a
 
 - **Captura inteligente (foto de nota ou voz) + categorização automática:** Você registra a despesa em segundos e o app já coloca na categoria correta (alimentação, lazer, saúde etc.). Assim, vê rapidamente quanto está gastando em cada área e percebe quando a utilidade marginal está caindo.
 - **Multimoeda (BRL/USD/EUR):** Se você viaja ou faz compras em outra moeda, o app converte tudo para a sua moeda base, evitando confusão na hora de comparar utilidade marginal entre gastos locais e internacionais.
-- **Fluxo de caixa e relatórios:** Gráficos simples mostram onde seu dinheiro está indo. Quando o gasto em “lazer” começa a subir muito rápido, você sente o alerta de que a utilidade marginal está diminuindo.
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios:** Gráficos simples mostram onde seu dinheiro está indo. Quando o gasto em “lazer” começa a subir muito rápido, você sente o alerta de que a utilidade marginal está diminuindo.
 - **Planejamento mensal / metas:** Defina metas (ex.: “economizar o equivalente a duas contas de luz por mês”). O app acompanha o progresso e avisa quando um gasto extra ameaça sua meta.
-- **Cartões de crédito / fatura:** Integração automática das faturas permite analisar a utilidade marginal das compras parceladas, evitando juros desnecessários.
+- **Cartões de [crédito](/glossario/credito) / fatura:** Integração automática das faturas permite analisar a utilidade marginal das compras parceladas, evitando juros desnecessários.
 - **Modo compras (lista + total em tempo real):** Crie sua lista de supermercado e veja o total crescendo à medida que adiciona itens. Quando o total ultrapassa o valor que você considera “satisfação máxima”, é hora de repensar.
 - **Lembretes / alertas de saldo:** Notificações quando o saldo está próximo do limite que você definiu como “ponto de utilidade marginal zero”.
 - **Offline / PWA / sincronização:** Mesmo sem internet, você registra despesas; tudo se sincroniza quando conectar novamente.

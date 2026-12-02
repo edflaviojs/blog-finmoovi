@@ -20,7 +20,7 @@ seo:
 
 ## What Happens When Your Bank Account Never Seems to Close
 
-Have you ever reached the end of the month and realized the money ran out before you could pay the electricity bill, health plan, or that outing you promised the family? That “I can’t go on” feeling is more common than you think, and the root of the problem is usually the lack of a long‑term retirement plan. While we spend whatever comes in, we fail to set aside a little piece for the future, and when it’s time to stop working, the balance is so low that the only option seems to be relying on external help.
+Have you ever reached the end of the month and realized the money ran out before you could pay the electricity bill, [health plan](/en/glossario/en-health-plan), or that outing you promised the family? That “I can’t go on” feeling is more common than you think, and the root of the problem is usually the lack of a long‑term retirement plan. While we spend whatever comes in, we fail to set aside a little piece for the future, and when it’s time to stop working, the balance is so low that the only option seems to be relying on external help.
 
 ![What Happens When Your Bank Account Never Seems to Close](/images/glossario/previdencia-inline-1.webp)
 
@@ -33,7 +33,7 @@ A pension isn’t a seven‑head monster. It basically works like this:
 - **Regular contribution** – you decide how much to deposit each month (it can be the equivalent of a daily coffee or half the rent).  
 - **Investment** – the money goes to funds that invest in different assets (stocks, bonds, real estate) according to your risk profile.  
 - **Accumulation** – over the years, earnings add to the capital, creating a compound‑interest effect (interest on interest).  
-- **Retirement payout** – when the time comes, you can receive the amount as a monthly income, withdraw everything at once, or combine the two options.
+- **Retirement payout** – when the time comes, you can receive the amount as a [monthly income](/en/glossario/en-monthly-income), withdraw everything at once, or combine the two options.
 
 All of this can be managed simply using **FinMoovi**, which offers a feature that makes all the difference: smart receipt and voice capture. By snapping a photo of a receipt or saying “I just paid the electricity bill,” the app automatically records the expense, classifies it (energy, health, leisure…) and updates your cash flow. That way, you see in real time how much you can still allocate to your pension without compromising the budget.
 
@@ -54,14 +54,14 @@ Keeping the discipline of saving for retirement is usually the biggest obstacle.
 - **Smart capture** – photo or voice to record expenses and income, preventing forgotten “budget‑sucking” purchases.  
 - **Multi‑currency** – if you receive dollars, euros or another currency, the app converts everything automatically, allowing pension contributions in any currency you use.  
 - **Cash‑flow and reports** – simple charts show where money comes from and where it goes, highlighting the margin available for the pension.  
-- **Monthly planning and goals** – create goals like “save the equivalent of two months’ rent per year” and see progress in real time.  
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals** – create goals like “save the equivalent of two months’ rent per year” and see progress in real time.  
 - **Shopping mode** – when you make a grocery list, the app adds up the items and shows the total instantly, helping avoid impulsive buys that compromise the contribution.  
 - **Balance alerts and reminders** – notification when the account balance is low or when the contribution date is near.  
 - **Offline and PWA** – works even without internet; information syncs when the connection returns, ensuring nothing is lost.
 
 ## Three Practical Tips to Start Investing in a Pension Today
 
-**Practical tip:** Start with an amount that fits your budget without tightening the belt – for example, the equivalent of a daily snack. Even small sums, when invested for decades, create a significant amount thanks to compound interest.
+**Practical tip:** Start with an amount that fits your budget without tightening the belt – for example, the equivalent of a daily snack. Even small sums, when invested for decades, create a significant amount thanks to [compound interest](/en/glossario/en-compound-interest).
 
 **Practical tip:** Use FinMoovi’s goal feature to set a monthly contribution target. When the app shows you’re on track, gradually increase it by 5 % every six months. This automatic adjustment prevents “skipping” the contribution and still speeds up accumulation.
 
@@ -71,7 +71,7 @@ Keeping the discipline of saving for retirement is usually the biggest obstacle.
 
 If you already have an emergency reserve or some investments, you can use a pension as a “long‑term cover.” Consider these strategies:
 
-- **Profile diversification** – allocate part to conservative funds (public bonds) for stability and another part to more aggressive funds (stocks) for growth potential.  
+- **Profile [diversification](/en/glossario/en-diversification)** – allocate part to conservative funds (public bonds) for stability and another part to more aggressive funds (stocks) for growth potential.  
 - **Automatic rebalancing** – FinMoovi lets you schedule quarterly rebalancing, adjusting the risk‑vs‑security ratio as you age.  
 - **Extra contribution during bonus moments** – when you receive an extra payment (13th salary, bonus, sale of an asset), direct a portion immediately to the pension; the app can create a “contribution event” that records everything in seconds.
 
@@ -80,7 +80,7 @@ If you already have an emergency reserve or some investments, you can use a pens
 Many beginners make mistakes that can delay retirement:
 
 - **Irregular contributions** – lack of consistency blocks the power of compound interest. Use FinMoovi’s automatic scheduling to ensure the contribution is made every month, even if the amount is small.  
-- **Not reviewing the plan** – life changes (marriage, kids, career shift). Review your goals every six months and adjust the contribution or risk profile.  
+- **Not reviewing the plan** – life changes ([marriage](/en/posts/en-budget-for-couples-dividing-expenses), kids, career shift). Review your goals every six months and adjust the contribution or risk profile.  
 - **Ignoring inflation** – choosing only fixed‑income funds may not be enough to keep purchasing power. Mix in assets that historically beat inflation.
 
 ## When a Pension Really Makes a Difference

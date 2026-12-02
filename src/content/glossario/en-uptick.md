@@ -21,14 +21,14 @@ seo:
 ## The moment you wonder where your money went
 Imagine you just paid the rent, bought groceries, and topped up the car fuel tank. A week later you check your bank app and see a small, unexpected rise in your spending on “eating out.” You can’t remember ordering that extra latte, but the numbers show a slight increase – an **uptick**. That tiny bump can feel like a leak, especially when you’re trying to stretch every dollar to cover the month’s bills.
 
-That’s where FinMoovi steps in. Its smart capture feature lets you snap a photo of any receipt or speak the amount, and the app instantly categorizes the expense. With multi‑currency support, you’ll see the same clear picture whether you paid in dollars, euros, or any other money. The cash‑flow report then highlights any upticks, so you know exactly which habit is nudging your budget off track.
+That’s where FinMoovi steps in. Its smart capture feature lets you snap a photo of any receipt or speak the amount, and the app instantly categorizes the [expense](/en/glossario/en-expense). With multi‑currency support, you’ll see the same clear picture whether you paid in dollars, euros, or any other money. The cash‑flow report then highlights any upticks, so you know exactly which habit is nudging your budget off track.
 
 ![The moment you wonder where your money went](/images/glossario/uptick-inline-1.webp)
 
 
 
 ## What an uptick really means
-An **uptick** is simply a small upward movement in a number over a previous period. In finance it usually refers to a rise in price, volume, or spending. Think of it as a gentle slope upward on a graph – not a dramatic jump, but enough to be noticeable if you’re watching closely.
+An **uptick** is simply a small upward movement in a number over a previous period. In [finance](/en/glossario/en-finance) it usually refers to a rise in price, volume, or spending. Think of it as a gentle slope upward on a graph – not a dramatic jump, but enough to be noticeable if you’re watching closely.
 
 - **Price uptick** – when the cost of a product or stock goes a bit higher than yesterday.
 - **Spending uptick** – when your outflow in a category (like “eating out”) increases compared to the prior week or month.
@@ -41,7 +41,7 @@ You might think a few extra dollars here and there don’t matter, but they do:
 
 - **Compound effect** – A $5 uptick every week becomes $20 a month, roughly the price of a weekly grocery shop.
 - **Signal of habit shift** – An uptick often signals a change in behavior, like ordering delivery more often after a busy work week.
-- **Trigger for proactive planning** – Spotting an uptick early lets you adjust before it becomes a full‑blown expense spike.
+- **Trigger for proactive [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips)** – Spotting an uptick early lets you adjust before it becomes a full‑blown expense spike.
 
 ![Why upticks matter for everyday budgets](/images/glossario/uptick-inline-3.webp)
 
@@ -53,7 +53,7 @@ FinMoovi’s cash‑flow dashboard visualizes these trends. When the app detects
 FinMoovi isn’t just another expense tracker; it’s built around features that make spotting and handling upticks painless:
 
 - **Smart capture** – Snap a receipt or say “$12.50 coffee” and the app logs it instantly, assigning the right category without you lifting a finger.
-- **Automatic categorization** – Machine learning reads the text on the receipt and places the expense under “Food & Drink,” “Transport,” etc., so you can see trends at a glance.
+- **[Automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances)** – Machine learning reads the text on the receipt and places the expense under “Food & Drink,” “Transport,” etc., so you can see trends at a glance.
 - **Multi‑currency view** – Whether you’re traveling or paying in a different currency, the app converts everything to your base view, keeping uptick detection consistent.
 - **Cash‑flow reports** – Weekly and monthly graphs highlight any upward movement in each category, making upticks impossible to miss.
 - **Monthly planning & goals** – Set a target for “Dining out” (e.g., no more than the price of two weekly coffees). The app alerts you when you’re approaching the limit.
@@ -78,8 +78,8 @@ She opens FinMoovi on Friday, and the cash‑flow report shows a **5% uptick** i
 Not every uptick is a red flag. Sometimes a modest rise means progress:
 
 - **Income uptick** – A raise or freelance gig adds to your earnings.
-- **Investment uptick** – A small increase in a stock’s price boosts your portfolio.
-- **Savings uptick** – Adding an extra $20 to your emergency fund each month.
+- **[Investment](/en/glossario/en-investment) uptick** – A small increase in a stock’s price boosts your portfolio.
+- **Savings uptick** – Adding an extra $20 to your [emergency fund](/en/glossario/en-emergency-fund) each month.
 
 FinMoovi lets you label upticks as “positive” or “negative,” so the same visual tool helps you celebrate gains and curb losses.
 

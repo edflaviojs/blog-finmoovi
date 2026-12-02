@@ -44,9 +44,9 @@ Most people only notice the spread when the bill arrives and it’s already “c
 
 - **Smart capture:** snap a photo of the receipt or use voice to log the purchase. The app recognizes the type of operation (card, loan, currency) and immediately shows the estimated spread at that moment.  
 - **Multi‑currency:** if you pay for an online course in dollars, the app converts the amount using the official rate and shows the spread your bank is charging. That way you see the difference between what you should pay and what you actually pay.  
-- **Cash flow and reports:** when analyzing the monthly cash flow, FinMoovi highlights how much extra was spent because of spreads, allowing you to adjust habits or switch providers.  
-- **Goals and planning:** when you set savings goals, the app subtracts the impact of spreads, giving a realistic view of how much you can actually set aside.  
-- **Cards and accounts:** the “shopping” mode lets you build a shopping list, see the total in real time and, at checkout, the app warns if any item has a high spread (e.g., foreign‑currency purchase).  
+- **[Cash flow](/en/glossario/en-cash-flow) and reports:** when analyzing the monthly cash flow, FinMoovi highlights how much extra was spent because of spreads, allowing you to adjust habits or switch providers.  
+- **Goals and [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips):** when you set savings goals, the app subtracts the impact of spreads, giving a realistic view of how much you can actually set aside.  
+- **Cards and accounts:** the “shopping” mode lets you build a [shopping list](/en/glossario/en-shopping-list), see the total in real time and, at checkout, the app warns if any item has a high spread (e.g., foreign‑currency purchase).  
 - **Balance alerts and reminders:** when the balance is close to the limit and there’s a risk of using credit with a high spread, FinMoovi sends an alert.  
 - **Offline/PWA/sync:** even without internet you can log the purchase; once back online, the app calculates the spread and syncs everything.
 
@@ -56,21 +56,21 @@ Most people only notice the spread when the bill arrives and it’s already “c
 
 **Practical tip:** When you’re going to finance a purchase on a card, ask the attendant what spread is embedded in the interest rate. If the number looks high, consider paying cash or using a card with lower interest.
 
-**Practical tip:** Review the “Cost by Spread” report in FinMoovi each month. If a supplier or service repeatedly shows a spread above 3 %, look for cheaper alternatives or renegotiate the contract.
+**Practical tip:** Review the “Cost by Spread” report in FinMoovi each month. If a supplier or service repeatedly shows a spread above 3 %, look for cheaper [alternatives](/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your) or renegotiate the contract.
 
 ## Advanced strategies for those who want to go further
 
 - **Negotiate rates:** if you have a good payment history, ask the bank to reduce the spread on your credit lines. Often a simple phone call is enough.  
 - **Use digital accounts:** fintechs usually offer lower spreads on currency exchange and cards because they have lower operating costs.  
 - **Take advantage of local‑currency purchasing power:** if you travel or buy products from another country, try to pay in the local currency (e.g., use a card that converts instantly) to avoid double conversion spreads.  
-- **Monitor investment spreads:** when buying public or private securities, check whether the broker is charging a spread above the market average. FinMoovi can import those data and display the real cost.
+- **Monitor [investment](/en/glossario/en-investment) spreads:** when buying public or private securities, check whether the broker is charging a spread above the market average. FinMoovi can import those data and display the real cost.
 
 ## When spread can be positive
 
 Not every spread is a villain. In some cases, it indicates you’re paying for a service that brings security or convenience:
 
 - **Premium credit cards:** the higher spread may come with insurance, assistance, and points programs that are worth it if you use those benefits.  
-- **Investment funds:** some funds charge a spread because they offer active management, which can generate returns above the market. Assess whether the gain compensates the cost.  
+- **Investment funds:** some funds charge a spread because they offer active [management](/en/glossario/en-management), which can generate returns above the market. Assess whether the gain compensates the cost.  
 - **Currency‑exchange services with protection:** some providers add a spread to guarantee you won’t lose from sudden currency swings during the transaction.
 
 ## How to use FinMoovi in your monthly planning

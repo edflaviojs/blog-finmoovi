@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué siempre parece que el dinero se esfuma?
 
-Te levantas, pagas el alquiler, compras el café del día y, al revisar tu cuenta, ves que ya no queda nada para el resto del mes. La sensación de que el “montante” que tenías al inicio se ha evaporado es más común de lo que crees. Ese “montante” es simplemente la suma total de dinero que tienes disponible en un momento dado, pero sin un control claro, se vuelve imposible saber a dónde va cada peso, euro o dólar.
+Te levantas, pagas el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), compras el café del día y, al revisar tu cuenta, ves que ya no queda nada para el resto del mes. La sensación de que el “montante” que tenías al inicio se ha evaporado es más común de lo que crees. Ese “montante” es simplemente la suma total de dinero que tienes disponible en un momento dado, pero sin un control claro, se vuelve imposible saber a dónde va cada peso, euro o dólar.
 
 ![¿Por qué siempre parece que el dinero se esfuma?](/images/glossario/montante-inline-1.webp)
 
@@ -28,10 +28,10 @@ Te levantas, pagas el alquiler, compras el café del día y, al revisar tu cuent
 
 ## Qué es el montante y por qué importa
 
-El montante es la cantidad total de fondos que posees en un periodo específico. No se trata solo del saldo de la cuenta bancaria, sino de todo el dinero que puedes usar: efectivo, cuentas digitales, tarjetas de crédito (límites disponibles) y hasta esos ahorros que guardas bajo el colchón. Conocer tu montante te permite:
+El montante es la cantidad total de fondos que posees en un periodo específico. No se trata solo del saldo de la cuenta bancaria, sino de todo el dinero que puedes usar: efectivo, cuentas digitales, tarjetas de [crédito](/es/glossario/es-credito) (límites disponibles) y hasta esos ahorros que guardas bajo el colchón. Conocer tu montante te permite:
 
 - Saber cuánto puedes gastar sin comprometer tus metas.
-- Detectar rápidamente si un gasto inesperado está reduciendo tu capacidad de ahorro.
+- Detectar rápidamente si un gasto inesperado está reduciendo tu capacidad de [ahorro](/es/glossario/es-ahorro).
 - Planificar mejor tus inversiones o compras grandes.
 
 ## Cómo el montante se pierde sin que te des cuenta
@@ -48,8 +48,8 @@ FinMoovi es como ese amigo que siempre tiene la hoja de cálculo perfecta a mano
 
 - **Captura inteligente:** toma una foto del recibo o graba la voz al pagar y la app lo categoriza automáticamente.
 - **Multimoneda:** funciona con cualquier moneda, ya sea que ganes en euros, dólares o cualquier otra.
-- **Flujo de caja e informes:** visualiza en tiempo real cuánto dinero entra y sale, con gráficos claros.
-- **Planificación mensual y metas:** define cuánto quieres ahorrar para ese viaje o para el fondo de emergencias.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza en tiempo real cuánto dinero entra y sale, con gráficos claros.
+- **Planificación mensual y metas:** define cuánto quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para ese viaje o para el fondo de emergencias.
 - **Tarjetas de crédito y facturas:** integra tus tarjetas y muestra el saldo disponible y la fecha de vencimiento.
 - **Modo compras:** crea listas, ve el total en tiempo real y evita sorpresas al pagar.
 - **Recordatorios y alertas:** te avisa cuando el saldo está bajo o cuando una factura está próxima a vencer.
@@ -74,7 +74,7 @@ FinMoovi es como ese amigo que siempre tiene la hoja de cálculo perfecta a mano
 ## Errores comunes que hacen desaparecer tu montante
 
 - **Olvidar suscripciones**: pagos automáticos que no usas siguen restando del montante. FinMoovi los detecta y te avisa.
-- **No considerar el límite de crédito**: gastar el límite disponible de una tarjeta parece dinero extra, pero al final es una deuda que reduce tu montante real.
+- **No considerar el límite de crédito**: gastar el límite disponible de una tarjeta parece dinero extra, pero al final es una [deuda](/es/glossario/es-deuda) que reduce tu montante real.
 - **No actualizar los gastos offline**: si compras sin conexión y no lo registras, el montante mostrará un saldo mayor al real. La app permite ingresar gastos manualmente cuando vuelvas a estar online.
 
 ## Cómo la planificación mensual protege tu montante

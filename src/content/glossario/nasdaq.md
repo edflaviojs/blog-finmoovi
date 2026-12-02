@@ -32,9 +32,9 @@ A Nasdaq não é só um nome chique que aparece nas notícias quando a bolsa sob
 
 ## Por que a Nasdaq importa para o seu bolso  
 
-Mesmo que você não compre ações todos os dias, a Nasdaq afeta o custo de vida de forma indireta. Quando o índice sobe, as empresas têm mais capital para investir, criar empregos e lançar produtos que podem reduzir o preço de um smartphone ou de um serviço de streaming. Quando cai, pode haver cortes de custos, demissões ou aumento de preços em alguns setores.  
+Mesmo que você não compre ações todos os dias, a Nasdaq afeta o [custo de vida](/glossario/custo-de-vida) de forma indireta. Quando o índice sobe, as empresas têm mais capital para investir, criar empregos e lançar produtos que podem reduzir o preço de um smartphone ou de um serviço de streaming. Quando cai, pode haver cortes de custos, demissões ou aumento de preços em alguns setores.  
 
-Além disso, a Nasdaq serve como referência para quem quer começar a investir. Muitos fundos de investimento e ETFs (fundos negociados em bolsa) seguem o desempenho da Nasdaq-100, permitindo que investidores iniciantes tenham exposição a um grupo diversificado de empresas de tecnologia sem precisar escolher cada ação individualmente.  
+Além disso, a Nasdaq serve como referência para quem quer começar a investir. Muitos fundos de [investimento](/glossario/investimento) e ETFs (fundos negociados em bolsa) seguem o desempenho da Nasdaq-100, permitindo que investidores iniciantes tenham exposição a um grupo diversificado de empresas de tecnologia sem precisar escolher cada ação individualmente.  
 
 ## Como acompanhar a Nasdaq sem ser um especialista  
 
@@ -46,16 +46,16 @@ Você não precisa entender de análise gráfica ou de termos como “P/E ratio�
 
 - **Use um app de finanças** que traga cotações em tempo real e permita criar alertas personalizados.  
 - **Defina metas de investimento** mensais, mesmo que seja o equivalente a um café por dia, e acompanhe o progresso.  
-- **Revise seus relatórios** de fluxo de caixa para ver quanto você está economizando para investir.  
+- **Revise seus relatórios** de [fluxo de caixa](/glossario/fluxo-de-caixa) para ver quanto você está economizando para investir.  
 
 ## FinMoovi: a ferramenta que transforma a teoria da Nasdaq em prática no seu dia a dia  
 
 Imagine que você acabou de receber a fatura do cartão de crédito e percebe que gastou quase o equivalente a duas contas de luz em compras online. Você quer começar a investir, mas não sabe por onde iniciar. É aí que o FinMoovi entra:  
 
-- **Captura inteligente**: tire uma foto da nota fiscal ou grave a voz descrevendo a compra; o app reconhece o valor, a data e a categoria automaticamente.  
+- **[Captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi)**: tire uma foto da nota fiscal ou grave a voz descrevendo a compra; o app reconhece o valor, a data e a categoria automaticamente.  
 - **Multimoeda**: se você recebe parte do salário em dólares ou euros, o FinMoovi converte tudo para a sua moeda base, facilitando o acompanhamento de investimentos internacionais, como ações da Nasdaq.  
 - **Fluxo de caixa e relatórios**: veja, em poucos cliques, quanto você tem disponível para investir após todas as despesas mensais.  
-- **Planejamento mensal / metas**: estabeleça a meta de destinar “um aluguel” por mês para a compra de ações da Nasdaq-100 via ETFs.  
+- **Planejamento mensal / metas**: estabeleça a meta de destinar “um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026)” por mês para a compra de ações da Nasdaq-100 via ETFs.  
 - **Cartões de crédito / fatura**: importe a fatura automaticamente e receba alertas quando o limite estiver próximo de ser atingido.  
 - **Modo compras**: crie listas de compras e veja o total em tempo real, evitando gastos desnecessários que poderiam ser investidos.  
 - **Lembretes / alertas de saldo**: receba notificações quando o saldo da conta de investimento cair abaixo de um patamar que você definiu.  
@@ -72,7 +72,7 @@ Imagine que você acabou de receber a fatura do cartão de crédito e percebe qu
 ## Estratégias simples para quem está começando a investir na Nasdaq  
 
 - **Diversifique com ETFs**: ao invés de comprar ações individuais, escolha um fundo que siga o Nasdaq-100. Assim, você tem exposição a várias empresas ao mesmo tempo, reduzindo risco.  
-- **Aproveite a volatilidade**: a Nasdaq costuma ter oscilações maiores que outras bolsas. Se você tem um horizonte de longo prazo (5 a 10 anos), essas variações podem gerar boas oportunidades de compra em baixa.  
+- **Aproveite a [volatilidade](/glossario/volatilidade)**: a Nasdaq costuma ter oscilações maiores que outras bolsas. Se você tem um horizonte de longo prazo (5 a 10 anos), essas variações podem gerar boas oportunidades de compra em baixa.  
 - **Reinvista dividendos**: algumas empresas da Nasdaq pagam dividendos (parte dos lucros distribuídos aos acionistas). Use o FinMoovi para registrar esses recebimentos e reinvesti‑los automaticamente.  
 
 ## Como a Nasdaq se relaciona com outras bolsas e moedas  

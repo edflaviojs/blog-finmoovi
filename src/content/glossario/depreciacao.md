@@ -36,7 +36,7 @@ A maioria das pessoas só pensa em depreciação quando está vendendo algo. Mas
 - **Obsolescência tecnológica:** Um novo modelo de TV aparece e o seu modelo atual perde valor, mesmo que ainda funcione perfeitamente.
 - **Fatores externos:** Mudanças no mercado, como a alta no preço do combustível, podem reduzir o valor de revenda de um carro.
 
-Se você ignora esses fatores, pode acabar superestimando seu patrimônio e subestimando quanto realmente precisa economizar para substituir esses bens no futuro.
+Se você ignora esses fatores, pode acabar superestimando seu [patrimônio](/glossario/patrimonio) e subestimando quanto realmente precisa economizar para substituir esses bens no futuro.
 
 ## Como calcular a depreciação de forma prática
 
@@ -49,15 +49,15 @@ Não precisa ser um contador para ter uma ideia de quanto um bem está perdendo 
 - **Método da linha reta:** Divide o valor de compra pelo número de anos de vida útil esperada. Por exemplo, se um eletrodoméstico custou o equivalente a dois aluguéis mensais e tem vida útil de 5 anos, a depreciação anual será 20% desse valor, ou cerca de **quatro cafés por dia** ao longo de cinco anos.
 - **Método da soma dos dígitos:** Dá mais peso à depreciação nos primeiros anos, refletindo que a maior parte da perda de valor acontece logo após a compra. É útil para carros e eletrônicos.
 
-**Dica prática:** Anote o valor de compra de cada bem durável e a vida útil que você espera dele. Use a função de captura inteligente do FinMoovi (foto da nota ou gravação de voz) para registrar tudo sem esforço.
+**Dica prática:** Anote o valor de compra de cada bem durável e a vida útil que você espera dele. Use a função de [captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi) do FinMoovi (foto da nota ou gravação de voz) para registrar tudo sem esforço.
 
 ## Por que a depreciação importa no seu planejamento financeiro
 
 Quando você entende quanto está “gastando” com a perda de valor dos seus bens, pode:
 
-- **Planejar a reposição:** Se o seu carro perde cerca de um aluguel por mês em depreciação, você pode criar uma meta de poupança mensal equivalente para comprar um novo quando chegar a hora.
+- **Planejar a reposição:** Se o seu carro perde cerca de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) por mês em depreciação, você pode criar uma meta de poupança mensal equivalente para comprar um novo quando chegar a hora.
 - **Ajustar o orçamento:** Saber que um smartphone tem vida útil de 3 anos e perde metade do valor nesse período ajuda a decidir se vale a pena investir em um modelo mais caro ou esperar por promoções.
-- **Melhorar a negociação:** Ao conhecer o valor real de revenda do seu bem, você tem mais segurança para negociar com compradores ou concessionárias.
+- **Melhorar a [negociação](/glossario/negociacao):** Ao conhecer o valor real de revenda do seu bem, você tem mais segurança para negociar com compradores ou concessionárias.
 
 ## Como o FinMoovi facilita o controle da depreciação
 
@@ -71,7 +71,7 @@ Se você compra um laptop em dólares, um carro em euros ou paga um aluguel em r
 
 ### Fluxo de caixa e relatórios
 
-O app gera relatórios mensais que mostram quanto da sua saída de dinheiro está sendo “consumido” pela depreciação. Você vê, por exemplo, que 15% do seu fluxo de caixa está ligado à perda de valor de bens, e pode ajustar suas metas de acordo.
+O app gera relatórios mensais que mostram quanto da sua saída de dinheiro está sendo “consumido” pela depreciação. Você vê, por exemplo, que 15% do seu [fluxo de caixa](/glossario/fluxo-de-caixa) está ligado à perda de valor de bens, e pode ajustar suas metas de acordo.
 
 ### Planejamento mensal e metas
 
@@ -83,7 +83,7 @@ Ao registrar a compra de um bem no cartão, o FinMoovi já inclui a depreciaçã
 
 ### Modo compras + lista + total em tempo real
 
-Faça uma lista de compras de bens duráveis e veja, em tempo real, quanto a depreciação desses itens vai impactar seu orçamento mensal. Ideal para quem está pensando em trocar de carro ou comprar um novo eletrodoméstico.
+Faça uma [lista de compras](/glossario/lista-de-compras) de bens duráveis e veja, em tempo real, quanto a depreciação desses itens vai impactar seu orçamento mensal. Ideal para quem está pensando em trocar de carro ou comprar um novo eletrodoméstico.
 
 ### Lembretes e alertas de saldo
 

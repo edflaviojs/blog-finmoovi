@@ -28,14 +28,14 @@ Te ha pasado que ves el número “NASDAQ” en las noticias y sientes que es al
 
 ## Qué es el NASDAQ y por qué importa
 
-El NASDAQ es una bolsa de valores, es decir, un mercado donde se compran y venden acciones de empresas. A diferencia de la bolsa tradicional de Nueva York (NYSE), el NASDAQ nació como una plataforma electrónica; todas las transacciones se hacen por computadora, sin un piso de negociación físico. Esto lo hace más rápido y accesible para compañías de tecnología y startups, que suelen buscar un entorno más ágil.
+El NASDAQ es una [bolsa de valores](/es/glossario/es-bolsa-de-valores), es decir, un mercado donde se compran y venden acciones de empresas. A diferencia de la bolsa tradicional de Nueva York (NYSE), el NASDAQ nació como una plataforma electrónica; todas las transacciones se hacen por computadora, sin un piso de [negociación](/es/glossario/es-negociacion) físico. Esto lo hace más rápido y accesible para compañías de tecnología y startups, que suelen buscar un entorno más ágil.
 
 En la práctica, cuando escuchas que una acción “subió 5 % en el NASDAQ”, significa que esa empresa cotiza en esa bolsa y su precio de mercado aumentó ese porcentaje durante el día de negociación. El índice NASDAQ Composite, que agrupa a todas las acciones listadas allí, sirve como termómetro del sector tecnológico y de innovación.
 
 ## Cómo el NASDAQ afecta tu bolsillo
 
 - **Volatilidad:** Las acciones del NASDAQ pueden subir y bajar rápidamente, lo que implica oportunidades de ganancia, pero también riesgo de pérdida.
-- **Diversificación:** Invertir en empresas del NASDAQ te permite acceder a sectores como software, biotecnología y e‑commerce, ampliando tu portafolio más allá de los bancos o la energía.
+- **[Diversificación](/es/glossario/es-diversificacion):** Invertir en empresas del NASDAQ te permite acceder a sectores como software, biotecnología y e‑commerce, ampliando tu portafolio más allá de los bancos o la energía.
 - **Acceso global:** Gracias a la tecnología, puedes comprar acciones del NASDAQ desde cualquier parte del mundo, sin necesidad de estar en EE. UU.
 
 ![Cómo el NASDAQ afecta tu bolsillo](/images/glossario/nasdaq-inline-3.webp)
@@ -52,9 +52,9 @@ FinMoovi es una app que actúa como tu asistente financiero personal. Imagina qu
 
 ### Funciones clave que te ayudarán con el NASDAQ
 
-- **Captura inteligente:** Usa la cámara o la voz para registrar recibos de corretaje, dividendos y comisiones. La IA extrae los montos y los asigna a la categoría correcta.
+- **[Captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo):** Usa la cámara o la voz para registrar recibos de corretaje, dividendos y comisiones. La IA extrae los montos y los asigna a la categoría correcta.
 - **Multimoneda:** Si compras acciones en dólares, euros o cualquier otra divisa, FinMoovi los muestra en la moneda que prefieras, usando tasas de cambio actualizadas.
-- **Flujo de caja e informes:** Visualiza cuánto dinero entra y sale de tus inversiones en tiempo real. Los informes mensuales te indican el rendimiento neto después de comisiones y taxes.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** Visualiza cuánto dinero entra y sale de tus inversiones en tiempo real. Los informes mensuales te indican el rendimiento neto después de comisiones y taxes.
 - **Planificación mensual y metas:** Define una meta de ahorro para invertir en el NASDAQ cada mes, como “destinar el equivalente al precio de dos cafés al día”. La app te avisa cuando alcanzas el objetivo.
 - **Tarjetas de crédito y facturación:** Vincula tus tarjetas usadas para comprar acciones; la app registra automáticamente los cargos y los muestra en la sección de inversiones.
 - **Modo compras:** Crea una lista de acciones que quieres adquirir, ve el total estimado en tiempo real y recibe alertas si el precio supera tu presupuesto.
@@ -67,7 +67,7 @@ FinMoovi es una app que actúa como tu asistente financiero personal. Imagina qu
 
 **Consejo práctico:** Establece una regla de “no más del 20 % de tu portafolio en una sola acción”. FinMoovi te avisa cuando una inversión supera ese límite, ayudándote a mantener la diversificación.
 
-**Consejo práctico:** Programa aportes automáticos mensuales equivalentes al costo de un alquiler pequeño. Así, sin sentir que gastas mucho, vas acumulando acciones del NASDAQ de forma constante y sin estrés.
+**Consejo práctico:** Programa aportes automáticos mensuales equivalentes al costo de un [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) pequeño. Así, sin sentir que gastas mucho, vas acumulando acciones del NASDAQ de forma constante y sin estrés.
 
 ## Preguntas frecuentes
 

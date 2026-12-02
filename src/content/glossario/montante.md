@@ -20,7 +20,7 @@ seo:
 
 ## O que é “montante” e por que ele te deixa acordado à noite  
 
-Se você já tentou montar um orçamento e ficou olhando para a planilha sem saber por onde começar, provavelmente já se deparou com a palavra *montante*. Ela aparece em frases como “qual o montante que você tem disponível para investir?” ou “o montante total das suas despesas”. Na prática, **montante é simplesmente o valor total de algo**, seja dinheiro que você tem guardado, o total das suas contas do mês ou o somatório de um investimento. Não tem mistério, é só a soma de tudo que você está contabilizando.  
+Se você já tentou montar um orçamento e ficou olhando para a planilha sem saber por onde começar, provavelmente já se deparou com a palavra *montante*. Ela aparece em frases como “qual o montante que você tem disponível para investir?” ou “o montante total das suas despesas”. Na prática, **montante é simplesmente o valor total de algo**, seja dinheiro que você tem guardado, o total das suas contas do mês ou o somatório de um [investimento](/glossario/investimento). Não tem mistério, é só a soma de tudo que você está contabilizando.  
 
 ![O que é “montante” e por que ele te deixa acordado à noite  ](/images/glossario/montante-inline-1.webp)
 
@@ -48,7 +48,7 @@ Muitas pessoas deixam de fora itens que parecem “não contar”, como:
 
 
 
-- **Pequenas despesas recorrentes** (um café por dia, assinatura de streaming) que, somadas, equivalem a quase um aluguel.  
+- **Pequenas despesas recorrentes** (um café por dia, assinatura de streaming) que, somadas, equivalem a quase um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026).  
 - **Rendimentos de investimentos** que ainda não foram sacados.  
 - **Limite de crédito não utilizado** que pode ser uma reserva em emergências.  
 
@@ -62,7 +62,7 @@ Além disso, o FinMoovi trabalha em **multimoeda** (BRL, USD, EUR). Se você tem
 
 Outras funcionalidades que mantêm seu montante sempre atualizado:
 
-- **Fluxo de caixa e relatórios**: visualiza entradas e saídas em gráficos simples.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios**: visualiza entradas e saídas em gráficos simples.  
 - **Planejamento mensal / metas**: define quanto quer economizar e o app mostra se seu montante atual está alinhado.  
 - **Cartões de crédito / fatura**: integra o limite e o gasto já realizado, somando ao seu montante disponível.  
 - **Modo compras**: cria lista de itens, mostra o total em tempo real e avisa se o gasto ultrapassar o limite que você definiu.  
@@ -71,7 +71,7 @@ Outras funcionalidades que mantêm seu montante sempre atualizado:
 
 ## Dicas práticas para dominar o seu montante  
 
-**Dica prática:** **Registre tudo em tempo real**. Use a captura inteligente do FinMoovi logo após cada compra (foto da nota ou voz). Assim, o montante de despesas já fica atualizado e você evita surpresas no fim do mês.  
+**Dica prática:** **Registre tudo em tempo real**. Use a [captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi) do FinMoovi logo após cada compra (foto da nota ou voz). Assim, o montante de despesas já fica atualizado e você evita surpresas no fim do mês.  
 
 **Dica prática:** **Inclua o limite de crédito não usado** como reserva. No app, adicione o valor disponível no cartão como “montante de emergência”. Isso dá uma visão mais realista da sua capacidade de enfrentar imprevistos.  
 
@@ -91,7 +91,7 @@ Suponha que sua meta seja fazer uma viagem que custará “cerca de duas vezes o
 
 1. **Defina o objetivo no FinMoovi**: crie uma meta de “Viagem” com o valor 2X.  
 2. **Veja seu montante atual**: o app mostrará quanto você já tem disponível, incluindo contas, investimentos e limite de crédito.  
-3. **Ajuste seu planejamento**: se o montante está 30% abaixo, aumente a economia mensal ou reduza despesas (use a lista de categorias para identificar onde cortar).  
+3. **Ajuste seu planejamento**: se o montante está 30% abaixo, aumente a [economia](/glossario/economia) mensal ou reduza despesas (use a lista de categorias para identificar onde cortar).  
 4. **Acompanhe o progresso**: o FinMoovi enviará alertas quando você chegar a 50%, 75% e 100% da meta.  
 
 Com o montante sempre visível, fica fácil saber se a viagem está ao alcance ou se precisa de um plano de ação.  
@@ -102,4 +102,4 @@ Com o montante sempre visível, fica fácil saber se a viagem está ao alcance o
 2. Tire uma foto da última nota fiscal que você tem em mãos ou grave a voz dizendo o valor gasto.  
 3. Confirme a categoria que o app sugeriu e salve.  
 
-Em menos de 5 minutos você já terá um número real do seu **montante de despesas** e estará pronto para organizar o resto das finanças. Vamos lá? 🚀
+Em menos de 5 minutos você já terá um número real do seu **montante de despesas** e estará pronto para organizar o resto das [finanças](/glossario/financas). Vamos lá? 🚀

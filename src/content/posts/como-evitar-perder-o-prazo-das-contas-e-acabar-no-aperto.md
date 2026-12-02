@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["alertas de pagamento","lembrete de contas","FinMoovi","notificações push","Smart Capture","gestão de despesas","controle financeiro","alertas","contas a pagar","lembrança","financeiro","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-08-06
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto"

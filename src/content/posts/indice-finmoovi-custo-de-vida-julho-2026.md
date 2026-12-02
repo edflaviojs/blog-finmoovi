@@ -7,6 +7,7 @@ category: "cotacoes"
 tags: ["custo de vida","ipca","inflação","cotações","orçamento"]
 author: "FinMoovi"
 publishedAt: 2026-08-13
+updatedAt: 2026-12-02
 readingTime: 3
 featured: false
 locale: "pt"

@@ -20,7 +20,7 @@ seo:
 
 ## ¿Te suena familiar el caos de los recibos?
 
-¿Alguna vez has terminado el mes mirando una montaña de papeles, facturas y mensajes de texto sin saber cuánto gastaste realmente? Esa sensación de no tener control, de temer que un gasto inesperado te deje sin dinero para el alquiler o el café diario, es más común de lo que crees. Lo peor es que, sin una visión clara, cualquier plan de ahorro se vuelve una ilusión.
+¿Alguna vez has terminado el mes mirando una montaña de papeles, facturas y mensajes de texto sin saber cuánto gastaste realmente? Esa sensación de no tener control, de temer que un gasto inesperado te deje sin dinero para el alquiler o el café diario, es más común de lo que crees. Lo peor es que, sin una visión clara, cualquier plan de [ahorro](/es/glossario/es-ahorro) se vuelve una ilusión.
 
 ![¿Te suena familiar el caos de los recibos?](/images/glossario/gestao-inline-1.webp)
 
@@ -28,7 +28,7 @@ seo:
 
 ## Qué es la gestión financiera y por qué importa
 
-La gestión financiera es simplemente el arte de organizar, controlar y planificar tu dinero. No necesitas ser un experto en contabilidad; basta con saber a dónde va cada peso, euro o dólar y decidir con anticipación cuánto puedes gastar, ahorrar o invertir. Cuando gestionas bien tus finanzas, evitas sorpresas desagradables, reduces el estrés y puedes cumplir metas como viajar, comprar un auto o simplemente vivir con tranquilidad.
+La [gestión financiera](/es/posts/es-5-alternativas-a-organizze-en-2026-opciones-para-administrar) es simplemente el arte de organizar, controlar y planificar tu dinero. No necesitas ser un experto en contabilidad; basta con saber a dónde va cada peso, euro o dólar y decidir con anticipación cuánto puedes gastar, [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) o invertir. Cuando gestionas bien tus [finanzas](/es/glossario/es-finanzas), evitas sorpresas desagradables, reduces el estrés y puedes cumplir metas como viajar, comprar un auto o simplemente vivir con tranquilidad.
 
 ## Cómo FinMoovi simplifica la gestión
 
@@ -41,9 +41,9 @@ FinMoovi es ese amigo que siempre tiene la solución práctica a mano. Imagina q
 - **Captura inteligente:** foto o voz del recibo → datos extraídos al instante.
 - **Categorización automática:** cada gasto se asigna a la categoría correcta.
 - **Multimoneda:** visualiza todo en la moneda que prefieras.
-- **Flujo de caja e informes:** gráficos claros que muestran ingresos vs. gastos.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** gráficos claros que muestran ingresos vs. gastos.
 - **Planificación mensual y metas:** define cuánto quieres ahorrar y la app te avisa si vas fuera de rango.
-- **Tarjetas de crédito y facturas:** sincroniza tus tarjetas y ve el total pendiente en tiempo real.
+- **Tarjetas de [crédito](/es/glossario/es-credito) y facturas:** sincroniza tus tarjetas y ve el total pendiente en tiempo real.
 - **Modo compras:** crea listas, suma el total mientras añades productos y evita sorpresas al pagar.
 - **Recordatorios y alertas de saldo:** notificaciones cuando el saldo está bajo o una factura está próxima a vencer.
 - **Modo offline y PWA:** funciona sin internet y se sincroniza cuando te conectas.

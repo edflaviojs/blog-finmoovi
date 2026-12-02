@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["volta às aulas","economia","finanças pessoais","planejamento escolar","FinMoovi","orçamento","volta aulas segundo semestre","material escolar barato"]
 author: "FinMoovi"
 publishedAt: 2026-08-07
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "7-maneiras-de-economizar-na-volta-as-aulas-do-2-semestre"

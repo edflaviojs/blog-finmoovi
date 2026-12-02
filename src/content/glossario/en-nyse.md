@@ -26,7 +26,7 @@ You’ve probably heard the news about a company’s stock soaring after a big e
 
 
 
-If you ever wondered why a tech giant’s share price jumps after a product launch, it’s because traders on the NYSE are reacting in real time, buying or selling based on the news. Understanding the NYSE helps you see why your retirement fund or a small investment app can grow—or shrink—so quickly.
+If you ever wondered why a tech giant’s share price jumps after a product launch, it’s because traders on the NYSE are reacting in real time, buying or selling based on the news. Understanding the NYSE helps you see why your retirement fund or a small [investment](/en/glossario/en-investment) app can grow—or shrink—so quickly.
 
 ## How the NYSE works in plain language
 
@@ -39,7 +39,7 @@ All these pieces work together to create a price that reflects what everyone col
 
 ## Why the NYSE matters for everyday investors
 
-You don’t need a Wall Street degree to benefit from the NYSE. Here’s how it touches your pocket:
+You don’t need a [Wall Street](/en/glossario/en-wall-street) degree to benefit from the NYSE. Here’s how it touches your pocket:
 
 ![Why the NYSE matters for everyday investors](/images/glossario/nyse-inline-3.webp)
 
@@ -47,15 +47,15 @@ You don’t need a Wall Street degree to benefit from the NYSE. Here’s how it 
 
 - **Retirement accounts**: Most 401(k) or pension funds invest heavily in NYSE‑listed stocks because they’re considered stable and transparent.  
 - **Savings growth**: Even a modest monthly contribution to a low‑cost index fund that tracks NYSE stocks can turn the price of a daily coffee into a small vacation after years.  
-- **Risk management**: Knowing that a company is listed on the NYSE gives you an extra layer of safety—regulatory oversight, regular reporting, and higher liquidity.
+- **Risk [management](/en/glossario/en-management)**: Knowing that a company is listed on the NYSE gives you an extra layer of safety—regulatory oversight, regular reporting, and higher liquidity.
 
 ## How FinMoovi makes NYSE investing simple
 
 Imagine you’re at a coffee shop, and you just heard that a well‑known retailer’s stock is down 5 % after a bad earnings call. You want to check if it’s a buying opportunity, but you’re juggling receipts, bills, and a grocery list. FinMoovi’s **smart capture** feature lets you snap a photo of that news headline or dictate “Check retailer stock” and the app instantly pulls the latest NYSE price, categorizes it under “Investments,” and shows you how it fits your monthly budget.
 
-- **Multi‑currency support**: Whether your paycheck is in dollars, euros, or another currency, FinMoovi converts the stock price so you always see the real impact on your cash flow.  
+- **Multi‑currency support**: Whether your paycheck is in dollars, euros, or another currency, FinMoovi converts the stock price so you always see the real impact on your [cash flow](/en/glossario/en-cash-flow).  
 - **Cash‑flow reports**: The app visualizes how much of your disposable income is tied up in NYSE assets versus everyday expenses.  
-- **Monthly planning & goals**: Set a goal like “Invest the equivalent of one month’s rent in a diversified NYSE index fund.” FinMoovi tracks progress and nudges you when you’re close.  
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) & goals**: Set a goal like “Invest the equivalent of one month’s rent in a diversified NYSE index fund.” FinMoovi tracks progress and nudges you when you’re close.  
 - **Credit‑card & bill integration**: See the exact amount you can afford to invest after your credit‑card payments are accounted for.  
 - **Shopping mode**: While you’re grocery shopping, add items to a list and watch the total in real time, leaving you free to think about that NYSE opportunity later.  
 - **Reminders & balance alerts**: Get notified when your investment balance dips below a safety threshold, so you can rebalance without panic.  
@@ -67,7 +67,7 @@ Imagine you’re at a coffee shop, and you just heard that a well‑known retail
 
 **Practical tip:** Only invest money you could comfortably replace—think “the cost of a weekend getaway” rather than “the price of a new car.” This keeps your financial plan stable even if the NYSE swings.  
 
-**Practical tip:** Set automatic monthly contributions in FinMoovi. The app will pull the amount from your checking account after bills are paid, then buy NYSE shares at the market price, removing the temptation to “time the market.”  
+**Practical tip:** Set automatic monthly contributions in FinMoovi. The app will pull the amount from your [checking account](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026) after bills are paid, then buy NYSE shares at the market price, removing the temptation to “time the market.”  
 
 ## Common misconceptions cleared
 

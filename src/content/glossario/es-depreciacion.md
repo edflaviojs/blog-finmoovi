@@ -28,24 +28,24 @@ seo:
 
 ## Qué es la depreciación y por qué importa
 
-La depreciación es la forma de medir, en términos monetarios, cuánto pierde de valor un activo a lo largo del tiempo por el uso, el desgaste o la obsolescencia tecnológica. En lugar de decir “mi coche ya no vale lo mismo”, la depreciación te da un número concreto que puedes incluir en tu planificación financiera. Así puedes:
+La depreciación es la forma de medir, en términos monetarios, cuánto pierde de valor un activo a lo largo del tiempo por el uso, el desgaste o la obsolescencia tecnológica. En lugar de decir “mi coche ya no vale lo mismo”, la depreciación te da un número concreto que puedes incluir en tu [planificación financiera](/es/glossario/es-planificacion-financiera). Así puedes:
 
 - Saber cuánto deberías reservar cada mes para reemplazar ese bien en el futuro.
 - Comparar diferentes opciones de compra (por ejemplo, una bicicleta eléctrica vs. un coche) con una base justa.
-- Mejorar la precisión de tus informes de flujo de caja, evitando sorpresas cuando un activo se vuelve inútil.
+- Mejorar la precisión de tus informes de [flujo de caja](/es/glossario/es-flujo-de-caja), evitando sorpresas cuando un activo se vuelve inútil.
 
 En la práctica, la depreciación se calcula con fórmulas simples, como el método lineal (divides el costo inicial entre la vida útil estimada) o el método de saldo decreciente (aplicas un porcentaje fijo al valor residual cada año). No necesitas ser un contador; basta con entender que cada año una parte del valor se “gasta” y esa parte debe reflejarse en tu presupuesto.
 
 ## Cómo la captura inteligente de FinMoovi simplifica el seguimiento
 
-Imagina que cada vez que compras un bien, tomas una foto del recibo con tu móvil y, sin escribir nada, la app reconoce automáticamente la categoría (electrónica, vehículo, muebles) y asigna la depreciación correspondiente. Así es como funciona la **captura inteligente** de FinMoovi:
+Imagina que cada vez que compras un bien, tomas una foto del recibo con tu móvil y, sin escribir nada, la app reconoce automáticamente la categoría (electrónica, vehículo, muebles) y asigna la depreciación correspondiente. Así es como funciona la **[captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo)** de FinMoovi:
 
 ![Cómo la captura inteligente de FinMoovi simplifica el seguimiento](/images/glossario/depreciacao-inline-3.webp)
 
 
 
 - **Foto o voz:** Apuntas la cámara al recibo o dictas “compré una nevera por 800 unidades”. La IA extrae el monto y la descripción.
-- **Categorización automática:** El sistema reconoce que una nevera tiene una vida útil típica de 10 años y asigna una depreciación lineal del 10 % anual.
+- **[Categorización automática](/es/posts/es-categorizacion-automatica-de-gastos-con-ia-ordena-tus):** El sistema reconoce que una nevera tiene una vida útil típica de 10 años y asigna una depreciación lineal del 10 % anual.
 - **Multimoneda:** Si compras en otra moneda, la app convierte al tipo de cambio del día y guarda el valor en tu moneda base, sin que tengas que hacer cálculos manuales.
 
 Con esa información ya disponible, FinMoovi actualiza tu **flujo de caja** y genera informes mensuales que incluyen la pérdida de valor de tus activos, ayudándote a ver el costo real de mantener tu estilo de vida.
@@ -64,7 +64,7 @@ FinMoovi muestra todo en un tablero sencillo: una barra de progreso, alertas cua
 
 Muchas veces la depreciación se vuelve invisible porque la compra se hace con tarjeta y el gasto se diluye en varias cuotas. FinMoovi enlaza tus tarjetas de crédito y, al reconocer una compra de activo, la reparte automáticamente en el número de cuotas que elegiste y calcula la depreciación mensual correspondiente. Así puedes:
 
-- Ver en tiempo real cuánto de tu factura corresponde a la amortización del bien.
+- Ver en tiempo real cuánto de tu factura corresponde a la [amortización](/es/glossario/es-amortizacion) del bien.
 - Recibir **alertas de saldo** cuando el gasto de depreciación más las cuotas superen el límite que te has propuesto.
 - Evitar sorpresas al final del mes, porque la app ya ha descontado esa parte del presupuesto.
 
@@ -82,7 +82,7 @@ Nadie quiere ser sorprendido por una alerta de “saldo bajo” cuando está fue
 
 **Consejo práctico:** Revisa la vida útil estimada de cada bien al menos una vez al año; si la tecnología avanza rápido (como los smartphones), considera reducir el plazo y acelerar el ahorro.  
 
-**Consejo práctico:** Usa la función de lista de compras con total en tiempo real para evitar compras impulsivas que no encajen en tu plan de depreciación.
+**Consejo práctico:** Usa la función de [lista de compras](/es/glossario/es-lista-de-compras) con total en tiempo real para evitar compras impulsivas que no encajen en tu plan de depreciación.
 
 ## Empieza hoy
 

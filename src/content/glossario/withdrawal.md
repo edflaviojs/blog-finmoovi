@@ -26,14 +26,14 @@ Você já percebeu que, ao abrir o extrato do banco ou do cartão, aparece a pal
 
 
 
-Imagine que você acabou de receber o salário e, na mesma semana, precisou pagar o aluguel, comprar mantimentos e ainda fez um saque no caixa eletrônico para pagar a conta de luz. Cada um desses movimentos aparece como *withdrawal* no seu extrato. Se você não souber identificar esses lançamentos, pode acabar sem saber para onde foi o dinheiro e acabar no fim do mês apertado.
+Imagine que você acabou de receber o salário e, na mesma semana, precisou pagar o [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026), comprar mantimentos e ainda fez um saque no caixa eletrônico para pagar a conta de luz. Cada um desses movimentos aparece como *withdrawal* no seu extrato. Se você não souber identificar esses lançamentos, pode acabar sem saber para onde foi o dinheiro e acabar no fim do mês apertado.
 
 ## Como o “withdrawal” afeta seu fluxo de caixa  
 
-O fluxo de caixa é a diferença entre tudo que entra (receitas) e tudo que sai (despesas) da sua conta ao longo de um período. Cada *withdrawal* reduz o saldo disponível e, se não for monitorado, pode gerar surpresas desagradáveis, como não ter dinheiro suficiente para a compra do supermercado ou para a fatura do cartão.  
+O [fluxo de caixa](/glossario/fluxo-de-caixa) é a diferença entre tudo que entra (receitas) e tudo que sai (despesas) da sua conta ao longo de um período. Cada *withdrawal* reduz o saldo disponível e, se não for monitorado, pode gerar surpresas desagradáveis, como não ter dinheiro suficiente para a compra do supermercado ou para a fatura do cartão.  
 
 - **Saques em dinheiro**: normalmente usados para despesas imediatas, como pagar um táxi ou comprar um lanche.  
-- **Transferências**: enviadas para outra pessoa ou para uma conta de investimento.  
+- **Transferências**: enviadas para outra pessoa ou para uma conta de [investimento](/glossario/investimento).  
 - **Pagamentos de contas**: boletos, faturas de cartão, assinaturas.  
 
 Ao entender que todos esses movimentos são *withdrawals*, você passa a enxergar o seu dinheiro como um recurso finito que precisa ser planejado.
@@ -54,14 +54,14 @@ Esses deslizes são a causa de “surpresas no fim do mês”, quando o dinheiro
 
 ## Como o FinMoovi resolve o problema dos withdrawals  
 
-O FinMoovi foi pensado para quem quer ter clareza total sobre cada *withdrawal* sem precisar ser um expert em finanças. Veja como a ferramenta ajuda, passo a passo:
+O FinMoovi foi pensado para quem quer ter clareza total sobre cada *withdrawal* sem precisar ser um expert em [finanças](/glossario/financas). Veja como a ferramenta ajuda, passo a passo:
 
-- **Captura inteligente**: tire uma foto da nota ou grave a voz descrevendo a despesa. O app reconhece o valor e a categoria automaticamente, eliminando a necessidade de digitar tudo.  
+- **[Captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi)**: tire uma foto da nota ou grave a voz descrevendo a despesa. O app reconhece o valor e a categoria automaticamente, eliminando a necessidade de digitar tudo.  
 - **Categorização automática**: ao identificar que o gasto foi um “saque em caixa eletrônico”, ele o classifica como *withdrawal* e o coloca na seção de “Saídas de dinheiro”.  
 - **Multimoeda**: funciona em BRL, USD, EUR e outras moedas, convertendo os valores em tempo real para que você veja o impacto real no seu orçamento.  
 - **Fluxo de caixa e relatórios**: gráficos simples mostram quanto do seu dinheiro está saindo em *withdrawals* versus o que está entrando.  
 - **Planejamento mensal / metas**: defina quanto quer gastar em saques e o app avisa quando estiver perto do limite.  
-- **Cartões de crédito / fatura**: integra as despesas do cartão, distinguindo entre compras e saques (que costumam ter juros maiores).  
+- **Cartões de [crédito](/glossario/credito) / fatura**: integra as despesas do cartão, distinguindo entre compras e saques (que costumam ter juros maiores).  
 - **Modo compras**: crie listas de supermercado, veja o total em tempo real e evite comprar itens que não cabem no seu orçamento.  
 - **Lembretes / alertas de saldo**: notifica quando o saldo está baixo ou quando um *withdrawal* pode comprometer uma meta.  
 - **Offline / PWA / sincronização**: funciona sem internet e salva tudo na nuvem, assim você tem acesso em qualquer dispositivo.  

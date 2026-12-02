@@ -21,7 +21,8 @@ tags:
   - finmoovi
   - finanças pessoais
 author: FinMoovi
-publishedAt: 2026-08-19T00:00:00.000Z
+publishedAt: 2026-08-19
+updatedAt: 2026-12-02T00:00:00.000Z
 readingTime: 6
 featured: false
 translationKey: cansado-de-anotar-cada-gasto-a-mao-e-perder-a-nocao-do-seu

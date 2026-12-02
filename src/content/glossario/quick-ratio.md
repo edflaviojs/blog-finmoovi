@@ -29,7 +29,7 @@ Você já ficou preocupado ao ver que a conta bancária está quase no zero, mas
 O cálculo é direto:  
 
 - **Ativos líquidos** (dinheiro em caixa, saldo em conta corrente e aplicações que podem ser sacadas rapidamente)  
-- **Passivos correntes** (contas a pagar, parcelas de empréstimo que vencem nos próximos 30 dias, faturas de cartão de crédito)  
+- **Passivos correntes** (contas a pagar, parcelas de [empréstimo](/glossario/emprestimo) que vencem nos próximos 30 dias, faturas de cartão de crédito)  
 
 **Quick ratio = Ativos líquidos ÷ Passivos correntes**  
 
@@ -39,7 +39,7 @@ Se o resultado for maior que 1, você tem mais recursos disponíveis do que comp
 
 Imagine que você tem um salário que cobre cerca de três aluguéis por mês, mas ainda assim sente que o dinheiro “some” antes do fim do período. Para usar o quick ratio, siga estes passos:  
 
-- Liste tudo que pode ser convertido em dinheiro rapidamente (saldo bancário, poupança, investimentos de alta liquidez).  
+- Liste tudo que pode ser convertido em dinheiro rapidamente (saldo bancário, [poupança](/glossario/poupanca), investimentos de alta [liquidez](/glossario/liquidez)).  
 - Anote todas as contas que vencem nos próximos 30 dias (contas de luz, água, internet, parcela do carro, fatura do cartão).  
 - Divida o total dos ativos líquidos pelo total dos passivos correntes.  
 
@@ -65,7 +65,7 @@ A boa notícia é que você não precisa fazer tudo à mão. O **FinMoovi** tem 
 
 - **Captura inteligente** – tire uma foto da nota fiscal ou grave a voz ao pagar uma conta; o app reconhece o valor e já classifica como “passivo corrente”.  
 - **Multimoeda** – se você recebe em diferentes moedas (por exemplo, salário em euros e renda extra em dólares), o FinMoovi converte tudo para a moeda que você escolher, mantendo o cálculo preciso.  
-- **Fluxo de caixa e relatórios** – veja em tempo real quanto dinheiro entrou, saiu e quanto ainda está disponível para emergências.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios** – veja em tempo real quanto dinheiro entrou, saiu e quanto ainda está disponível para emergências.  
 - **Planejamento mensal / metas** – defina uma meta de quick ratio (por exemplo, 1,2) e o app avisa quando você está se afastando dela.  
 - **Cartões de crédito / fatura** – o app importa automaticamente o extrato e inclui a fatura como passivo corrente.  
 - **Modo compras** – crie listas de supermercado; o total em tempo real já desconta do seu saldo disponível, ajudando a manter o índice saudável.  
@@ -85,7 +85,7 @@ Com esses recursos, o cálculo do quick ratio deixa de ser uma planilha chata e 
 ## Como interpretar diferentes valores do quick ratio  
 
 - **> 1,5** – Você está muito confortável. Pode considerar investir o excedente em opções de médio prazo ou usar para quitar dívidas com juros altos.  
-- **1,0 a 1,5** – Saúde financeira razoável. Mantenha o controle e busque melhorar a margem, talvez aumentando a reserva de emergência.  
+- **1,0 a 1,5** – Saúde financeira razoável. Mantenha o controle e busque melhorar a margem, talvez aumentando a [reserva de emergência](/ferramentas/calculadora-reserva).  
 - **< 1,0** – Atenção! Seu caixa não cobre todas as obrigações imediatas. Priorize reduzir despesas ou buscar fontes de renda extra.  
 
 Lembre‑se de que o índice não substitui um planejamento completo, mas funciona como um termômetro rápido da sua liquidez.  
@@ -117,4 +117,4 @@ Mas, se quiser praticidade, o FinMoovi já reúne a maioria dessas funções em 
 3. Deixe o app categorizar automaticamente como “passivo corrente”.  
 4. Na aba “Relatórios”, verifique o quick ratio que o app já calculou para você.  
 
-Em menos de cinco minutos, você terá o primeiro número do seu quick ratio e já pode começar a ajustar gastos. O resto é só acompanhar e usar as dicas acima para melhorar sua liquidez. Boa gestão!
+Em menos de cinco minutos, você terá o primeiro número do seu quick ratio e já pode começar a ajustar gastos. O resto é só acompanhar e usar as [dicas](/posts/7-erros-financeiros-iniciante) acima para melhorar sua liquidez. Boa gestão!

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["supermercado economizando","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-23
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-transformar-a-ida-ao-supermercado-em-economia-real-2026"

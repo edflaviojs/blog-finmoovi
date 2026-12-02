@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué siempre parece que el dinero se escapa sin que sepas a dónde va?
 
-Te levantas, pagas el alquiler, compras el café de la mañana y, al final del mes, la cuenta bancaria muestra menos de lo que esperabas. Te preguntas: “¿Dónde quedó mi dinero?” La respuesta suele estar en cómo ves lo que posees y lo que debes. Si no tienes claro qué parte de tu patrimonio realmente te pertenece, es fácil perder el control y sentir que nunca avanzas.
+Te levantas, pagas el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), compras el café de la mañana y, al final del mes, la cuenta bancaria muestra menos de lo que esperabas. Te preguntas: “¿Dónde quedó mi dinero?” La respuesta suele estar en cómo ves lo que posees y lo que debes. Si no tienes claro qué parte de tu [patrimonio](/es/glossario/es-patrimonio) realmente te pertenece, es fácil perder el control y sentir que nunca avanzas.
 
 ![¿Por qué siempre parece que el dinero se escapa sin que sepas a dónde va?](/images/glossario/equity-inline-1.webp)
 
@@ -28,7 +28,7 @@ Te levantas, pagas el alquiler, compras el café de la mañana y, al final del m
 
 ## ¿Qué es el equity y por qué debería importarte?
 
-El equity, o patrimonio neto, es la diferencia entre lo que posees (activos) y lo que debes (pasivos). En términos simples, es el valor real que te pertenece después de restar tus deudas. Si sumas el valor de tu coche, tus ahorros, la parte que te corresponde de la vivienda y le restas el saldo de tu tarjeta de crédito, préstamo estudiantil y cualquier otro compromiso, lo que queda es tu equity.
+El equity, o [patrimonio neto](/es/glossario/es-patrimonio-neto), es la diferencia entre lo que posees (activos) y lo que debes (pasivos). En términos simples, es el valor real que te pertenece después de restar tus deudas. Si sumas el valor de tu coche, tus ahorros, la parte que te corresponde de la vivienda y le restas el saldo de tu tarjeta de crédito, préstamo estudiantil y cualquier otro compromiso, lo que queda es tu equity.
 
 - **Activos:** todo lo que tiene valor y está a tu nombre (cuentas bancarias, inversiones, bienes raíces, etc.).
 - **Pasivos:** todas tus deudas y obligaciones financieras (préstamos, tarjetas de crédito, facturas pendientes).
@@ -55,8 +55,8 @@ Imagina que, en vez de anotar a mano cada gasto, tomas una foto del recibo o lo 
 - **Captura inteligente:** foto de recibo o comando de voz → datos ingresados al instante.
 - **Categorización automática:** la app reconoce si es una compra de supermercado, una factura de luz o un gasto de ocio y lo clasifica.
 - **Multimoneda:** visualiza todo en la moneda que prefieras, sin preocuparte por tipos de cambio.
-- **Flujo de caja e informes:** ve cuánto entra y sale cada semana, mes y año; identifica patrones.
-- **Planificación mensual y metas:** establece objetivos (ej. “Ahorrar el equivalente a dos alquileres al año”) y la app te muestra el progreso.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** ve cuánto entra y sale cada semana, mes y año; identifica patrones.
+- **Planificación mensual y metas:** establece objetivos (ej. “[Ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) el equivalente a dos alquileres al año”) y la app te muestra el progreso.
 - **Tarjetas de crédito y facturas:** sincroniza tus tarjetas, recibe alertas de vencimiento y evita intereses.
 - **Modo compras:** crea listas, ve el total en tiempo real y evita sorpresas al pagar.
 - **Recordatorios y alertas de saldo:** notificaciones cuando tu cuenta baja de un umbral que tú defines.
@@ -70,7 +70,7 @@ Con estos datos, FinMoovi calcula automáticamente tu equity y lo actualiza cada
 
 **Consejo práctico:** Prioriza pagar pasivos con alta tasa de interés (tarjetas de crédito, préstamos personales). Cada pago reduce tu pasivo y, por ende, aumenta tu equity sin necesidad de ganar más dinero.
 
-**Consejo práctico:** Automatiza ahorros. Programa una transferencia automática del equivalente a “un café al día” a una cuenta de inversión o a un fondo de emergencia. Con el tiempo, ese pequeño monto se suma a tus activos y eleva tu equity de forma constante.
+**Consejo práctico:** Automatiza ahorros. Programa una transferencia automática del equivalente a “un café al día” a una cuenta de inversión o a un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia). Con el tiempo, ese pequeño monto se suma a tus activos y eleva tu equity de forma constante.
 
 ## Errores comunes que hacen que tu equity se estanque
 

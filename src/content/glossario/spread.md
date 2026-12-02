@@ -26,7 +26,7 @@ Você já percebeu que, ao pagar a fatura do cartão ou ao fazer um saque, o val
 
 
 
-Imagine que você vai ao supermercado e paga um café por dia. Se o preço real do café fosse o equivalente a “um aluguel pequeno”, mas o caixa do supermercado cobra um centavo a mais por causa do custo de processar o pagamento, esse centavo extra é o spread. Ele pode aparecer em:
+Imagine que você vai ao supermercado e paga um café por dia. Se o preço real do café fosse o equivalente a “um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) pequeno”, mas o caixa do supermercado cobra um centavo a mais por causa do custo de processar o pagamento, esse centavo extra é o spread. Ele pode aparecer em:
 
 - **Cartões de crédito:** a taxa que o banco cobra entre o valor da compra e o que ele paga à loja.
 - **Câmbio:** a diferença entre o preço de compra e o preço de venda de uma moeda.
@@ -43,7 +43,7 @@ Quando você usa o cartão, a operadora paga à loja um valor menor do que o que
 Viajar ou comprar algo em outra moeda parece simples, mas o spread pode ser significativo. Se o preço de um dólar “custa o equivalente a duas garrafas de água” no mercado oficial, a casa de câmbio pode vender a você por “três garrafas de água”. A diferença é o spread.
 
 ### Empréstimos e financiamentos
-Ao contratar um empréstimo, o banco paga aos depositantes uma taxa (por exemplo, “um café por mês”) e cobra de você uma taxa maior (“dois cafés por mês”). A diferença entre essas duas taxas é o spread do crédito. Quanto maior o spread, mais caro o empréstimo.
+Ao contratar um [empréstimo](/glossario/emprestimo), o banco paga aos depositantes uma taxa (por exemplo, “um café por mês”) e cobra de você uma taxa maior (“dois cafés por mês”). A diferença entre essas duas taxas é o spread do crédito. Quanto maior o spread, mais caro o empréstimo.
 
 ## Por que o spread varia
 
@@ -72,11 +72,11 @@ Ao contratar um empréstimo, o banco paga aos depositantes uma taxa (por exemplo
 
 O FinMoovi reúne várias funcionalidades que deixam você no controle de cada centavo que sai da sua conta, inclusive o spread que muitas vezes passa despercebido.
 
-- **Captura inteligente:** Tire uma foto da nota ou use a voz para registrar despesas. O app reconhece automaticamente o valor, a categoria e até a moeda, facilitando a visualização de onde o spread está sendo cobrado.
+- **[Captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi):** Tire uma foto da nota ou use a voz para registrar despesas. O app reconhece automaticamente o valor, a categoria e até a moeda, facilitando a visualização de onde o spread está sendo cobrado.
 - **Multimoeda:** Se você compra em dólares, euros ou outra moeda, o FinMoovi converte tudo na taxa de câmbio que você escolher, mostrando o spread real comparado à taxa oficial.
-- **Fluxo de caixa e relatórios:** Veja, em tempo real, quanto do seu dinheiro está sendo consumido por spreads de cartões, câmbio ou empréstimos. Relatórios mensais destacam essas despesas.
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios:** Veja, em tempo real, quanto do seu dinheiro está sendo consumido por spreads de cartões, câmbio ou empréstimos. Relatórios mensais destacam essas despesas.
 - **Planejamento mensal e metas:** Defina metas de redução de custos, como “diminuir o spread do cartão em 20%”. O app acompanha seu progresso.
-- **Cartões de crédito e fatura:** Integre suas faturas ao FinMoovi. O app separa o valor da compra do custo adicional (spread + juros), permitindo que você identifique oportunidades de economia.
+- **Cartões de crédito e fatura:** Integre suas faturas ao FinMoovi. O app separa o valor da compra do custo adicional (spread + juros), permitindo que você identifique oportunidades de [economia](/glossario/economia).
 - **Modo compras:** Crie listas de compras e veja o total em tempo real, já incluindo o spread de pagamento (por exemplo, ao usar cartão de crédito). Isso evita surpresas na fatura.
 - **Lembretes e alertas de saldo:** Receba notificações quando o saldo estiver próximo do limite, evitando a necessidade de recorrer a empréstimos com spreads altos.
 - **Offline / PWA / sincronização:** Mesmo sem internet, você registra despesas; ao reconectar, tudo se sincroniza, garantindo que nenhum gasto (e nem spread) fique fora do radar.
@@ -94,7 +94,7 @@ O FinMoovi reúne várias funcionalidades que deixam você no controle de cada c
 Nem todo spread é vilão. Em alguns casos, ele vem acompanhado de benefícios que compensam o custo extra:
 
 - **Programas de recompensas:** Cartões que oferecem milhas ou cashback podem ter spreads maiores, mas o retorno pode superar o custo.
-- **Segurança e conveniência:** Serviços de câmbio que cobram spread mais alto podem oferecer rapidez, suporte 24h e garantia contra fraudes.
+- **Segurança e conveniência:** Serviços de câmbio que cobram spread mais alto podem oferecer rapidez, suporte 24h e [garantia](/glossario/garantia) contra fraudes.
 - **Acesso a crédito:** Em situações de emergência, aceitar um spread maior pode ser a única forma de obter dinheiro rapidamente.
 
 ## Comece hoje

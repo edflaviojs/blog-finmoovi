@@ -40,7 +40,7 @@ Think of the Nasdaq like a giant farmer’s market. Each stall (company) sells a
 
 - **Tech focus** – Because it lists many technology firms, a rise often signals confidence in innovation, which can translate into higher returns over time.
 - **Liquidity** – Lots of buyers and sellers mean you can usually buy or sell without huge price swings.
-- **Transparency** – Prices are updated in real time, so you always know the current value of your investment.
+- **Transparency** – Prices are updated in real time, so you always know the current value of your [investment](/en/glossario/en-investment).
 
 ![Why the Nasdaq matters for everyday investors](/images/glossario/nasdaq-inline-3.webp)
 
@@ -50,12 +50,12 @@ But you don’t need to become a day‑trader. Most people benefit from a long�
 
 ## Using FinMoovi to get comfortable with Nasdaq
 
-FinMoovi isn’t just a budgeting tool; it’s a personal finance hub that helps you bridge the gap between everyday cash flow and market investing.
+FinMoovi isn’t just a budgeting tool; it’s a [personal finance](/en/posts/en-30-day-rule-for-purchases) hub that helps you bridge the gap between everyday [cash flow](/en/glossario/en-cash-flow) and market investing.
 
 - **Smart capture** – Take a photo of a receipt or speak “I bought coffee for $4” and the app logs the expense instantly, categorizing it for you.
 - **Multi‑currency support** – Whether you earn in dollars, euros, or any other currency, FinMoovi converts everything to a single view, so you can see how much you truly have to invest.
 - **Cash flow and reports** – Visual charts show where your money goes each month, highlighting spare cash that could be directed toward a Nasdaq‑linked ETF.
-- **Monthly planning / goals** – Set a goal like “Invest $200 a month in a Nasdaq ETF” and watch the app track progress.
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) / goals** – Set a goal like “Invest $200 a month in a Nasdaq ETF” and watch the app track progress.
 - **Credit cards / bills** – Sync your cards, see upcoming due dates, and avoid surprise fees that would eat into your investment budget.
 - **Shopping mode** – Create a grocery list, see the real‑time total, and stay within the amount you’ve earmarked for savings.
 - **Reminders / balance alerts** – Get nudged when your account dips below a safety cushion, or when it’s a good time to add to your investment pot.
@@ -73,7 +73,7 @@ Once you’ve identified the spare cash, follow these steps inside FinMoovi:
 
 1. **Create an “Investments” bucket** – This is a virtual envelope where you move the money you plan to invest.
 2. **Link your brokerage account** – FinMoovi can store your login securely, letting you see balances without leaving the app.
-3. **Choose a Nasdaq ETF** – Look for low‑cost options (expense ratio below 0.1%). The app’s built‑in search shows performance, risk level, and dividend yield.
+3. **Choose a Nasdaq ETF** – Look for low‑cost options (expense ratio below 0.1%). The app’s built‑in search shows performance, risk level, and [dividend yield](/en/glossario/en-dividend-yield).
 4. **Schedule automatic purchases** – Set a recurring order for the amount you decided. The app will alert you when the trade executes, and the transaction appears in your cash‑flow report.
 
 ## Risks you should keep in mind
@@ -96,7 +96,7 @@ Imagine you set a goal to fund a future vacation costing the price of a week’s
 
 ## Making the Nasdaq part of your financial routine
 
-The key is consistency. Treat your monthly investment like any other bill—something you pay yourself first. FinMoovi’s reminder system can treat the investment as a recurring expense, ensuring you never skip a month. Over time, the compounding effect turns that modest monthly contribution into a sizable nest egg.
+The key is consistency. Treat your monthly investment like any other bill—something you pay yourself first. FinMoovi’s reminder system can treat the investment as a [recurring expense](/en/glossario/en-recurring-expense), ensuring you never skip a month. Over time, the compounding effect turns that modest monthly contribution into a sizable nest egg.
 
 ## Start today
 

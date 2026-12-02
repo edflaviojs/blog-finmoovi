@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["flujo de caja","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-24
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-controlar-seu-fluxo-de-caixa-pessoal-em-2026"

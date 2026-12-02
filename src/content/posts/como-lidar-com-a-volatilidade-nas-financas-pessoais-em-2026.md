@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["volatility","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-19
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026"

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["renda variável","investimentos","diversificação","fluxo de caixa","FinMoovi","riscos","estratégias","renta variable"]
 author: "FinMoovi"
 publishedAt: 2026-08-12
+updatedAt: 2026-12-02
 readingTime: 5
 featured: false
 translationKey: "como-diversificar-com-ativos-de-renda-variavel-em-2026"

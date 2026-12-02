@@ -30,12 +30,12 @@ El problema suele ser la falta de registro claro. Si cada vez que sacas efectivo
 
 ## Qué es un retiro y cómo se refleja en tu vida cotidiana
 
-Un **retiro** es cualquier movimiento que saca dinero de tu bolsillo: un cajero automático, una transferencia a otro banco, el pago de una suscripción o incluso el uso de una tarjeta de crédito que, al final del mes, se convierte en un débito. Cada retiro reduce tu saldo disponible y, si no lo controlas, puede afectar tus metas financieras, como ahorrar para un viaje o pagar la deuda de la tarjeta.
+Un **retiro** es cualquier movimiento que saca dinero de tu bolsillo: un cajero automático, una transferencia a otro banco, el pago de una suscripción o incluso el uso de una tarjeta de [crédito](/es/glossario/es-credito) que, al final del mes, se convierte en un débito. Cada retiro reduce tu saldo disponible y, si no lo controlas, puede afectar tus metas financieras, como [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para un viaje o pagar la deuda de la tarjeta.
 
 - **Efectivo:** sacas billetes del cajero para pagar en el mercado.
 - **Transferencia:** envías dinero a un familiar o a una cuenta de ahorros.
 - **Pago con tarjeta:** compras en línea o en la tienda y la factura se descuenta de tu cuenta al cerrar el ciclo.
-- **Retiro de inversión:** sacas dinero de un fondo o de una cuenta de inversión.
+- **Retiro de [inversión](/es/glossario/es-inversion):** sacas dinero de un fondo o de una cuenta de inversión.
 
 Entender cada tipo te permite anticipar cuánto dinero realmente tienes libre para gastar.
 
@@ -51,9 +51,9 @@ Imagina que, al terminar de pagar la luz, tomas una foto del recibo con tu móvi
 
 - **Captura inteligente:** foto del recibo o comando de voz → reconocimiento automático del monto y la categoría.
 - **Multimoneda:** maneja BRL, USD, EUR o cualquier moneda que uses, sin que tengas que hacer conversiones manuales.
-- **Flujo de caja e informes:** visualiza en tiempo real cuánto entra y sale, con gráficos que resaltan los retiros más grandes.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza en tiempo real cuánto entra y sale, con gráficos que resaltan los retiros más grandes.
 - **Planificación mensual y metas:** asigna un límite de retiro para cada categoría y recibe alertas cuando te acercas.
-- **Tarjetas de crédito y facturas:** sincroniza tus tarjetas; los retiros de crédito aparecen como gastos futuros, evitando sorpresas.
+- **Tarjetas de crédito y facturas:** sincroniza tus tarjetas; los retiros de crédito aparecen como gastos [futuros](/es/glossario/es-futuros), evitando sorpresas.
 - **Modo compras:** crea una lista, ve el total en tiempo real y evita retiros innecesarios.
 - **Recordatorios y alertas de saldo:** notificaciones cuando el saldo está bajo o cuando un retiro supera el umbral que definiste.
 - **Offline / PWA / sincronización:** registra retiros sin conexión y se actualiza cuando vuelvas a estar online.
@@ -62,7 +62,7 @@ Con todo eso, cada retiro deja de ser un misterio y se vuelve una pieza clara de
 
 ## Tres consejos prácticos para controlar tus retiros
 
-**Consejo práctico:** antes de sacar efectivo, pregúntate si realmente lo vas a usar en efectivo o si puedes pagar con tarjeta. Cada vez que evites un retiro innecesario, estarás guardando el equivalente al precio de un alquiler pequeño.
+**Consejo práctico:** antes de sacar efectivo, pregúntate si realmente lo vas a usar en efectivo o si puedes pagar con tarjeta. Cada vez que evites un retiro innecesario, estarás guardando el equivalente al precio de un [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) pequeño.
 
 **Consejo práctico:** usa la función de captura inteligente de FinMoovi para registrar cada gasto en el momento. Una foto del recibo o un comando de voz lleva menos de 5 segundos, pero te ahorra horas de conciliación al mes.
 

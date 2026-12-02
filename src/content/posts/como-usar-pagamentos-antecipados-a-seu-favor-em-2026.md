@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["pagos anticipados","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-11
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-usar-pagamentos-antecipados-a-seu-favor-em-2026"

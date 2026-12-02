@@ -32,17 +32,17 @@ Why should you, who isn’t a day‑trader, care? Because the same symbols appea
 
 ## How FinMoovi turns ticker confusion into clarity
 
-FinMoovi isn’t just another expense tracker; it’s built to bridge the gap between the jargon‑filled world of finance and the everyday decisions you make. One standout feature is **smart capture** – you snap a photo of a receipt or speak the amount, and the app instantly categorizes the expense. When that receipt includes a purchase of “Microsoft Office 365,” FinMoovi recognizes the ticker “MSFT” behind the brand, pulls the latest price movement, and shows you whether the subscription cost is trending up or down. This tiny insight can influence whether you keep the service or look for a cheaper alternative.
+FinMoovi isn’t just another [expense](/en/glossario/en-expense) tracker; it’s built to bridge the gap between the jargon‑filled world of finance and the everyday decisions you make. One standout feature is **smart capture** – you snap a photo of a receipt or speak the amount, and the app instantly categorizes the expense. When that receipt includes a purchase of “Microsoft Office 365,” FinMoovi recognizes the ticker “MSFT” behind the brand, pulls the latest price movement, and shows you whether the subscription cost is trending up or down. This tiny insight can influence whether you keep the service or look for a cheaper alternative.
 
 Other handy tools include:
 
 - **Multi‑currency support** – whether you’re paying for a flight in euros, a streaming service in dollars, or a local grocery in your home currency, FinMoovi consolidates everything in one view.
-- **Cash flow and reports** – visual graphs that compare your income, expenses, and even the performance of any stocks you own, all linked by their tickers.
-- **Monthly planning / goals** – set a target to save the equivalent of “two months’ rent” and watch how market shifts (shown by ticker changes) could affect your savings timeline.
+- **[Cash flow](/en/glossario/en-cash-flow) and reports** – visual graphs that compare your income, expenses, and even the performance of any stocks you own, all linked by their tickers.
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) / goals** – set a target to save the equivalent of “two months’ rent” and watch how market shifts (shown by ticker changes) could affect your savings timeline.
 - **Credit cards / bill integration** – automatic import of statements, with each merchant’s ticker displayed for quick reference.
 - **Shopping mode** – create a list, see real‑time totals, and get alerts if a product’s price is tied to a volatile ticker (e.g., a tech gadget whose price follows the “AAPL” trend).
 
-By embedding ticker data directly into everyday features, FinMoovi makes the stock market feel less like a distant Wall Street drama and more like a useful tool for personal budgeting.
+By embedding ticker data directly into everyday features, FinMoovi makes the stock market feel less like a distant [Wall Street](/en/glossario/en-wall-street) drama and more like a useful tool for [personal budgeting](/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize).
 
 ## Real‑world examples of ticker use
 
@@ -60,7 +60,7 @@ By embedding ticker data directly into everyday features, FinMoovi makes the sto
 
 **Practical tip:** Use the multi‑currency feature to set a “travel fund” goal equal to the price of a round‑trip flight (about the cost of three months’ rent). FinMoovi will automatically adjust the target as exchange‑rate tickers fluctuate, keeping your goal realistic.
 
-**Practical tip:** Enable balance alerts for any investment accounts you hold. When the ticker drops more than 5 % in a day, FinMoovi sends a gentle reminder to review the position – not to panic, but to decide if you want to rebalance or hold.
+**Practical tip:** Enable balance alerts for any [investment](/en/glossario/en-investment) accounts you hold. When the ticker drops more than 5 % in a day, FinMoovi sends a gentle reminder to review the position – not to panic, but to decide if you want to rebalance or hold.
 
 ## Common misconceptions cleared
 

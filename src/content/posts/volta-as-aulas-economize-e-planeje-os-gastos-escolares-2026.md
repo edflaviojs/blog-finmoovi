@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["volta às aulas","material escolar barato","back to school budget"]
 author: "FinMoovi"
 publishedAt: 2026-08-05
+updatedAt: 2026-12-02
 readingTime: 5
 featured: false
 translationKey: "volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026"

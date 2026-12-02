@@ -13,6 +13,7 @@ tags:
   - "sustentabilidade"
 author: "FinMoovi"
 publishedAt: 2026-09-01
+updatedAt: 2026-12-02
 readingTime: 6
 locale: "pt"
 translationKey: "estrategias-simples-para-cortar-o-consumo-de-agua-em-2026"

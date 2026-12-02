@@ -28,7 +28,7 @@ You’ve just landed a great job overseas, or maybe you’re thinking about impo
 
 ## What a free zone actually is
 
-A free zone—sometimes called a “zona franca”—is a designated area, usually near a port, airport, or border, where goods can be imported, stored, processed, and re‑exported without paying the usual customs duties and taxes. The idea is simple: by postponing or eliminating these taxes until the goods leave the zone (or sometimes waiving them entirely), governments encourage trade, attract foreign investment, and create jobs. Think of it as a tax‑free sandbox for businesses.
+A free zone—sometimes called a “zona franca”—is a designated area, usually near a port, airport, or border, where goods can be imported, stored, processed, and re‑exported without paying the usual customs duties and taxes. The idea is simple: by postponing or eliminating these taxes until the goods leave the zone (or sometimes waiving them entirely), governments encourage trade, attract foreign [investment](/en/glossario/en-investment), and create jobs. Think of it as a tax‑free sandbox for businesses.
 
 In practice, a free zone works like this:
 
@@ -36,7 +36,7 @@ In practice, a free zone works like this:
 - **Storage/Processing**: Companies can hold the items, add value (like packaging or assembly), or even just keep them while they wait for a buyer.
 - **Re‑export or domestic sale**: If the goods leave the zone to be sold abroad, they usually exit duty‑free. If they enter the local market, the usual taxes apply at that point.
 
-Because the tax is only triggered when the product truly enters the domestic market, businesses can keep cash flow healthier and price their products more competitively.
+Because the tax is only triggered when the product truly enters the domestic market, businesses can keep [cash flow](/en/glossario/en-cash-flow) healthier and price their products more competitively.
 
 ## How FinMoovi makes free‑zone management painless
 
@@ -86,7 +86,7 @@ Traveling to remote ports? FinMoovi works offline as a Progressive Web App (PWA)
 
 **Practical tip:** Use the multi‑currency view to compare the cost of sourcing the same product from different countries. The app shows you the total in your base currency, including estimated duties, so you pick the cheapest route.
 
-**Practical tip:** Set a monthly “duty budget” goal in the planning section. When the app warns you that a pending import will push you over that limit, you can decide to postpone the shipment or look for a duty‑free re‑export opportunity.
+**Practical tip:** Set a monthly “duty budget” goal in the [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) section. When the app warns you that a pending import will push you over that limit, you can decide to postpone the shipment or look for a duty‑free re‑export opportunity.
 
 ## Common pitfalls and how to avoid them
 
@@ -100,13 +100,13 @@ FinMoovi helps you dodge these traps:
 
 ## When a free zone isn’t the right choice
 
-Not every import benefits from a free zone. If you’re buying a small, one‑off item that will be used locally right away, the administrative overhead may outweigh the tax savings. FinMoovi’s “cost‑benefit calculator” quickly shows you the break‑even point: input the product value, expected duty rate, and storage cost, and the app tells you whether the free‑zone route saves you money.
+Not every import [benefits](/en/posts/en-cdb-vs-treasury-selic-which-yields-more-in-2026) from a free zone. If you’re buying a small, one‑off item that will be used locally right away, the administrative overhead may outweigh the tax [savings](/en/glossario/en-savings). FinMoovi’s “cost‑benefit calculator” quickly shows you the break‑even point: input the product value, expected duty rate, and storage cost, and the app tells you whether the free‑zone route saves you money.
 
 ## Real‑world example
 
 Maria runs an online boutique that sells handcrafted leather bags. She sources leather from a European supplier and wants to add a new line of accessories. By using a free zone near the port, she imports the raw leather without paying import duty upfront. While the leather sits in the zone, she adds her own branding and packaging. FinMoovi tracks the raw material cost, the processing fees, and the eventual duty that will apply only when the finished bags are sold domestically.
 
-Thanks to smart capture, every invoice—from the European supplier, the local workshop, and the customs office—is logged automatically. The multi‑currency view shows her that, after conversion, the total cost per bag is about the price of a daily coffee, far less than if she had paid duty on the raw leather at entry. The cash‑flow report confirms she has enough liquidity to cover the processing phase, and the monthly goal feature keeps her inventory turnover on target.
+Thanks to smart capture, every invoice—from the European supplier, the local workshop, and the customs office—is logged automatically. The multi‑currency view shows her that, after conversion, the total cost per bag is about the price of a daily coffee, far less than if she had paid duty on the raw leather at entry. The cash‑flow report confirms she has enough [liquidity](/en/glossario/en-liquidity) to cover the processing phase, and the monthly goal feature keeps her inventory turnover on target.
 
 ## Start today
 

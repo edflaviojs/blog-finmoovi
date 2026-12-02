@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["foreign exchange","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-10
+updatedAt: 2026-12-02
 readingTime: 6
 featured: true
 translationKey: "como-usar-o-cambio-a-seu-favor-e-evitar-perdas-guia-2026"

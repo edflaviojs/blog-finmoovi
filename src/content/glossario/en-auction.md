@@ -20,7 +20,7 @@ seo:
 
 ## What Happens When You See That “Auction” Ad and Think: “Is It Worth It?”
 
-You’re scrolling through social media, get an email, or see a poster on the street advertising an auction of electronics, furniture, or even a used car. The idea of paying less than the market price sounds tempting, but doubts quickly arise: How does it work? What should I look at? And what if I end up paying more than I should? This situation is common for people who want to save money but aren’t clear on the process. That’s where the concept of an auction comes in, and even better, how FinMoovi can turn this experience into something simple and safe.
+You’re scrolling through social media, get an email, or see a poster on the street advertising an auction of electronics, furniture, or even a used car. The idea of paying less than the market price sounds tempting, but doubts quickly arise: How does it work? What should I look at? And what if I end up paying more than I should? This situation is common for people who want to [save money](/en/posts/en-5-practical-steps-to-start-saving-for-black-friday-2026) but aren’t clear on the process. That’s where the concept of an auction comes in, and even better, how FinMoovi can turn this experience into something simple and safe.
 
 ![What Happens When You See That “Auction” Ad and Think: “Is It Worth It?”](/images/glossario/leilao-inline-1.webp)
 
@@ -52,9 +52,9 @@ Imagine you found an auction for a notebook that, at retail, costs the equivalen
 
 - **Smart capture**: when you receive the boleto or auction confirmation, just take a photo or record your voice saying “pay auction notebook.” The app recognizes the document, extracts the amount, and automatically categorizes it as “Purchases – Auctions.” Nothing slips through your spreadsheet.  
 - **Multi‑[currency](/en/glossario/en-moeda)**: if the auction is in dollars, euros, or another currency, FinMoovi converts the amount to your base currency using the day’s exchange rate, making budget tracking easier.  
-- **Cash flow and reports**: the expense appears instantly in your cash flow, letting you see the impact on available balance before confirming payment.  
+- **[Cash flow](/en/glossario/en-cash-flow) and reports**: the expense appears instantly in your cash flow, letting you see the impact on available balance before confirming payment.  
 - **Monthly planning and goals**: you can create a goal like “Save 30% of salary for auction purchases,” and the app will show in real time how much is still needed to reach it.  
-- **Credit cards and accounts**: if the payment is split on a credit card, FinMoovi logs each installment, alerts you of due dates, and calculates the total cost with interest, if any.  
+- **Credit cards and accounts**: if the payment is split on a credit card, FinMoovi logs each installment, alerts you of due dates, and calculates the total cost with [interest](/en/glossario/en-interest), if any.  
 - **Shopping mode**: before entering the auction, create a list of items you want to win. The app adds up the estimated total and warns you if the amount exceeds the limit you set.  
 - **Balance reminders and alerts**: if your balance falls below a critical level, FinMoovi sends a notification to avoid surprises at payment time.  
 - **Offline and sync**: even without internet, you can record a bid; when you reconnect, everything syncs automatically.
@@ -85,8 +85,8 @@ In these cases, FinMoovi can help you quickly compare the total cost (price + fe
 
 ## How to Turn the Auction Experience into a Healthy Habit
 
-Participating in auctions can be a smart way to save, but it requires discipline. By integrating each step into FinMoovi, you create a complete record of all transactions, avoid impulsive spending, and keep track of your financial goals. The habit of logging everything—from snapping a photo of the boleto to automatic categorization—turns a one‑off event into part of your daily financial planning.
+Participating in auctions can be a smart way to save, but it requires discipline. By integrating each step into FinMoovi, you create a complete record of all transactions, avoid impulsive spending, and keep track of your financial goals. The habit of logging everything—from snapping a photo of the boleto to automatic categorization—turns a one‑off event into part of your daily [financial planning](/en/glossario/en-financial-planning).
 
 ## Start today
 
-**Micro‑action (5 minutes):** Open FinMoovi, go to the “Smart capture” screen, take a photo of the next boleto or payment receipt for the auction you’re following, and let the app categorize it automatically. Then set a spending limit for auctions in the “Goals” section and enable the balance alert. Done – you’re already in control of your next bid!
+**Micro‑action (5 minutes):** Open FinMoovi, go to the “Smart capture” screen, take a photo of the next boleto or payment receipt for the auction you’re following, and let the app categorize it automatically. Then set a [spending limit](/en/glossario/en-spending-limit) for auctions in the “Goals” section and enable the balance alert. Done – you’re already in control of your next bid!

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["orçamento gratis","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-16
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-montar-um-orcamento-gratuito-e-eficaz-em-2026"

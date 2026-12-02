@@ -20,7 +20,7 @@ seo:
 
 ## The everyday mess that makes you sigh
 
-You’ve just paid the rent, bought groceries, and topped up the car fuel tank. A few minutes later, a notification pops up: “Your credit‑card bill is due tomorrow.” You scramble to find the receipt, open a spreadsheet, and try to remember if you already accounted for the coffee you bought on the way to work. The feeling of not knowing where your money really goes is all too common, and it’s the exact problem that “gestão” – or financial management – aims to solve.
+You’ve just paid the rent, bought groceries, and topped up the car fuel tank. A few minutes later, a notification pops up: “Your [credit](/en/glossario/en-credit)‑card bill is due tomorrow.” You scramble to find the receipt, open a spreadsheet, and try to remember if you already accounted for the coffee you bought on the way to work. The feeling of not knowing where your money really goes is all too common, and it’s the exact problem that “gestão” – or [financial management](/en/posts/en-5-alternatives-to-mobills-in-2026) – aims to solve.
 
 ![The everyday mess that makes you sigh](/images/glossario/gestao-inline-1.webp)
 
@@ -28,11 +28,11 @@ You’ve just paid the rent, bought groceries, and topped up the car fuel tank. 
 
 ## What “gestão” really means
 
-In plain language, gestão is the habit of tracking, organizing, and planning your money so you always know what’s coming in, what’s going out, and what you can still afford. It’s not about complex accounting software or fancy jargon; it’s simply a systematic way to keep an eye on your cash flow, set realistic goals, and avoid nasty surprises at the end of the month.
+In plain language, gestão is the habit of tracking, organizing, and planning your money so you always know what’s coming in, what’s going out, and what you can still afford. It’s not about complex accounting software or fancy jargon; it’s simply a systematic way to keep an eye on your [cash flow](/en/glossario/en-cash-flow), set realistic goals, and avoid nasty surprises at the end of the month.
 
 ## How FinMoovi turns chaos into clarity
 
-FinMoovi is the friend‑like app that brings gestão to your fingertips. Its **smart capture** feature lets you snap a photo of any receipt or speak the amount out loud; the app instantly reads the numbers and places the expense in the right category (food, transport, entertainment, etc.). No more manual entry, no more lost slips.
+FinMoovi is the friend‑like app that brings gestão to your fingertips. Its **smart capture** feature lets you snap a photo of any receipt or speak the amount out loud; the app instantly reads the numbers and places the [expense](/en/glossario/en-expense) in the right category (food, transport, entertainment, etc.). No more manual entry, no more lost slips.
 
 ![How FinMoovi turns chaos into clarity](/images/glossario/gestao-inline-3.webp)
 
@@ -45,7 +45,7 @@ Beyond that, FinMoovi works in any currency – whether you’re paying for a su
 - **Automatic categorization** – the AI learns your spending patterns and groups similar items together, so you can spot trends at a glance.
 - **Cash‑flow dashboard** – a real‑time graph shows money coming in versus money going out, highlighting any imbalance before it becomes a problem.
 - **Monthly planning & goals** – set a target like “save the price of a weekend getaway” and watch the app track progress automatically.
-- **Credit‑card & bill manager** – import statements, get due‑date alerts, and see the exact amount you need to pay to avoid interest.
+- **Credit‑card & bill manager** – import statements, get due‑date alerts, and see the exact amount you need to pay to avoid [interest](/en/glossario/en-interest).
 - **Shopping mode** – create a list, add items while you browse, and see the total update in real time, preventing impulse overspending.
 - **Reminders & balance alerts** – get nudged when your account dips below a safety net you defined.
 - **Offline/PWA sync** – even without internet, you can capture receipts; the data syncs as soon as you’re back online.
@@ -81,7 +81,7 @@ FinMoovi stores information in encrypted clouds, but you can also work offline. 
 
 ## Turning gestão into a habit
 
-The biggest obstacle to good financial management is consistency. The app’s design nudges you gently:
+The biggest obstacle to good [financial management](/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your) is consistency. The app’s design nudges you gently:
 
 - Daily push notifications ask, “Did you capture today’s receipts?”  
 - Weekly summaries celebrate small wins (“You saved the price of a coffee this week!”).  

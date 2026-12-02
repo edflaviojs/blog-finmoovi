@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["investimentos simulador","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-03
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "planeje-seu-futuro-com-simulador-de-investimentos"

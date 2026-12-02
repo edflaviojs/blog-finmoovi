@@ -32,18 +32,18 @@ Sustainability, in this context, has nothing to do with recycling or solar energ
 
 ## How FinMoovi provides instant clarity
 
-Imagine opening the FinMoovi app and, in a few seconds, having a photo of the latest supermarket receipt turned into a spending line already classified as “Food”. Or, when you pay the electricity bill, using the voice function to say “electricity bill” and the app records everything automatically. This **smart capture** eliminates the need to manually jot down each expense, avoiding that “I forgot to add it” error that usually distorts the financial picture.
+Imagine opening the FinMoovi app and, in a few seconds, having a photo of the latest supermarket receipt turned into a spending line already classified as “Food”. Or, when you pay the electricity bill, using the voice function to say “electricity bill” and the app records everything automatically. This **smart capture** eliminates the need to manually jot down each [expense](/en/glossario/en-expense), avoiding that “I forgot to add it” error that usually distorts the financial picture.
 
 ![How FinMoovi provides instant clarity](/images/glossario/sustentabilidade-inline-3.webp)
 
 
 
-In addition, FinMoovi works in **multi‑currency**, so if you buy a movie ticket in dollars or pay for a course in euros, the app converts everything to your base currency, keeping the control consistent. The **cash flow** appears in simple charts, showing inflows and outflows throughout the month, while the detailed **reports** point out which categories are consuming more than they should.
+In addition, FinMoovi works in **[multi‑currency](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026)**, so if you buy a movie ticket in dollars or pay for a course in euros, the app converts everything to your base currency, keeping the control consistent. The **[cash flow](/en/glossario/en-cash-flow)** appears in simple charts, showing inflows and outflows throughout the month, while the detailed **reports** point out which categories are consuming more than they should.
 
 ## Tools that help keep sustainability
 
-- **Monthly planning and goals**: set how much you want to save for the trip of your dreams or for an emergency reserve. The app shows progress in real time.
-- **Credit cards and boletos**: record each invoice and receive alerts before the due date, avoiding interest that eats away at the budget.
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals**: set how much you want to save for the trip of your dreams or for an emergency reserve. The app shows progress in real time.
+- **Credit cards and boletos**: record each invoice and receive alerts before the due date, avoiding [interest](/en/glossario/en-interest) that eats away at the budget.
 - **Shopping mode**: create grocery lists, see the accumulated total as you add items and avoid surprises at checkout.
 - **Balance reminders and alerts**: notification when the balance is close to the defined limit, helping cut unnecessary spending.
 - **Offline mode / PWA**: even without internet, you can still record expenses; everything syncs when the connection returns.
@@ -64,7 +64,7 @@ Another benefit is **predictability**. If your cash flow indicates that, over th
 
 ## The role of a sustainable mindset
 
-Financial sustainability also depends on mental habits. Treat each purchase as an investment in your future well‑being. Ask yourself: “Does this expense bring me closer to my goal or push me away?” This simple reflection, combined with the visual feedback FinMoovi provides, creates a positive cycle of self‑control.
+Financial sustainability also depends on mental habits. Treat each purchase as an [investment](/en/glossario/en-investment) in your future well‑being. Ask yourself: “Does this expense bring me closer to my goal or push me away?” This simple reflection, combined with the visual feedback FinMoovi provides, creates a positive cycle of self‑control.
 
 ## Start transforming your money now
 

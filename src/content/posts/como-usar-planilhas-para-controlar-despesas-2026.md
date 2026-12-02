@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["excel despesas","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-15
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-usar-planilhas-para-controlar-despesas-2026"

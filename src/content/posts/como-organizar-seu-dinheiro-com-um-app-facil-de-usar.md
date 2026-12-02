@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["app financeiro","controle de despesas","orçamento visual","captura de notas","alertas de saldo","planejamento mensal","app de controle financeiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-05
+updatedAt: 2026-12-02
 readingTime: 5
 featured: false
 translationKey: "como-organizar-seu-dinheiro-com-um-app-facil-de-usar"

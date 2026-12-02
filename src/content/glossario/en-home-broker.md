@@ -26,13 +26,13 @@ Have you ever tried to buy a stock for the first time and ended up missing the o
 
 
 
-But the practice goes beyond pressing buttons. When you use a home broker, you get access to tools that help you analyze the market, build strategies and track your portfolio’s performance. It’s like having a full‑control dashboard of your investment finances, available 24 hours a day, 7 days a week.
+But the practice goes beyond pressing buttons. When you use a home broker, you get access to tools that help you analyze the market, build strategies and track your portfolio’s performance. It’s like having a full‑control dashboard of your [investment](/en/glossario/en-investment) finances, available 24 hours a day, 7 days a week.
 
 ## How FinMoovi fits into this story
 
 Imagine that, besides the home broker, you have an app that captures the receipt of every purchase you make – whether a photo of the receipt or a voice recording – and categorizes everything automatically. That’s FinMoovi, and it has a feature that pairs perfectly with the home broker: **smart capture**. When you buy a stock, the app records the amount, the date and the broker, and places it in the “Investments” category. So you don’t need to open spreadsheets or write things down manually; everything happens in seconds.
 
-In addition, FinMoovi works in **multi‑currency**, so if you buy stocks in the US, Europe or any other market, the app converts everything to your reference currency and shows the impact on your cash flow. This avoids surprises when the dollar or the euro change value.
+In addition, FinMoovi works in **[multi‑currency](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026)**, so if you buy stocks in the US, Europe or any other market, the app converts everything to your reference currency and shows the impact on your cash flow. This avoids surprises when the dollar or the euro change value.
 
 ## Main home broker features you’ll use
 
@@ -64,14 +64,14 @@ When you start investing, the first question is usually: “How will this affect
 
 ## Simple strategies for beginners
 
-- **Diversification**: don’t put all your money in a single stock. Spread it across different sectors (technology, consumer, energy) and across markets (domestic and international). FinMoovi shows the percentage of each category in your portfolio.  
+- **[Diversification](/en/glossario/en-diversification)**: don’t put all your money in a single stock. Spread it across different sectors (technology, consumer, energy) and across markets (domestic and international). FinMoovi shows the percentage of each category in your portfolio.  
 - **Automatic investing**: schedule monthly contributions (for example, the equivalent of “two electricity bills”) that are sent directly to the home broker. The app records these contributions as “scheduled investment.”  
 - **Rebalancing**: every three months, adjust the asset proportions to keep the original strategy. FinMoovi sends an alert when any asset falls out of the desired weight.
 
 ## How FinMoovi helps the everyday investor
 
 - **Shopping mode**: create lists of assets you want to watch. When the price reaches the value you set, the app notifies you in real time, allowing you to place the order in the home broker without losing time.  
-- **Balance alerts**: if your cash drops below “the price of a daily coffee,” the app sends a notification so you can replenish your emergency fund before making new investments.  
+- **Balance alerts**: if your cash drops below “the price of a daily coffee,” the app sends a notification so you can replenish your [emergency fund](/en/glossario/en-emergency-fund) before making new investments.  
 - **Offline and PWA**: even without a connection, you can view your portfolio and jot down purchase ideas. When the internet returns, everything syncs automatically.  
 - **Custom reports**: export a PDF with your portfolio’s performance to show your advisor or simply keep as a record.
 
@@ -79,7 +79,7 @@ When you start investing, the first question is usually: “How will this affect
 
 - **Impulsive trading**: many people buy stocks just because they saw a news headline. Use FinMoovi’s shopping mode to create a list of “real interests” and only execute when the price fits your plan.  
 - **Ignoring costs**: brokerage fees, custody fees and taxes can eat into returns. The home broker usually shows these costs before confirming the order; FinMoovi includes everything in the cash‑flow calculation.  
-- **Overlooking volatility**: international markets can swing a lot in a single day. FinMoovi’s multi‑currency feature converts the amounts and shows the real impact on your budget, helping you stay calm.
+- **Overlooking [volatility](/en/glossario/en-volatility)**: international markets can swing a lot in a single day. FinMoovi’s multi‑currency feature converts the amounts and shows the real impact on your budget, helping you stay calm.
 
 ## When to use the home broker versus other investments
 
@@ -91,6 +91,6 @@ If your goal is **building wealth over the long term**, the home broker is ideal
 1. Open the FinMoovi app and go to the “Investments” section.  
 2. Tap “Connect home broker” and follow the instructions to authorize the integration (usually just entering your broker login).  
 3. Take a photo of your latest stock purchase statement or record a voice note saying “I bought 10 shares of company X.”  
-4. Confirm the automatic categorization and see the impact on your cash flow.  
+4. Confirm the [automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances) and see the impact on your cash flow.  
 
 Done! In less than five minutes you already have your first investment recorded, categorized and ready to be monitored. Now just watch the market and let FinMoovi do the heavy lifting. Happy investing!

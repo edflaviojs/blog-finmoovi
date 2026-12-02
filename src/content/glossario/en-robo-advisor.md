@@ -26,14 +26,14 @@ You’ve just paid the rent, bought groceries, and splurged on a weekend getaway
 
 
 
-Enter the robo advisor: a digital platform that builds and manages an investment portfolio for you, using algorithms instead of a human broker. Think of it as a personal finance coach that lives in your phone, never sleeps, and charges far less than a traditional advisor. It takes the guesswork out of asset allocation (how you split money among stocks, bonds, etc.) and rebalances automatically when the market shifts.
+Enter the robo advisor: a digital platform that builds and manages an [investment](/en/glossario/en-investment) portfolio for you, using algorithms instead of a human broker. Think of it as a [personal finance](/en/posts/en-30-day-rule-for-purchases) coach that lives in your phone, never sleeps, and charges far less than a traditional advisor. It takes the guesswork out of asset allocation (how you split money among stocks, bonds, etc.) and rebalances automatically when the market shifts.
 
 ## How a robo advisor works in plain language
 
 A robo advisor starts by asking you a few simple questions: your age, how much you earn, how much you can set aside each month, and how comfortable you are with risk (the chance of losing money in the short term). Based on those answers, the algorithm creates a diversified portfolio—meaning it spreads your money across different types of assets to reduce risk. Then, it monitors the market daily and makes adjustments (rebalancing) so your portfolio stays aligned with your original plan.
 
 - **Risk profile:** Your comfort level with market ups and downs.
-- **Diversification:** Mixing assets to avoid putting all eggs in one basket.
+- **[Diversification](/en/glossario/en-diversification):** Mixing assets to avoid putting all eggs in one basket.
 - **Rebalancing:** Tweaking the mix to keep it on target.
 
 All of this happens behind the scenes, so you don’t need to read complex reports or call a broker every time the news breaks.
@@ -49,11 +49,11 @@ All of this happens behind the scenes, so you don’t need to read complex repor
 
 
 
-Imagine you have a goal to save enough for a down‑payment on a house—roughly the cost of three months’ rent. A robo advisor can automatically allocate a portion of your monthly income toward that goal, while keeping the rest invested for long‑term growth. You get a clear roadmap without the headache of picking individual stocks.
+Imagine you have a goal to save enough for a down‑payment on a house—roughly the cost of three months’ rent. A robo advisor can automatically allocate a portion of your [monthly income](/en/glossario/en-monthly-income) toward that goal, while keeping the rest invested for long‑term growth. You get a clear roadmap without the headache of picking individual stocks.
 
 ## How FinMoovi makes the robo advisor experience even smoother
 
-FinMoovi isn’t just another investment app; it’s a full‑stack personal finance companion that integrates a robo advisor with everyday money management tools. One standout feature is **smart capture**: you snap a photo of a receipt or speak the amount, and the app instantly categorizes the expense—no manual entry needed. This data feeds directly into your cash‑flow analysis, giving the robo advisor a real‑time view of how much you can actually invest each month.
+FinMoovi isn’t just another investment app; it’s a full‑stack [personal finance](/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your) companion that integrates a robo advisor with everyday money management tools. One standout feature is **smart capture**: you snap a photo of a receipt or speak the amount, and the app instantly categorizes the expense—no manual entry needed. This data feeds directly into your cash‑flow analysis, giving the robo advisor a real‑time view of how much you can actually invest each month.
 
 Another advantage is **multi‑currency support**. Whether you earn in dollars, euros, or any other major currency, FinMoovi converts everything to a single view, so your portfolio reflects the true value of your assets regardless of where the money comes from.
 
@@ -100,7 +100,7 @@ All these pieces work together, so the robo advisor isn’t operating in a vacuu
 
 ## Real‑life example
 
-Maria, a freelance graphic designer, earned about the price of a daily coffee per hour. She struggled to keep track of irregular income and often overspent on supplies. After installing FinMoovi, she used smart capture to log every purchase. The app showed she could safely invest the equivalent of one weekly coffee each month. The robo advisor built a diversified portfolio, and within six months Maria saw a 5% growth—enough to cover a new laptop without dipping into her emergency fund.
+Maria, a freelance graphic designer, earned about the price of a daily coffee per hour. She struggled to keep track of irregular income and often overspent on supplies. After installing FinMoovi, she used smart capture to log every purchase. The app showed she could safely invest the equivalent of one weekly coffee each month. The robo advisor built a diversified portfolio, and within six months Maria saw a 5% growth—enough to cover a new laptop without dipping into her [emergency fund](/en/glossario/en-emergency-fund).
 
 ## Start today
 

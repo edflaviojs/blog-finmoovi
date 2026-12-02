@@ -45,7 +45,7 @@ Even if QE seems like something distant, it directly affects what you feel day�
 
 
 - **Lower interest rates**: loans, financing and credit cards tend to become cheaper. If you’re thinking about splitting the purchase of an appliance or renegotiating a loan, you may get better terms.  
-- **Currency appreciation or depreciation**: printing more money can cause the currency to lose value against others. That means if you travel or buy imported products, you might pay more. On the flip side, exporters benefit, which can create more local jobs.  
+- **Currency appreciation or [depreciation](/en/glossario/en-depreciation)**: printing more money can cause the currency to lose value against others. That means if you travel or buy imported products, you might pay more. On the flip side, exporters benefit, which can create more local jobs.  
 - **Inflation**: more money in circulation can push prices up. If inflation rises, your salary’s purchasing power drops, and that daily coffee could end up costing the equivalent of two mornings of work.
 
 ## How FinMoovi helps you navigate this scenario
@@ -54,9 +54,9 @@ Understanding QE is only the first step. What really makes a difference is how y
 
 In addition, FinMoovi offers:
 
-- **Multi‑currency**: track spending in dollars, euros or any other currency without manual conversion. Ideal if you travel or shop online.  
+- **[Multi‑currency](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026)**: track spending in dollars, euros or any other currency without manual conversion. Ideal if you travel or shop online.  
 - **Cash flow and reports**: charts that show the evolution of your income versus expenses, helping you see if rising rates are really impacting your budget.  
-- **Monthly planning and goals**: set how much you want to save for that dream trip or emergency fund and watch the progress throughout the month.  
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals**: set how much you want to save for that dream trip or [emergency fund](/en/glossario/en-emergency-fund) and watch the progress throughout the month.  
 - **Credit cards and accounts**: sync statements, receive due‑date alerts and avoid unexpected interest.  
 - **Shopping mode**: create lists, see the total in real time and dodge surprises at checkout.  
 - **Balance reminders and alerts**: notification when the balance is low or when an expense exceeds a limit you set.  
@@ -64,11 +64,11 @@ In addition, FinMoovi offers:
 
 ## Three practical tips to protect your pocket during QE
 
-**Practical tip:** *Renegotiate high‑interest debt.* Use FinMoovi’s card report to identify which statements have the highest rates and look for balance‑transfer or negotiation options. Each percentage point lower can mean the difference between paying for a night out or keeping that money in your emergency fund.
+**Practical tip:** *Renegotiate high‑interest debt.* Use FinMoovi’s card report to identify which statements have the highest rates and look for balance‑transfer or [negotiation](/en/glossario/en-negotiation) options. Each percentage point lower can mean the difference between paying for a night out or keeping that money in your emergency fund.
 
 **Practical tip:** *Track real inflation.* In the cash‑flow dashboard, adjust expense projections assuming a 0.5%‑1% monthly increase in everyday items (like food and transport). This keeps your budget realistic and avoids surprises.
 
-**Practical tip:** *Take advantage of low rates to invest.* If your financing is cheap, it may be time to allocate part of the savings to low‑risk investments (like fixed‑income funds). FinMoovi integrates with investment accounts and lets you monitor returns alongside expenses.
+**Practical tip:** *Take advantage of low rates to invest.* If your financing is cheap, it may be time to allocate part of the savings to low‑risk investments (like fixed‑income funds). FinMoovi integrates with [investment](/en/glossario/en-investment) accounts and lets you monitor returns alongside expenses.
 
 ## How QE can change your long‑term plans
 

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["esquecer pagamento","alertas inteligentes","controle de faturas","FinMoovi","gestão financeira","notificações offline","captura por voz","alertas","contas a pagar","vencimento","faturas","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-08-12
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso"

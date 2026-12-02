@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué siempre pierdo el rastro de mis inversiones?
 
-Te pasa que compras acciones de una empresa porque viste que subía, pero después no sabes cómo seguirle la pista. Abres la cuenta, ves un montón de números y símbolos que no reconoces y, al final, terminas mirando el saldo sin entender qué está pasando. Esa sensación de “¿dónde quedó mi dinero?” es más común de lo que crees, y la raíz del problema suele ser que no sabes leer el **ticker**, el código que identifica a cada activo en los mercados.
+Te pasa que compras [acciones](/es/glossario/es-acciones) de una empresa porque viste que subía, pero después no sabes cómo seguirle la pista. Abres la cuenta, ves un montón de números y símbolos que no reconoces y, al final, terminas mirando el saldo sin entender qué está pasando. Esa sensación de “¿dónde quedó mi dinero?” es más común de lo que crees, y la raíz del problema suele ser que no sabes leer el **ticker**, el código que identifica a cada activo en los mercados.
 
 ![¿Por qué siempre pierdo el rastro de mis inversiones?](/images/glossario/ticker-inline-1.webp)
 
@@ -49,15 +49,15 @@ Imagina que estás en la fila del supermercado y ves una oferta de “Café 500�
 
 ## FinMoovi: la solución que simplifica el seguimiento de tus tickers
 
-FinMoovi no es solo otra app de control de gastos; es tu asistente financiero personal que entiende que no tienes tiempo para complicarte. Aquí tienes cómo sus funciones hacen que el ticker deje de ser un misterio:
+FinMoovi no es solo otra app de [control de gastos](/es/glossario/es-control-de-gastos); es tu asistente financiero personal que entiende que no tienes tiempo para complicarte. Aquí tienes cómo sus funciones hacen que el ticker deje de ser un misterio:
 
-- **Captura inteligente**: Tomas una foto del recibo o dices “agrega gasto de café” y la app lo categoriza automáticamente. Así, cuando revisas tu flujo de caja, sabes cuánto gastas en cafés al día y cuánto podrías invertir en acciones.
+- **Captura inteligente**: Tomas una foto del recibo o dices “agrega gasto de café” y la app lo categoriza automáticamente. Así, cuando revisas tu [flujo de caja](/es/glossario/es-flujo-de-caja), sabes cuánto gastas en cafés al día y cuánto podrías invertir en acciones.
 - **Multimoneda**: Si compras acciones en dólares, euros o cualquier otra divisa, FinMoovi muestra todo en la moneda que prefieras, sin que tengas que hacer conversiones manuales.
 - **Flujo de caja e informes**: Visualiza en gráficos claros cuánto dinero entra y sale, y cuántas veces tu cartera de tickers ha subido o bajado.
-- **Planificación mensual y metas**: Define que quieres ahorrar “el precio de un alquiler” para invertir en “AAPL” y la app te avisa cuando estás cerca.
+- **Planificación mensual y metas**: Define que quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) “el precio de un [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026)” para invertir en “AAPL” y la app te avisa cuando estás cerca.
 - **Tarjetas de crédito y facturas**: Vincula tus tarjetas y la app te muestra el gasto real, evitando sorpresas al final del mes.
 - **Modo compras**: Crea una lista de tickers que te interesan; la app muestra el total en tiempo real según la cotización actual.
-- **Recordatorios y alertas de saldo**: Recibe notificaciones cuando tu inversión supera un umbral o cuando el precio de un ticker baja un 5 %.
+- **Recordatorios y alertas de saldo**: Recibe notificaciones cuando tu [inversión](/es/glossario/es-inversion) supera un umbral o cuando el precio de un ticker baja un 5 %.
 - **Offline / PWA / sincronización**: Incluso sin internet, puedes registrar gastos y consultar tus tickers; cuando te conectes, todo se actualiza automáticamente.
 
 ## Tres consejos prácticos para sacarle jugo a los tickers

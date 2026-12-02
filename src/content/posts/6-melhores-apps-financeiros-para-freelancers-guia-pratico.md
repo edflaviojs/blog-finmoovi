@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["apps financeiros freelancers","controle de despesas","finanças para autônomos","melhores apps 2024","FinMoovi review","ferramentas de orçamento","app financeiro freelancer","controle gastos autônomo","app finanças pj"]
 author: "FinMoovi"
 publishedAt: 2026-08-13
+updatedAt: 2026-12-02
 readingTime: 8
 featured: false
 translationKey: "6-melhores-apps-financeiros-para-freelancers-guia-pratico"

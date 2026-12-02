@@ -20,11 +20,11 @@ seo:
 
 ## ¿Te suena la frase “inversor joven” y no sabes por dónde empezar?
   
-Te levantas, pagas el alquiler, te haces un café y, mientras revisas el saldo de tu cuenta, piensas: “Si tan solo pudiera hacer que ese dinero rinda más”. Esa sensación de que cada centavo cuenta, pero no sabes cómo darle un impulso, es la que muchos sienten al iniciar su camino de inversión. No necesitas ser un experto en bolsa ni tener miles de dólares; lo que necesitas es una estrategia sencilla y una herramienta que te ayude a organizarte sin complicaciones.
+Te levantas, pagas el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), te haces un café y, mientras revisas el saldo de tu cuenta, piensas: “Si tan solo pudiera hacer que ese dinero rinda más”. Esa sensación de que cada centavo cuenta, pero no sabes cómo darle un impulso, es la que muchos sienten al iniciar su camino de [inversión](/es/glossario/es-inversion). No necesitas ser un experto en bolsa ni tener miles de dólares; lo que necesitas es una estrategia sencilla y una herramienta que te ayude a organizarte sin complicaciones.
 
 ## Qué significa ser un inversor joven
   
-Ser un **inversor joven** no es una etiqueta de edad, sino una mentalidad: aprovechar el tiempo a tu favor. Cuando empiezas a invertir temprano, tus ganancias pueden crecer gracias al interés compuesto, que es básicamente ganar intereses sobre los intereses que ya generaste. Imagina que cada mes guardas el equivalente al precio de un café y lo inviertes; con el tiempo, ese pequeño hábito puede convertirse en una suma que cubra varios meses de alquiler. La clave está en la constancia y en elegir instrumentos que se adapten a tu perfil y a tu vida cotidiana.
+Ser un **inversor joven** no es una etiqueta de edad, sino una mentalidad: aprovechar el tiempo a tu favor. Cuando empiezas a invertir temprano, tus ganancias pueden crecer gracias al [interés compuesto](/es/glossario/es-interes-compuesto), que es básicamente ganar intereses sobre los intereses que ya generaste. Imagina que cada mes guardas el equivalente al precio de un café y lo inviertes; con el tiempo, ese pequeño hábito puede convertirse en una suma que cubra varios meses de alquiler. La clave está en la constancia y en elegir instrumentos que se adapten a tu perfil y a tu vida cotidiana.
 
 ![¿Te suena la frase “inversor joven” y no sabes por dónde empezar?](/images/glossario/young-investor-inline-1.webp)
 
@@ -33,8 +33,8 @@ Ser un **inversor joven** no es una etiqueta de edad, sino una mentalidad: aprov
 ## Cómo FinMoovi simplifica tu inicio como inversor joven
    - **Captura inteligente:** toma una foto del recibo o graba una nota de voz y la app categoriza automáticamente el gasto.  
    - **Multimoneda:** maneja tus ahorros en diferentes monedas (USD, EUR, etc.) sin cambiar de aplicación.  
-   - **Flujo de caja e informes:** visualiza en tiempo real cuánto entra y sale, con gráficos claros.  
-   - **Planificación mensual y metas:** define objetivos (ej. “ahorrar el equivalente a dos alquileres en 6 meses”) y sigue tu progreso.  
+   - **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza en tiempo real cuánto entra y sale, con gráficos claros.  
+   - **Planificación mensual y metas:** define objetivos (ej. “[ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) el equivalente a dos alquileres en 6 meses”) y sigue tu progreso.  
    - **Tarjetas de crédito y facturas:** registra tus tarjetas, recibe alertas de vencimiento y evita cargos inesperados.  
    - **Modo compras:** crea listas, ve el total en tiempo real y evita sobrepasar tu presupuesto.  
    - **Recordatorios y alertas de saldo:** notificaciones cuando tu saldo está bajo o cuando se acerca una meta.  
@@ -62,7 +62,7 @@ Con estas funciones, FinMoovi actúa como ese amigo que siempre tiene la respues
 ## Errores comunes y cómo evitarlos
    - **Pensar que necesitas mucho dinero.** No, con el equivalente a un café al día ya puedes iniciar.  
    - **Seguir “tips” sin verificar.** Investiga siempre la fuente; la app te muestra la rentabilidad histórica de cada opción.  
-   - **No diversificar.** No pongas todo en una sola acción; distribuye entre diferentes activos (acciones, bonos, fondos).  
+   - **No diversificar.** No pongas todo en una sola acción; distribuye entre diferentes activos ([acciones](/es/glossario/es-acciones), bonos, fondos).  
    - **Ignorar los costos.** Algunas plataformas cobran comisiones; FinMoovi te alerta cuando un gasto supera el 0,5 % de tu inversión.
 
 ## Herramientas de FinMoovi que potencian tu inversión

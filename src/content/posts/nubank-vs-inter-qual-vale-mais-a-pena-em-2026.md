@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["Nubank","Inter","banco digital","comparação 2026","finanças pessoais","apps financeiros","FinMoovi","nubank vs inter","conta digital"]
 author: "FinMoovi"
 publishedAt: 2026-08-28
+updatedAt: 2026-12-02
 readingTime: 7
 featured: false
 translationKey: "nubank-vs-inter-qual-vale-mais-a-pena-em-2026"

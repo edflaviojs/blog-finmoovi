@@ -19,7 +19,7 @@ seo:
 ---
 
 ## El dilema del último peso
-¿Te ha pasado que al final del mes te quedas mirando el saldo y sientes que cada gasto extra es una montaña? Tal vez decidiste comprar una suscripción de streaming, pero al día siguiente te arrepentiste porque el dinero que quedó podría haber cubierto el alquiler de una semana. Ese “dolor” de no saber si vale la pena ese gasto extra es exactamente donde entra la **utilidad marginal**.
+¿Te ha pasado que al final del mes te quedas mirando el saldo y sientes que cada gasto extra es una montaña? Tal vez decidiste comprar una suscripción de streaming, pero al día siguiente te arrepentiste porque el dinero que quedó podría haber cubierto el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) de una semana. Ese “dolor” de no saber si vale la pena ese gasto extra es exactamente donde entra la **utilidad marginal**.
 
 ## Qué es la utilidad marginal y por qué te importa
 La utilidad marginal es la satisfacción o beneficio que obtienes al consumir una unidad adicional de algo. En términos simples, es la pregunta: *¿Cuánto me aporta realmente ese último dólar, euro o lo que sea?* Si la respuesta es “poco” o “nada”, probablemente sea mejor guardarlo o usarlo en otra cosa que sí te genere más alegría o seguridad.
@@ -32,7 +32,7 @@ La utilidad marginal es la satisfacción o beneficio que obtienes al consumir un
 - **Ejemplo de ahorro:** Cada vez que ahorras 10 % de tu ingreso, la primera vez te sientes muy satisfecho porque ves crecer tu fondo. Con el tiempo, esa misma cantidad extra genera menos satisfacción porque ya tienes una reserva cómoda.
 
 ## Cómo reconocer la utilidad marginal en tus decisiones diarias
-Identificar cuándo un gasto o una inversión ya no aporta valor suficiente es clave para evitar sorpresas al final del mes. Aquí tienes tres señales que puedes observar:
+Identificar cuándo un gasto o una [inversión](/es/glossario/es-inversion) ya no aporta valor suficiente es clave para evitar sorpresas al final del mes. Aquí tienes tres señales que puedes observar:
 
 - **Sientes que el gasto es “extra”** y no esencial para tu rutina.
 - **El beneficio percibido es inmediato pero breve**, como la sensación de haber comprado algo nuevo que pronto pasa a ser “normal”.
@@ -47,9 +47,9 @@ Ahora que sabes qué es, veamos cómo la app FinMoovi convierte esa teoría en p
 
 - **Captura inteligente:** Apuntas una foto del recibo o grabas una voz describiendo el gasto; FinMoovi lo reconoce y lo categoriza automáticamente.
 - **Multimoneda:** Puedes registrar gastos en cualquier moneda (dólar, euro, etc.) y la app los convierte al tipo de cambio del día, ideal si viajas o compras online.
-- **Flujo de caja e informes:** Visualiza en tiempo real cuánto entra y sale, con gráficos que resaltan los gastos con baja utilidad marginal.
-- **Planificación mensual y metas:** Define cuánto quieres ahorrar para un objetivo y la app te avisa cuando un gasto amenaza esa meta.
-- **Tarjetas de crédito y facturas:** Vincula tus tarjetas y recibe alertas de vencimiento, evitando intereses que drenan tu utilidad marginal.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** Visualiza en tiempo real cuánto entra y sale, con gráficos que resaltan los gastos con baja utilidad marginal.
+- **Planificación mensual y metas:** Define cuánto quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para un objetivo y la app te avisa cuando un gasto amenaza esa meta.
+- **Tarjetas de [crédito](/es/glossario/es-credito) y facturas:** Vincula tus tarjetas y recibe alertas de vencimiento, evitando intereses que drenan tu utilidad marginal.
 - **Modo compras:** Crea listas, ve el total en tiempo real y decide si cada artículo aporta suficiente valor.
 - **Recordatorios y alertas de saldo:** Notificaciones cuando tu saldo baja de un umbral que tú mismo estableces.
 - **Offline / PWA / sincronización:** Usa la app sin conexión y tus datos se actualizan automáticamente cuando vuelvas a estar online.
@@ -57,7 +57,7 @@ Ahora que sabes qué es, veamos cómo la app FinMoovi convierte esa teoría en p
 ## Tres consejos prácticos para aplicar la utilidad marginal con FinMoovi
 **Consejo práctico:** Cada vez que registres un gasto, pregunta “¿Este gasto me da más satisfacción que el último que hice?” Si la respuesta es no, marca ese ítem como “baja utilidad” y revisa si puedes eliminarlo o reducirlo.
 
-**Consejo práctico:** Usa la función de metas para asignar un “valor de utilidad” a tus objetivos (viaje, fondo de emergencia, etc.). Cuando un gasto compita con esa meta, la app te mostrará cuánto estás sacrificando en términos de utilidad marginal.
+**Consejo práctico:** Usa la función de metas para asignar un “valor de utilidad” a tus objetivos (viaje, [fondo de emergencia](/es/glossario/es-fondo-de-emergencia), etc.). Cuando un gasto compita con esa meta, la app te mostrará cuánto estás sacrificando en términos de utilidad marginal.
 
 **Consejo práctico:** Activa las alertas de saldo bajo y, al recibir una, abre la lista de gastos recientes. Elimina o pospone aquello que tenga la utilidad marginal más baja según el historial de la app.
 

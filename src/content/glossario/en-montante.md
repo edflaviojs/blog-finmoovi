@@ -30,12 +30,12 @@ Many of us have already been in the situation of looking at the bank account and
 
 Imagine that, when you receive the receipt for a coffee (about the price of a daily coffee), you take a photo with your phone. FinMoovi reads the text on the receipt, identifies that “coffee” was spent and immediately places that amount in the “Food” category. At the same time, it updates your available **amount**, subtracting that expense and showing, in real time, how much is left to reach the goal of “saving the equivalent of three months’ rent”.
 
-The big trick of FinMoovi is the **smart capture**: photo or voice of the receipt, automatic categorization and instant update of your amount. It doesn’t matter if the purchase was made in dollars, euros or the local currency – the app converts everything to your base currency, allowing you to see the total amount in a single dashboard without having to do mental math.
+The big trick of FinMoovi is the **smart capture**: photo or voice of the receipt, [automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances) and instant update of your amount. It doesn’t matter if the purchase was made in dollars, euros or the local currency – the app converts everything to your base currency, allowing you to see the total amount in a single dashboard without having to do mental math.
 
 ## Why the amount matters for your planning
 
 - **Real view of what you have**: Knowing exactly how much money is available avoids surprises when paying bills or making a larger investment.  
-- **Comparison of options**: When you see the amount of two different investments (for example, a savings account and an investment fund), it’s easy to choose the one that yields more.  
+- **Comparison of options**: When you see the amount of two different investments (for example, a savings account and an [investment fund](/en/glossario/en-investment-fund)), it’s easy to choose the one that yields more.  
 - **Achievable goals**: Setting a goal to save the equivalent of “one month’s rent” only makes sense if you track the amount you’re accumulating.
 
 ![Why the amount matters for your planning](/images/glossario/montante-inline-3.webp)
@@ -43,7 +43,7 @@ The big trick of FinMoovi is the **smart capture**: photo or voice of the receip
 ## How to calculate the amount in practice (without complicated formulas)
 
 1. **Start with the initial value** – the money you have today or that you have just invested.  
-2. **Add the earnings** – simple interest, compound interest or dividends that the investment generated. FinMoovi does this automatically, but if you want to do it by hand, just add the earned amount to the principal.  
+2. **Add the earnings** – [simple interest](/en/glossario/en-simple-interest), [compound interest](/en/glossario/en-compound-interest) or dividends that the investment generated. FinMoovi does this automatically, but if you want to do it by hand, just add the earned amount to the principal.  
 3. **Subtract the expenses** – any cost you recorded, whether in cash, card or boleto.  
 
 **Practical tip:** **Always record each expense on the same day**; that way your amount reflects the reality of your pocket and you avoid “surprises” at the end of the month.
@@ -52,7 +52,7 @@ The big trick of FinMoovi is the **smart capture**: photo or voice of the receip
 
 - **Multi‑currency**: Automatically converts purchases made in different currencies, keeping the amount consolidated.  
 - **Cash flow and reports**: Charts that show money in and out, helping you identify where the amount is growing or shrinking.  
-- **Monthly planning and goals**: Set objectives (e.g.: “save the equivalent of two weekend trips”) and see your amount’s progress in real time.  
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals**: Set objectives (e.g.: “save the equivalent of two weekend trips”) and see your amount’s progress in real time.  
 - **Credit cards and accounts**: The app imports statements and payments, adjusting the amount as soon as the bill is paid.  
 - **Shopping mode**: Create grocery lists; the app adds everything in real time, showing the impact on your amount before you even reach the checkout.  
 - **Alerts and reminders**: Notifications when the balance falls below a limit you set, preventing the amount from going negative.  
@@ -66,7 +66,7 @@ The big trick of FinMoovi is the **smart capture**: photo or voice of the receip
 
 ## Avoiding common pitfalls
 
-Many believe that simply “saving money” will make the amount grow on its own. In practice, inflation (the general rise in prices) erodes purchasing power. If your money sits idle in a checking account, the amount may grow in number but loses real value. Therefore, combining **investments that earn above inflation** with expense control is the winning strategy. FinMoovi lets you compare different products (CDB, funds, ETFs) and shows the projected amount for each, making the choice easier.
+Many believe that simply “saving money” will make the amount grow on its own. In practice, inflation (the general rise in prices) erodes purchasing power. If your money sits idle in a checking account, the amount may grow in number but loses real value. Therefore, combining **investments that earn above inflation** with [expense control](/en/glossario/en-expense-control) is the winning strategy. FinMoovi lets you compare different products (CDB, funds, ETFs) and shows the projected amount for each, making the choice easier.
 
 ## How to use FinMoovi to track the amount in different life stages
 

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["formas de como economizar água","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-30
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-reduzir-o-consumo-de-agua-em-casa-e-economizar-dinheiro"

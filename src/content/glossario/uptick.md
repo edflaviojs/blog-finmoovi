@@ -20,24 +20,24 @@ seo:
 
 ## O que é “uptick” e por que você sente isso no bolso  
 
-Você já percebeu que, de repente, o preço daquele produto que você compra todo mês subiu um pouquinho? Ou que a conta do cartão de crédito ficou mais alta que o esperado, mesmo sem ter mudado seus hábitos? Esse pequeno aumento, quase imperceptível, é o que os investidores chamam de **uptick**. Em termos simples, um uptick é qualquer elevação – ainda que mínima – no preço de um ativo financeiro (ação, moeda, commodity etc.) em relação ao último valor negociado.  
+Você já percebeu que, de repente, o preço daquele produto que você compra todo mês subiu um pouquinho? Ou que a conta do cartão de crédito ficou mais alta que o esperado, mesmo sem ter mudado seus hábitos? Esse pequeno aumento, quase imperceptível, é o que os investidores chamam de **uptick**. Em termos simples, um uptick é qualquer elevação – ainda que mínima – no preço de um [ativo financeiro](/glossario/ativo-financeiro) (ação, moeda, commodity etc.) em relação ao último valor negociado.  
 
 ![O que é “uptick” e por que você sente isso no bolso  ](/images/glossario/uptick-inline-1.webp)
 
 
 
-Quando o mercado está em alta, os upticks são frequentes e dão a sensação de que tudo está “subindo”. Quando a tendência é de queda, eles são raros e, quando aparecem, podem sinalizar uma possível reversão. Para quem não lida diariamente com bolsa de valores, entender esse conceito ajuda a perceber por que, às vezes, o seu orçamento parece “encolher” sem motivo aparente.
+Quando o mercado está em alta, os upticks são frequentes e dão a sensação de que tudo está “subindo”. Quando a tendência é de queda, eles são raros e, quando aparecem, podem sinalizar uma possível reversão. Para quem não lida diariamente com [bolsa de valores](/glossario/bolsa-de-valores), entender esse conceito ajuda a perceber por que, às vezes, o seu orçamento parece “encolher” sem motivo aparente.
 
 ## Como o uptick afeta seu dia a dia  
 
-Imagine que você gasta, em média, o equivalente a um aluguel em compras de supermercado por mês. Se o preço dos alimentos subir 2 % por causa de um uptick nos contratos futuros de soja, aquele gasto pode virar o equivalente a um aluguel e meio. O efeito se repete em outras áreas: combustível, aluguel de aplicativos de streaming, até a conta de luz, que pode subir se a energia for precificada em dólares e houver um uptick na cotação da moeda.  
+Imagine que você gasta, em média, o equivalente a um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) em compras de supermercado por mês. Se o preço dos alimentos subir 2 % por causa de um uptick nos contratos futuros de soja, aquele gasto pode virar o equivalente a um aluguel e meio. O efeito se repete em outras áreas: combustível, aluguel de [aplicativos](/posts/5-alternativas-ao-mobills-em-2026) de streaming, até a conta de luz, que pode subir se a energia for precificada em dólares e houver um uptick na cotação da moeda.  
 
-Esses pequenos aumentos se acumulam e, sem você perceber, comprometem a margem que você reservava para lazer ou para aquela viagem que sonha fazer. Por isso, monitorar esses movimentos – mesmo que pareçam insignificantes – pode fazer diferença na hora de ajustar o seu planejamento financeiro.
+Esses pequenos aumentos se acumulam e, sem você perceber, comprometem a margem que você reservava para lazer ou para aquela viagem que sonha fazer. Por isso, monitorar esses movimentos – mesmo que pareçam insignificantes – pode fazer diferença na hora de ajustar o seu [planejamento financeiro](/glossario/planejamento-financeiro).
 
 ## Como identificar upticks nas suas finanças pessoais  
 
 - **Acompanhe os preços recorrentes:** Use o app FinMoovi para registrar o valor de despesas fixas (supermercado, transporte, contas). A captura inteligente de foto ou voz transforma o recibo em dado imediato.  
-- **Observe a variação percentual:** O relatório de fluxo de caixa do FinMoovi mostra a variação mês a mês. Um aumento de 1 % a 3 % pode ser um uptick.  
+- **Observe a variação percentual:** O relatório de [fluxo de caixa](/glossario/fluxo-de-caixa) do FinMoovi mostra a variação mês a mês. Um aumento de 1 % a 3 % pode ser um uptick.  
 - **Cheque a moeda:** Se você paga em diferentes moedas (por exemplo, compras online em dólares), o módulo multimoeda do FinMoovi converte tudo para a sua moeda base, facilitando a visualização de upticks cambiais.  
 
 ![Como identificar upticks nas suas finanças pessoais  ](/images/glossario/uptick-inline-3.webp)

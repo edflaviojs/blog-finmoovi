@@ -13,6 +13,7 @@ tags:
   - "captura inteligente"
 author: "FinMoovi"
 publishedAt: 2026-08-11
+updatedAt: 2026-12-02
 readingTime: 6
 locale: "pt"
 translationKey: "como-criar-um-modelo-excel-para-financas-pessoais-em-2026-e"

@@ -20,7 +20,7 @@ seo:
 
 ## What it is
 
-Income tax is a charge governments apply to the money you earn — a salary, a pension, rent you receive, [interest](/en/glossario/en-interest), or work you do on your own. Almost every country has one, and the idea behind it is the same everywhere: the more you earn, the larger the share you contribute.
+Income tax is a charge governments apply to the money you earn — a salary, a [pension](/en/glossario/en-pension), rent you receive, [interest](/en/glossario/en-interest), or work you do on your own. Almost every country has one, and the idea behind it is the same everywhere: the more you earn, the larger the share you contribute.
 
 What changes from country to country is the detail — where the tax-free threshold sits, how many bands there are, which expenses you can deduct, and when the return is due. Those numbers are set by your national tax authority and usually change every year, so always check the current rules where you live.
 

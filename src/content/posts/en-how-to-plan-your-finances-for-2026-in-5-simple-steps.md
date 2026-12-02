@@ -21,7 +21,7 @@ seo:
 
 Imagine the scene: it’s the end of the month, the electricity bill is higher than the rent, your credit‑card is maxed out, and you still don’t have money for the trip you promised yourself for the holiday. You sit at the kitchen table, open the spreadsheet that never gets updated, and feel that knot in your stomach when you realize you don’t even know how much you spent in the last 30 days. That feeling of being out of control is more common than you think, but the good news is it doesn’t have to stay that way.  
 
-The solution starts with a tiny habit: open FinMoovi, snap a photo of the latest receipt or say “I spent 30”, and let the app log everything automatically. In under five minutes you’ll have a clear picture of where your money is going and you can start planning the next year without fearing surprises.  
+The solution starts with a tiny habit: open FinMoovi, snap a photo of the latest receipt or say “I spent 30”, and let the app log everything automatically. In under five minutes you’ll have a clear picture of where your money is going and you can start [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) the next year without fearing surprises.  
 
 Below are **5 practical steps** to turn this quick start into a solid financial plan for 2026. Each step includes an action you can do right now inside FinMoovi, and each takes less than 10 minutes.  
 
@@ -30,7 +30,7 @@ Below are **5 practical steps** to turn this quick start into a solid financial 
 Before you look ahead, you need to understand where you’ve been. Use FinMoovi’s **smart capture** to import all 2025 expenses – receipts, invoices, and card statements – in a few clicks. The app automatically categorizes (food, transport, leisure, etc.) and creates a cash‑flow report.  
 
 **What to do now:**  
-1. Open FinMoovi and tap **Add expense**.  
+1. Open FinMoovi and tap **Add [expense](/en/glossario/en-expense)**.  
 2. Use the camera or voice command to record the last 10 receipts that aren’t in the app yet.  
 3. Tap **View monthly report** and note the three categories that take up the biggest share of your budget.  
 
@@ -45,7 +45,7 @@ Vague goals (“save more”) don’t work. Turn them into concrete numbers with
 **30‑day challenge ideas:**  
 - **Goal 1:** Save the equivalent of a minimum‑wage salary each quarter (roughly $2,000).  
 - **Goal 2:** Cut streaming costs by 50 % (switch to a cheaper plan or share a family account).  
-- **Goal 3:** Build an emergency fund equal to 3‑6 months of fixed expenses by December.  
+- **Goal 3:** Build an [emergency fund](/en/glossario/en-emergency-fund) equal to 3‑6 months of fixed expenses by December.  
 
 **What to do now:**  
 1. In FinMoovi, go to **Goals**.  
@@ -60,7 +60,7 @@ A handwritten budget or static spreadsheet quickly becomes outdated. FinMoovi le
 
 **Step‑by‑step:**  
 1. Select **Budget** from the menu.  
-2. Allocate your salary (or average monthly income, typically $2,000‑$5,000) across main categories: housing, food, transport, leisure, investments, and savings.  
+2. Allocate your salary (or average [monthly income](/en/glossario/en-monthly-income), typically $2,000‑$5,000) across main categories: housing, food, transport, leisure, investments, and [savings](/en/glossario/en-savings).  
 3. Turn on **Automatic adjustment** so each expense instantly reduces the percentage of its category.  
 
 **5‑minute action:** Log today’s grocery purchase and watch the food‑budget thermometer drop. The instant feedback helps curb impulse spending.  
@@ -73,7 +73,7 @@ Invisible bills—subscriptions, insurance renewals, taxes—often “surprise�
 
 **How to organize:**  
 - List every subscription (streaming, gym, apps) and its payment frequency.  
-- In FinMoovi, create a recurring expense with the approximate amount and set an alert date (e.g., 5 days before the due date).  
+- In FinMoovi, create a [recurring expense](/en/glossario/en-recurring-expense) with the approximate amount and set an alert date (e.g., 5 days before the due date).  
 - Add a 10 % “buffer” to your monthly budget to cover any variation.  
 
 **Micro‑task:** Add your music‑streaming subscription now and set the alert for the next billing cycle.  
@@ -104,7 +104,7 @@ Planning isn’t “set it and forget it”. Reserve 20 minutes every three mont
 ### Why FinMoovi makes a difference  
 
 - **Smart capture** removes the need to write everything down manually.  
-- **AI‑driven automatic categorization** puts each expense in the right bucket without effort.  
+- **AI‑driven [automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances)** puts each expense in the right bucket without effort.  
 - **Visual reports** give instant clarity on where your money is flowing.  
 - **Personalized alerts** keep hidden recurring costs from catching you off guard.  
 - **Goal planning** turns wishes into numbers, making discipline easier.  
@@ -113,7 +113,7 @@ Planning isn’t “set it and forget it”. Reserve 20 minutes every three mont
 
 ### Conclusion  
 
-Planning your finances for 2026 doesn’t have to be a nightmare. Start with a quick diagnosis, set clear goals, use a visual budget, manage recurring costs, and review everything each quarter. All of this can be done in a few minutes a day with FinMoovi as your personal finance assistant.  
+Planning your finances for 2026 doesn’t have to be a nightmare. Start with a quick diagnosis, set clear goals, use a visual budget, manage recurring costs, and review everything each quarter. All of this can be done in a few minutes a day with FinMoovi as your personal [finance](/en/glossario/en-finance) assistant.  
 
 **Ready to put it into practice?** Open FinMoovi now, snap a photo of your latest receipt, and watch the app start organizing your money. In under 5 minutes you’ll have taken the first step toward a calmer, financially healthier year.  
 
@@ -125,3 +125,4 @@ Use FinMoovi to keep track of your spending and avoid end‑of‑month surprises
 
 - [Investopedia – Personal Budgeting](https://www.investopedia.com/personal-finance/budgeting/)  
 - OECD – Financial Literacy
+<!-- SCHEMA_AUTO:{"@context":"https://schema.org","@type":"HowTo","name":"How to Plan Your Finances for 2026 in 5 Simple Steps","step":[{"@type":"HowToStep","position":1,"name":"Do a quick diagnosis of the past year","text":"Before you look ahead, you need to understand where you’ve been. Use FinMoovi’s smart capture to import all 2025 expenses – receipts, invoices, and card statements – in a few clicks. The app…"},{"@type":"HowToStep","position":2,"name":"Open FinMoovi and tap Add expense.","text":"Open FinMoovi and tap Add expense."},{"@type":"HowToStep","position":3,"name":"Use the camera or voice command to record the last 10 receipts that aren’t in the app yet.","text":"Use the camera or voice command to record the last 10 receipts that aren’t in the app yet."},{"@type":"HowToStep","position":4,"name":"Tap View monthly report and note the three categories that take up the biggest share of your budget.","text":"With those numbers you already have a base to decide where to cut or optimize."},{"@type":"HowToStep","position":5,"name":"Set realistic monthly goals","text":"Vague goals (“save more”) don’t work. Turn them into concrete numbers with the Monthly Planning / Goals feature. For example, if you spend about $5 a day on coffee and snacks outside, set a goal to…"},{"@type":"HowToStep","position":6,"name":"In FinMoovi, go to Goals.","text":"In FinMoovi, go to Goals."},{"@type":"HowToStep","position":7,"name":"Create a new goal called Emergency reserve with the amount “three times my average fixed expenses”.","text":"Create a new goal called Emergency reserve with the amount “three times my average fixed expenses”."},{"@type":"HowToStep","position":8,"name":"Set a weekly reminder to check your progress.","text":"Set a weekly reminder to check your progress."}]} -->

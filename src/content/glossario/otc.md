@@ -20,7 +20,7 @@ seo:
 
 ## O que é OTC e por que você já deve estar atento a ele  
 
-Você já recebeu um convite para comprar ações de uma empresa que ainda não aparece na bolsa? Ou viu aquele anúncio de “investimento direto com a empresa, sem corretora”? Essa é a cara do mercado **OTC** (Over‑the‑Counter), ou “fora de bolsa”. Diferente das negociações que acontecem em ambientes regulamentados, como a B3 ou a NYSE, o OTC acontece de forma descentralizada, entre duas partes que combinam o preço e as condições sem a intermediação de uma bolsa oficial.  
+Você já recebeu um convite para comprar ações de uma empresa que ainda não aparece na bolsa? Ou viu aquele anúncio de “[investimento](/glossario/investimento) direto com a empresa, sem corretora”? Essa é a cara do mercado **OTC** (Over‑the‑Counter), ou “fora de bolsa”. Diferente das negociações que acontecem em ambientes regulamentados, como a B3 ou a NYSE, o OTC acontece de forma descentralizada, entre duas partes que combinam o preço e as condições sem a intermediação de uma bolsa oficial.  
 
 ![O que é OTC e por que você já deve estar atento a ele  ](/images/glossario/otc-inline-1.webp)
 
@@ -41,7 +41,7 @@ Esses pontos explicam por que o OTC costuma ser associado a “investimentos de 
 
 - **Falta de transparência**: sem a obrigatoriedade de divulgação de informações, você pode não saber exatamente a saúde da empresa.  
 - **Risco de contraparte**: a outra parte pode não honrar o acordo, já que não há a garantia de uma bolsa.  
-- **Volatilidade alta**: como há poucos participantes, pequenos movimentos podem mudar o preço drasticamente.  
+- **[Volatilidade](/glossario/volatilidade) alta**: como há poucos participantes, pequenos movimentos podem mudar o preço drasticamente.  
 
 ![Principais riscos e como mitigá‑los  ](/images/glossario/otc-inline-3.webp)
 
@@ -49,7 +49,7 @@ Esses pontos explicam por que o OTC costuma ser associado a “investimentos de 
 
 **Dica prática:** antes de fechar qualquer operação OTC, verifique a reputação da contraparte em fóruns, redes sociais ou sites especializados.  
 
-**Dica prática:** nunca invista mais do que você poderia perder em um mês de despesas básicas (como o aluguel ou o preço de um café por dia).  
+**Dica prática:** nunca invista mais do que você poderia perder em um mês de despesas básicas (como o [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) ou o preço de um café por dia).  
 
 **Dica prática:** mantenha um registro detalhado de cada operação (data, valor, ativo, contraparte) para facilitar a análise posterior e evitar surpresas na hora de declarar impostos.
 
@@ -59,8 +59,8 @@ Gerenciar investimentos OTC pode ser confuso, principalmente quando você ainda 
 
 - **Captura inteligente**: tire uma foto da nota fiscal da compra de um título ou use a gravação de voz para registrar a operação. O app reconhece o valor, a data e a categoria automaticamente.  
 - **Multimoeda**: se você comprou um ativo em dólares ou euros, o FinMoovi converte tudo para a sua moeda base, permitindo comparar gastos e ganhos sem dor de cabeça.  
-- **Fluxo de caixa e relatórios**: veja, em tempo real, quanto do seu dinheiro está “preso” em investimentos OTC versus o que está disponível para o dia a dia.  
-- **Planejamento mensal / metas**: defina quanto quer alocar em ativos OTC este mês e acompanhe o progresso ao lado das metas de reserva de emergência ou viagem.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios**: veja, em tempo real, quanto do seu dinheiro está “preso” em investimentos OTC versus o que está disponível para o dia a dia.  
+- **Planejamento mensal / metas**: defina quanto quer alocar em ativos OTC este mês e acompanhe o progresso ao lado das metas de [reserva de emergência](/ferramentas/calculadora-reserva) ou viagem.  
 - **Cartões de crédito / fatura**: se a compra foi feita com cartão, o app traz a fatura automaticamente, evitando juros inesperados.  
 - **Modo compras**: crie uma lista de ativos que pretende adquirir, veja o total estimado em tempo real e ajuste conforme seu orçamento.  
 - **Lembretes / alertas de saldo**: receba notificações quando o saldo da conta vinculada ficar próximo do limite, ou quando houver vencimento de um título OTC.  
@@ -88,7 +88,7 @@ Gerenciar investimentos OTC pode ser confuso, principalmente quando você ainda 
 ## Quando o OTC pode ser a escolha certa  
 
 - **Startups promissoras**: se você acredita no potencial de uma empresa que ainda não abriu capital, comprar ações OTC pode ser a porta de entrada antes da IPO (oferta pública inicial).  
-- **Diversificação internacional**: ao adquirir títulos em dólares ou euros, você protege parte do seu portfólio da variação cambial local.  
+- **[Diversificação](/glossario/diversificacao) internacional**: ao adquirir títulos em dólares ou euros, você protege parte do seu portfólio da variação cambial local.  
 - **Oportunidades de curto prazo**: alguns investidores aproveitam a volatilidade do OTC para fazer trades rápidos, mas isso exige disciplina e controle rigoroso de risco.  
 
 Lembre‑se de que, apesar das oportunidades, o OTC não é um “dinheiro fácil”. Ele exige estudo, paciência e, sobretudo, um bom controle financeiro. E é aí que o FinMoovi entra como seu aliado diário.

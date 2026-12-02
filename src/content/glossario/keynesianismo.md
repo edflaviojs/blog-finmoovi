@@ -20,7 +20,7 @@ seo:
 
 ## O que te deixa preocupado quando a economia parece estar em baixa?
 
-Você já sentiu que, mesmo cortando gastos, o dinheiro simplesmente não aparece? Talvez o salário esteja estável, mas as contas aumentam, o preço de um café por dia já não cabe no orçamento e a sensação de que a economia está “travada” te deixa inseguro. Essa ansiedade é comum quando a demanda da população cai e as empresas começam a adiar investimentos. É aí que entra o **keynesianismo**, uma ideia que pode ajudar a entender por que o governo às vezes intervém e como você pode usar essa lógica a seu favor no dia a dia.
+Você já sentiu que, mesmo cortando gastos, o dinheiro simplesmente não aparece? Talvez o salário esteja estável, mas as contas aumentam, o preço de um café por dia já não cabe no orçamento e a sensação de que a [economia](/glossario/economia) está “travada” te deixa inseguro. Essa ansiedade é comum quando a demanda da população cai e as empresas começam a adiar investimentos. É aí que entra o **keynesianismo**, uma ideia que pode ajudar a entender por que o governo às vezes intervém e como você pode usar essa lógica a seu favor no dia a dia.
 
 ![O que te deixa preocupado quando a economia parece estar em baixa?](/images/glossario/keynesianismo-inline-1.webp)
 
@@ -48,15 +48,15 @@ Quando o governo decide investir em obras públicas ou reduzir impostos, o efeit
 - **Aumento do consumo**: com mais dinheiro na mão, as pessoas tendem a comprar mais, inclusive aquele lanche extra que antes era “luxo”.
 - **Redução de juros**: políticas expansionistas costumam levar o banco central a baixar a taxa de juros, facilitando o crédito.
 
-Essas mudanças podem parecer distantes, mas afetam diretamente o preço de um aluguel, o custo de um plano de celular ou a disponibilidade de crédito no cartão.
+Essas mudanças podem parecer distantes, mas afetam diretamente o preço de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026), o custo de um plano de celular ou a disponibilidade de crédito no cartão.
 
 ## Aplicando a lógica keynesiana no seu planejamento financeiro
 
 Se o governo pode usar gastos para estimular a economia, você também pode “gastar” de forma estratégica para melhorar sua saúde financeira. O app **FinMoovi** traz ferramentas que transformam a teoria em prática cotidiana:
 
-- **Captura inteligente**: tire foto da nota ou use a voz para registrar despesas; o app categoriza automaticamente (alimentação, transporte, lazer etc.).
+- **[Captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi)**: tire foto da nota ou use a voz para registrar despesas; o app categoriza automaticamente (alimentação, transporte, lazer etc.).
 - **Multimoeda**: acompanhe gastos em diferentes moedas sem precisar converter manualmente.
-- **Fluxo de caixa e relatórios**: veja entradas e saídas em tempo real, identifique onde a demanda da sua vida está baixa.
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios**: veja entradas e saídas em tempo real, identifique onde a demanda da sua vida está baixa.
 - **Planejamento mensal / metas**: defina objetivos (ex.: “economizar o equivalente a duas vezes o preço de um café por dia”) e acompanhe o progresso.
 - **Cartões de crédito / fatura**: registre gastos no cartão e receba alertas de limite.
 - **Modo compras**: crie lista de supermercado e veja o total em tempo real, evitando surpresas no caixa.
@@ -71,7 +71,7 @@ Se o governo pode usar gastos para estimular a economia, você também pode “g
 
 ## Estratégias keynesianas que você pode aplicar agora
 
-1. **Investimento em você mesmo** – assim como o governo investe em obras, dedique parte da renda a cursos ou certificações. Isso aumenta sua “capacidade produtiva” e pode gerar mais renda no futuro.
+1. **[Investimento](/glossario/investimento) em você mesmo** – assim como o governo investe em obras, dedique parte da renda a cursos ou certificações. Isso aumenta sua “capacidade produtiva” e pode gerar mais renda no futuro.
 2. **Aumento temporário de gastos essenciais** – se a renda está estável, mas o consumo está muito baixo, permita um pequeno “empurrão”: compre aquele item que você adia há meses (ex.: um eletrodoméstico). Isso gera satisfação e pode melhorar a disposição para trabalhar.
 3. **Redução de “impostos” pessoais** – renegocie contratos de serviços (internet, streaming) para reduzir custos fixos, liberando dinheiro para outras áreas.
 
@@ -79,7 +79,7 @@ Se o governo pode usar gastos para estimular a economia, você também pode “g
 
 O FinMoovi funciona como um “governo pessoal” que usa as mesmas ideias do keynesianismo, mas para o seu bolso. Quando você registra despesas com a captura inteligente, o app já categoriza e mostra onde a demanda está baixa. Assim, você pode decidir onde “injetar” recursos (por exemplo, aumentar o orçamento de lazer para melhorar o bem‑estar) ou onde cortar (como reduzir assinaturas que não usa). O fluxo de caixa em tempo real funciona como o relatório de política fiscal: você vê o efeito imediato das suas decisões.
 
-Além disso, o modo compras com total em tempo real impede que você ultrapasse o limite planejado, evitando o “efeito multiplicador negativo” de dívidas inesperadas. Os lembretes de saldo são como os alertas de inflação: avisam antes que o problema se torne maior.
+Além disso, o modo compras com total em tempo real impede que você ultrapasse o limite planejado, evitando o “efeito multiplicador negativo” de dívidas inesperadas. Os lembretes de saldo são como os alertas de [inflação](/glossario/inflacao): avisam antes que o problema se torne maior.
 
 ## Como monitorar o impacto das suas ações
 

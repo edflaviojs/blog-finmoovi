@@ -20,11 +20,11 @@ seo:
 
 ## ¿Por qué tus ahorros parecen desaparecer sin que lo notes?
   
-Te levantas, pagas el alquiler, compras el café de la mañana y, al final del mes, la cuenta bancaria muestra menos de lo que esperabas. No es que gastes de más, es que no tienes claridad de dónde se va cada peso. Esa incertidumbre es el punto de partida para entender qué es la NYSE y cómo puede influir en tus decisiones de inversión.
+Te levantas, pagas el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), compras el café de la mañana y, al final del mes, la cuenta bancaria muestra menos de lo que esperabas. No es que gastes de más, es que no tienes claridad de dónde se va cada peso. Esa incertidumbre es el punto de partida para entender qué es la NYSE y cómo puede influir en tus decisiones de [inversión](/es/glossario/es-inversion).
 
 ## ¿Qué es la NYSE y por qué debería importarte?
   
-La NYSE, o Bolsa de Valores de Nueva York, es el mercado donde se compran y venden acciones de las empresas más grandes del mundo. Piensa en ella como una gran feria donde cada puesto representa una compañía y tú puedes comprar una parte de ese puesto (una acción). Cuando la empresa gana, el valor de tu parte sube; cuando pierde, baja. No necesitas ser un experto en finanzas para participar, pero sí es clave saber qué está pasando en ese “mercado de la feria”.
+La NYSE, o [Bolsa de Valores](/es/glossario/es-bolsa-de-valores) de Nueva York, es el mercado donde se compran y venden [acciones](/es/glossario/es-acciones) de las empresas más grandes del mundo. Piensa en ella como una gran feria donde cada puesto representa una compañía y tú puedes comprar una parte de ese puesto (una acción). Cuando la empresa gana, el valor de tu parte sube; cuando pierde, baja. No necesitas ser un experto en finanzas para participar, pero sí es clave saber qué está pasando en ese “mercado de la feria”.
 
 ![¿Por qué tus ahorros parecen desaparecer sin que lo notes?](/images/glossario/nyse-inline-1.webp)
 
@@ -42,8 +42,8 @@ Aunque no compres acciones todos los días, la NYSE influye en precios que sí p
    - Captura inteligente: foto del recibo o voz para registrar gastos al instante.
    - Categorización automática: la app reconoce si es “comida”, “transporte” o “inversión”.
    - Multimoneda: maneja diferentes divisas (USD/EUR) sin que tengas que hacer conversiones manuales.
-   - Flujo de caja e informes: visualiza ingresos y egresos en gráficos claros.
-   - Planificación mensual y metas: fija objetivos como “ahorrar el equivalente a un alquiler” y sigue tu progreso.
+   - [Flujo de caja](/es/glossario/es-flujo-de-caja) e informes: visualiza ingresos y egresos en gráficos claros.
+   - Planificación mensual y metas: fija objetivos como “[ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) el equivalente a un alquiler” y sigue tu progreso.
    - Tarjetas de crédito y facturas: integra tus tarjetas y muestra el saldo real en tiempo real.
    - Modo compras: lista de la compra con total en tiempo real y alertas de presupuesto.
    - Recordatorios y alertas de saldo: notificaciones cuando te acercas al límite.

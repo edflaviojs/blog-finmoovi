@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["figuras de como economizar agua","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-29
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-cortar-o-desperdicio-de-agua-em-casa-e-poupar-no-bolso"

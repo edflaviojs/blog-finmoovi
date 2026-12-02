@@ -24,7 +24,7 @@ Imagine you just received the electricity bill, the rent is about to be due, and
 
 ![What the quick ratio is and why it matters](/images/glossario/quick-ratio-inline-1.webp)
 
-The quick ratio, also called the “acid test,” is a financial indicator that compares what you have on hand (cash, bank account balances and high‑liquidity investments, plus accounts receivable) with what you owe over the next 12 months (accounts payable, short‑term loans, credit‑card installments). If the number is greater than 1, it means you have more liquid resources than immediate obligations; if it falls below 1, it may be a sign that you’ll need to resort to credit or sell less‑liquid assets to get through the month.
+The quick ratio, also called the “acid test,” is a financial indicator that compares what you have on hand (cash, bank account balances and high‑liquidity investments, plus accounts receivable) with what you owe over the next 12 months (accounts payable, short‑term loans, credit‑card [installments](/en/glossario/en-installments)). If the number is greater than 1, it means you have more liquid resources than immediate obligations; if it falls below 1, it may be a sign that you’ll need to resort to credit or sell less‑liquid assets to get through the month.
 
 ## How to calculate the quick ratio in practice
 
@@ -32,7 +32,7 @@ To turn theory into something tangible, just follow the simple formula:
 
 **Quick Ratio = (Cash + Cash equivalents + Accounts receivable) ÷ Current liabilities**
 
-- **Cash**: money that is literally in your wallet or checking account.
+- **Cash**: money that is literally in your wallet or [checking account](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026).
 - **Cash equivalents**: investments that can be converted into cash within three days, such as money‑market funds or short‑term placements.
 - **Accounts receivable**: amounts that other people or companies have not yet paid you, like a freelance payment that’s on its way.
 - **Current liabilities**: all bills that are due within a year – electricity, water, rent, loan installments, credit‑card statements, etc.
@@ -65,8 +65,8 @@ The good news is you don’t have to do these calculations by hand every week. F
 
 - **Smart capture**: when you receive a payment proof or a boleto, just snap a photo or use voice recording. The app recognizes the amount, date and category (e.g., “electricity bill”) and automatically adds the information to your reports.
 - **Multi‑currency**: if you receive payments in dollars, euros or another currency, FinMoovi converts everything to your base currency in real time, keeping the quick ratio calculation always up to date.
-- **Cash flow and reports**: the cash‑flow dashboard shows, in real time, how much you have in cash, high‑liquidity investments and accounts receivable, plus current liabilities. The quick ratio appears as one of the main indicators, with alerts when it drops below 1.
-- **Monthly planning and goals**: when you set savings or debt‑payment goals, the app automatically adjusts your quick ratio, indicating whether the goal is realistic or will compromise your liquidity.
+- **[Cash flow](/en/glossario/en-cash-flow) and reports**: the cash‑flow dashboard shows, in real time, how much you have in cash, high‑liquidity investments and accounts receivable, plus current liabilities. The quick ratio appears as one of the main indicators, with alerts when it drops below 1.
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) and goals**: when you set savings or debt‑payment goals, the app automatically adjusts your quick ratio, indicating whether the goal is realistic or will compromise your liquidity.
 - **Cards and accounts**: all credit‑card statements are imported automatically, avoiding surprises at month‑end.
 - **Shopping mode**: create grocery or office‑supply lists and see the total in real time, ensuring the spend doesn’t exceed the limit your quick ratio allows.
 - **Balance reminders and alerts**: if the balance gets close to the liquidity limit, FinMoovi sends notifications so you can act before it’s too late.
@@ -74,7 +74,7 @@ The good news is you don’t have to do these calculations by hand every week. F
 
 ## Three practical tips to improve your quick ratio
 
-**Practical tip:** **Keep an “emergency fund” of at least three months of essential expenses**. This money should stay in a checking account or a high‑liquidity fund, so that when you calculate the quick ratio it’s already counted as cash.
+**Practical tip:** **Keep an “[emergency fund](/en/glossario/en-emergency-fund)” of at least three months of essential expenses**. This money should stay in a checking account or a high‑liquidity fund, so that when you calculate the quick ratio it’s already counted as cash.
 
 **Practical tip:** **Speed up the collection of accounts receivable**. If you work as a freelancer, ask for upfront payment or offer a small discount to those who pay early. Every day the money stays “pending” reduces your quick ratio.
 
@@ -92,7 +92,7 @@ Although it’s a powerful indicator, it has limitations. For example, if you ha
 
 ## Why the quick ratio is more useful than the general liquidity ratio
 
-The general liquidity ratio includes all assets, including inventory and assets that take time to convert into cash. The quick ratio, being more conservative, gives a more realistic view of your ability to face unexpected events. In crisis moments – such as an abrupt drop in income or a sudden spike in expenses – those with a healthy quick ratio feel less pressure and avoid resorting to expensive credit.
+The general [liquidity ratio](/en/glossario/en-liquidity-ratio) includes all assets, including inventory and assets that take time to convert into cash. The quick ratio, being more conservative, gives a more realistic view of your ability to face unexpected events. In crisis moments – such as an abrupt drop in income or a sudden spike in expenses – those with a healthy quick ratio feel less pressure and avoid resorting to expensive credit.
 
 ## Start today
 

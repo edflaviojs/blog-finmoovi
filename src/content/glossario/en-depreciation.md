@@ -38,7 +38,7 @@ These variations change how you should record the expense. If you buy a laptop f
 
 ## FinMoovi Steps In: Smart Capture + Automatic Categorization
 
-Imagine receiving the invoice for your new car and, instead of typing everything, you open FinMoovi, point your phone’s camera at it, and let the app recognize the amount, date, and the “vehicles” category. In seconds, the expense appears in your history and, thanks to **automatic categorization**, the app already knows that the asset will depreciate over the coming years.
+Imagine receiving the invoice for your new car and, instead of typing everything, you open FinMoovi, point your phone’s camera at it, and let the app recognize the amount, date, and the “vehicles” category. In seconds, the expense appears in your history and, thanks to **[automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances)**, the app already knows that the asset will depreciate over the coming years.
 
 ![FinMoovi Steps In: Smart Capture + Automatic Categorization](/images/glossario/depreciacao-inline-3.webp)
 
@@ -48,8 +48,8 @@ In addition, FinMoovi works in **multi‑currency**, so if you buy a gadget in t
 
 ## Why Tracking Depreciation Is Important
 
-- **Replacement planning** – knowing your car loses 20 % per year helps you decide when it will be cheaper to buy another.
-- **Sale negotiation** – having a depreciation history gives you clear arguments when negotiating with buyers.
+- **Replacement [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips)** – knowing your car loses 20 % per year helps you decide when it will be cheaper to buy another.
+- **Sale [negotiation](/en/glossario/en-negotiation)** – having a depreciation history gives you clear arguments when negotiating with buyers.
 - **Tax impact** – in some countries, depreciation can be deducted from taxes; having the correct record avoids headaches.
 - **Real view of net worth** – your personal balance sheet reflects the actual value of assets, not the purchase price.
 
@@ -80,9 +80,9 @@ These reports are exportable as PDF or CSV, making analysis or hand‑off to an 
 
 ## Integration With Other Areas of the App
 
-- **Cash flow** – depreciation enters as a non‑cash outflow, helping you understand the “real” money available.
+- **[Cash flow](/en/glossario/en-cash-flow)** – depreciation enters as a non‑cash outflow, helping you understand the “real” money available.
 - **Monthly goals** – if your goal is to save the equivalent of two gym memberships, the app subtracts asset depreciation to show how much is still missing.
-- **Credit cards** – when paying for an asset outright or in installments, FinMoovi logs the purchase on the card and already includes depreciation in the net‑worth calculations.
+- **Credit cards** – when paying for an asset outright or in [installments](/en/glossario/en-installments), FinMoovi logs the purchase on the card and already includes depreciation in the net‑worth calculations.
 - **Shopping mode** – when building a grocery list, the app sums the total in real time and, if there’s a durable good on the list (e.g., a new refrigerator), it already adds the expected depreciation.
 
 ## When Depreciation Can Be Advantageous
@@ -96,7 +96,7 @@ Not everything is loss. In some cases, depreciation creates opportunities:
 ## Common Mistakes and How to Avoid Them
 
 - **Ignoring depreciation** – treating an asset as if it kept its purchase value inflates your net worth.
-- **Using only the purchase price** – without considering wear rate, you may overestimate your investment capacity.
+- **Using only the purchase price** – without considering wear rate, you may overestimate your [investment](/en/glossario/en-investment) capacity.
 - **Not updating the usage term** – if you decide to sell an asset earlier than planned, adjust the rate in FinMoovi to reflect the actual depreciation.
 
 ## Start Monitoring Today

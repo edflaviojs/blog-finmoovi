@@ -25,7 +25,7 @@ seo:
 
 *Source: AwesomeAPI — rates as of 11/23/2026*
 
-**Weekly Summary of the Brazilian Financial Market (11/16/2026 – 11/23/2026)**  
+**Weekly Summary of the Brazilian [Financial Market](/en/glossario/en-financial-market) (11/16/2026 – 11/23/2026)**  
 
 ---
 
@@ -45,7 +45,7 @@ For anyone with expenses in foreign **currency** (/en/glossario/en-moeda) – wh
 
 The [Selic](/en/glossario/en-selic) rate remains at **13.75% per year**, according to the latest Copom statement on 09/12/2026. This level is still the highest in recent years and has two practical implications for the average investor:  
 
-* **Fixed income:** Public bonds ([Tesouro Selic](/en/posts/en-tesouro-direto-for-beginners), Tesouro IPCA+) and bank CDBs that track the Selic continue to offer returns close to the opportunity cost of money. If you’re looking for safety and liquidity, the high Selic still protects your capital against inflation, but the real return can be tight.  
+* **[Fixed income](/en/glossario/en-fixed-income):** Public bonds ([Tesouro Selic](/en/posts/en-tesouro-direto-for-beginners), Tesouro IPCA+) and bank CDBs that track the Selic continue to offer returns close to the [opportunity cost](/en/glossario/en-opportunity-cost) of money. If you’re looking for safety and liquidity, the high Selic still protects your capital against inflation, but the real return can be tight.  
 
 * **Equities:** The cost of financing for companies stays high, which can slow the expansion of some sectors. On the other hand, investors seeking dividends from established companies may find opportunities, as stock prices tend to reflect the higher interest rate.  
 

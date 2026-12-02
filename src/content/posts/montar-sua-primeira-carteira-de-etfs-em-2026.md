@@ -13,6 +13,7 @@ tags:
   - "finanças pessoais"
 author: "FinMoovi"
 publishedAt: 2026-08-18
+updatedAt: 2026-12-02
 readingTime: 5
 locale: "pt"
 translationKey: "montar-sua-primeira-carteira-de-etfs-em-2026"

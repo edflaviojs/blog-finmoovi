@@ -16,7 +16,8 @@ tags:
   - relatórios automáticos
   - app financas gratis
 author: FinMoovi
-publishedAt: 2026-08-17T00:00:00.000Z
+publishedAt: 2026-08-17
+updatedAt: 2026-12-02T00:00:00.000Z
 readingTime: 5
 featured: false
 translationKey: descubra-como-controlar-seu-dinheiro-com-apps-gratuitos

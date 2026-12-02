@@ -19,7 +19,7 @@ seo:
 ---
 
 ## El dolor de no saber qué hacer con tu dinero
-¿Te ha pasado que al final del mes ves que el dinero se fue en gastos inesperados y no sabes si estás ahorrando lo suficiente? Tal vez intentaste abrir una cuenta de inversión, pero la jerga te dejó más confundido que al intentar armar un mueble sin instrucciones. Esa sensación de estar atrapado en un ciclo donde el sueldo entra, los gastos salen y el resto desaparece, es más común de lo que crees.
+¿Te ha pasado que al final del mes ves que el dinero se fue en gastos inesperados y no sabes si estás ahorrando lo suficiente? Tal vez intentaste abrir una cuenta de [inversión](/es/glossario/es-inversion), pero la jerga te dejó más confundido que al intentar armar un mueble sin instrucciones. Esa sensación de estar atrapado en un ciclo donde el sueldo entra, los gastos salen y el resto desaparece, es más común de lo que crees.
 
 ## ¿Qué es un robo advisor?
 Un robo advisor es una plataforma digital que te ayuda a invertir sin que necesites ser un experto. Funciona como un “asesor financiero automático”: ingresas información básica (tu edad, ingresos, metas) y el algoritmo elige una cartera de fondos o acciones adecuada a tu perfil. No hay humanos que te llamen a vender o comprar; todo se hace en línea, a bajo costo y con poca burocracia. En otras palabras, es como tener a un amigo que sabe de inversiones y te sugiere dónde poner tu dinero, pero sin la tarifa de un consultor tradicional.
@@ -31,11 +31,11 @@ Un robo advisor es una plataforma digital que te ayuda a invertir sin que necesi
 ## Cómo FinMoovi simplifica la vida del inversor novato
 FinMoovi no es solo un rastreador de gastos; su módulo de robo advisor está integrado con funciones que hacen que la inversión sea tan natural como pagar una cuenta de luz. Imagina que cada vez que recibes un recibo, lo fotografías con la app; FinMoovi lo reconoce, lo categoriza y, al mismo tiempo, te muestra cuánto podrías destinar a tu cartera de inversión sin afectar tus metas mensuales.
 
-- **Captura inteligente:** foto de recibo o comando de voz para registrar gastos al instante.  
-- **Categorización automática:** el algoritmo asigna cada gasto a categorías como alimentación, transporte o ocio.  
+- **[Captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo):** foto de recibo o comando de voz para registrar gastos al instante.  
+- **[Categorización automática](/es/posts/es-categorizacion-automatica-de-gastos-con-ia-ordena-tus):** el algoritmo asigna cada gasto a categorías como alimentación, transporte o ocio.  
 - **Multimoneda:** puedes ver tus finanzas en la moneda que más uses, ya sea dólares, euros o la que prefieras.  
-- **Flujo de caja e informes:** visualiza ingresos y egresos en gráficos claros y recibe reportes semanales.  
-- **Planificación mensual y metas:** define objetivos (un viaje, un fondo de emergencia) y la app te muestra el ritmo necesario para alcanzarlos.  
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza ingresos y egresos en gráficos claros y recibe reportes semanales.  
+- **Planificación mensual y metas:** define objetivos (un viaje, un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia)) y la app te muestra el ritmo necesario para alcanzarlos.  
 - **Tarjetas de crédito y facturas:** sincroniza tus tarjetas y controla el saldo en tiempo real.  
 - **Modo compras:** crea listas, suma el total al instante y evita sorpresas al pagar.  
 - **Recordatorios y alertas:** notificaciones de bajo saldo, vencimientos de pagos o oportunidades de inversión.  
@@ -48,7 +48,7 @@ FinMoovi no es solo un rastreador de gastos; su módulo de robo advisor está in
 ## Ventajas de usar un robo advisor dentro de FinMoovi
 - **Bajo costo:** las comisiones son mucho menores que las de un asesor tradicional porque no hay intervención humana.  
 - **Accesibilidad:** puedes iniciar con una cantidad tan pequeña como el precio de un café al día.  
-- **Diversificación automática:** el algoritmo reparte tu dinero entre varios activos para reducir riesgos, sin que tengas que investigar cada uno.  
+- **[Diversificación](/es/glossario/es-diversificacion) automática:** el algoritmo reparte tu dinero entre varios activos para reducir riesgos, sin que tengas que investigar cada uno.  
 - **Rebalanceo periódico:** cada cierto tiempo la app ajusta la cartera para mantener el nivel de riesgo que elegiste al principio.  
 - **Transparencia total:** ves en tiempo real dónde está cada centavo y puedes retirar o mover fondos cuando lo necesites.
 

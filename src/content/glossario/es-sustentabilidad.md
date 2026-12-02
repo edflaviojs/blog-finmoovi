@@ -34,7 +34,7 @@ Para lograrlo necesitas:
 
 - Conocer exactamente cuánto entra y cuánto sale cada mes.
 - Categorizar cada gasto (comida, transporte, ocio) para identificar fugas.
-- Planificar metas realistas (un fondo de emergencia, vacaciones, inversión).
+- Planificar metas realistas (un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia), [vacaciones](/es/posts/es-5-consejos-para-reorganizar-tus-finanzas-en-vacaciones), [inversión](/es/glossario/es-inversion)).
 - Revisar y ajustar el plan cada mes, como quien revisa la presión de los neumáticos antes de un viaje largo.
 
 ## Cómo FinMoovi te ayuda a ser sustentable
@@ -47,8 +47,8 @@ Imagina que tienes un amigo que siempre te recuerda dónde dejaste las llaves y 
 
 - **Captura inteligente:** Apuntas con la cámara del móvil o grabas la voz para registrar un recibo; la app lo convierte en un gasto categorizado al instante.
 - **Multimoneda:** No importa si pagas en la moneda local, en dólares o euros; todo se muestra en una sola vista, facilitando viajes o compras internacionales.
-- **Flujo de caja e informes:** Visualizas en tiempo real cuánto entra y sale, con gráficos que resaltan tendencias.
-- **Planificación mensual y metas:** Definis cuánto quieres ahorrar para un objetivo y la app te muestra el progreso día a día.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** Visualizas en tiempo real cuánto entra y sale, con gráficos que resaltan tendencias.
+- **Planificación mensual y metas:** Definis cuánto quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para un objetivo y la app te muestra el progreso día a día.
 - **Tarjetas de crédito y facturas:** Importas los movimientos y la app los agrupa, evitando sorpresas al cerrar el ciclo.
 - **Modo compras:** Creas una lista, añades precios y ves el total en tiempo real mientras vas marcando productos.
 - **Recordatorios y alertas de saldo:** Recibes notificaciones cuando el saldo está bajo o cuando una factura está próxima a vencer.
@@ -64,7 +64,7 @@ Imagina que tienes un amigo que siempre te recuerda dónde dejaste las llaves y 
 
 ## Cómo integrar la sustentabilidad en tu rutina diaria
 
-1. **Mañana:** Al abrir la app, revisa el saldo y la alerta de gasto del día. Si ves que estás cerca del límite, ajusta tu lista de compras.
+1. **Mañana:** Al abrir la app, revisa el saldo y la alerta de gasto del día. Si ves que estás cerca del límite, ajusta tu [lista de compras](/es/glossario/es-lista-de-compras).
 2. **Durante el día:** Cada vez que pagues algo, captura el recibo con la cámara o la voz. No esperes a fin de mes; la inmediatez evita errores de memoria.
 3. **Noche:** Dedica cinco minutos a revisar el informe del día. Si alguna categoría se disparó, anota una pequeña acción para el día siguiente (por ejemplo, preparar el almuerzo en casa en vez de comprar).
 

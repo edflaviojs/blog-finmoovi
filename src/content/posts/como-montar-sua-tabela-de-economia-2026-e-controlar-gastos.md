@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["tabela para economizar dinheiro","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-22
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-montar-sua-tabela-de-economia-2026-e-controlar-gastos"

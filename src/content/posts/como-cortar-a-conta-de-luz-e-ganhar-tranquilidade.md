@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["formas de economizar energia","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-31
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-cortar-a-conta-de-luz-e-ganhar-tranquilidade"

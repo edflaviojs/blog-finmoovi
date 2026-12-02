@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué a veces sientes que tus gastos suben sin que lo notes?
 
-Te levantas, pagas el alquiler, compras el café de la mañana y, al revisar tu cuenta, ves que el saldo está un poco más bajo de lo esperado. No es que hayas gastado de más, pero algo parece haber “subido” en tus finanzas. Ese pequeño aumento inesperado es lo que en el mundo financiero se llama **uptick**, o simplemente un **incremento** puntual en el precio o en la actividad de un activo. Entenderlo te ayuda a no llevarte sorpresas y a tomar decisiones más acertadas con tu dinero.
+Te levantas, pagas el alquiler, compras el café de la mañana y, al revisar tu cuenta, ves que el saldo está un poco más bajo de lo esperado. No es que hayas gastado de más, pero algo parece haber “subido” en tus [finanzas](/es/glossario/es-finanzas). Ese pequeño aumento inesperado es lo que en el mundo financiero se llama **uptick**, o simplemente un **incremento** puntual en el precio o en la actividad de un activo. Entenderlo te ayuda a no llevarte sorpresas y a tomar decisiones más acertadas con tu dinero.
 
 ![¿Por qué a veces sientes que tus gastos suben sin que lo notes?](/images/glossario/uptick-inline-1.webp)
 
@@ -28,7 +28,7 @@ Te levantas, pagas el alquiler, compras el café de la mañana y, al revisar tu 
 
 ## ¿Qué es un uptick y cómo se manifiesta en la vida cotidiana?
 
-Un uptick es, básicamente, cualquier movimiento al alza, aunque sea leve, en el precio de un activo (acciones, divisas, materias primas) o en la frecuencia de una operación. No tiene que ser un salto dramático; basta con que el valor suba un par de puntos o que se registre una transacción adicional. En términos simples, es como cuando el precio del pan sube de 1 a 1,10 unidades de tu moneda local: ese 0,10 extra es un uptick.
+Un uptick es, básicamente, cualquier movimiento al alza, aunque sea leve, en el precio de un activo ([acciones](/es/glossario/es-acciones), divisas, materias primas) o en la frecuencia de una operación. No tiene que ser un salto dramático; basta con que el valor suba un par de puntos o que se registre una transacción adicional. En términos simples, es como cuando el precio del pan sube de 1 a 1,10 unidades de tu moneda local: ese 0,10 extra es un uptick.
 
 En tu día a día, los upticks aparecen de formas como:
 
@@ -36,7 +36,7 @@ En tu día a día, los upticks aparecen de formas como:
 - Un pequeño recargo en la factura del supermercado porque el precio de la leche subió.
 - Un extra de intereses en tu tarjeta de crédito cuando el banco ajusta la tasa.
 
-Estos cambios pueden pasar desapercibidos, pero se acumulan y afectan tu flujo de caja.
+Estos cambios pueden pasar desapercibidos, pero se acumulan y afectan tu [flujo de caja](/es/glossario/es-flujo-de-caja).
 
 ## Cómo detectar upticks antes de que te afecten
 
@@ -50,7 +50,7 @@ Identificar estos incrementos a tiempo es clave para mantener el control. Aquí 
 - **Compara precios:** Usa apps de comparación o simplemente anota el precio de productos habituales y compáralos.
 - **Observa patrones:** Si notas que una categoría (como transporte) sube mes a mes, probablemente haya un uptick constante.
 
-**Consejo práctico:** Configura alertas de gasto en tu app financiera para que te avise cuando una categoría supera el promedio de los últimos tres meses.
+**Consejo práctico:** Configura alertas de gasto en tu [app financiera](/es/posts/es-5-senales-de-que-necesitas-una-app-financiera) para que te avise cuando una categoría supera el promedio de los últimos tres meses.
 
 ## FinMoovi: la herramienta que te ayuda a domar los upticks
 
@@ -61,7 +61,7 @@ Imagina que, cada vez que recibes un recibo o una factura, simplemente tomas una
 - **Captura inteligente (foto/voz) + categorización automática:** Olvídate de ingresar datos a mano; la app reconoce el texto y lo asigna a la categoría correcta (alimentación, transporte, ocio, etc.).
 - **Multimoneda (BRL/USD/EUR):** Si viajas o haces compras en distintas divisas, la app convierte todo a una referencia única, evitando sorpresas por fluctuaciones.
 - **Flujo de caja e informes:** Visualiza ingresos y egresos en tiempo real; los upticks aparecen resaltados en rojo.
-- **Planificación mensual / metas:** Define cuánto quieres ahorrar y la app te muestra si un uptick está poniendo en riesgo tu objetivo.
+- **Planificación mensual / metas:** Define cuánto quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) y la app te muestra si un uptick está poniendo en riesgo tu objetivo.
 - **Tarjetas de crédito / factura:** Importa tus movimientos y detecta cargos extra o intereses inesperados.
 - **Modo compras (lista + total en tiempo real):** Añade productos a la lista y ve el total actualizarse al instante, detectando cualquier aumento de precio antes de pagar.
 - **Recordatorios / alertas de saldo:** Recibe notificaciones cuando tu saldo cae bajo un umbral que tú establezcas.
@@ -76,7 +76,7 @@ Una vez que sabes dónde están los incrementos, puedes actuar. Aquí tienes alg
 - **Negocia o busca alternativas:** Si la tarifa de tu servicio sube, llama al proveedor y pregunta por planes más económicos.
 - **Ajusta tu presupuesto:** Reduce gastos en otras áreas para compensar el uptick inesperado.
 - **Compra a granel o en oferta:** Cuando notas que el precio de un producto sube, busca paquetes más grandes o promociones.
-- **Automatiza ahorros:** Programa una transferencia automática a tu fondo de emergencia cada vez que detectes un uptick, de modo que el dinero “se guarde” antes de gastarlo.
+- **Automatiza ahorros:** Programa una transferencia automática a tu [fondo de emergencia](/es/glossario/es-fondo-de-emergencia) cada vez que detectes un uptick, de modo que el dinero “se guarde” antes de gastarlo.
 - **Revisa tus suscripciones:** Cancelar servicios que ya no usas elimina upticks recurrentes que pasan desapercibidos.
 
 **Consejo práctico:** Cada vez que la app marque un uptick, revisa si puedes posponer ese gasto o sustituirlo por una opción más barata.

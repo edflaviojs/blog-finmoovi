@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["economia Dia das Crianças","planejamento financeiro","FinMoovi","metas de poupança","compras conscientes","controle de despesas","dia das crianças barato","presente econômico crianças"]
 author: "FinMoovi"
 publishedAt: 2026-08-21
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "como-economizar-para-o-dia-das-criancas-ja-em-2026-7-passos"

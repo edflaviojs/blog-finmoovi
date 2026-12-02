@@ -19,7 +19,7 @@ seo:
   keywords: ["planificación financiera 2026","organización de gastos","metas financieras","FinMoovi","control de gastos","presupuesto personal","planificación","año nuevo"]
 ---
 
-Imagina la escena: es fin de mes, la factura de la luz llegó más cara que el alquiler, la tarjeta de crédito está al límite y aún falta dinero para el viaje que prometiste hacer en el próximo festivo. Te sientas en la cocina, abres la hoja de cálculo que nunca actualizas y sientes ese nudo en el estómago al darte cuenta de que ni siquiera sabes cuánto gastaste en los últimos 30 días. Esa sensación de descontrol es más común de lo que parece, pero la buena noticia es que no tiene por qué ser así.
+Imagina la escena: es fin de mes, la factura de la luz llegó más cara que el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), la tarjeta de crédito está al límite y aún falta dinero para el viaje que prometiste hacer en el próximo festivo. Te sientas en la cocina, abres la hoja de cálculo que nunca actualizas y sientes ese nudo en el estómago al darte cuenta de que ni siquiera sabes cuánto gastaste en los últimos 30 días. Esa sensación de descontrol es más común de lo que parece, pero la buena noticia es que no tiene por qué ser así.
 
 La solución empieza con un pequeño gesto: abre FinMoovi, toma una foto de la última factura o di “gasté 30” y deja que la app registre todo automáticamente. En menos de cinco minutos tendrás una visión clara de a dónde va tu dinero y ya podrás comenzar a planificar el próximo año sin miedo a sorpresas.
 
@@ -27,7 +27,7 @@ A continuación, te presento **5 pasos prácticos** para convertir esa primera c
 
 ## 1. Haz un diagnóstico rápido del último año  
 
-Antes de pensar en el futuro, es necesario entender el pasado. Usa la **captura inteligente** de FinMoovi para importar todas las gastos de 2025 – facturas, recibos y extractos de tarjeta – en pocos clics. La app categoriza automáticamente (alimentación, transporte, ocio, etc.) y genera un informe de flujo de caja.
+Antes de pensar en el futuro, es necesario entender el pasado. Usa la **captura inteligente** de FinMoovi para importar todas las gastos de 2025 – facturas, recibos y extractos de tarjeta – en pocos clics. La app categoriza automáticamente (alimentación, transporte, ocio, etc.) y genera un informe de [flujo de caja](/es/glossario/es-flujo-de-caja).
 
 **Qué hacer ahora:**  
 1. Abre FinMoovi y toca “Añadir gasto”.  
@@ -38,14 +38,14 @@ Con estos datos ya tienes la base para decidir dónde recortar o optimizar.
 
 ## 2. Define metas mensuales realistas  
 
-Las metas vagas (“ahorrar más”) no funcionan. Convierte esas ideas en números concretos usando la funcionalidad **Planificación mensual / metas**. Por ejemplo, si gastas alrededor de un café al día en snacks fuera de casa, puedes fijar la meta de reducir ese gasto en un 30 % el próximo mes.
+Las metas vagas (“[ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) más”) no funcionan. Convierte esas ideas en números concretos usando la funcionalidad **Planificación mensual / metas**. Por ejemplo, si gastas alrededor de un café al día en snacks fuera de casa, puedes fijar la meta de reducir ese gasto en un 30 % el próximo mes.
 
 ![2. Define metas mensuales realistas](/images/posts/como-planejar-suas-financas-para-2026-em-5-passos-simples-2.webp)
 
 **Reto práctico de 30 días:**  
 - **Meta 1:** Ahorrar el equivalente a un salario mínimo por trimestre (≈ €180).  
 - **Meta 2:** Reducir gastos en streaming en un 50 % (cambia a un plan más barato o usa la cuenta familiar).  
-- **Meta 3:** Crear un fondo de emergencia de 3 a 6 meses de gastos fijos antes de diciembre.  
+- **Meta 3:** Crear un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia) de 3 a 6 meses de gastos fijos antes de diciembre.  
 
 **Qué hacer ahora:**  
 1. En FinMoovi, ve a “Metas”.  
@@ -73,7 +73,7 @@ Los gastos invisibles – suscripciones, renovaciones de seguros, impuestos – 
 
 **Cómo organizar:**  
 - Lista todas tus suscripciones (streaming, gimnasio, apps) y su frecuencia de pago.  
-- En FinMoovi, crea un gasto recurrente con el valor aproximado y elige la fecha de alerta (por ejemplo, 5 días antes).  
+- En FinMoovi, crea un [gasto recurrente](/es/glossario/es-gasto-recurrente) con el valor aproximado y elige la fecha de alerta (por ejemplo, 5 días antes).  
 - Define un “colchón” del 10 % en tu presupuesto mensual para cubrir variaciones.  
 
 **Micro‑tarea:** añade ahora la suscripción de tu servicio de música y configura la alerta para el próximo ciclo.  
@@ -87,7 +87,7 @@ Planificar no es “definir y olvidar”. Reserva 20 minutos cada tres meses p
 1. Abre el informe de “Flujo de Caja” en FinMoovi.  
 2. Verifica si alcanzaste las metas de reserva y reducción de gastos.  
 3. Reevalúa las categorías sobrecargadas y redistribuye el presupuesto.  
-4. Actualiza metas a largo plazo (por ejemplo, iniciar inversión en acciones o bonos).  
+4. Actualiza metas a largo plazo (por ejemplo, iniciar [inversión](/es/glossario/es-inversion) en [acciones](/es/glossario/es-acciones) o bonos).  
 
 **Acción rápida:** exporta el informe trimestral en PDF y compártelo con un amigo de confianza para obtener una segunda opinión.  
 
@@ -113,7 +113,7 @@ Planificar no es “definir y olvidar”. Reserva 20 minutos cada tres meses p
 
 ### Conclusión  
 
-Planificar tus finanzas para 2026 no tiene por qué ser un dolor de cabeza. Empieza con un diagnóstico rápido, establece metas claras, usa un presupuesto visual, controla los gastos recurrentes y revisa todo cada trimestre. Todo esto se puede hacer en pocos minutos al día, usando FinMoovi como tu asistente financiero personal.
+Planificar tus [finanzas](/es/glossario/es-finanzas) para 2026 no tiene por qué ser un dolor de cabeza. Empieza con un diagnóstico rápido, establece metas claras, usa un presupuesto visual, controla los gastos recurrentes y revisa todo cada trimestre. Todo esto se puede hacer en pocos minutos al día, usando FinMoovi como tu asistente financiero personal.
 
 **¿Listo para ponerlo en práctica?** Abre FinMoovi ahora, toma una foto de la última factura y observa cómo la app ya comienza a organizar tu dinero. En menos de 5 minutos habrás dado el primer paso hacia un año más tranquilo y financieramente saludable.
 
@@ -125,3 +125,4 @@ Usa FinMoovi para controlar tus gastos y no llevarte sorpresas al final del mes.
 
 - [Investopedia – Personal Budgeting](https://www.investopedia.com/personal-finance/budgeting/)  
 - OECD – Financial Literacy
+<!-- SCHEMA_AUTO:{"@context":"https://schema.org","@type":"HowTo","name":"Cómo planificar tus finanzas para 2026 en 5 pasos simples","step":[{"@type":"HowToStep","position":1,"name":"Haz un diagnóstico rápido del último año","text":"Antes de pensar en el futuro, es necesario entender el pasado. Usa la captura inteligente de FinMoovi para importar todas las gastos de 2025 – facturas, recibos y extractos de tarjeta – en pocos…"},{"@type":"HowToStep","position":2,"name":"Abre FinMoovi y toca “Añadir gasto”.","text":"Abre FinMoovi y toca “Añadir gasto”."},{"@type":"HowToStep","position":3,"name":"Usa la cámara o el comando de voz para registrar las últimas 10 facturas que aún no están en la app.","text":"Usa la cámara o el comando de voz para registrar las últimas 10 facturas que aún no están en la app."},{"@type":"HowToStep","position":4,"name":"Pulsa “Ver informe mensual” y anota las tres categorías que más pesan en tu presupuesto.","text":"Con estos datos ya tienes la base para decidir dónde recortar o optimizar."},{"@type":"HowToStep","position":5,"name":"Define metas mensuales realistas","text":"Las metas vagas (“ahorrar más”) no funcionan. Convierte esas ideas en números concretos usando la funcionalidad Planificación mensual / metas. Por ejemplo, si gastas alrededor de un café al día en…"},{"@type":"HowToStep","position":6,"name":"En FinMoovi, ve a “Metas”.","text":"En FinMoovi, ve a “Metas”."},{"@type":"HowToStep","position":7,"name":"Crea una nueva meta “Fondo de emergencia” con el valor “tres veces el gasto medio de tus gastos fijos”.","text":"Crea una nueva meta “Fondo de emergencia” con el valor “tres veces el gasto medio de tus gastos fijos”."},{"@type":"HowToStep","position":8,"name":"Programa un recordatorio semanal para revisar el progreso.","text":"Programa un recordatorio semanal para revisar el progreso."}]} -->

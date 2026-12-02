@@ -20,7 +20,7 @@ seo:
 
 ## Por que a gente se preocupa com a aposentadoria sem nem saber o que é previdência  
 
-Você já se pegou pensando no futuro enquanto paga o aluguel, o supermercado e a conta de luz? A sensação de que, se nada mudar, o dinheiro vai acabar antes de você poder descansar é comum. Essa preocupação nasce da falta de um plano claro para a fase em que você não vai mais trabalhar. A previdência é justamente a ferramenta que ajuda a transformar essa ansiedade em segurança, permitindo que você acumule recursos ao longo da vida para viver tranquilamente depois da aposentadoria.  
+Você já se pegou pensando no futuro enquanto paga o [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026), o supermercado e a conta de luz? A sensação de que, se nada mudar, o dinheiro vai acabar antes de você poder descansar é comum. Essa preocupação nasce da falta de um plano claro para a fase em que você não vai mais trabalhar. A previdência é justamente a ferramenta que ajuda a transformar essa ansiedade em segurança, permitindo que você acumule recursos ao longo da vida para viver tranquilamente depois da aposentadoria.  
 
 ![Por que a gente se preocupa com a aposentadoria sem nem saber o que é previdência  ](/images/glossario/previdencia-inline-1.webp)
 
@@ -28,12 +28,12 @@ Você já se pegou pensando no futuro enquanto paga o aluguel, o supermercado e 
 
 ## O que é previdência e como funciona na prática  
 
-Previdência é um tipo de investimento de longo prazo pensado para garantir renda quando você parar de trabalhar. Diferente de uma poupança, ela tem regras específicas de contribuição e de recebimento, e costuma oferecer benefícios fiscais (descontos no imposto de renda) que aumentam o rendimento final.  
+Previdência é um tipo de [investimento](/glossario/investimento) de longo prazo pensado para garantir renda quando você parar de trabalhar. Diferente de uma poupança, ela tem regras específicas de contribuição e de recebimento, e costuma oferecer benefícios fiscais (descontos no [imposto de renda](/glossario/imposto-de-renda)) que aumentam o rendimento final.  
 
 Existem dois grandes grupos:  
 
 - **Previdência pública** – administrada pelo governo, com contribuição obrigatória para quem tem carteira assinada e opcional para autônomos.  
-- **Previdência privada** – oferecida por bancos e seguradoras, chamada de plano PGBL (dedutível do imposto) ou VGBL (não dedutível, mas tributado só na hora do saque).  
+- **[Previdência privada](/glossario/previdencia-privada)** – oferecida por bancos e seguradoras, chamada de plano PGBL (dedutível do imposto) ou VGBL (não dedutível, mas tributado só na hora do saque).  
 
 A ideia básica é simples: você faz aportes regulares (mensais, trimestrais ou quando quiser) e o dinheiro vai sendo investido em fundos que podem ter perfil conservador (mais seguro) ou agressivo (mais risco, mas potencial de retorno maior). Ao chegar a idade de aposentadoria, você pode receber o valor acumulado de duas formas principais:  
 
@@ -57,7 +57,7 @@ O FinMoovi foi pensado para quem quer organizar a vida financeira sem dor de cab
 - **Captura inteligente** – Tire foto da nota fiscal ou grave a voz ao pagar contas; o app reconhece automaticamente o valor, a data e a categoria (ex.: supermercado, combustível).  
 - **Categorização automática** – O algoritmo classifica cada despesa em grupos como “Alimentação”, “Transporte” ou “Lazer”, facilitando a visualização dos gastos.  
 - **Multimoeda** – Se você recebe em diferentes moedas (real, dólar, euro), o FinMoovi converte tudo para a moeda que você escolher, mantendo o controle real do seu poder de compra.  
-- **Fluxo de caixa e relatórios** – Gráficos claros mostram entradas, saídas e saldo ao longo do mês, ajudando a identificar onde cortar.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios** – Gráficos claros mostram entradas, saídas e saldo ao longo do mês, ajudando a identificar onde cortar.  
 - **Planejamento mensal / metas** – Defina metas de contribuição para a previdência (ex.: “destinar 15% da renda mensal”) e acompanhe o progresso.  
 - **Cartões de crédito / fatura** – Integração automática das faturas, com alerta de vencimento e cálculo do gasto real, evitando surpresas.  
 - **Modo compras** – Crie listas de supermercado; o app soma tudo em tempo real, mostrando se você ainda cabe no orçamento.  
@@ -79,7 +79,7 @@ O FinMoovi foi pensado para quem quer organizar a vida financeira sem dor de cab
 ## Erros comuns e como evitá‑los  
 
 - **Apostar tudo em um único fundo** – Concentração de risco pode gerar perdas significativas.  
-- **Esperar a “hora certa” para começar** – Quanto mais cedo você iniciar, mais tempo seu dinheiro tem para render juros compostos (juros sobre juros).  
+- **Esperar a “hora certa” para começar** – Quanto mais cedo você iniciar, mais tempo seu dinheiro tem para render [juros compostos](/ferramentas/calculadora-juros-compostos) (juros sobre juros).  
 - **Não acompanhar o desempenho** – Deixar o plano “no piloto automático” sem revisões pode fazer você perder oportunidades de melhorar a rentabilidade.  
 
 ## Como usar o FinMoovi para monitorar seu plano de previdência  

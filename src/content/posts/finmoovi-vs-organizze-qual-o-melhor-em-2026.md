@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["FinMoovi","Organizze","comparação de apps financeiros","controle de gastos","segurança de dados","recursos de finanças pessoais","finmoovi vs organizze","comparação app financeiro","organizze ou finmoovi"]
 author: "FinMoovi"
 publishedAt: 2026-09-03
+updatedAt: 2026-12-02
 readingTime: 7
 featured: false
 translationKey: "finmoovi-vs-organizze-qual-o-melhor-em-2026"

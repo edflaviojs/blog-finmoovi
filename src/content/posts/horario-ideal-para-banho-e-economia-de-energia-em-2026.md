@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["qual o melhor horário para tomar banho e economizar energia","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-26
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "horario-ideal-para-banho-e-economia-de-energia-em-2026"

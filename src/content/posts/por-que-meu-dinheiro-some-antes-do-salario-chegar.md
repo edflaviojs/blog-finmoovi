@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["saldo desaparecido","controle de despesas","captura por voz","OCR","FinMoovi","orçamento pessoal","relatórios inteligentes","categorizar gastos","relatórios","controle financeiro","inteligente","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-09-02
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "por-que-meu-dinheiro-some-antes-do-salario-chegar"

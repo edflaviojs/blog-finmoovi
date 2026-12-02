@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["acciónes","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-21
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026"

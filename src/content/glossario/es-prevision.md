@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué el dinero parece escaparse sin que lo notes?
 
-Te levantas, pagas la luz, el internet y el alquiler, y al final del mes te preguntas dónde quedó el sueldo. La sensación de que el dinero se “desvanece” es más común de lo que crees, y suele venir de dos cosas: no saber a dónde va cada gasto y no tener un plan para el futuro. Cuando no tienes claridad, la idea de “ahorrar para la jubilación” o “tener una reserva” se vuelve un sueño lejano.
+Te levantas, pagas la luz, el internet y el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), y al final del mes te preguntas dónde quedó el sueldo. La sensación de que el dinero se “desvanece” es más común de lo que crees, y suele venir de dos cosas: no saber a dónde va cada gasto y no tener un plan para el futuro. Cuando no tienes claridad, la idea de “[ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para la jubilación” o “tener una reserva” se vuelve un sueño lejano.
 
 ![¿Por qué el dinero parece escaparse sin que lo notes?](/images/glossario/previdencia-inline-1.webp)
 
@@ -46,7 +46,7 @@ Sin una visión clara, terminas gastando más de lo que deberías y, cuando inte
 
 Imagina que, al terminar de pagar una factura, tomas una foto del recibo con tu móvil. FinMoovi reconoce automáticamente el monto, la categoría (luz, agua, supermercado) y la moneda, sin que tengas que escribir nada. Cada gasto queda registrado al instante, y la app genera un informe visual que muestra en qué porcentaje del ingreso se está consumiendo cada rubro.
 
-Además, FinMoovi funciona en cualquier moneda (USD, EUR, etc.), por lo que si viajas o recibes ingresos en divisas diferentes, todo se consolida en un solo tablero. El flujo de caja te muestra, día a día, cuánto entra y sale, y te alerta cuando te acercas al límite de tu presupuesto mensual.
+Además, FinMoovi funciona en cualquier moneda (USD, EUR, etc.), por lo que si viajas o recibes ingresos en divisas diferentes, todo se consolida en un solo tablero. El [flujo de caja](/es/glossario/es-flujo-de-caja) te muestra, día a día, cuánto entra y sale, y te alerta cuando te acercas al límite de tu presupuesto mensual.
 
 ### Funciones clave para una previsión sólida
 
@@ -70,7 +70,7 @@ Además, FinMoovi funciona en cualquier moneda (USD, EUR, etc.), por lo que si v
 
 ## Paso a paso: cómo montar tu plan de previsión con FinMoovi
 
-1. **Registra tus ingresos:** captura cada pago (salario, freelance, dividendos) con foto o voz. La app los clasifica como “entrada”.
+1. **Registra tus ingresos:** captura cada pago (salario, freelance, [dividendos](/es/glossario/es-dividendos)) con foto o voz. La app los clasifica como “entrada”.
 2. **Define tus categorías de gasto:** elige entre las predeterminadas o crea las tuyas (por ejemplo, “cuidado de mascotas”).
 3. **Establece un presupuesto mensual:** asigna un límite a cada categoría; la app te avisará cuando te acerques al tope.
 4. **Crea una meta de ahorro:** decide cuánto quieres reservar para la jubilación o una reserva de emergencia y fija una fecha objetivo.
@@ -82,12 +82,12 @@ Además, FinMoovi funciona en cualquier moneda (USD, EUR, etc.), por lo que si v
 
 - **No separar cuentas:** mezclar gastos cotidianos con ahorros dificulta el seguimiento. Usa cuentas distintas o subcuentas dentro de la app.
 - **Ignorar la inflación:** si solo guardas dinero bajo el colchón, su poder de compra disminuye. Invierte una parte en instrumentos que superen la inflación (fondos indexados, bonos).
-- **Olvidar revisar las alertas:** las notificaciones son tu mejor aliado para evitar sorpresas. Configúralas para que suenen antes de que la factura de la tarjeta llegue.
+- **Olvidar revisar las alertas:** las notificaciones son tu mejor aliado para evitar sorpresas. Configúralas para que suenen antes de que la [factura de la tarjeta](/es/glossario/es-factura-de-la-tarjeta) llegue.
 
 ## Beneficios a largo plazo de una previsión bien gestionada
 
 - **Tranquilidad financiera:** sabes que tienes un colchón para emergencias y que tu jubilación está en camino.
-- **Mayor poder de negociación:** al conocer tus límites, puedes decir “no” a gastos innecesarios y buscar mejores ofertas.
+- **Mayor poder de [negociación](/es/glossario/es-negociacion):** al conocer tus límites, puedes decir “no” a gastos innecesarios y buscar mejores ofertas.
 - **Libertad de elección:** con una reserva sólida, puedes tomar decisiones de carrera o estilo de vida sin miedo al impacto económico.
 
 ## Empieza hoy

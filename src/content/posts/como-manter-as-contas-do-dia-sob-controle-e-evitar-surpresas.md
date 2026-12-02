@@ -18,7 +18,8 @@ tags:
   - gestão de caixa
   - contas do dia
 author: FinMoovi
-publishedAt: 2026-08-19T00:00:00.000Z
+publishedAt: 2026-08-19
+updatedAt: 2026-12-02T00:00:00.000Z
 readingTime: 5
 featured: false
 translationKey: como-manter-as-contas-do-dia-sob-controle-e-evitar-surpresas

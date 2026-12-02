@@ -13,6 +13,7 @@ tags:
   - "controle de gastos"
 author: "FinMoovi"
 publishedAt: 2026-08-25
+updatedAt: 2026-12-02
 readingTime: 6
 locale: "pt"
 translationKey: "a-forma-mais-eficaz-de-guardar-dinheiro-em-2026-estrategia"

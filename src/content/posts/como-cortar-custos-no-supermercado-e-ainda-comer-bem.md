@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["economia supermercado","lista de compras","controle de gastos","aplicativos financeiros","captura de notas fiscais","supermercado economiza​"]
 author: "FinMoovi"
 publishedAt: 2026-08-24
+updatedAt: 2026-12-02
 readingTime: 5
 featured: false
 translationKey: "como-cortar-custos-no-supermercado-e-ainda-comer-bem"

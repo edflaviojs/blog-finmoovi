@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["porque é importante economizar água​","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-27
+updatedAt: 2026-12-02
 readingTime: 5
 featured: true
 translationKey: "economizar-agua-beneficio-para-seu-bolso-e-o-planeta-2026"

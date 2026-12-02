@@ -20,7 +20,7 @@ seo:
 
 ## O que é “gestão” e por que você sente falta dela
 
-Você já chegou ao fim do mês e percebeu que o dinheiro acabou antes mesmo de pagar a conta de luz? Ou então ficou sem dinheiro para aquele jantar com os amigos porque gastou tudo em compras impulsivas? Essa sensação de “não ter controle” é a dor que a maioria sente quando a gestão financeira está ausente. Gestão, nesse contexto, é simplesmente o ato de organizar, planejar e acompanhar o que entra e sai da sua conta. Não precisa ser um termo complicado; pense na gestão como o “caderno de anotações” que você usa para controlar a lista de compras, só que digital, automático e muito mais inteligente.
+Você já chegou ao fim do mês e percebeu que o dinheiro acabou antes mesmo de pagar a conta de luz? Ou então ficou sem dinheiro para aquele jantar com os amigos porque gastou tudo em compras impulsivas? Essa sensação de “não ter controle” é a dor que a maioria sente quando a [gestão financeira](/posts/5-alternativas-ao-mobills-em-2026) está ausente. Gestão, nesse contexto, é simplesmente o ato de organizar, planejar e acompanhar o que entra e sai da sua conta. Não precisa ser um termo complicado; pense na gestão como o “caderno de anotações” que você usa para controlar a [lista de compras](/glossario/lista-de-compras), só que digital, automático e muito mais inteligente.
 
 ![O que é “gestão” e por que você sente falta dela](/images/glossario/gestao-inline-1.webp)
 
@@ -33,7 +33,7 @@ Quando você começa a **gerenciar** seu dinheiro, duas coisas acontecem ao mesm
 - **Visibilidade:** Você passa a ver exatamente de onde vem cada centavo (salário, freelance, venda de coisas usadas) e para onde ele vai (aluguel, supermercado, streaming).  
 - **Decisão consciente:** Com esses dados em mãos, fica mais fácil escolher entre comprar aquele tênis novo ou guardar para a viagem dos sonhos.
 
-A gestão não é só registrar números; é entender padrões, identificar desperdícios e criar estratégias para alcançar metas, como juntar o equivalente a duas vezes o valor de um café por dia para uma reserva de emergência.
+A gestão não é só registrar números; é entender padrões, identificar desperdícios e criar estratégias para alcançar metas, como juntar o equivalente a duas vezes o valor de um café por dia para uma [reserva de emergência](/ferramentas/calculadora-reserva).
 
 ## Ferramentas que facilitam a gestão: o caso do FinMoovi
 
@@ -44,9 +44,9 @@ Imagine que, ao receber a nota fiscal do supermercado, você tira uma foto com o
 
 
 - **Multimoeda:** Você pode registrar gastos em reais, dólares ou euros, e o sistema converte tudo para a moeda que você escolher analisar.  
-- **Fluxo de caixa e relatórios:** Gráficos simples mostram quanto você gastou em cada categoria nos últimos 30 dias.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios:** Gráficos simples mostram quanto você gastou em cada categoria nos últimos 30 dias.  
 - **Planejamento mensal e metas:** Defina um limite para “lazer” equivalente a duas vezes o preço de um cinema e o app avisa quando estiver perto.  
-- **Cartões de crédito e fatura:** Importa a fatura automaticamente, separa juros e parcelas, e mostra o impacto no seu orçamento.  
+- **Cartões de [crédito](/glossario/credito) e fatura:** Importa a fatura automaticamente, separa juros e parcelas, e mostra o impacto no seu orçamento.  
 - **Modo compras:** Crie listas de supermercado; o app soma tudo em tempo real e avisa se o total ultrapassar o limite que você definiu.  
 - **Lembretes e alertas de saldo:** Receba notificação quando o saldo da conta corrente ficar próximo ao valor de um aluguel.  
 - **Offline / PWA / sincronização:** Mesmo sem internet, você registra despesas; quando conectar, tudo se atualiza nos seus dispositivos.
@@ -69,7 +69,7 @@ Imagine que, ao receber a nota fiscal do supermercado, você tira uma foto com o
 
 ## Por que a gestão é essencial para a saúde financeira
 
-Sem gestão, seu dinheiro age como um rio desgovernado: ele pode inundar áreas importantes (como a reserva de emergência) ou secar onde você mais precisa (como o pagamento de contas fixas). A gestão traz:
+Sem gestão, seu dinheiro age como um rio desgovernado: ele pode inundar áreas importantes (como a [reserva de emergência](/glossario/reserva-de-emergencia)) ou secar onde você mais precisa (como o pagamento de contas fixas). A gestão traz:
 
 - **Previsibilidade:** Você sabe quanto pode gastar sem comprometer o futuro.  
 - **Segurança:** Evita surpresas desagradáveis, como juros de cartão de crédito que podem ser tão altos quanto o preço de um jantar completo.  

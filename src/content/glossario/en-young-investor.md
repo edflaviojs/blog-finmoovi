@@ -30,24 +30,24 @@ You just got your first paycheck and, after paying rent, groceries and the occas
 
 A young investor is simply anyone who starts putting money to work before hitting the mid‑career stage. It’s not about age limits; it’s about mindset: you have time on your side, you’re still learning, and you can afford to take a bit more risk than someone closer to retirement. The key ingredients are:
 
-- **Time horizon** – the number of years you expect to keep the money invested. The longer, the more you can benefit from compound growth (the magic of earning interest on interest).
-- **Risk tolerance** – how comfortable you are with the value of your investments going up and down. Young investors can usually handle more volatility because they have years to recover.
+- **Time horizon** – the number of years you expect to keep the money invested. The longer, the more you can benefit from compound growth (the magic of earning [interest](/en/glossario/en-interest) on interest).
+- **Risk tolerance** – how comfortable you are with the value of your investments going up and down. Young investors can usually handle more [volatility](/en/glossario/en-volatility) because they have years to recover.
 - **Goal clarity** – knowing whether you’re saving for a down‑payment on a house, a world trip, or early retirement.
 
 Understanding these three pillars helps you pick the right assets—stocks, ETFs (exchange‑traded funds), or even a diversified crypto basket—without getting lost in jargon.
 
 ## How FinMoovi makes the first steps painless
 
-Imagine you’re at a grocery store, and you just paid for a basket of items. You pull out your phone, snap a photo of the receipt, and FinMoovi instantly reads the amounts, categorizes them (groceries, transport, entertainment) and updates your cash‑flow dashboard. That same “smart capture” feature works for any expense, including your first investment purchase. Here’s why it matters for a young investor:
+Imagine you’re at a grocery store, and you just paid for a basket of items. You pull out your phone, snap a photo of the receipt, and FinMoovi instantly reads the amounts, categorizes them (groceries, transport, entertainment) and updates your cash‑flow dashboard. That same “smart capture” feature works for any expense, including your first [investment](/en/glossario/en-investment) purchase. Here’s why it matters for a young investor:
 
 ![How FinMoovi makes the first steps painless](/images/glossario/young-investor-inline-3.webp)
 
 
 
-- **Automatic categorization** means you instantly see how much you’re spending on “Investments” versus “Living costs.” No manual entry, no missed transactions.
-- **Multi‑currency support** lets you buy a US‑listed ETF with dollars, a European bond in euros, or a local fund in your home currency—all in one place. The app converts everything to a single view, so you always know your total net worth.
+- **[Automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances)** means you instantly see how much you’re spending on “Investments” versus “Living costs.” No manual entry, no missed transactions.
+- **Multi‑currency support** lets you buy a US‑listed ETF with dollars, a European bond in euros, or a local fund in your home currency—all in one place. The app converts everything to a single view, so you always know your total [net worth](/en/glossario/en-net-worth).
 - **Cash‑flow reports** give you a visual of money coming in, going out, and being allocated to investments. You can spot patterns (e.g., you spend more on take‑out on Fridays) and adjust your budget without feeling restricted.
-- **Monthly planning & goals** let you set a target like “Invest 10 % of my net income each month” and track progress automatically.
+- **Monthly [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) & goals** let you set a target like “Invest 10 % of my net income each month” and track progress automatically.
 - **Credit‑card integration** pulls your statements, so purchases you made on a card are also captured without extra effort.
 - **Shopping mode** (list + real‑time total) helps you plan a big purchase—say a laptop—while still keeping your investment budget intact.
 - **Reminders & balance alerts** ping you when you’re close to overspending or when an investment dividend lands in your account.

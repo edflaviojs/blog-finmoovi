@@ -29,8 +29,8 @@ Você já tentou acompanhar a cotação de uma ação ou de uma criptomoeda e ac
 Um ticker funciona como a placa de um carro: em vez de dizer “Volkswagen do Brasil S.A. – Ações Ordinárias”, você vê “VOW3”. Assim, fica fácil ler a variação de preço, volume negociado e outras informações em tempo real, sem precisar decifrar nomes longos.  
 
 - Código curto (geralmente 3 a 5 letras ou números) que identifica o ativo  
-- Exibe preço atual, variação percentual e volume de negociação  
-- Aparece em telas de corretoras, aplicativos de notícias e plataformas de análise  
+- Exibe preço atual, variação percentual e volume de [negociação](/glossario/negociacao)  
+- Aparece em telas de corretoras, [aplicativos](/posts/5-alternativas-ao-mobills-em-2026) de notícias e plataformas de análise  
 
 ## Como o ticker aparece no seu dia a dia  
 
@@ -50,9 +50,9 @@ Esse código também aparece em notícias: “Ações da Tesla (TSLA) caem 3% ap
 
 ## Como o FinMoovi usa o ticker a seu favor  
 
-O FinMoovi entende que, além de acompanhar investimentos, você tem que organizar despesas, metas e fluxo de caixa. Por isso, ele integra o ticker de forma prática:  
+O FinMoovi entende que, além de acompanhar investimentos, você tem que organizar despesas, metas e [fluxo de caixa](/glossario/fluxo-de-caixa). Por isso, ele integra o ticker de forma prática:  
 
-- **Captura inteligente:** Tire uma foto da nota fiscal ou grave a voz ao falar “comprar AAPL”. O app reconhece o ticker e já categoriza como “Investimento – Ações”.  
+- **Captura inteligente:** Tire uma foto da nota fiscal ou grave a voz ao falar “comprar AAPL”. O app reconhece o ticker e já categoriza como “[Investimento](/glossario/investimento) – Ações”.  
 - **Multimoeda:** Se você compra ações de empresas americanas (USD) ou europeias (EUR), o FinMoovi converte automaticamente para a moeda que você usa no seu orçamento, facilitando o controle.  
 - **Fluxo de caixa e relatórios:** Cada operação com ticker aparece nos relatórios mensais, mostrando quanto você investiu, ganhou ou perdeu, tudo em um único lugar.  
 - **Planejamento mensal / metas:** Defina metas de investimento por ticker, como “acumular 10% do salário em AAPL até o fim do ano”. O app acompanha o progresso e envia alertas.  
@@ -77,11 +77,11 @@ O FinMoovi entende que, além de acompanhar investimentos, você tem que organiz
 
 ## Como o ticker se encaixa no seu planejamento financeiro global  
 
-Ao integrar tickers ao seu controle de despesas, você transforma investimentos em parte do seu fluxo de caixa, como qualquer outra conta. Isso traz clareza: você vê quanto do seu dinheiro está “preso” em ações versus quanto está disponível para gastos do dia a dia.  
+Ao integrar tickers ao seu [controle de despesas](/posts/6-melhores-apps-financeiros-para-freelancers-guia-pratico), você transforma investimentos em parte do seu fluxo de caixa, como qualquer outra conta. Isso traz clareza: você vê quanto do seu dinheiro está “preso” em ações versus quanto está disponível para gastos do dia a dia.  
 
 Com o FinMoovi, cada ticker tem uma categoria automática, permitindo que você:
 
-- Avalie a proporção de ativos de renda variável no seu orçamento  
+- Avalie a proporção de ativos de [renda variável](/glossario/renda-variavel) no seu orçamento  
 - Compare o desempenho de diferentes tickers ao longo do mês  
 - Ajuste metas de economia com base nos retornos reais, sem precisar fazer cálculos manuais  
 

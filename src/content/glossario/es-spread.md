@@ -20,7 +20,7 @@ seo:
 
 ## ¿Por qué siempre parece que el dinero se “escapa” al pagar con tarjeta?  
 
-Te ha pasado que al comprar un café, al revisar el resumen de tu tarjeta ves un cargo ligeramente mayor al precio que viste en el mostrador? O que al hacer una transferencia internacional el monto que llega a la cuenta del destinatario es un poco menos de lo que esperabas? Ese “desfase” es lo que en finanzas llamamos **spread**. Es la diferencia entre el precio que pagas y el precio que realmente recibe la otra parte, y suele aparecer en operaciones de cambio de divisas, préstamos, tarjetas de crédito y bonos. Sentir que el dinero se “desvanece” es frustrante, pero entender el spread te ayuda a evitar sorpresas y a elegir la opción más barata.
+Te ha pasado que al comprar un café, al revisar el resumen de tu tarjeta ves un cargo ligeramente mayor al precio que viste en el mostrador? O que al hacer una transferencia internacional el monto que llega a la cuenta del destinatario es un poco menos de lo que esperabas? Ese “desfase” es lo que en [finanzas](/es/glossario/es-finanzas) llamamos **spread**. Es la diferencia entre el precio que pagas y el precio que realmente recibe la otra parte, y suele aparecer en operaciones de cambio de divisas, préstamos, tarjetas de crédito y bonos. Sentir que el dinero se “desvanece” es frustrante, pero entender el spread te ayuda a evitar sorpresas y a elegir la opción más barata.
 
 ![¿Por qué siempre parece que el dinero se “escapa” al pagar con tarjeta?  ](/images/glossario/spread-inline-1.webp)
 
@@ -47,15 +47,15 @@ Cuanto más estrecho sea el spread, menos pagas de más. Por eso, comparar sprea
 
 
 
-Entender esto te permite buscar la alternativa con menor spread y ahorrar, por ejemplo, el equivalente a “un café al día” en cargos ocultos.
+Entender esto te permite buscar la alternativa con menor spread y [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026), por ejemplo, el equivalente a “un café al día” en cargos ocultos.
 
 ## Cómo FinMoovi te ayuda a controlar el spread  
 
 FinMoovi no es solo otro gestor de finanzas; es tu aliado para que el spread deje de ser una sorpresa.  
 
-- **Captura inteligente:** toma una foto del recibo o graba la voz diciendo “pagué 50 dólares en la tienda X”. La app reconoce el monto y la moneda, y automáticamente asigna la categoría “Compras en el exterior”.  
+- **[Captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo):** toma una foto del recibo o graba la voz diciendo “pagué 50 dólares en la tienda X”. La app reconoce el monto y la moneda, y automáticamente asigna la categoría “Compras en el exterior”.  
 - **Multimoneda:** registra gastos en cualquier divisa (USD, EUR, etc.) y convierte al tipo de cambio real que usaste, mostrando el spread aplicado por tu banco. Así sabes exactamente cuánto pagaste de más.  
-- **Flujo de caja e informes:** visualiza en tiempo real cuánto dinero se “pierde” en spreads mensuales y compáralo con meses anteriores.  
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza en tiempo real cuánto dinero se “pierde” en spreads mensuales y compáralo con meses anteriores.  
 - **Planificación mensual y metas:** establece una meta de reducir el gasto por spreads en un 20 % y FinMoovi te avisa cuando superas el límite.  
 - **Tarjetas de crédito y facturación:** la app enlaza tus tarjetas, detecta los cargos en divisas y desglosa el spread por cada transacción.  
 - **Modo compras:** crea una lista de lo que vas a comprar en el extranjero; la app muestra el total estimado en tu moneda local con el spread promedio del mercado, para que tomes decisiones informadas.  
@@ -68,13 +68,13 @@ FinMoovi no es solo otro gestor de finanzas; es tu aliado para que el spread dej
 
 **Consejo práctico:** Compara el tipo de cambio que ofrece tu banco con el de servicios especializados (como plataformas de transferencia) antes de hacer una conversión; a veces pagar una pequeña comisión fija te ahorra un spread del 2 % o más.  
 
-**Consejo práctico:** Programa en FinMoovi un recordatorio mensual para revisar el informe de spreads; si ves que un gasto recurrente tiene un spread alto, busca una alternativa (por ejemplo, cambiar a una tarjeta sin comisiones de conversión).  
+**Consejo práctico:** Programa en FinMoovi un recordatorio mensual para revisar el informe de spreads; si ves que un [gasto recurrente](/es/glossario/es-gasto-recurrente) tiene un spread alto, busca una alternativa (por ejemplo, cambiar a una tarjeta sin comisiones de conversión).  
 
 ## Preguntas frecuentes sobre el spread  
 
 - **¿El spread siempre es un cargo extra?** Sí, aunque a veces se incluye en el tipo de cambio y no se muestra como una línea separada.  
 - **¿Puedo negociar el spread con mi banco?** En algunos casos, especialmente si manejas grandes volúmenes de divisas, puedes solicitar un spread más bajo.  
-- **¿Los spreads varían según la hora del día?** En mercados de divisas, sí; los spreads pueden ampliarse en momentos de alta volatilidad.  
+- **¿Los spreads varían según la hora del día?** En mercados de divisas, sí; los spreads pueden ampliarse en momentos de alta [volatilidad](/es/glossario/es-volatilidad).  
 
 ## Empieza hoy  
 

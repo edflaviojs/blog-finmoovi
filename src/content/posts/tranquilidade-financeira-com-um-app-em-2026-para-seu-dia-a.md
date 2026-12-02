@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["app finanças pessoais","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-14
+updatedAt: 2026-12-02
 readingTime: 6
 featured: true
 translationKey: "tranquilidade-financeira-com-um-app-em-2026-para-seu-dia-a"

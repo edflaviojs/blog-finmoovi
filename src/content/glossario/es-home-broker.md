@@ -28,7 +28,7 @@ Muchos de nosotros hemos intentado invertir en la bolsa y nos hemos topado con u
 
 ## ¿Qué es un home broker y cómo funciona?
 
-Un home broker es una plataforma digital que te permite operar en los mercados financieros (acciones, bonos, fondos, ETFs, etc.) directamente desde tu computadora o smartphone, sin necesidad de intermediarios humanos. En otras palabras, es como una tienda online donde, en lugar de comprar ropa, compras partes de empresas.
+Un home broker es una plataforma digital que te permite operar en los mercados financieros ([acciones](/es/glossario/es-acciones), bonos, fondos, ETFs, etc.) directamente desde tu computadora o smartphone, sin necesidad de intermediarios humanos. En otras palabras, es como una tienda online donde, en lugar de comprar ropa, compras partes de empresas.
 
 - **Interfaz amigable:** ves el precio actual, el histórico y puedes colocar órdenes de compra o venta con un par de clics.
 - **Ordenes en tiempo real:** la orden se envía al mercado al instante, lo que evita retrasos y sorpresas.
@@ -38,7 +38,7 @@ Un home broker es una plataforma digital que te permite operar en los mercados f
 
 - **Ahorro de tiempo:** no necesitas ir a una oficina ni esperar a que un agente te devuelva la llamada.
 - **Costos más bajos:** las comisiones suelen ser menores que las de un corredor tradicional.
-- **Transparencia:** ves cada movimiento en tu cuenta, lo que facilita el seguimiento de tu inversión.
+- **Transparencia:** ves cada movimiento en tu cuenta, lo que facilita el seguimiento de tu [inversión](/es/glossario/es-inversion).
 
 ![Ventajas de usar un home broker](/images/glossario/home-broker-inline-3.webp)
 
@@ -48,9 +48,9 @@ Un home broker es una plataforma digital que te permite operar en los mercados f
 
 FinMoovi es la app que convierte la gestión de tu dinero en algo tan sencillo como tomar una foto. Imagina que acabas de comprar una acción a través de tu home broker favorito; con FinMoovi puedes:
 
-- **Captura inteligente:** toma una foto del comprobante de la operación o graba una nota de voz y la app la categoriza automáticamente como “Inversión – Acciones”.
+- **[Captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo):** toma una foto del comprobante de la operación o graba una nota de voz y la app la categoriza automáticamente como “Inversión – Acciones”.
 - **Multimoneda:** si compras acciones en dólares, euros o cualquier otra divisa, la app registra el valor en la moneda original y lo convierte a tu moneda local para que veas el impacto real en tu bolsillo.
-- **Flujo de caja e informes:** visualiza en un solo vistazo cuánto dinero entra y sale por inversiones, comparándolo con tus gastos habituales (como el alquiler o un café al día).
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza en un solo vistazo cuánto dinero entra y sale por inversiones, comparándolo con tus gastos habituales (como el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) o un café al día).
 - **Planificación mensual y metas:** define una meta de “invertir el equivalente a dos cafés al día” y la app te muestra si vas por buen camino.
 - **Tarjetas de crédito y facturas:** enlaza tus tarjetas para que cada compra quede registrada y puedas ver cuánto dinero te queda para invertir.
 - **Modo compras:** crea una lista de acciones que quieres comprar, ve el total en tiempo real y recibe alertas si el precio supera tu presupuesto.
@@ -76,7 +76,7 @@ FinMoovi es la app que convierte la gestión de tu dinero en algo tan sencillo c
 
 ## Errores comunes y cómo evitarlos
 
-- **No fijar un presupuesto:** comprar acciones sin saber cuánto puedes permitirte perder puede desbalancear tu flujo de caja. Usa la función de lista de compras de FinMoovi para mantenerte dentro del límite.
+- **No fijar un presupuesto:** comprar acciones sin saber cuánto puedes permitirte perder puede desbalancear tu flujo de caja. Usa la función de [lista de compras](/es/glossario/es-lista-de-compras) de FinMoovi para mantenerte dentro del límite.
 - **Ignorar las comisiones:** aunque son bajas, se acumulan. Revisa siempre el costo total antes de confirmar una operación.
 - **No diversificar:** invertir todo en una sola empresa aumenta el riesgo. Busca ETFs o fondos que agrupen varias acciones; FinMoovi te ayuda a categorizar cada tipo de inversión.
 

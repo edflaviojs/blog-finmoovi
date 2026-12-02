@@ -14,7 +14,8 @@ tags:
   - economia
   - dinheiro
 author: FinMoovi
-publishedAt: 2026-08-13T00:00:00.000Z
+publishedAt: 2026-08-13
+updatedAt: 2026-12-02T00:00:00.000Z
 readingTime: 6
 featured: true
 translationKey: como-montar-seu-orcamento-familiar-usando-excel-e-apps

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["metas de poupança","relatórios financeiros","acompanhamento de gastos","FinMoovi","controle de despesas","metas","progresso","acompanhamento","objetivos","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-08-26
+updatedAt: 2026-12-02
 readingTime: 4
 featured: false
 translationKey: "por-que-nao-vejo-progresso-na-minha-poupanca"

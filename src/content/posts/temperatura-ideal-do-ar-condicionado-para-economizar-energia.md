@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["temperatura ar-condicionado","economia energia","consumo inteligente","ajuste de clima","FinMoovi","contas de luz","conforto térmico","qual a temperatura ideal do ar-condicionado para economizar energia​"]
 author: "FinMoovi"
 publishedAt: 2026-08-26
+updatedAt: 2026-12-02
 readingTime: 6
 featured: false
 translationKey: "temperatura-ideal-do-ar-condicionado-para-economizar-energia"

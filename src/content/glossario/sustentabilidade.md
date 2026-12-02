@@ -28,11 +28,11 @@ Você já percebeu que, no fim do mês, o saldo da conta parece um balde furado?
 
 ## O que realmente significa “sustentabilidade” no seu bolso?
 
-Sustentabilidade, em termos simples, é a capacidade de manter algo ao longo do tempo sem esgotar os recursos que o sustentam. Quando falamos de finanças pessoais, isso quer dizer:
+Sustentabilidade, em termos simples, é a capacidade de manter algo ao longo do tempo sem esgotar os recursos que o sustentam. Quando falamos de [finanças](/glossario/financas) pessoais, isso quer dizer:
 
 - **Equilíbrio entre receitas e despesas** – gastar menos do que você ganha de forma constante.
 - **Reserva para imprevistos** – ter um colchão que cubra emergências sem precisar recorrer a empréstimos caros.
-- **Investimento consciente** – aplicar seu dinheiro em opções que gerem retorno e, ao mesmo tempo, respeitem o meio ambiente ou a sociedade.
+- **[Investimento](/glossario/investimento) consciente** – aplicar seu dinheiro em opções que gerem retorno e, ao mesmo tempo, respeitem o meio ambiente ou a sociedade.
 - **Consumo responsável** – escolher produtos e serviços que tenham menor impacto ambiental, evitando desperdícios que drenam seu orçamento.
 
 Em outras palavras, ser financeiramente sustentável é garantir que o seu dinheiro continue disponível hoje, amanhã e nos próximos anos, sem precisar “sacrificar” o planeta ou a sua qualidade de vida.
@@ -52,8 +52,8 @@ Imagine que você tem duas contas: uma de luz que sobe a cada mês e outra de st
 - **Captura inteligente (foto de nota ou voz)** – Basta apontar a câmera do celular para o recibo ou falar “gastei 30 no supermercado” que o app registra automaticamente o valor e a categoria.
 - **Categorização automática** – O algoritmo reconhece padrões (alimentação, transporte, lazer) e classifica a despesa sem que você precise ficar marcando tudo manualmente.
 - **Multimoeda (BRL/USD/EUR)** – Se você viaja ou recebe dinheiro em outra moeda, o app converte tudo para a sua moeda base, facilitando o controle global.
-- **Fluxo de caixa e relatórios** – Visualize entradas e saídas em gráficos claros, identifique onde o dinheiro está escapando e ajuste rapidamente.
-- **Planejamento mensal / metas** – Defina metas de economia (por exemplo, “guardar o equivalente a um aluguel por 6 meses”) e acompanhe o progresso.
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios** – Visualize entradas e saídas em gráficos claros, identifique onde o dinheiro está escapando e ajuste rapidamente.
+- **Planejamento mensal / metas** – Defina metas de [economia](/glossario/economia) (por exemplo, “guardar o equivalente a um aluguel por 6 meses”) e acompanhe o progresso.
 - **Cartões de crédito / fatura** – Integre seus cartões e veja o total da fatura em tempo real, evitando surpresas.
 - **Modo compras (lista + total em tempo real)** – Crie listas de supermercado e veja o total estimado enquanto adiciona itens, ajudando a não estourar o orçamento.
 - **Lembretes / alertas de saldo** – Receba notificações quando o saldo ficar baixo ou quando uma conta estiver próxima do vencimento.
@@ -72,7 +72,7 @@ Imagine que você tem duas contas: uma de luz que sobe a cada mês e outra de st
 Quando você controla melhor o fluxo de caixa, fica mais fácil identificar oportunidades de reduzir o impacto ambiental e ainda economizar:
 
 - **Energia** – Se o relatório mostra que a conta de luz está alta, considere trocar lâmpadas por LED ou instalar um painel solar. O investimento inicial pode ser compensado em poucos anos, e o FinMoovi ajuda a acompanhar a economia mensal.
-- **Transporte** – Avalie quanto você gasta com combustível ou aplicativos de carro. Talvez valha a pena investir em bicicleta ou em um plano de carona compartilhada, reduzindo custos e emissões.
+- **Transporte** – Avalie quanto você gasta com combustível ou [aplicativos](/posts/5-alternativas-ao-mobills-em-2026) de carro. Talvez valha a pena investir em bicicleta ou em um plano de carona compartilhada, reduzindo custos e emissões.
 - **Consumo consciente** – Ao categorizar compras, perceba quantos itens são “descartáveis”. Troque por produtos reutilizáveis (garrafas, sacolas) e veja a diferença no orçamento.
 
 ## Como o FinMoovi ajuda a manter tudo em dia, mesmo offline
@@ -101,4 +101,4 @@ Essas notificações funcionam como um “coach” que te lembra de manter o cam
 
 ## Comece hoje
 
-**Micro‑ação de 5 minutos:** Abra o FinMoovi, tire uma foto da última nota fiscal que você tem em mãos (pode ser a do supermercado ou da conta de luz) e deixe o app categorizar automaticamente. Em seguida, vá em “Metas” e crie um objetivo de “Reserva de Emergência” equivalente a três aluguéis. Pronto! Você já deu o primeiro passo para transformar seu dinheiro em um aliado sustentável.
+**Micro‑ação de 5 minutos:** Abra o FinMoovi, tire uma foto da última nota fiscal que você tem em mãos (pode ser a do supermercado ou da conta de luz) e deixe o app categorizar automaticamente. Em seguida, vá em “Metas” e crie um objetivo de “[Reserva de Emergência](/ferramentas/calculadora-reserva)” equivalente a três aluguéis. Pronto! Você já deu o primeiro passo para transformar seu dinheiro em um aliado sustentável.

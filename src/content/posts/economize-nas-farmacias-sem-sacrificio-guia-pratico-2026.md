@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["farmácias economizar","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-28
+updatedAt: 2026-12-02
 readingTime: 6
 featured: true
 translationKey: "economize-nas-farmacias-sem-sacrificio-guia-pratico-2026"

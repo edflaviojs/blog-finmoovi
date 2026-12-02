@@ -16,7 +16,8 @@ tags:
   - economia
   - dinheiro
 author: FinMoovi
-publishedAt: 2026-08-04T00:00:00.000Z
+publishedAt: 2026-08-04
+updatedAt: 2026-12-02T00:00:00.000Z
 readingTime: 5
 featured: true
 translationKey: como-transformar-o-caos-financeiro-em-controle-com-a-tecnica

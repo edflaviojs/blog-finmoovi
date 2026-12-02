@@ -20,7 +20,7 @@ seo:
 
 ## O que é home broker  
 
-Um home broker é a plataforma que permite comprar e vender ações, fundos imobiliários, ETFs e outros ativos diretamente da sua casa, usando o computador ou o celular. Pense nele como a “loja virtual” da bolsa de valores: você entra, escolhe o que quer, coloca a ordem e, em poucos segundos, a operação é executada. Não precisa mais ligar para um corretor ou ir a uma agência; tudo acontece online, em tempo real.  
+Um home broker é a plataforma que permite comprar e vender ações, [fundos imobiliários](/glossario/fundos-imobiliarios), ETFs e outros ativos diretamente da sua casa, usando o computador ou o celular. Pense nele como a “loja virtual” da [bolsa de valores](/glossario/bolsa-de-valores): você entra, escolhe o que quer, coloca a ordem e, em poucos segundos, a operação é executada. Não precisa mais ligar para um corretor ou ir a uma agência; tudo acontece online, em tempo real.  
 
 ![O que é home broker  ](/images/glossario/home-broker-inline-1.webp)
 
@@ -56,12 +56,12 @@ Depois de confirmar a ordem, o sistema verifica se há saldo suficiente na sua c
 
 ## Como usar o home broker com o FinMoovi  
 
-O FinMoovi não é só um app de controle de gastos; ele tem funcionalidades que deixam a experiência de investir ainda mais tranquila.  
+O FinMoovi não é só um app de [controle de gastos](/glossario/controle-de-gastos); ele tem funcionalidades que deixam a experiência de investir ainda mais tranquila.  
 
 - **Captura inteligente:** ao receber um comprovante de compra de ação (ou um extrato da corretora), basta tirar uma foto ou gravar a voz. O app reconhece os números, data e valor e já categoriza como “Investimento – Compra de Ações”.  
 - **Multimoeda:** se você compra ativos em diferentes moedas (por exemplo, ações nos EUA em dólares ou ETFs europeus em euros), o FinMoovi converte tudo para a sua moeda base, permitindo comparar o desempenho de forma clara.  
-- **Fluxo de caixa e relatórios:** todas as entradas e saídas de dinheiro, inclusive as operações de compra e venda, entram automaticamente no seu fluxo de caixa. Você pode gerar relatórios mensais que mostram quanto do seu dinheiro está investido versus quanto está disponível para despesas do dia a dia.  
-- **Planejamento mensal / metas:** defina uma meta de aporte mensal (como “destinar o equivalente a dois aluguéis por mês para investimentos”) e o app avisa quando você está perto ou ultrapassou o limite.  
+- **[Fluxo de caixa](/glossario/fluxo-de-caixa) e relatórios:** todas as entradas e saídas de dinheiro, inclusive as operações de compra e venda, entram automaticamente no seu fluxo de caixa. Você pode gerar relatórios mensais que mostram quanto do seu dinheiro está investido versus quanto está disponível para despesas do dia a dia.  
+- **Planejamento mensal / metas:** defina uma meta de [aporte mensal](/ferramentas/simulador-investimento) (como “destinar o equivalente a dois aluguéis por mês para investimentos”) e o app avisa quando você está perto ou ultrapassou o limite.  
 - **Cartões de crédito / fatura:** se você usa o cartão para pagar corretagem ou taxas, o FinMoovi traz a fatura e mostra o impacto no seu orçamento.  
 - **Modo compras:** crie uma lista de ativos que quer adquirir, veja o total em tempo real (incluindo taxas) e receba alertas se o preço mudar antes de confirmar a ordem.  
 - **Lembretes / alertas de saldo:** receba notificações quando o saldo da conta de corretora ficar abaixo de um valor que você definiu, evitando surpresas.  
@@ -75,7 +75,7 @@ O FinMoovi não é só um app de controle de gastos; ele tem funcionalidades que
 
 ## Estratégias para iniciantes  
 
-- **Comece pequeno:** invista o equivalente a um aluguel por mês. Assim você aprende sem arriscar muito.  
+- **Comece pequeno:** invista o equivalente a um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) por mês. Assim você aprende sem arriscar muito.  
 - **Diversifique:** não coloque todo o dinheiro em uma única ação; espalhe entre ações, ETFs e fundos imobiliários para reduzir riscos.  
 - **Reavalie mensalmente:** use os relatórios do FinMoovi para ver como está o desempenho dos seus investimentos e ajuste a estratégia se necessário.  
 

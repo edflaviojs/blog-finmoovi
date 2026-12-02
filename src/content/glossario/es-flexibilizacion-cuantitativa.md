@@ -19,10 +19,10 @@ seo:
 ---
 
 ## El problema que sientes al ver tu dinero desaparecer
-¿Te ha pasado que al final del mes ya no sabes en qué se fue todo? Pagas el alquiler, la luz, el supermercado y, de repente, el saldo de tu cuenta parece haber desaparecido como por arte de magia. Esa sensación de incertidumbre es más común de lo que crees, y a menudo está relacionada con decisiones macroeconómicas que ni siquiera imaginamos, como la **flexibilización cuantitativa**.
+¿Te ha pasado que al final del mes ya no sabes en qué se fue todo? Pagas el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026), la luz, el supermercado y, de repente, el saldo de tu cuenta parece haber desaparecido como por arte de magia. Esa sensación de incertidumbre es más común de lo que crees, y a menudo está relacionada con decisiones macroeconómicas que ni siquiera imaginamos, como la **flexibilización cuantitativa**.
 
 ## ¿Qué es la flexibilización cuantitativa y por qué te afecta?
-La flexibilización cuantitativa (en inglés, quantitative easing, QE) es una herramienta que usan los bancos centrales cuando la economía está débil. En lugar de bajar más los intereses (porque ya están muy bajos), imprimen dinero digitalmente y lo compran en forma de bonos del gobierno u otros activos. Así, inyectan liquidez al sistema para que los bancos tengan más fondos y, en teoría, presten más a empresas y consumidores.
+La flexibilización cuantitativa (en inglés, quantitative easing, QE) es una herramienta que usan los bancos centrales cuando la [economía](/es/glossario/es-economia) está débil. En lugar de bajar más los intereses (porque ya están muy bajos), imprimen dinero digitalmente y lo compran en forma de bonos del gobierno u otros activos. Así, inyectan liquidez al sistema para que los bancos tengan más fondos y, en teoría, presten más a empresas y consumidores.
 
 ![El problema que sientes al ver tu dinero desaparecer](/images/glossario/quantitative-easing-inline-1.webp)
 
@@ -35,8 +35,8 @@ FinMoovi es como ese amigo que siempre tiene la hoja de cálculo perfecta a mano
 
 - **Captura inteligente:** toma una foto del recibo o graba una voz y la app lo categoriza al instante.
 - **Multimoneda:** maneja gastos en cualquier moneda sin complicaciones.
-- **Flujo de caja e informes:** visualiza ingresos y egresos en gráficos claros.
-- **Planificación mensual y metas:** define cuánto quieres ahorrar para ese viaje o para un fondo de emergencia.
+- **[Flujo de caja](/es/glossario/es-flujo-de-caja) e informes:** visualiza ingresos y egresos en gráficos claros.
+- **Planificación mensual y metas:** define cuánto quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) para ese viaje o para un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia).
 - **Tarjetas de crédito y facturas:** registra cada compra y recibe alertas de vencimiento.
 - **Modo compras:** crea listas y ve el total en tiempo real mientras vas al súper.
 - **Recordatorios y alertas de saldo:** avisan cuando estás cerca del límite que te has propuesto.
@@ -56,7 +56,7 @@ FinMoovi es como ese amigo que siempre tiene la hoja de cálculo perfecta a mano
 ## Qué observar en los indicadores económicos
 Aunque no seas economista, hay tres señales que puedes seguir desde la app o cualquier noticia financiera:
 
-- **Tasa de inflación:** si sube, el precio de un café al día puede costar el doble en pocos meses.
+- **Tasa de [inflación](/es/glossario/es-inflacion):** si sube, el precio de un café al día puede costar el doble en pocos meses.
 - **Tipo de cambio:** la QE suele devaluar la moneda local; si viajas, revisa la conversión en la sección multimoneda.
 - **Tasa de interés de los préstamos:** cuando la QE está activa, los bancos pueden ofrecer créditos más baratos, pero también pueden subir las comisiones por riesgo.
 

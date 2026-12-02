@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["sprint financeiro","fechar o ano no azul","controle de despesas","metas de caixa","FinMoovi","planejamento de fim de ano","desafio de 30 dias","metas financeiras fim de ano"]
 author: "FinMoovi"
 publishedAt: 2026-08-28
+updatedAt: 2026-12-02
 readingTime: 7
 featured: false
 translationKey: "sprint-financeiro-como-usar-os-ultimos-100-dias-para-fechar"
