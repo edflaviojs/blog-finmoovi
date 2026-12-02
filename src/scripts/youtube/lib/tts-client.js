@@ -23,6 +23,7 @@
  */
 
 import { medir } from '../../lib/medidor.js';
+import { limiteLongo, segundosDeEspera } from '../../lib/limite-groq.js';
 
 // Voz padrão por provedor. `edge` usa nomes de voz da Microsoft (`pt-BR-<Nome>Neural`);
 // `azure` idem; `piper` usa o caminho do modelo .onnx (via env).
@@ -304,26 +305,44 @@ export async function transcribeWords(audioBuffer, { language = 'pt', ext = 'mp3
   return words.map((w) => ({ word: w.word, start: w.start, end: w.end }));
 }
 
+/**
+ * 02/12/2026: 429 POR MINUTO = esperar e repetir no Groq, nunca saltar para a Together.
+ * Medido no vídeo longo de 01/12: 17 cenas levaram 429 "requests per minute (RPM)" e
+ * caíram na Together, que devolve o texto SEM os tempos das palavras (falas por cima de
+ * falas, 25/10). A 14/12/2026 o Groq grátis desce para 10 pedidos por minuto, e o longo
+ * faz ~70 seguidos. Limite por HORA ou por DIA não se espera: segue para a reserva.
+ */
+const TENTATIVAS_WHISPER_429 = 5;
+
 async function transcreverNoGroq(audioBuffer, { language, ext }) {
-  const fd = new FormData();
-  fd.append('file', new Blob([audioBuffer]), `audio.${ext}`);
-  fd.append('model', 'whisper-large-v3-turbo');
-  fd.append('language', language);
-  fd.append('response_format', 'verbose_json');
-  fd.append('timestamp_granularities[]', 'word');
-  const res = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${process.env.GROQ_API_KEY}` },
-    body: fd,
-    signal: AbortSignal.timeout(120000),
-  });
-  if (!res.ok) {
+  for (let tentativa = 1; ; tentativa++) {
+    const fd = new FormData();
+    fd.append('file', new Blob([audioBuffer]), `audio.${ext}`);
+    fd.append('model', 'whisper-large-v3-turbo');
+    fd.append('language', language);
+    fd.append('response_format', 'verbose_json');
+    fd.append('timestamp_granularities[]', 'word');
+    const res = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${process.env.GROQ_API_KEY}` },
+      body: fd,
+      signal: AbortSignal.timeout(120000),
+    });
+    if (res.ok) {
+      medir({ fornecedor: 'groq', tipo: 'voz', modelo: 'whisper-large-v3-turbo', unidades: Math.max(1, Math.round(audioBuffer.length / 1024)) });
+      const data = await res.json();
+      return (data.words || []).map((w) => ({ word: w.word, start: w.start, end: w.end }));
+    }
+    const texto = await res.text().catch(() => '');
     medir({ fornecedor: 'groq', tipo: 'voz', modelo: 'whisper-large-v3-turbo', falhou: true });
-    throw new Error(`HTTP ${res.status}: ${(await res.text().catch(() => '')).slice(0, 200)}`);
+    if (res.status === 429 && !limiteLongo(texto) && tentativa < TENTATIVAS_WHISPER_429) {
+      const espera = segundosDeEspera(res.headers, tentativa);
+      console.log(`  ⏳ Whisper do Groq: limite por minuto (429). Espero ${espera}s e tento de novo (${tentativa}/${TENTATIVAS_WHISPER_429}).`);
+      await new Promise((r) => setTimeout(r, espera * 1000));
+      continue;
+    }
+    throw new Error(`HTTP ${res.status}: ${texto.slice(0, 200)}`);
   }
-  medir({ fornecedor: 'groq', tipo: 'voz', modelo: 'whisper-large-v3-turbo', unidades: Math.max(1, Math.round(audioBuffer.length / 1024)) });
-  const data = await res.json();
-  return (data.words || []).map((w) => ({ word: w.word, start: w.start, end: w.end }));
 }
 
 // Auto-teste manual: `node src/scripts/youtube/lib/tts-client.js "frase" out`

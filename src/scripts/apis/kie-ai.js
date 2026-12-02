@@ -11,6 +11,7 @@ import { FACT_GUARD_PROMPT } from '../lib/fact-guard.js';
 import { CURRENT_YEAR } from '../lib/year-guard.js';
 import { postCoreRules, seedKeywordRules } from '../lib/prompt-post.js';
 import { medir, fichasDaResposta } from '../lib/medidor.js';
+import { limiteLongo, segundosDeEspera } from '../lib/limite-groq.js';
 
 // Provedores de geração de texto (todos compatíveis com a API OpenAI), em
 // ordem de prioridade/fallback. Cada um se auto-habilita conforme as
@@ -21,7 +22,7 @@ export { generateCoverImage, generateCoverImageSync, generateInlineImage };
 
 /**
  * Retorna a lista ordenada de provedores de texto habilitados.
- * Ordem = prioridade de fallback: Cerebras → Groq → NVIDIA → Gemini → Cloudflare.
+ * Ordem = prioridade de fallback: Cerebras → Groq → NVIDIA → Gemini → Groq 20b → Cloudflare.
  * Um provedor só entra na lista se suas credenciais existirem — assim,
  * adicionar/remover um secret ativa/desativa o provedor sem mudar código.
  */
@@ -115,6 +116,23 @@ function getTextProviders() {
       url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
       apiKey: process.env.GEMINI_API_KEY,
       model: process.env.GEMINI_TEXT_MODEL || 'gemini-3.1-flash-lite',
+    });
+  }
+
+  // 4b. Groq, IRMÃO PEQUENO (openai/gpt-oss-20b), 02/12/2026.
+  //    A 14/12/2026 o Groq grátis passa a 100 pedidos por dia POR MODELO, e a 01/12
+  //    os robôs fizeram 166 ao gpt-oss-120b. Outro modelo tem os SEUS 100 pedidos.
+  //    Fica DEPOIS do Gemini, de propósito: escreve pior que o 120b, e um escritor
+  //    fraco à frente faz as travas reprovar e repetir (ver a nota da NVIDIA acima).
+  //    Aqui só entra quando o 120b, a NVIDIA e o Gemini já não deram; antes da
+  //    Cloudflare, que é a mais fraca. Mesma família: leva o mesmo 'low' de raciocínio.
+  if (groqKey) {
+    providers.push({
+      name: 'groq-20b',
+      url: 'https://api.groq.com/openai/v1/chat/completions',
+      apiKey: groqKey,
+      model: process.env.GROQ_TEXT_MODEL_2 || 'openai/gpt-oss-20b',
+      tpmLimit: 8000,
     });
   }
 
@@ -294,6 +312,13 @@ function provedoresDoKie(papel, servico) {
 const contasFechadas = new Set();
 
 /**
+ * Provedores que já disseram "429 por HORA ou por DIA" nesta corrida (02/12/2026).
+ * Esperar não adianta: o limite só volta daqui a horas. Saltam-se logo, sem os 20 s
+ * de espera em cada pedido. Ver `lib/limite-groq.js`.
+ */
+const esgotadosNaCorrida = new Set();
+
+/**
  * O provedor recusou por conta/chave, e não por avaria ou excesso de pedidos?
  *   401 chave inválida · 402 sem créditos · 403 sem permissão
  * Nenhum destes muda de resposta por se tentar outra vez a seguir.
@@ -431,6 +456,11 @@ export async function generateText(prompt, options = {}) {
       console.log(`⏭️ ${provider.name}: congestionado há pouco — descansa mais ${faltam} min, segue o próximo.`);
       continue;
     }
+    if (esgotadosNaCorrida.has(provider.name)) {
+      errors.push(`${provider.name}: pulado, limite do dia/hora já atingido nesta corrida`);
+      console.log(`⏭️ ${provider.name}: limite do dia/hora atingido, segue o próximo.`);
+      continue;
+    }
     if (contasFechadas.has(provider.name)) {
       errors.push(`${provider.name}: pulado — já recusou por conta/chave nesta corrida`);
       console.log(`⏭️ ${provider.name}: pulado — já recusou por conta/chave nesta corrida.`);
@@ -447,6 +477,9 @@ export async function generateText(prompt, options = {}) {
      * quase sempre e o pago não servia para nada.
      */
     const maxTentativas = provider.insistir || retries;
+    // 429 POR MINUTO passa em segundos (o Groq grátis fica em 10 pedidos/minuto a
+    // 14/12/2026): até 4 tentativas no MESMO modelo, esperando o que o servidor pede.
+    const tentativas429 = Math.max(maxTentativas, 4);
 
     // Orçamento por requisição: provedores com tier de tokens-por-minuto contam
     // prompt + max_tokens contra o MESMO teto. Estimar antes evita queimar uma
@@ -467,7 +500,7 @@ export async function generateText(prompt, options = {}) {
       }
     }
 
-    for (let attempt = 1; attempt <= maxTentativas; attempt++) {
+    for (let attempt = 1; attempt <= tentativas429; attempt++) {
       let response;
       try {
         // Cada família fala a sua língua. A do Claude no kie.ai exige `max_tokens`,
@@ -590,11 +623,23 @@ export async function generateText(prompt, options = {}) {
         break; // resposta vazia → próximo provedor
       }
 
-      if (response.status === 429 && attempt < maxTentativas) {
-        const wait = Math.ceil(20 * attempt);
-        console.log(`⏳ ${provider.name}: rate limit (429). Aguardando ${wait}s (tentativa ${attempt}/${maxTentativas})...`);
-        await new Promise(r => setTimeout(r, wait * 1000));
-        continue; // retenta o MESMO provedor
+      if (response.status === 429) {
+        // O corpo diz QUAL limite foi: por minuto (esperar e repetir) ou por hora/dia (saltar).
+        const texto429 = await response.text().catch(() => '');
+        const longo = limiteLongo(texto429);
+        if (!longo && attempt < tentativas429) {
+          const wait = segundosDeEspera(response.headers, attempt);
+          console.log(`⏳ ${provider.name}: rate limit (429). Aguardando ${wait}s (tentativa ${attempt}/${tentativas429})...`);
+          await new Promise(r => setTimeout(r, wait * 1000));
+          continue; // retenta o MESMO provedor
+        }
+        if (longo) esgotadosNaCorrida.add(provider.name);
+        errors.push(`${provider.name}: HTTP 429 ${texto429.slice(0, 200)}`);
+        medir({ fornecedor: provider.name, tipo: 'texto', modelo: useModel, falhou: true });
+        console.log(longo
+          ? `⚠️ ${provider.name}: limite do dia/hora atingido (429), não volta a ser tentado nesta corrida.`
+          : `⚠️ ${provider.name}: 429 depois de ${tentativas429} tentativas, tentando próximo provedor...`);
+        break;
       }
       // Avaria do fornecedor (5xx): retentar o MESMO, e depressa. Só para quem declara
       // `insistir` — ou seja, hoje só o pago. Nos gratuitos um 5xx continua a saltar
