@@ -3838,5 +3838,53 @@
     "target": "https://www.investopedia.com/terms/f/financial-dashboard.asp",
     "status": "no-endpoint",
     "sentAt": "2026-11-26T22:50:10.500Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/como-planejar-suas-financas-para-2026-em-5-passos-simples/",
+    "target": "https://www.investopedia.com/personal-finance/budgeting/",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.392Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/como-planejar-suas-financas-para-2026-em-5-passos-simples/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.600Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-how-to-plan-your-finances-for-2026-in-5-simple-steps/",
+    "target": "https://www.investopedia.com/personal-finance/budgeting/",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.694Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-how-to-plan-your-finances-for-2026-in-5-simple-steps/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.716Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-como-planificar-tus-finanzas-para-2026-en-5-pasos-simples/",
+    "target": "https://www.investopedia.com/personal-finance/budgeting/",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.788Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-como-planificar-tus-finanzas-para-2026-en-5-pasos-simples/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.814Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-excel-vs-apps-de-finanzas-pros-y-contras-para-el-dia-a-dia/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.836Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/excel-vs-apps-de-financas-pros-e-contras-para-o-dia-a-dia/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-02T12:16:34.857Z"
   }
 ]
