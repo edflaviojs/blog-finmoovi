@@ -47,8 +47,10 @@
       "data": "2026-11-20",
       "titulo": "Desligar o e-mail dos posts da semana",
       "texto": "Desde 09/11 os posts da semana chegam como tarefa no Apexi Team, e o e-mail de segunda ficou 2 semanas como reserva. Se as duas tarefas (semanas 46 e 47) chegaram certas ao Team, é hora de desligar o e-mail: pedir ao Claude no terminal do FinMoovi para tirar o envio do posts-semana.js.",
-      "feito": false,
-      "criadoEm": "2026-11-06"
+      "feito": true,
+      "criadoEm": "2026-11-06",
+      "fechadoEm": "2026-12-02",
+      "desfecho": "Feito a 02/12/2026: posts-semana.js manda só a tarefa ao Team; o e-mail só sai se o Team falhar. Atenção: o robô está desligado à mão desde 25/11 e só volta com o pode do Ed (regra do Team de 26/11)."
     },
     {
       "data": "2026-11-23",

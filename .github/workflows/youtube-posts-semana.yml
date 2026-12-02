@@ -83,7 +83,8 @@ jobs:
 
       # Só sai depois de a página NOVA estar no ar (até 20 min à espera). Se não ficar,
       # o e-mail sai na mesma, com os textos todos, e diz que a página falhou.
-      - name: Mandar a tarefa ao Apexi Team e o e-mail
+      # 02/12/2026: só a tarefa no Team; o e-mail só sai se o Team falhar.
+      - name: Mandar a tarefa ao Apexi Team (e-mail só se o Team falhar)
         if: github.event.inputs.ensaio != 'true'
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

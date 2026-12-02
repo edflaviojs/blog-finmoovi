@@ -31,8 +31,8 @@
  * ♦ 06/11/2026: A TAREFA NO APEXI TEAM, pedido do dono: *«Quero que os robôs do FinMoovi
  * mandem as tarefas para lá, em vez de só por email.»* O `--enviar` manda também a tarefa
  * dos posts; é UMA por semana, `finmoovi-posts-<ano>-w<semana>`, com um passo por post
- * e vários botões «Copiar» em cada um (desde 17/11/2026, ver `montarTarefaDosPosts`). O e-mail continua a sair
- * SEMPRE, como reserva, até 20/11/2026 (há um lembrete para o desligar).
+ * e vários botões «Copiar» em cada um (desde 17/11/2026, ver `montarTarefaDosPosts`). Desde
+ * 02/12/2026 o e-mail só sai se o Team falhar (ver `enviarDoArquivo`).
  */
 
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -572,19 +572,25 @@ async function main() {
   await enviarDoArquivo();
 }
 
-/** Lê o que `--escrever` deixou, espera a página nova estar no ar, e manda o e-mail. */
+/**
+ * Lê o que `--escrever` deixou e manda a tarefa ao Apexi Team.
+ * ♦ 02/12/2026: o e-mail de reserva DESLIGOU-SE, como combinado a 06/11 (w46 e w47 certas
+ * no Team, w48 conferida). Só sai se o Team FALHAR, para os posts da semana nunca se
+ * perderem em silêncio.
+ */
 async function enviarDoArquivo() {
   const d = JSON.parse(readFileSync(SAIDA, 'utf-8'));
+  const segunda = new Date(d.segunda);
+  const tarefa = montarTarefaDosPosts(d.posts, d.anterior, d.proximo, segunda);
+  const r = await mandarTarefa(tarefa);
+  if (r.ok) {
+    console.log(`🤖 Apexi Team: tarefa ${tarefa.chave_unica} ${r.criada ? 'criada' : 'atualizada'} (${tarefa.passos.length} passos). Sem e-mail.`);
+    return;
+  }
+  console.log(`⚠️ Apexi Team falhou (${r.erro}): vai o e-mail de emergência.`);
   console.log(`⏳ à espera de ${PAGINA_URL} com a marca ${d.geradoEm}…`);
   const pronta = await esperarPagina(d.geradoEm);
   console.log(pronta ? '✅ a página nova está no ar.' : '⚠️ a página não ficou pronta, o e-mail segue só com os textos.');
-  const segunda = new Date(d.segunda);
-  // O Team primeiro; falhe ou não, o e-mail sai a seguir (reserva até 20/11/2026).
-  const tarefa = montarTarefaDosPosts(d.posts, d.anterior, d.proximo, segunda);
-  const r = await mandarTarefa(tarefa);
-  console.log(r.ok
-    ? `🤖 Apexi Team: tarefa ${tarefa.chave_unica} ${r.criada ? 'criada' : 'atualizada'} (${tarefa.passos.length} passos)`
-    : `⚠️ Apexi Team falhou (o e-mail segue na mesma): ${r.erro}`);
   const email = montarEmail(d.posts, d.anterior, d.proximo, segunda, pronta);
   await enviar(email);
   console.log(`📧 enviado para ${PARA}: ${email.subject}`);
