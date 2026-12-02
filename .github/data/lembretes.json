@@ -15,15 +15,19 @@
       "data": "2026-11-07",
       "titulo": "Conferir os robôs com nome novo e fazer o lote 3b",
       "texto": "Em 06/11 os nomes de 27 robôs trocaram o travessão por «·». Conferir em GitHub > Actions se «Capas · varrer» (19h30 BR de 06/11) e «Multipost · Vigia das redes» (01h BR de 07/11) rodaram sozinhos e ficaram verdes. Se sim, pedir ao Claude no terminal do FinMoovi: «faça o lote 3b» (os 8 robôs que publicam). Tudo descrito em docs/DIVIDA.md, item B5.",
-      "feito": false,
-      "criadoEm": "2026-11-06"
+      "feito": true,
+      "criadoEm": "2026-11-06",
+      "fechadoEm": "2026-12-02",
+      "desfecho": "Feito a 16/11/2026 (commit c348f825): 35 de 35 robôs sem travessão."
     },
     {
       "data": "2026-11-09",
       "titulo": "Conferir a 1ª tarefa dos posts no Apexi Team",
       "texto": "Hoje de madrugada o robô dos posts manda a tarefa «Agendar os 6 posts da semana (09/11)» ao Team, com 10 passos: 6 posts e 4 imagens, prazo 12h. Conferir que chegou certa e que o e-mail de reserva também chegou. Se faltar alguma coisa, avisar o Claude.",
-      "feito": false,
-      "criadoEm": "2026-11-06"
+      "feito": true,
+      "criadoEm": "2026-11-06",
+      "fechadoEm": "2026-12-02",
+      "desfecho": "Conferida: a tarefa de 09/11 e a de 16/11 (w47) chegaram certas ao Team."
     },
     {
       "data": "2026-11-13",
@@ -50,8 +54,10 @@
       "data": "2026-11-23",
       "titulo": "Conferir a 1ª tarefa dos posts no formato novo",
       "texto": "Desde 18/11 a tarefa dos posts chega com uma caixa por post e vários botões Copiar (texto, prompt do Meta AI, pergunta e cada opção). A enquete de terça leva imagem, a de sexta é só de texto. Pedir ao Claude no terminal do FinMoovi para conferir a semana 48 (finmoovi-posts-2026-w48): 6 caixas, títulos com o dia e as 12h, no nome do Matheus.",
-      "feito": false,
-      "criadoEm": "2026-11-18"
+      "feito": true,
+      "criadoEm": "2026-11-18",
+      "fechadoEm": "2026-12-02",
+      "desfecho": "Conferida a 02/12/2026: finmoovi-posts-2026-w48 chegou a 23/11 com 6 caixas, títulos com o dia e as 12h (enquete com imagem na terça, só texto na sexta). O dono da tarefa escolhe-se do lado do Team (Matheus desde 16/11)."
     }
   ]
 }
