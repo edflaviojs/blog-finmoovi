@@ -22,5 +22,11 @@
     "runId": "46496357974",
     "producedAt": "2026-11-30T19:37:33.443Z",
     "artifact": "short-derivativos"
+  },
+  {
+    "fileSlug": "custo-de-oportunidade",
+    "runId": "46800495010",
+    "producedAt": "2026-12-02T03:15:14.589Z",
+    "artifact": "short-custo-de-oportunidade"
   }
 ]
