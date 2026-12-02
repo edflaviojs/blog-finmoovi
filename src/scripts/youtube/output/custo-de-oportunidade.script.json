@@ -1,0 +1,220 @@
+{
+  "slug": "custo-de-oportunidade",
+  "term": "custo de oportunidade",
+  "category": "basico",
+  "keyword": "oportunidade",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Sabe o que você perde toda vez que gasta *trezentos reais num tênis*?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "duas-portas",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Sabe o que você perde toda vez que gasta trezentos reais num tênis? A outra coisa que ia fazer com eles. Isso tem nome. Custo de oportunidade.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "perde",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "coisa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          }
+        },
+        {
+          "anchor": "Custo",
+          "visual": {
+            "type": "statement",
+            "text": "Custo de oportunidade"
+          },
+          "sfx": "typewriter"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O nome ninguém ensina, mas o senhor já sentiu. O tênis novo ou a viagem. O turno extra ou a noite com a família.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "senhor",
+          "visual": {
+            "type": "icon",
+            "icon": "mind"
+          }
+        },
+        {
+          "anchor": "tênis",
+          "visual": {
+            "type": "statement",
+            "text": "Tênis novo × viagem"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "turno",
+          "visual": {
+            "type": "statement",
+            "text": "Turno extra × família"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E aquilo que o senhor deixou de lado também custa. Só que não aparece na fatura. Aquele tênis levou a viagem inteira junto.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "deixou",
+          "visual": {
+            "type": "statement",
+            "text": "O que ficou de lado também custa"
+          }
+        },
+        {
+          "anchor": "aparece",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "levou",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu botei esse tênis no FinMoovi, do lado da meta da viagem. Os trezentos reais saíram direto do que faltava pra ela.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "esse",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Tênis de R$ 300 ao lado da meta da viagem"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "– R$ 300"
+          }
+        },
+        {
+          "anchor": "faltava",
+          "visual": {
+            "type": "statement",
+            "text": "Saiu da meta"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o que a sua compra tá tirando da sua meta? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "meta",
+          "visual": {
+            "type": "icon",
+            "icon": "target"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Quando você escolhe uma coisa, paga com a outra que deixou de fazer. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "escolhe",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          }
+        },
+        {
+          "anchor": "deixou",
+          "visual": {
+            "type": "statement",
+            "text": "Toda escolha tem um preço"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que sua compra tira da meta",
+    "target": "app"
+  },
+  "totalDurationSec": 51.5
+}
