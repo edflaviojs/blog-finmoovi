@@ -23,7 +23,7 @@
     "dir": "posts",
     "severity": 3,
     "issues": {
-      "currency": 6,
+      "currency": 8,
       "brInstitutions": [],
       "brProducts": [
         "CDB",
