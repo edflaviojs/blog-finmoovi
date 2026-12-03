@@ -4554,8 +4554,43 @@
           "titulo": "Onde encontrar os convidados"
         }
       ]
+    },
+    {
+      "videoId": "SHiUxlhZryU",
+      "title": "El camino a la demanda: ¿Qué pasa cuando ignoras tu deuda?",
+      "channel": "Rolando Nunez",
+      "duracaoSeg": 1566,
+      "idioma": "es",
+      "viewsPerDay": 6535,
+      "vistoEm": "2026-12-03",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "¿Qué ocurre si dejas de pagar tu tarjeta?"
+        },
+        {
+          "seg": 73,
+          "titulo": "Primeros pasos: El retraso inicial"
+        },
+        {
+          "seg": 206,
+          "titulo": "El punto de inflexión: Los 30 días"
+        },
+        {
+          "seg": 438,
+          "titulo": "Entre el día 90 y 150: La gestión interna"
+        },
+        {
+          "seg": 533,
+          "titulo": "El temido Charge Off: ¿Qué significa realmente?"
+        },
+        {
+          "seg": 912,
+          "titulo": "Demandas, embargos y el fallo por defecto"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-01T22:04:48.707Z",
-  "total": 78
+  "atualizadoEm": "2026-12-03T03:18:51.487Z",
+  "total": 79
 }
