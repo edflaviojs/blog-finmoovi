@@ -1,0 +1,229 @@
+{
+  "slug": "kw-corte-r-30-no-seu-mercadinho-semanal",
+  "term": "Corte R$30 no seu mercadinho semanal",
+  "category": "mindset",
+  "keyword": "mercadinho",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Quanto você joga fora por semana só porque compra *sempre a mesma marca* no mercadinho?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quanto você joga fora por semana só porque compra sempre a mesma marca no mercadinho? Eu fiz duas listas de compras, a de sempre e a esperta, e a diferença deu trinta reais.",
+      "durationSec": 12.7,
+      "shots": [
+        {
+          "anchor": "joga",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "sempre",
+          "visual": {
+            "type": "statement",
+            "text": "Sempre a mesma marca?"
+          }
+        },
+        {
+          "anchor": "listas",
+          "visual": {
+            "type": "list",
+            "text": "Lista de sempre x lista esperta"
+          }
+        },
+        {
+          "anchor": "trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Trinta reais somem no meio da correria. Você pega a marca de sempre, o arroz de cinco quilos e vai pro caixa.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "somem",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        },
+        {
+          "anchor": "pega",
+          "visual": {
+            "type": "statement",
+            "text": "Marca de sempre, no automático"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Esse jeito custa trinta reais a mais por semana. Em quatro semanas, são cento e vinte reais que saem do seu bolso.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30 a mais"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "quatro",
+          "visual": {
+            "type": "statement",
+            "text": "4 semanas"
+          }
+        },
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 120,
+            "prefix": "R$"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "saem",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei as duas listas no FinMoovi e ele me mostrou três trocas. Marca genérica, leve dois e pague um, e arroz com feijão.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "duas",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "As duas listas lado a lado com as 3 trocas sugeridas"
+          }
+        },
+        {
+          "anchor": "genérica",
+          "visual": {
+            "type": "statement",
+            "text": "Marca genérica"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "statement",
+            "text": "Leve 2, pague 1"
+          }
+        },
+        {
+          "anchor": "arroz",
+          "visual": {
+            "type": "icon",
+            "icon": "piggy"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver a sua lista? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.2,
+      "shots": [
+        {
+          "anchor": "Procura",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "dias",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "A marca de sempre custa trinta reais a mais por semana. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30 por semana"
+          }
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, dos outros"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja sua lista esperta no FinMoovi",
+    "target": "app"
+  },
+  "totalDurationSec": 50
+}
