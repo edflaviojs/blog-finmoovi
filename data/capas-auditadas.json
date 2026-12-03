@@ -6844,6 +6844,26 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-11-28"
+    },
+    "voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-2.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-03"
+    },
+    "voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-4.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-03"
+    },
+    "voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-6.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-03"
+    },
+    "voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-03"
     }
   },
   "corrigidas": {
@@ -7528,6 +7548,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1369,
-  "ultimaCorrida": "2026-12-02"
+  "totalAcervo": 1373,
+  "ultimaCorrida": "2026-12-03"
 }
