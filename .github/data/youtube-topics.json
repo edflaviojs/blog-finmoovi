@@ -927,6 +927,36 @@
       "glossaryRef": "economia-de-energia",
       "status": "pending",
       "sourceKeyword": "para economizar energia funciona"
+    },
+    {
+      "id": "kw-quanto-voce-perde-na-ducha-3-vazamentos-que-custam-r-150-ano",
+      "theme": "Quanto você perde na ducha? 3 vazamentos que custam R$150/ano",
+      "angle": "Mostro um banheiro comum, descubro três vazamentos fáceis de ignorar e calculo o gasto anual em reais, provoco o espectador a checar o próprio chuveiro antes que o bolso sofra.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "economia-de-agua",
+      "status": "pending",
+      "sourceKeyword": "maneiras de como economizar água"
+    },
+    {
+      "id": "kw-como-eu-ganhei-r-500-de-volta-com-apps-de-cashback",
+      "theme": "Como eu ganhei R$500 de volta com apps de cashback",
+      "angle": "Mostro em 45 segundos o passo a passo que usei: escolher o app, cadastrar compras do dia a dia e ver o dinheiro cair na conta, provando que ele realmente me economiza",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "cashback",
+      "status": "pending",
+      "sourceKeyword": "me economiza"
+    },
+    {
+      "id": "kw-corte-r-30-no-seu-mercadinho-semanal",
+      "theme": "Corte R$30 no seu mercadinho semanal",
+      "angle": "Mostro, em 50 s, duas listas de compras: a normal e a esperta. Troco marcas caras por genéricos, uso promoções de 2‑por‑1 e substituo 5 kg de arroz por 3 kg + feijão, economizando R$30 sem perder qualidade. É um desafio rápido que o espectador pode replicar hoje mesmo.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "economia-no-mercado",
+      "status": "pending",
+      "sourceKeyword": "mercadinho economizar"
     }
   ]
 }
