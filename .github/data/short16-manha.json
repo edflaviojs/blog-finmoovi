@@ -16,5 +16,11 @@
     "runId": "46764907183",
     "producedAt": "2026-12-01T22:58:29.986Z",
     "artifact": "short-loop-conta-so-das-contas-ta-perdendo"
+  },
+  {
+    "fileSlug": "loop-pagar-a-vista-se-parar",
+    "runId": "47032520727",
+    "producedAt": "2026-12-03T04:07:09.345Z",
+    "artifact": "short-loop-pagar-a-vista-se-parar"
   }
 ]
