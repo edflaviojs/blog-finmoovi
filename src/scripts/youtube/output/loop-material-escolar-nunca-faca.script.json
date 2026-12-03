@@ -1,0 +1,118 @@
+{
+  "slug": "loop-material-escolar-nunca-faca",
+  "formato": "loop16",
+  "term": "O material escolar",
+  "category": "vida",
+  "keyword": "MATERIAL",
+  "valor": "R$ 550",
+  "situacao": "material-escolar",
+  "gancho": "nunca-faca",
+  "ganchoFamilia": "nunca faça",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "mochila-pedras",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Nunca faça isso com a lista da escola. Comigo foi ontem.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "escola",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Somei na calculadora. Quinhentos e cinquenta reais só de caderno e lápis.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Somei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "calculadora",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 550 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, eu quase passei tudo no cartão. Só que parei.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "quase",
+          "visual": {
+            "type": "statement",
+            "text": "Parei e fiz outra conta"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "passei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje confiro antes. Nunca faça igual, na lista da escola.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "confiro",
+          "visual": {
+            "type": "statement",
+            "text": "Lista na mão, confere antes"
+          }
+        },
+        {
+          "anchor": "igual",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

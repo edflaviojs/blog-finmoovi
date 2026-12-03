@@ -1348,5 +1348,11 @@
     "gancho": "se-parar",
     "turno": "manha",
     "em": "2026-12-03T04:05:39.582Z"
+  },
+  {
+    "situacao": "material-escolar",
+    "gancho": "nunca-faca",
+    "turno": "noite",
+    "em": "2026-12-03T04:08:03.319Z"
   }
 ]
