@@ -1,19 +1,5 @@
 {
   "dias": {
-    "2026-09-03": {
-      "Cloudflare Workers AI|visao": 83,
-      "cerebras|texto": 88870,
-      "Cloudflare Workers AI|imagem": 29,
-      "Groq|visao": 39894,
-      "together|voz": 497,
-      "kie/gpt-5-2|texto": 28868,
-      "cloudflare|texto": 1484,
-      "kie.ai|visao": 2561,
-      "groq|texto": 2292,
-      "Together.ai|imagem": 1,
-      "kie/gemini-3-pro|texto": 3010,
-      "kie/claude-sonnet-5|texto": 0
-    },
     "2026-09-04": {
       "Cloudflare Workers AI|visao": 88,
       "cerebras|texto": 46779,
@@ -1063,68 +1049,56 @@
       "manus|imagem": 19,
       "cerebras|texto": 0,
       "kie.ai|visao": 0
+    },
+    "2026-12-03": {
+      "groq|texto": 16767,
+      "groq|voz": 247,
+      "claude|texto": 15094,
+      "cerebras|texto": 0,
+      "kie.ai|visao": 0,
+      "nvidia|texto": 0
     }
   },
   "relatorio": {
-    "dia": "2026-12-01",
+    "dia": "2026-12-03",
     "horas": 24,
-    "geradoEm": "2026-12-01T23:43:33.611Z",
+    "geradoEm": "2026-12-03T04:50:30.591Z",
     "linhas": [
       {
         "fornecedor": "groq",
         "tipo": "texto",
-        "chamadas": 166,
+        "chamadas": 24,
         "recusas": 0,
-        "quanto": 54935,
+        "quanto": 16767,
         "unidade": "fichas",
         "custo": null,
-        "salto": 1.8083725610989103
+        "salto": 0.5805432035257282
       },
       {
         "fornecedor": "groq",
         "tipo": "voz",
-        "chamadas": 63,
-        "recusas": 17,
-        "quanto": 2568,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": 2.9751737835153924
-      },
-      {
-        "fornecedor": "together",
-        "tipo": "voz",
-        "chamadas": 17,
+        "chamadas": 8,
         "recusas": 0,
-        "quanto": 563,
+        "quanto": 247,
         "unidade": "unidades",
         "custo": null,
-        "salto": null
+        "salto": 0.29590963546123566
       },
       {
         "fornecedor": "claude",
         "tipo": "texto",
-        "chamadas": 5,
+        "chamadas": 4,
         "recusas": 0,
-        "quanto": 20575,
+        "quanto": 15094,
         "unidade": "fichas",
         "custo": null,
-        "salto": 0.1990395245992261
-      },
-      {
-        "fornecedor": "manus",
-        "tipo": "imagem",
-        "chamadas": 1,
-        "recusas": 0,
-        "quanto": 19,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": null
+        "salto": 0.1573689721374495
       },
       {
         "fornecedor": "cerebras",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 8,
+        "recusas": 9,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1139,19 +1113,26 @@
         "unidade": "unidades",
         "custo": null,
         "salto": null
+      },
+      {
+        "fornecedor": "nvidia",
+        "tipo": "texto",
+        "chamadas": 0,
+        "recusas": 20,
+        "quanto": 0,
+        "unidade": "unidades",
+        "custo": null,
+        "salto": null
       }
     ],
-    "alarmes": [
-      "groq"
-    ],
+    "alarmes": [],
     "custoTotal": 0,
     "semPreco": [
       "groq",
-      "together",
       "claude",
-      "manus",
       "cerebras",
-      "kie.ai"
+      "kie.ai",
+      "nvidia"
     ],
     "saldo": {
       "saldo": -0.54,
@@ -1160,5 +1141,5 @@
     },
     "saldoMotivo": null
   },
-  "atualizadoEm": "2026-12-01T23:43:33.611Z"
+  "atualizadoEm": "2026-12-03T04:50:30.591Z"
 }
