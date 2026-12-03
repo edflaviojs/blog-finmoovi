@@ -1342,5 +1342,11 @@
     "gancho": "ta-perdendo",
     "turno": "noite",
     "em": "2026-12-01T23:00:24.421Z"
+  },
+  {
+    "situacao": "pagar-a-vista",
+    "gancho": "se-parar",
+    "turno": "manha",
+    "em": "2026-12-03T04:05:39.582Z"
   }
 ]

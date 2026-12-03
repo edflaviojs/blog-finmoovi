@@ -1,0 +1,118 @@
+{
+  "slug": "loop-pagar-a-vista-se-parar",
+  "formato": "loop16",
+  "term": "Pagar à vista e pedir desconto",
+  "category": "vida",
+  "keyword": "DESCONTO",
+  "valor": "R$ 150",
+  "situacao": "pagar-a-vista",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "duas-portas",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de ter vergonha de perguntar? Comigo foi no balcão.",
+      "durationSec": 5.3,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "Vergonha de perguntar?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Perguntei o preço à vista. Saíram cento e cinquenta reais a menos.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Perguntei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "preço",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 150 só por perguntar"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, eu pagava cheio, caladinho, com vergonha.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "pagava",
+          "visual": {
+            "type": "statement",
+            "text": "Eu pagava cheio, calado"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "cheio",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "duas-portas"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Se você parar de ter vergonha, o desconto aparece.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "statement",
+            "text": "Sem vergonha, o desconto vem"
+          }
+        },
+        {
+          "anchor": "vergonha",
+          "visual": {
+            "type": "statement",
+            "text": "Vergonha de perguntar?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
