@@ -1,11 +1,5 @@
 [
   {
-    "fileSlug": "exportacao",
-    "runId": "46280009606",
-    "producedAt": "2026-11-29T15:48:06.503Z",
-    "artifact": "short-exportacao"
-  },
-  {
     "fileSlug": "derivativos",
     "runId": "46496357974",
     "producedAt": "2026-11-30T19:37:33.443Z",
