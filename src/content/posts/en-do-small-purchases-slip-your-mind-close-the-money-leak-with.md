@@ -3,6 +3,7 @@ title: "Do Small Purchases Slip Your Mind? Close the Money Leak With Voice Captu
 description: "Learn how to log tiny daily expenses by voice with FinMoovi and stop surprise holes in your budget."
 tickerHeadline: "The hidden hole at month‑end"
 image: "/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim.webp"
+imageAlt: "Brown leather notebook, silver coins, and calculator on a white marble surface."
 category: "ferramentas"
 locale: "en"
 tags: ["micro‑expenses","voice capture","expense tracking","FinMoovi","daily budgeting","automatic categorization","personal finance","quick logging","daily control","fast record","finmoovi"]

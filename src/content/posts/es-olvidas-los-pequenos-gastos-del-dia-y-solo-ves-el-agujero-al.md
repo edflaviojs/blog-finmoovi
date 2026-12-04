@@ -3,6 +3,7 @@ title: "¿Olvidas los pequeños gastos del día y solo ves el agujero al final d
 description: "Descubre cómo registrar microgastos por voz en FinMoovi y evita sorpresas en tu presupuesto."
 tickerHeadline: "El agujero que desaparece al final del m"
 image: "/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim.webp"
+imageAlt: "Cartera marrón, calculadora y monedas sobre superficie blanca con ramas de planta."
 category: "ferramentas"
 locale: "es"
 tags: ["microgastos","captura por voz","control de gastos","FinMoovi","presupuesto diario","categorización automática","finanzas personales","anotar gastos","control diario","registro rápido","finmoovi"]

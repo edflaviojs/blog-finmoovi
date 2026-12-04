@@ -3,6 +3,7 @@ title: "Você esquece as microcompras do dia e só vê o buraco no fim do mês?"
 description: "Descubra como registrar pequenas despesas por voz no FinMoivi e evitar surpresas no orçamento."
 tickerHeadline: "O buraco que some no fim do mês"
 image: "/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim.webp"
+imageAlt: "Caderno marrom, calculadora, moedas e ramos verdes sobre superfície branca de mármore."
 category: "ferramentas"
 locale: "pt"
 tags: ["microdespesas","captura por voz","controle de gastos","FinMoivi","orçamento diário","categorização automática","finanças pessoais","anotar gastos","controle diário","registro rápido","finmoovi"]
