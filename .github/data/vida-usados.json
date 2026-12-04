@@ -1354,5 +1354,11 @@
     "gancho": "nunca-faca",
     "turno": "noite",
     "em": "2026-12-03T04:08:03.319Z"
+  },
+  {
+    "situacao": "plano-de-saude-subiu",
+    "gancho": "voces-viram",
+    "turno": "manha",
+    "em": "2026-12-04T05:27:07.893Z"
   }
 ]

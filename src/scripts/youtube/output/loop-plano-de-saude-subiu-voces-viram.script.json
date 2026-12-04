@@ -1,0 +1,118 @@
+{
+  "slug": "loop-plano-de-saude-subiu-voces-viram",
+  "formato": "loop16",
+  "term": "O plano de saúde que subiu",
+  "category": "vida",
+  "keyword": "PLANO",
+  "valor": "R$ 240",
+  "situacao": "plano-de-saude-subiu",
+  "gancho": "voces-viram",
+  "ganchoFamilia": "vocês viram",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "bola-neve",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Gente, vocês viram que o plano reajustou? A carta chegou.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "vocês",
+          "visual": {
+            "type": "statement",
+            "text": "A carta do plano chegou"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "viram",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri, fiz a conta. Duzentos e quarenta reais a mais por mês.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Duzentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 240"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, comigo virou bola de neve. Todo aniversário ela cresce.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "statement",
+            "text": "O plano vira bola de neve"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "virou",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Você viu que o plano reajustou? Eu só vi a carta.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "plano",
+          "visual": {
+            "type": "statement",
+            "text": "Você viu o reajuste?"
+          }
+        },
+        {
+          "anchor": "reajustou",
+          "visual": {
+            "type": "statement",
+            "text": "A carta do plano chegou"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
