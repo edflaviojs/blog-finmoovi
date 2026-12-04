@@ -147,3 +147,8 @@ Yes. The multi‑currency feature automatically converts amounts using up‑to�
 
 **Where can I learn more about automated [personal finance](/en/posts/en-30-day-rule-for-purchases) management?**  
 Check out resources like [Investopedia](https://www.investopedia.com) and the OECD, which publish studies on the impact of technology on [personal finance](/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your).
+
+## See also
+
+If you're looking for **finmoovi.com**, see our more complete guide on the topic: [Mobills Alternative: Best Free Budget Apps Compared](/en/posts/en-5-alternatives-to-mobills-in-2026/)
+

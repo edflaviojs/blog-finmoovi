@@ -114,3 +114,8 @@ It exports CSV and PDF reports that can serve as a basis for your tax filing, bu
 ---  
 
 **Ready to organize your money? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you’ll have a clear view of where your money is going.**
+
+## See also
+
+If you're looking for **finmoovi.com alternatives**, see our more complete guide on the topic: [FinMoovi vs Manual Tracking: Which Is Better for Your Money?](/en/posts/en-finmoovi-vs-manual-tracking-which-is-better-for-your-money/)
+
