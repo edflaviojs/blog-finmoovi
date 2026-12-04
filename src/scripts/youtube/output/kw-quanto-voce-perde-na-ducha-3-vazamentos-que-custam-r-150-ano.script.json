@@ -1,0 +1,221 @@
+{
+  "slug": "kw-quanto-voce-perde-na-ducha-3-vazamentos-que-custam-r-150-ano",
+  "term": "Quanto você perde na ducha? 3 vazamentos que custam R$150/ano",
+  "category": "mindset",
+  "keyword": "ducha",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto a ducha do seu banheiro joga fora por ano sem você ver?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "ampulheta",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto a ducha do seu banheiro joga fora por ano sem você ver? Cento e cinquenta reais, e ninguém sentiu.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "ducha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        },
+        {
+          "anchor": "fora",
+          "visual": {
+            "type": "statement",
+            "text": "Sem você ver"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "Cento",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém sentiu"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "São três pingos caladinhos. O registro que não fecha, a mangueirinha e o cano atrás da parede.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "number",
+            "text": "3 pingos"
+          }
+        },
+        {
+          "anchor": "registro",
+          "visual": {
+            "type": "statement",
+            "text": "1. Registro que não fecha"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "mangueirinha",
+          "visual": {
+            "type": "statement",
+            "text": "2. Mangueirinha"
+          }
+        },
+        {
+          "anchor": "cano",
+          "visual": {
+            "type": "statement",
+            "text": "3. Cano na parede"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Gota por gota, as três juntas levam cento e cinquenta reais do seu bolso num ano. E você nunca ouviu.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "Gota",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        },
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 150,
+            "prefix": "R$"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "nunca",
+          "visual": {
+            "type": "statement",
+            "text": "Silêncio que custa caro"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei a conta de água no FinMoovi e ele me mostrou o mês que subiu sem eu ter tomado banho a mais.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "app",
+            "app": "extrato",
+            "note": "Conta de água lançada, mês com valor mais alto"
+          },
+          "sfx": "typewriter"
+        },
+        {
+          "anchor": "subiu",
+          "visual": {
+            "type": "statement",
+            "text": "O mês que subiu"
+          }
+        },
+        {
+          "anchor": "banho",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver a sua? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "A ducha te custa cento e cinquenta reais por ano, e quem confere o pingo não paga. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150/ano"
+          }
+        },
+        {
+          "anchor": "quem",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, dinheiro alheio"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra para onde sua água escorre",
+    "target": "app"
+  },
+  "totalDurationSec": 44.5
+}
