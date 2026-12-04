@@ -1,0 +1,118 @@
+{
+  "slug": "loop-gas-acabou-voces-viram",
+  "formato": "loop16",
+  "term": "O gás que acabou",
+  "category": "vida",
+  "keyword": "GÁS",
+  "valor": "R$ 130",
+  "situacao": "gas-acabou",
+  "gancho": "voces-viram",
+  "ganchoFamilia": "vocês viram",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "escorregao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Gente, vocês viram que o gás acaba no almoço de domingo? Comigo foi ontem.",
+      "durationSec": 4.95,
+      "shots": [
+        {
+          "anchor": "vocês",
+          "visual": {
+            "type": "statement",
+            "text": "O gás acabou no almoço"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "viram",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Comprei um botijão às pressas. Cento e trinta reais saíram do bolso.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Comprei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "botijão",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 130 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Agora eu separo um pouquinho todo mês.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "separo",
+          "visual": {
+            "type": "statement",
+            "text": "Agora separo um pouquinho"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "pouquinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Pro gás não acabar no almoço de domingo outra vez.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "acabar",
+          "visual": {
+            "type": "statement",
+            "text": "Almoço de domingo sem susto"
+          }
+        },
+        {
+          "anchor": "almoço",
+          "visual": {
+            "type": "statement",
+            "text": "O gás acabou no almoço"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

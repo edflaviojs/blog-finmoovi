@@ -1360,5 +1360,11 @@
     "gancho": "voces-viram",
     "turno": "manha",
     "em": "2026-12-04T05:27:07.893Z"
+  },
+  {
+    "situacao": "gas-acabou",
+    "gancho": "voces-viram",
+    "turno": "noite",
+    "em": "2026-12-04T06:00:31.188Z"
   }
 ]
