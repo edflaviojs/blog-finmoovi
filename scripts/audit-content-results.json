@@ -1849,6 +1849,21 @@
     }
   },
   {
+    "file": "en-do-small-purchases-slip-your-mind-close-the-money-leak-with.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "en-do-you-also-lose-track-of-where-your-money-went-at-the-end.md",
     "dir": "posts",
     "severity": 0,
@@ -10386,6 +10401,21 @@
   {
     "file": "es-offshore.md",
     "dir": "glossario",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-olvidas-los-pequenos-gastos-del-dia-y-solo-ves-el-agujero-al.md",
+    "dir": "posts",
     "severity": 0,
     "issues": {
       "currency": 0,
