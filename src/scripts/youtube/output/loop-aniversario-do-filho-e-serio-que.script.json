@@ -1,0 +1,118 @@
+{
+  "slug": "loop-aniversario-do-filho-e-serio-que",
+  "formato": "loop16",
+  "term": "Aniversário do filho",
+  "category": "vida",
+  "keyword": "ANIVERSÁRIO",
+  "valor": "R$ 800",
+  "situacao": "aniversario-do-filho",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "bolha",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando da festa de aniversário? Comigo foi mês passado.",
+      "durationSec": 5.32,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala da festa?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Meu filho pediu a festa, e oitocentos reais sumiram do mercado.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "filho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "pediu",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 800 na festa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, a bolha estourou na minha mão.",
+      "durationSec": 2.66,
+      "shots": [
+        {
+          "anchor": "bolha",
+          "visual": {
+            "type": "statement",
+            "text": "A bolha estourou"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "estourou",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje ninguém fala de festa sem conta fechada.",
+      "durationSec": 3.04,
+      "shots": [
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Festa, só com conta fechada"
+          }
+        },
+        {
+          "anchor": "festa",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala da festa?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
