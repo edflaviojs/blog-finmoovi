@@ -1,0 +1,118 @@
+{
+  "slug": "loop-dinheiro-so-seu-faca-isso",
+  "formato": "loop16",
+  "term": "Um dinheiro só seu",
+  "category": "vida",
+  "keyword": "SEU",
+  "valor": "R$ 200",
+  "situacao": "dinheiro-so-seu",
+  "gancho": "faca-isso",
+  "ganchoFamilia": "faça isso",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "cofre",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você quer comprar um pão sem pedir, FAÇA ISSO. Comigo foi sábado.",
+      "durationSec": 4.94,
+      "shots": [
+        {
+          "anchor": "comprar",
+          "visual": {
+            "type": "statement",
+            "text": "Pão sem pedir? Faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "pedir",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Tive vergonha de pedir, então separei duzentos reais só meus.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "vergonha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "pedir",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 200 só meus"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí entendi. Não precisei mais pedir.",
+      "durationSec": 2.28,
+      "shots": [
+        {
+          "anchor": "entendi",
+          "visual": {
+            "type": "statement",
+            "text": "Parei de pedir"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "precisei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje, se eu quero comprar um pão, eu compro sem pedir.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "quero",
+          "visual": {
+            "type": "statement",
+            "text": "Meu pão, sem pedir"
+          }
+        },
+        {
+          "anchor": "comprar",
+          "visual": {
+            "type": "statement",
+            "text": "Pão sem pedir? Faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
