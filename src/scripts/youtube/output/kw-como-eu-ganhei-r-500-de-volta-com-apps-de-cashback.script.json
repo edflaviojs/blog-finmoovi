@@ -1,0 +1,227 @@
+{
+  "slug": "kw-como-eu-ganhei-r-500-de-volta-com-apps-de-cashback",
+  "term": "Como eu ganhei R$500 de volta com apps de cashback",
+  "category": "mindset",
+  "keyword": "cashback",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você compra mercado e farmácia todo mês e *não ganha um real de volta*?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "bifurcacao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você compra mercado e farmácia todo mês e não ganha um real de volta? Eu também não ganhava. Aí descobri o cashback e já voltaram quinhentos reais pra minha conta.",
+      "durationSec": 11.5,
+      "shots": [
+        {
+          "anchor": "mercado",
+          "visual": {
+            "type": "statement",
+            "text": "Mercado + farmácia"
+          }
+        },
+        {
+          "anchor": "ganha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "cashback",
+          "visual": {
+            "type": "statement",
+            "text": "Cashback"
+          }
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 500"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Cashback é a loja devolvendo parte do que você gastou. Escolhi um app e cadastrei mercado, farmácia e gás.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "Cashback",
+          "visual": {
+            "type": "icon",
+            "icon": "coins"
+          }
+        },
+        {
+          "anchor": "parte",
+          "visual": {
+            "type": "statement",
+            "text": "Parte do gasto volta"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "cadastrei",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cada compra devolvia poucos reais. Parecia nada. Só que os meses foram passando, e eu resolvi somar tudo.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "poucos",
+          "visual": {
+            "type": "statement",
+            "text": "Poucos reais por compra"
+          }
+        },
+        {
+          "anchor": "nada",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "passando",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "somar",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 500,
+            "prefix": "R$"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Joguei no FinMoovi tudo que caiu na minha conta, e ele me mostrou quinhentos reais. O mercado ficou em primeiro lugar.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "extrato",
+            "note": "Cashbacks que caíram na conta somados"
+          }
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 500"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "primeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Mercado em 1º"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto volta pra você? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "statement",
+            "text": "Quanto volta pra você?"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Comprar sem ganhar nada de volta é deixar dinheiro seu na mesa. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "nada",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "mesa",
+          "visual": {
+            "type": "statement",
+            "text": "Dinheiro seu na mesa"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra quanto volta pra você",
+    "target": "app"
+  },
+  "totalDurationSec": 45.7
+}
