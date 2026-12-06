@@ -1,0 +1,118 @@
+{
+  "slug": "loop-delivery-de-sexta-se-parar",
+  "formato": "loop16",
+  "term": "O delivery de toda sexta",
+  "category": "vida",
+  "keyword": "DELIVERY",
+  "valor": "R$ 320",
+  "situacao": "delivery-de-sexta",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de pedir delivery na sexta?",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "Parar o delivery da sexta?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Olhei o aplicativo. Trezentos e vinte reais tinham ido embora só nisso.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Olhei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "aplicativo",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 320 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Sexta eu chego cansado e peço. Agora cozinho um macarrão.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Sexta",
+          "visual": {
+            "type": "statement",
+            "text": "Sexta agora é macarrão"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "chego",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Sobrou o dinheiro do delivery que eu parei de pedir.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Sobrou",
+          "visual": {
+            "type": "statement",
+            "text": "Delivery que parei de pedir"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Parar o delivery da sexta?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
