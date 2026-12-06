@@ -1,0 +1,118 @@
+{
+  "slug": "loop-dividir-sem-brigar-se-parar",
+  "formato": "loop16",
+  "term": "Dividir as contas sem brigar",
+  "category": "vida",
+  "keyword": "CASAL",
+  "valor": "R$ 3.200",
+  "situacao": "dividir-sem-brigar",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "gangorra",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de anotar? Comigo foi domingo.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "Parar de anotar?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "três mil e duzentos reais de contas, e eu jurava que pagava mais.",
+      "durationSec": 4.7,
+      "shots": [
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 3.200"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, sentamos com o caderninho, e a briga acabou.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "sentamos",
+          "visual": {
+            "type": "statement",
+            "text": "Caderninho na mesa"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "caderninho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então, se você parar de anotar, o domingo volta.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "statement",
+            "text": "Quem pagou o quê?"
+          }
+        },
+        {
+          "anchor": "anotar",
+          "visual": {
+            "type": "statement",
+            "text": "Parar de anotar?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
