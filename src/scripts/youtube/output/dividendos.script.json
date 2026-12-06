@@ -1,0 +1,196 @@
+{
+  "slug": "dividendos",
+  "term": "Dividendos",
+  "category": "investimentos",
+  "keyword": "Dividendos",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você trabalha o mês inteiro e *nunca recebeu um real* de dividendos?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "semente",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você trabalha o mês inteiro e nunca recebeu um real de dividendos? Dividendo é a parte do lucro que a empresa te paga por ter um pedacinho dela, sem você vender nada.",
+      "durationSec": 12.3,
+      "shots": [
+        {
+          "anchor": "nunca",
+          "visual": {
+            "type": "number",
+            "text": "R$ 0"
+          }
+        },
+        {
+          "anchor": "Dividendo",
+          "visual": {
+            "type": "statement",
+            "text": "Parte do lucro, no seu bolso"
+          }
+        },
+        {
+          "anchor": "pedacinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          },
+          "sfx": "sparkle"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Esse pedacinho se chama ação. Ninguém ensinou isso na escola, e a gente cresce achando que é coisa de rico.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "ação",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "coisa",
+          "visual": {
+            "type": "statement",
+            "text": "Coisa de rico?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí a empresa lucra e reparte. Cem ações, dois reais por ação, duzentos reais na conta. Sem vender nenhuma.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "lucra",
+          "visual": {
+            "type": "icon",
+            "icon": "growth"
+          }
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "number",
+            "text": "R$ 2 por ação"
+          }
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "nenhuma",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei esses duzentos reais no FinMoovi e ele botou numa linha só, separado do meu salário.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "esses",
+          "visual": {
+            "type": "app",
+            "app": "extrato",
+            "note": "R$ 200 de dividendos em uma linha própria, separada do salário"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "separado",
+          "visual": {
+            "type": "statement",
+            "text": "Dividendo em linha própria"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Dividendo é a empresa te pagando por ter um pedacinho dela, sem você vender nada. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "pedacinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "outros",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja seus dividendos no FinMoovi",
+    "target": "app"
+  },
+  "totalDurationSec": 46.1
+}
