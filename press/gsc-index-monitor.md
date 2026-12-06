@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-05T16:56:55.240Z
+Gerado em: 2026-12-06T16:57:32.490Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **889/1238** URLs indexadas
-- **348** não indexadas
-- **1** com erro na inspeção
-- **344** página(s) de conteúdo fora do índice há ≥7 dias
+- **892/1238** URLs indexadas
+- **346** não indexadas
+- **0** com erro na inspeção
+- **341** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,8 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 343
-- Discovered - currently not indexed: 5
+- Crawled - currently not indexed: 341
+- URL is unknown to Google: 3
+- Discovered - currently not indexed: 2
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -56,7 +57,6 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cotacoes-semana-3-julho-2026/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-3-junho-2026/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-maio-2026/` — Crawled - currently not indexed (desde 2026-10-27)
-- `https://blog.finmoovi.com/posts/dia-dos-namorados-economico/` — Crawled - currently not indexed (desde 2026-10-24)
 - `https://blog.finmoovi.com/posts/dia-dos-pais-planeje-gastos-sem-apertar-o-orcamento/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/diferenca-entre-investir-e-poupar/` — Crawled - currently not indexed (desde 2026-10-25)
 - `https://blog.finmoovi.com/posts/economizar-nas-compras-do-supermercado/` — Crawled - currently not indexed (desde 2026-10-31)
@@ -71,3 +71,4 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
+- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — URL is unknown to Google (desde 2026-08-12)
