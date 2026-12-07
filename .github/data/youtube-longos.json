@@ -468,6 +468,31 @@
       "propostoEm": "2026-11-22T12:09:20.505Z",
       "publicadoEm": "2026-12-01T02:19:15.317Z",
       "videoId": "0ooB737cpUY"
+    },
+    {
+      "slug": "educacao-financeira-passos-sem",
+      "titulo": "Educação financeira em 5 passos sem precisar entender de economia",
+      "tema": "5 passos de educação financeira para o salário de 2 a 6 mil durar o mês inteiro",
+      "angulo": "A dor é ganhar R$ 3.500, ver o salário sumir antes do dia 20 e nunca ter aprendido a organizar isso na escola. Mostro, com contas feitas, 5 passos simples aplicados a esse salário: separar fixos (R$ 1.900), variáveis (R$ 900), reserva (R$ 350) e o que sobra para a fatura. No fim, a pessoa leva um roteiro de 5 passos para montar o próprio mês em uma tarde.",
+      "glossario": "educacao-financeira",
+      "palavrasChave": [
+        "educação financeira",
+        "como organizar o salário",
+        "controle de gastos mensal",
+        "salário acaba antes do mês",
+        "educação financeira para iniciantes"
+      ],
+      "estado": "proposto",
+      "viralRef": {
+        "videoId": "d4xfG3tX2_8",
+        "title": "Alfabetização Financeira em 20 Minutos (O Que a Escola Não Te Ensinou)",
+        "views": 53957,
+        "viewsPerDay": 2005,
+        "estrutura": [
+          "número concreto no título (\"20\")"
+        ]
+      },
+      "propostoEm": "2026-12-06T12:45:54.028Z"
     }
   ]
 }
