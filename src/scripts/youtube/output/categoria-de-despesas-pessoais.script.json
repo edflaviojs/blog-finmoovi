@@ -1,0 +1,225 @@
+{
+  "slug": "categoria-de-despesas-pessoais",
+  "term": "categoria de despesas pessoais",
+  "category": "basico",
+  "keyword": "categoria",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe em qual categoria de gasto o *seu salário some todo mês?*"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "fumaca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe em qual categoria de gasto o seu salário some todo mês? Quase ninguém sabe, porque tudo fica misturado num bolo só.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "categoria",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Quase ninguém sabe"
+          }
+        },
+        {
+          "anchor": "misturado",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Esse bolo é o cartão passando, o pix da padaria, o lanche da correria. Nenhuma categoria de despesa pessoal aparece, porque ninguém anota e ninguém sente.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "cartão",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "padaria",
+          "visual": {
+            "type": "statement",
+            "text": "Pix da padaria"
+          }
+        },
+        {
+          "anchor": "correria",
+          "visual": {
+            "type": "statement",
+            "text": "Lanche da correria"
+          }
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Quando eu separei tudo em grupos, café e lanche na rua deram quatrocentos reais num mês só. Eu jurava que era cem.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "grupos",
+          "visual": {
+            "type": "icon",
+            "icon": "target"
+          }
+        },
+        {
+          "anchor": "café",
+          "visual": {
+            "type": "statement",
+            "text": "Café + lanche na rua"
+          }
+        },
+        {
+          "anchor": "quatrocentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 400"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "jurava",
+          "visual": {
+            "type": "number",
+            "text": "R$ 100?"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei tudo no FinMoovi e ele separou por categoria. Ele colocou alimentação fora de casa em primeiro lugar, na frente do mercado.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Gastos separados por categoria, alimentação fora de casa em primeiro"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "primeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Passou o mercado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver qual é a categoria que come o SEU salário? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "categoria",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "O seu salário some na categoria que você nunca separou. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        },
+        {
+          "anchor": "separou",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra para onde seu salário vai",
+    "target": "app"
+  },
+  "totalDurationSec": 49.1
+}
