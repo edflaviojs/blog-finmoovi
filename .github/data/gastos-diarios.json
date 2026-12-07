@@ -1,16 +1,5 @@
 {
   "dias": {
-    "2026-09-07": {
-      "Cloudflare Workers AI|visao": 67,
-      "cerebras|texto": 35640,
-      "Cloudflare Workers AI|imagem": 19,
-      "together|voz": 470,
-      "kie/gpt-5-2|texto": 27128,
-      "Groq|visao": 9472,
-      "kie.ai|visao": 2670,
-      "kie/gemini-3-pro|texto": 3009,
-      "kie/claude-sonnet-5|texto": 0
-    },
     "2026-09-08": {
       "Cloudflare Workers AI|visao": 81,
       "cerebras|texto": 63643,
@@ -1042,48 +1031,55 @@
       "claude|texto": 43209,
       "cerebras|texto": 0,
       "kie.ai|visao": 0
+    },
+    "2026-12-07": {
+      "claude|texto": 289361,
+      "groq|texto": 11299,
+      "groq|voz": 216,
+      "cerebras|texto": 0,
+      "kie.ai|visao": 0
     }
   },
   "relatorio": {
-    "dia": "2026-12-06",
+    "dia": "2026-12-07",
     "horas": 24,
-    "geradoEm": "2026-12-06T14:19:01.505Z",
+    "geradoEm": "2026-12-07T16:52:49.864Z",
     "linhas": [
+      {
+        "fornecedor": "claude",
+        "tipo": "texto",
+        "chamadas": 36,
+        "recusas": 0,
+        "quanto": 289361,
+        "unidade": "fichas",
+        "custo": null,
+        "salto": 3.5759655243031774
+      },
       {
         "fornecedor": "groq",
         "tipo": "texto",
-        "chamadas": 32,
+        "chamadas": 20,
         "recusas": 0,
-        "quanto": 14257,
+        "quanto": 11299,
         "unidade": "fichas",
         "custo": null,
-        "salto": 0.5257864484824218
+        "salto": 0.4591676197221529
       },
       {
         "fornecedor": "groq",
         "tipo": "voz",
-        "chamadas": 14,
-        "recusas": 0,
-        "quanto": 528,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": 0.7146171693735498
-      },
-      {
-        "fornecedor": "claude",
-        "tipo": "texto",
         "chamadas": 8,
         "recusas": 0,
-        "quanto": 43209,
-        "unidade": "fichas",
+        "quanto": 216,
+        "unidade": "unidades",
         "custo": null,
-        "salto": 0.5010062761818155
+        "salto": 0.30806845965770174
       },
       {
         "fornecedor": "cerebras",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 7,
+        "recusas": 6,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1100,11 +1096,13 @@
         "salto": null
       }
     ],
-    "alarmes": [],
+    "alarmes": [
+      "claude"
+    ],
     "custoTotal": 0,
     "semPreco": [
-      "groq",
       "claude",
+      "groq",
       "cerebras",
       "kie.ai"
     ],
@@ -1115,5 +1113,5 @@
     },
     "saldoMotivo": null
   },
-  "atualizadoEm": "2026-12-06T14:19:01.505Z"
+  "atualizadoEm": "2026-12-07T16:52:49.864Z"
 }
