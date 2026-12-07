@@ -1,15 +1,15 @@
 {
-  "medidoEm": "2026-11-30T20:41:14.795Z",
+  "medidoEm": "2026-12-07T21:13:21.228Z",
   "resumo": {
-    "videosMedidos": 362,
-    "comAudiencia": 193,
+    "videosMedidos": 381,
+    "comAudiencia": 190,
     "comCurva": 22,
-    "viewsTotais": 3966,
-    "percentagemMediaDoCanal": 1.0078419689119171,
-    "metadeSaiAosSegundos": 14.318181818181818,
-    "ficamAte3s": 1.1179681818181817,
-    "ficamAte50pc": 0.43806363636363643,
-    "ficamAteAoFim": 0.2667090909090909
+    "viewsTotais": 3843,
+    "percentagemMediaDoCanal": 1.006016315789474,
+    "metadeSaiAosSegundos": 13.318181818181818,
+    "ficamAte3s": 1.1262636363636362,
+    "ficamAte50pc": 0.45934545454545467,
+    "ficamAteAoFim": 0.2778909090909091
   },
   "aviso": {
     "minimo": 0.7,
@@ -20,12 +20,6 @@
         "videoId": "JmQ_LLb5c48",
         "percentagemMedia": 0,
         "views": 20
-      },
-      {
-        "slug": "loop-entrada-do-carro-ta-perdendo",
-        "videoId": "VNKnIOhiEPs",
-        "percentagemMedia": 0,
-        "views": 14
       },
       {
         "slug": "loop-presente-de-natal-nao-vai-acreditar",
@@ -76,6 +70,12 @@
         "views": 16
       },
       {
+        "slug": "kw-corte-r-30-no-seu-mercadinho-semanal",
+        "videoId": "BdNiuhgQsXg",
+        "percentagemMedia": 0.18600000000000003,
+        "views": 88
+      },
+      {
         "slug": "loop-trocar-divida-cara-nao-vai-acreditar",
         "videoId": "AeXiOzd_cNo",
         "percentagemMedia": 0.21559999999999999,
@@ -86,6 +86,12 @@
         "videoId": "L4Q9CaKBr4g",
         "percentagemMedia": 0.24710000000000001,
         "views": 66
+      },
+      {
+        "slug": "loop-remedio-todo-mes-ta-perdendo",
+        "videoId": "Epi9dyrERSk",
+        "percentagemMedia": 0.25,
+        "views": 15
       },
       {
         "slug": "loop-dez-vezes-sem-juros-nao-vai-acreditar",
@@ -208,22 +214,10 @@
         "views": 51
       },
       {
-        "slug": "loop-dividir-sem-brigar-comeca-assim",
-        "videoId": "VbtDXoEDo6c",
-        "percentagemMedia": 0.467,
-        "views": 19
-      },
-      {
         "slug": "loop-dez-vezes-sem-juros-faca-isso",
         "videoId": "5Hd13lmHwoA",
         "percentagemMedia": 0.4875,
         "views": 62
-      },
-      {
-        "slug": "loop-saque-no-cartao-voces-viram",
-        "videoId": "Wbx9UY1K7wg",
-        "percentagemMedia": 0.499,
-        "views": 57
       },
       {
         "slug": "loop-gas-acabou-aconteceu-comigo",
@@ -277,7 +271,7 @@
         "slug": "loop-vender-o-parado-e-serio-que",
         "videoId": "FsWBNQLQSbs",
         "percentagemMedia": 0.5354,
-        "views": 21
+        "views": 22
       },
       {
         "slug": "fgts",
@@ -304,16 +298,16 @@
         "views": 12
       },
       {
+        "slug": "loop-trocar-divida-cara-e-serio-que",
+        "videoId": "Qqw8WUS-GLk",
+        "percentagemMedia": 0.5907,
+        "views": 45
+      },
+      {
         "slug": "loop-aposentadoria-por-conta-faca-isso",
         "videoId": "UKfLe3Ay_Hg",
         "percentagemMedia": 0.5968,
         "views": 20
-      },
-      {
-        "slug": "loop-trocar-divida-cara-ta-perdendo",
-        "videoId": "WAm6MZFTQwY",
-        "percentagemMedia": 0.6135,
-        "views": 15
       },
       {
         "slug": "loop-dinheiro-so-seu-ta-perdendo",
@@ -346,10 +340,16 @@
         "views": 45
       },
       {
-        "slug": "futuros",
-        "videoId": "WArlxgOw5R0",
-        "percentagemMedia": 0.6541,
-        "views": 21
+        "slug": "loop-saque-no-cartao-depois-de-anos",
+        "videoId": "KNmR7ENWcwk",
+        "percentagemMedia": 0.6531,
+        "views": 18
+      },
+      {
+        "slug": "loop-emprestimo-por-telefone-comeca-assim",
+        "videoId": "-JAJoXh3t0I",
+        "percentagemMedia": 0.6585,
+        "views": 54
       },
       {
         "slug": "loop-sair-do-aluguel-e-serio-que",
@@ -364,8 +364,8 @@
         "views": 441
       }
     ],
-    "julgados": 85,
-    "semAudiencia": 258
+    "julgados": 82,
+    "semAudiencia": 279
   },
   "avisoPorFormato": {
     "short": {
@@ -377,12 +377,6 @@
           "videoId": "JmQ_LLb5c48",
           "percentagemMedia": 0,
           "views": 20
-        },
-        {
-          "slug": "loop-entrada-do-carro-ta-perdendo",
-          "videoId": "VNKnIOhiEPs",
-          "percentagemMedia": 0,
-          "views": 14
         },
         {
           "slug": "loop-presente-de-natal-nao-vai-acreditar",
@@ -433,6 +427,12 @@
           "views": 16
         },
         {
+          "slug": "kw-corte-r-30-no-seu-mercadinho-semanal",
+          "videoId": "BdNiuhgQsXg",
+          "percentagemMedia": 0.18600000000000003,
+          "views": 88
+        },
+        {
           "slug": "loop-trocar-divida-cara-nao-vai-acreditar",
           "videoId": "AeXiOzd_cNo",
           "percentagemMedia": 0.21559999999999999,
@@ -443,6 +443,12 @@
           "videoId": "L4Q9CaKBr4g",
           "percentagemMedia": 0.24710000000000001,
           "views": 66
+        },
+        {
+          "slug": "loop-remedio-todo-mes-ta-perdendo",
+          "videoId": "Epi9dyrERSk",
+          "percentagemMedia": 0.25,
+          "views": 15
         },
         {
           "slug": "loop-dez-vezes-sem-juros-nao-vai-acreditar",
@@ -565,22 +571,10 @@
           "views": 51
         },
         {
-          "slug": "loop-dividir-sem-brigar-comeca-assim",
-          "videoId": "VbtDXoEDo6c",
-          "percentagemMedia": 0.467,
-          "views": 19
-        },
-        {
           "slug": "loop-dez-vezes-sem-juros-faca-isso",
           "videoId": "5Hd13lmHwoA",
           "percentagemMedia": 0.4875,
           "views": 62
-        },
-        {
-          "slug": "loop-saque-no-cartao-voces-viram",
-          "videoId": "Wbx9UY1K7wg",
-          "percentagemMedia": 0.499,
-          "views": 57
         },
         {
           "slug": "loop-gas-acabou-aconteceu-comigo",
@@ -634,7 +628,7 @@
           "slug": "loop-vender-o-parado-e-serio-que",
           "videoId": "FsWBNQLQSbs",
           "percentagemMedia": 0.5354,
-          "views": 21
+          "views": 22
         },
         {
           "slug": "fgts",
@@ -661,16 +655,16 @@
           "views": 12
         },
         {
+          "slug": "loop-trocar-divida-cara-e-serio-que",
+          "videoId": "Qqw8WUS-GLk",
+          "percentagemMedia": 0.5907,
+          "views": 45
+        },
+        {
           "slug": "loop-aposentadoria-por-conta-faca-isso",
           "videoId": "UKfLe3Ay_Hg",
           "percentagemMedia": 0.5968,
           "views": 20
-        },
-        {
-          "slug": "loop-trocar-divida-cara-ta-perdendo",
-          "videoId": "WAm6MZFTQwY",
-          "percentagemMedia": 0.6135,
-          "views": 15
         },
         {
           "slug": "loop-dinheiro-so-seu-ta-perdendo",
@@ -703,10 +697,16 @@
           "views": 45
         },
         {
-          "slug": "futuros",
-          "videoId": "WArlxgOw5R0",
-          "percentagemMedia": 0.6541,
-          "views": 21
+          "slug": "loop-saque-no-cartao-depois-de-anos",
+          "videoId": "KNmR7ENWcwk",
+          "percentagemMedia": 0.6531,
+          "views": 18
+        },
+        {
+          "slug": "loop-emprestimo-por-telefone-comeca-assim",
+          "videoId": "-JAJoXh3t0I",
+          "percentagemMedia": 0.6585,
+          "views": 54
         },
         {
           "slug": "loop-sair-do-aluguel-e-serio-que",
@@ -721,26 +721,19 @@
           "views": 441
         }
       ],
-      "julgados": 85,
-      "semAudiencia": 258
+      "julgados": 82,
+      "semAudiencia": 279
     },
     "longo": {
       "minimo": 0.4,
       "visualizacoesMinimas": 50,
-      "abaixo": [
-        {
-          "slug": "dono-dois-homens-mesma-idade-mesmo-trabalho",
-          "videoId": "WaXL2ST00eE",
-          "percentagemMedia": 0.23070000000000002,
-          "views": 53
-        }
-      ],
-      "julgados": 1,
-      "semAudiencia": 18
+      "abaixo": [],
+      "julgados": 0,
+      "semAudiencia": 20
     }
   },
   "longos": {
-    "medidos": 19,
+    "medidos": 20,
     "foraDoRegisto": 3,
     "erro": null
   },
@@ -748,111 +741,111 @@
     {
       "familia": "aconteceu comigo",
       "n": 21,
-      "comAudiencia": 13,
+      "comAudiencia": 11,
       "medianaRetencao": 0.7120000000000001,
-      "medianaViews": 2,
-      "media": 0.6006923076923076
+      "medianaViews": 1,
+      "media": 0.6268090909090909
     },
     {
       "familia": "é sério que",
-      "n": 19,
+      "n": 20,
       "comAudiencia": 12,
-      "medianaRetencao": 0.6182,
-      "medianaViews": 5,
-      "media": 0.767775
-    },
-    {
-      "familia": "tá perdendo",
-      "n": 19,
-      "comAudiencia": 10,
-      "medianaRetencao": 0.5305500000000001,
-      "medianaViews": 3,
-      "media": 0.45038
+      "medianaRetencao": 0.6302,
+      "medianaViews": 3.5,
+      "media": 0.8170000000000001
     },
     {
       "familia": "e se parar",
-      "n": 20,
+      "n": 21,
       "comAudiencia": 12,
       "medianaRetencao": 0.49750000000000005,
-      "medianaViews": 2.5,
+      "medianaViews": 2,
       "media": 0.5324833333333333
     },
     {
+      "familia": "tá perdendo",
+      "n": 21,
+      "comAudiencia": 9,
+      "medianaRetencao": 0.4476,
+      "medianaViews": 0,
+      "media": 0.4600333333333333
+    },
+    {
       "familia": "faça isso",
-      "n": 20,
-      "comAudiencia": 11,
-      "medianaRetencao": 0.44409999999999994,
-      "medianaViews": 2.5,
-      "media": 0.4157181818181818
+      "n": 21,
+      "comAudiencia": 12,
+      "medianaRetencao": 0.3909,
+      "medianaViews": 4,
+      "media": 0.381075
     },
     {
       "familia": "começa assim",
-      "n": 19,
-      "comAudiencia": 14,
-      "medianaRetencao": 0.40954999999999997,
-      "medianaViews": 8,
-      "media": 1.8512214285714284
-    },
-    {
-      "familia": "ninguém fala",
       "n": 21,
-      "comAudiencia": 9,
-      "medianaRetencao": 0.3912,
-      "medianaViews": 0,
-      "media": 0.4903777777777778
+      "comAudiencia": 15,
+      "medianaRetencao": 0.3784,
+      "medianaViews": 3,
+      "media": 1.7610666666666666
     },
     {
       "familia": "nunca faça",
-      "n": 20,
+      "n": 21,
       "comAudiencia": 8,
       "medianaRetencao": 0.37195,
       "medianaViews": 0,
       "media": 0.38094999999999996
     },
     {
+      "familia": "ninguém fala",
+      "n": 21,
+      "comAudiencia": 9,
+      "medianaRetencao": 0.3714,
+      "medianaViews": 0,
+      "media": 0.3765111111111111
+    },
+    {
       "familia": "vocês viram",
-      "n": 20,
-      "comAudiencia": 10,
-      "medianaRetencao": 0.33394999999999997,
-      "medianaViews": 1,
-      "media": 0.45289
+      "n": 21,
+      "comAudiencia": 9,
+      "medianaRetencao": 0.3,
+      "medianaViews": 0,
+      "media": 0.44776666666666665
     },
     {
       "familia": "depois de anos",
-      "n": 18,
+      "n": 20,
       "comAudiencia": 12,
-      "medianaRetencao": 0.23585,
-      "medianaViews": 7,
-      "media": 0.5571499999999999
+      "medianaRetencao": 0.0797,
+      "medianaViews": 4,
+      "media": 0.487725
     },
     {
       "familia": "não vai acreditar",
-      "n": 18,
+      "n": 19,
       "comAudiencia": 12,
       "medianaRetencao": 0,
-      "medianaViews": 3.5,
+      "medianaViews": 3,
       "media": 0.309625
     }
   ],
   "capas": {
     "estado": "ok",
     "janela": {
-      "de": "2026-11-12T08:00:00Z",
-      "ate": "2026-11-29T08:00:00Z"
+      "de": "2026-11-20T08:00:00Z",
+      "ate": "2026-12-06T08:00:00Z"
     },
     "dias": 28,
     "escala": "fracção (ex.: 0,0086 = 0,86%)",
     "totais": {
-      "impressoes": 4762,
-      "ctr": 0.006719865602687947
+      "impressoes": 4317,
+      "ctr": 0.00996062080148251
     },
     "videos": [
       {
         "id": "NX02-uwvWUM",
         "titulo": "NATAL: R$ 1.100 que viraram fumaça",
         "formato": "short",
-        "impressoes": 591,
-        "ctr": 0.00338409475465313
+        "impressoes": 478,
+        "ctr": 0.0041841004184100415
       },
       {
         "id": "uary9YWz_uI",
@@ -862,115 +855,87 @@
         "ctr": 0
       },
       {
-        "id": "frSii7IPYFo",
-        "titulo": "MATERIAL: R$ 550 no material escolar",
+        "id": "-JAJoXh3t0I",
+        "titulo": "EMPRÉSTIMO R$ 5.000: como eu quase afundei",
         "formato": "short",
-        "impressoes": 343,
-        "ctr": 0.0029154518950437317
-      },
-      {
-        "id": "2QVWg7mp0T8",
-        "titulo": "EMPRÉSTIMO: R$ 5.000 que me fizeram afundar",
-        "formato": "short",
-        "impressoes": 312,
-        "ctr": 0.019230769230769232
-      },
-      {
-        "id": "ueC1BbBzpJg",
-        "titulo": "ANIVERSÁRIO: R$ 800 que eu gastei",
-        "formato": "short",
-        "impressoes": 247,
-        "ctr": 0
-      },
-      {
-        "id": "yvFjHyw8UDU",
-        "titulo": "TENTA economizar R$200? 5 erros que te sabotam",
-        "formato": "short",
-        "impressoes": 167,
-        "ctr": 0
-      },
-      {
-        "id": "qFbozyW2WiQ",
-        "titulo": "CASAL: R$ 3.200 dividindo contas sem briga",
-        "formato": "short",
-        "impressoes": 160,
-        "ctr": 0
-      },
-      {
-        "id": "mIuqY5EGJSc",
-        "titulo": "VENDER: R$ 700 na garagem em um dia",
-        "formato": "short",
-        "impressoes": 148,
-        "ctr": 0
-      },
-      {
-        "id": "adDQhronZk8",
-        "titulo": "PARCELAMENTO simples nacional: evite esquecer parcelas",
-        "formato": "short",
-        "impressoes": 135,
-        "ctr": 0
+        "impressoes": 354,
+        "ctr": 0.02824858757062147
       },
       {
         "id": "Yz7EkrMhD6A",
         "titulo": "GELADEIRA: R$ 2.600 por um domingo inesperado",
         "formato": "short",
-        "impressoes": 123,
-        "ctr": 0
-      },
-      {
-        "id": "Hi-i_YHmCX0",
-        "titulo": "PLANILHA: 30 dias e R$1.200 que somam",
-        "formato": "short",
-        "impressoes": 115,
-        "ctr": 0.017391304347826087
-      },
-      {
-        "id": "-F0yXyTHTfs",
-        "titulo": "GÁS: R$ 130 no domingo que acabou",
-        "formato": "short",
-        "impressoes": 90,
-        "ctr": 0
-      },
-      {
-        "id": "3jDWrQiUP30",
-        "titulo": "VITALICIA: descubra quanto tempo sua conta aguenta",
-        "formato": "short",
-        "impressoes": 85,
+        "impressoes": 350,
         "ctr": 0
       },
       {
         "id": "KNmR7ENWcwk",
         "titulo": "SAQUE: R$ 60 perdidos ao sacar à noite",
         "formato": "short",
-        "impressoes": 82,
-        "ctr": 0.04878048780487805
+        "impressoes": 282,
+        "ctr": 0.0425531914893617
+      },
+      {
+        "id": "_sa4GB1k7rk",
+        "titulo": "DENTISTA: R$ 3.500 no aparelho da minha filha",
+        "formato": "short",
+        "impressoes": 192,
+        "ctr": 0
+      },
+      {
+        "id": "mIuqY5EGJSc",
+        "titulo": "VENDER: R$ 700 na garagem em um dia",
+        "formato": "short",
+        "impressoes": 156,
+        "ctr": 0
+      },
+      {
+        "id": "3jDWrQiUP30",
+        "titulo": "VITALICIA: descubra quanto tempo sua conta aguenta",
+        "formato": "short",
+        "impressoes": 122,
+        "ctr": 0.00819672131147541
+      },
+      {
+        "id": "qFbozyW2WiQ",
+        "titulo": "CASAL: R$ 3.200 dividindo contas sem briga",
+        "formato": "short",
+        "impressoes": 92,
+        "ctr": 0
+      },
+      {
+        "id": "af37BpWpXTQ",
+        "titulo": "ALUGUEL: R$ 1.500 que sumem todo mês",
+        "formato": "short",
+        "impressoes": 91,
+        "ctr": 0
       },
       {
         "id": "Ot_5iSFcXbk",
         "titulo": "ASSINATURA: R$ 95 que ninguém usa",
         "formato": "short",
-        "impressoes": 67,
-        "ctr": 0.04477611940298507
-      },
-      {
-        "id": "e9Dp7dILH_o",
-        "titulo": "VALORES da bolsa: entenda o que acontece",
-        "formato": "short",
-        "impressoes": 64,
-        "ctr": 0
-      },
-      {
-        "id": "EWptxWl3LAI",
-        "titulo": "RESERVA: R$ 600 por mês salvou meu apê",
-        "formato": "short",
-        "impressoes": 63,
-        "ctr": 0
+        "impressoes": 73,
+        "ctr": 0.0410958904109589
       },
       {
         "id": "JkyHqvtxnos",
         "titulo": "ESCOLA: R$ 900 na matrícula do próximo ano",
         "formato": "short",
-        "impressoes": 55,
+        "impressoes": 68,
+        "ctr": 0
+      },
+      {
+        "id": "WbEUgmW_IMY",
+        "titulo": "EXPORTAR artesanato: descubra quanto sobra no bolso",
+        "formato": "short",
+        "impressoes": 61,
+        "ctr": 0
+      },
+      {
+        "id": "LMIeL-v1tyU",
+        "titulo": "MÍNIMO: R$ 90 pago só o mínimo",
+        "formato": "short",
+        "impressoes": 48,
         "ctr": 0
       },
       {
@@ -981,287 +946,350 @@
         "ctr": 0.02127659574468085
       },
       {
-        "id": "RkzCSCST37Y",
-        "titulo": "CONTA: R$ 2.100 na conta só para contas",
+        "id": "Kf8JLlMD0eQ",
+        "titulo": "RESERVA: R$ 600 por mês traz sossego",
         "formato": "short",
-        "impressoes": 43,
-        "ctr": 0
+        "impressoes": 44,
+        "ctr": 0.09090909090909091
       },
       {
-        "id": "Sq99QOkDhW8",
-        "titulo": "ALUGUEL: R$ 1.500 e a decisão que mudou",
+        "id": "yvFjHyw8UDU",
+        "titulo": "TENTA economizar R$200? 5 erros que te sabotam",
         "formato": "short",
-        "impressoes": 43,
-        "ctr": 0
-      },
-      {
-        "id": "FWW39zLG9M8",
-        "titulo": "JANEIRO: R$ 1.600 de IPVA e IPTU",
-        "formato": "short",
-        "impressoes": 41,
-        "ctr": 0
-      },
-      {
-        "id": "y_UG8M_4CXI",
-        "titulo": "MOTO: 24 parcelas de R$ 700 valem?",
-        "formato": "short",
-        "impressoes": 41,
-        "ctr": 0
-      },
-      {
-        "id": "cXxPkzoupeU",
-        "titulo": "DESCONTO: R$ 150 ao pagar à vista",
-        "formato": "short",
-        "impressoes": 36,
-        "ctr": 0
-      },
-      {
-        "id": "Nxl-tAm06Mg",
-        "titulo": "MÍNIMO: R$ 90 e a fatura explode",
-        "formato": "short",
-        "impressoes": 34,
+        "impressoes": 44,
         "ctr": 0
       },
       {
         "id": "UwaolD-lxVw",
         "titulo": "REFORMA R$ 1.400 e o azulejo solto",
         "formato": "short",
-        "impressoes": 33,
+        "impressoes": 42,
+        "ctr": 0
+      },
+      {
+        "id": "KXreBXQ7P9M",
+        "titulo": "GUARDADO: R$ 300 no primeiro mês",
+        "formato": "short",
+        "impressoes": 39,
+        "ctr": 0
+      },
+      {
+        "id": "XBJgjfzc8fE",
+        "titulo": "VIAGEM: R$ 1.800 para o fim de ano",
+        "formato": "short",
+        "impressoes": 36,
+        "ctr": 0
+      },
+      {
+        "id": "e9Dp7dILH_o",
+        "titulo": "VALORES da bolsa: entenda o que acontece",
+        "formato": "short",
+        "impressoes": 36,
         "ctr": 0
       },
       {
         "id": "Iq3IoeU72T8",
         "titulo": "CASAL: como dividir contas sem brigar",
         "formato": "short",
+        "impressoes": 35,
+        "ctr": 0
+      },
+      {
+        "id": "ueC1BbBzpJg",
+        "titulo": "ANIVERSÁRIO: R$ 800 que eu gastei",
+        "formato": "short",
+        "impressoes": 34,
+        "ctr": 0
+      },
+      {
+        "id": "adDQhronZk8",
+        "titulo": "PARCELAMENTO simples nacional: evite esquecer parcelas",
+        "formato": "short",
+        "impressoes": 34,
+        "ctr": 0
+      },
+      {
+        "id": "-F0yXyTHTfs",
+        "titulo": "GÁS: R$ 130 no domingo que acabou",
+        "formato": "short",
         "impressoes": 32,
-        "ctr": 0
-      },
-      {
-        "id": "LDQb4br8CiU",
-        "titulo": "REMÉDIO: R$ 260 que quase perdi",
-        "formato": "short",
-        "impressoes": 32,
-        "ctr": 0
-      },
-      {
-        "id": "9M9bGk1msWE",
-        "titulo": "DELIVERY R$ 320 no domingo de pizza",
-        "formato": "short",
-        "impressoes": 31,
-        "ctr": 0
-      },
-      {
-        "id": "2qyG3OEtA7s",
-        "titulo": "SEU: R$ 200 de liberdade em um domingo",
-        "formato": "short",
-        "impressoes": 28,
-        "ctr": 0
-      },
-      {
-        "id": "PrCitJbL-w4",
-        "titulo": "MÍNIMO: R$ 90 que virou bola de neve",
-        "formato": "short",
-        "impressoes": 26,
-        "ctr": 0.11538461538461539
-      },
-      {
-        "id": "vDT0Oyx5jkw",
-        "titulo": "GUARDAR dinheiro com envelope: pare de perder",
-        "formato": "short",
-        "impressoes": 25,
-        "ctr": 0
-      },
-      {
-        "id": "zodecbDoWHc",
-        "titulo": "IMPOSTO de renda: quanto sai do seu salário",
-        "formato": "short",
-        "impressoes": 23,
-        "ctr": 0
-      },
-      {
-        "id": "95nXhtUHmVQ",
-        "titulo": "BANCÁRIO: quanto o banco ganha com seu dinheiro",
-        "formato": "short",
-        "impressoes": 23,
-        "ctr": 0
-      },
-      {
-        "id": "bLrvm7dQLuw",
-        "titulo": "ECONOMIZAR R$ 1000 por mês cortando gastos esquecidos",
-        "formato": "short",
-        "impressoes": 22,
-        "ctr": 0
-      },
-      {
-        "id": "9nU4-alIMjs",
-        "titulo": "13º: R$ 2.400 desaparecem e como evitar",
-        "formato": "short",
-        "impressoes": 22,
         "ctr": 0
       },
       {
         "id": "QBhJvBniEzc",
         "titulo": "TORNEIRA aberta custa R$ 360 por ano",
         "formato": "short",
-        "impressoes": 20,
-        "ctr": 0.05
-      },
-      {
-        "id": "HDdImgkLUcY",
-        "titulo": "JUROS: 30% ao mês e R$ 500 perdidos",
-        "formato": "short",
-        "impressoes": 20,
-        "ctr": 0
-      },
-      {
-        "id": "ZrthVsw6J6s",
-        "titulo": "GELADEIRA: R$ 2.600 para dormir tranquilo",
-        "formato": "short",
-        "impressoes": 20,
-        "ctr": 0
-      },
-      {
-        "id": "OYv8y0X7ynA",
-        "titulo": "CONTA: R$200 a menos ao economizar água",
-        "formato": "short",
-        "impressoes": 18,
-        "ctr": 0
-      },
-      {
-        "id": "UKfLe3Ay_Hg",
-        "titulo": "APOSENTADORIA R$ 180 que perdi como autônomo",
-        "formato": "short",
-        "impressoes": 16,
-        "ctr": 0
-      },
-      {
-        "id": "22IuNxBt22s",
-        "titulo": "FATURA: R$ 1.900 que sumiu sem aviso",
-        "formato": "short",
-        "impressoes": 15,
-        "ctr": 0
-      },
-      {
-        "id": "A6OrC_oJTZ0",
-        "titulo": "ATRASO: R$ 45 por multa de sábado",
-        "formato": "short",
-        "impressoes": 15,
-        "ctr": 0
-      },
-      {
-        "id": "T62DgMGRpz8",
-        "titulo": "DENTISTA: R$ 3.500 para aparelho da filha",
-        "formato": "short",
-        "impressoes": 15,
-        "ctr": 0
+        "impressoes": 32,
+        "ctr": 0.03125
       },
       {
         "id": "EzON1du8i0Q",
         "titulo": "GUARDAR R$ 50: como tapar o furo",
         "formato": "short",
-        "impressoes": 14,
+        "impressoes": 30,
         "ctr": 0
       },
       {
-        "id": "FsWBNQLQSbs",
-        "titulo": "VENDER: R$ 700 em um dia",
+        "id": "y_UG8M_4CXI",
+        "titulo": "MOTO: 24 parcelas de R$ 700 valem?",
         "formato": "short",
-        "impressoes": 14,
+        "impressoes": 28,
         "ctr": 0
       },
       {
-        "id": "nirzYs7-TIQ",
-        "titulo": "GÁS: R$ 130 no almoço que acabou",
+        "id": "wFJBOeKGsPg",
+        "titulo": "GIRO do salário: descubra em 7 dias",
         "formato": "short",
-        "impressoes": 14,
+        "impressoes": 28,
         "ctr": 0
       },
       {
-        "id": "inaSA4zE5bw",
-        "titulo": "MERCADO: R$ 640 que paguei no sábado",
+        "id": "cXxPkzoupeU",
+        "titulo": "DESCONTO: R$ 150 ao pagar à vista",
         "formato": "short",
-        "impressoes": 14,
+        "impressoes": 27,
+        "ctr": 0
+      },
+      {
+        "id": "kZ-hTxMh3B4",
+        "titulo": "LUZ: R$ 420 por ventilador no verão",
+        "formato": "short",
+        "impressoes": 25,
         "ctr": 0
       },
       {
         "id": "OtjykACoezU",
         "titulo": "CONTA: separar despesas e pagar tudo em dia",
         "formato": "short",
-        "impressoes": 13,
+        "impressoes": 22,
         "ctr": 0
       },
       {
-        "id": "9OT8Tg9rtCE",
-        "titulo": "PLANO: R$ 240 a mais no seu cartão",
+        "id": "OYv8y0X7ynA",
+        "titulo": "CONTA: R$200 a menos ao economizar água",
         "formato": "short",
-        "impressoes": 12,
+        "impressoes": 22,
         "ctr": 0
       },
       {
-        "id": "BmbXSvvALTw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
+        "id": "Hi-i_YHmCX0",
+        "titulo": "PLANILHA: 30 dias e R$1.200 que somam",
+        "formato": "short",
+        "impressoes": 22,
         "ctr": 0
       },
       {
-        "id": "TaBd9ed_Ztc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
+        "id": "A6OrC_oJTZ0",
+        "titulo": "ATRASO: R$ 45 por multa de sábado",
+        "formato": "short",
+        "impressoes": 21,
         "ctr": 0
       },
       {
-        "id": "Heo2qpWt_Qg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
-        "ctr": 0
-      },
-      {
-        "id": "vADnCgLYWQE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
-        "ctr": 0
-      },
-      {
-        "id": "6xHWUxhr7q8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 12,
+        "id": "fVNp2MlrW84",
+        "titulo": "INDEPENDÊNCIA: quanto precisar para viver sem trabalhar",
+        "formato": "short",
+        "impressoes": 20,
         "ctr": 0
       },
       {
         "id": "HUcFsJHCr7w",
+        "titulo": "Amortização: como funciona em 1 minuto #finmoovi #shorts",
+        "formato": "short",
+        "impressoes": 20,
+        "ctr": 0
+      },
+      {
+        "id": "HDdImgkLUcY",
+        "titulo": "JUROS: 30% ao mês e R$ 500 perdidos",
+        "formato": "short",
+        "impressoes": 18,
+        "ctr": 0
+      },
+      {
+        "id": "xqe0l438jfU",
+        "titulo": "ORÇAMENTO: 3 gastos que somam R$ 900",
+        "formato": "short",
+        "impressoes": 17,
+        "ctr": 0
+      },
+      {
+        "id": "vDT0Oyx5jkw",
+        "titulo": "GUARDAR dinheiro com envelope: pare de perder",
+        "formato": "short",
+        "impressoes": 17,
+        "ctr": 0
+      },
+      {
+        "id": "AQLw75OuHW8",
+        "titulo": "CONTA: 3 erros que tiram R$200",
+        "formato": "short",
+        "impressoes": 17,
+        "ctr": 0
+      },
+      {
+        "id": "YHEOzYtuKYk",
+        "titulo": "EMPRESTAR R$ 500 pra parente e perder tudo",
+        "formato": "short",
+        "impressoes": 17,
+        "ctr": 0
+      },
+      {
+        "id": "yttsSbKZ8g8",
+        "titulo": "Gastos do fim do ano: como sobrar R$ 600 sem cortar o cafezinho",
+        "formato": "longo",
+        "impressoes": 16,
+        "ctr": 0.125
+      },
+      {
+        "id": "swwKEhb6vWM",
+        "titulo": "VARIÁVEL: entenda o risco da renda variável",
+        "formato": "short",
+        "impressoes": 16,
+        "ctr": 0.0625
+      },
+      {
+        "id": "LDQb4br8CiU",
+        "titulo": "REMÉDIO: R$ 260 que quase perdi",
+        "formato": "short",
+        "impressoes": 16,
+        "ctr": 0
+      },
+      {
+        "id": "PrCitJbL-w4",
+        "titulo": "MÍNIMO: R$ 90 que virou bola de neve",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0.13333333333333333
+      },
+      {
+        "id": "SsVbYixEN4c",
+        "titulo": "SEGURO: R$ 2.300 que me custou caro",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "MlKWVKM1FfM",
+        "titulo": "Renda passiva de R$ 50 por dia quanto guardar sem depender de sorte",
+        "formato": "longo",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "BmbXSvvALTw",
+        "titulo": "ESPECIAL: R$ 210 no cheque especial",
+        "formato": "short",
+        "impressoes": 15,
+        "ctr": 0
+      },
+      {
+        "id": "2Xo48mtZvhM",
+        "titulo": "CARRO: R$ 1.200 de conserto meio do mês",
+        "formato": "short",
+        "impressoes": 14,
+        "ctr": 0
+      },
+      {
+        "id": "Nxl-tAm06Mg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 13,
+        "ctr": 0
+      },
+      {
+        "id": "z85NS2rPSUo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 13,
+        "ctr": 0
+      },
+      {
+        "id": "frSii7IPYFo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 13,
+        "ctr": 0
+      },
+      {
+        "id": "2qyG3OEtA7s",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 13,
+        "ctr": 0
+      },
+      {
+        "id": "Vn_RXRtgUI4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "cp8NHFE5jZ8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 12,
+        "ctr": 0
+      },
+      {
+        "id": "0BwZ4U-g6nk",
         "titulo": null,
         "formato": null,
         "impressoes": 11,
         "ctr": 0
       },
       {
-        "id": "P28je0mRBi8",
+        "id": "9M9bGk1msWE",
         "titulo": null,
         "formato": null,
         "impressoes": 11,
         "ctr": 0
       },
       {
-        "id": "NAoAHcU-tPc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 11,
-        "ctr": 0
-      },
-      {
-        "id": "5AXSfq2sBiA",
+        "id": "gtclXX0YwFo",
         "titulo": null,
         "formato": null,
         "impressoes": 10,
         "ctr": 0
       },
       {
-        "id": "SsVbYixEN4c",
+        "id": "6ql6dHjx2k4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "BJs_CH9YvDM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "LBKn4s1WCw4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "z3mYqCLP0hI",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "RkzCSCST37Y",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 10,
+        "ctr": 0
+      },
+      {
+        "id": "Heo2qpWt_Qg",
         "titulo": null,
         "formato": null,
         "impressoes": 10,
@@ -1275,20 +1303,6 @@
         "ctr": 0
       },
       {
-        "id": "yttsSbKZ8g8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "E0hLFXJeVn8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
         "id": "-dnPYUrfMRc",
         "titulo": null,
         "formato": null,
@@ -1296,235 +1310,193 @@
         "ctr": 0
       },
       {
-        "id": "-lGphaDR6v4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "CeFsV-HRMew",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "kDAkBAAlG3o",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "hJQe7SwAbs8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 10,
-        "ctr": 0
-      },
-      {
-        "id": "Vn_RXRtgUI4",
+        "id": "Epi9dyrERSk",
         "titulo": null,
         "formato": null,
         "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "YHEOzYtuKYk",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "kZ-hTxMh3B4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "wFJBOeKGsPg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "D8Vys28oB7k",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "swwKEhb6vWM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0.1111111111111111
-      },
-      {
-        "id": "6U3NHXg4iLA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "n9VpISaZZlc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 9,
-        "ctr": 0
-      },
-      {
-        "id": "cp8NHFE5jZ8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "LBKn4s1WCw4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "NofbVRcGXpo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "fS0k-WkRbNU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "SwsMv5cPMiU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "ryJMWBzEqfY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "VbtDXoEDo6c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0.25
-      },
-      {
-        "id": "jUf_SxFt_Jw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "iwMaA3Dqg6o",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 8,
-        "ctr": 0
-      },
-      {
-        "id": "REOufRkw5kA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0.2857142857142857
-      },
-      {
-        "id": "0BwZ4U-g6nk",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0
-      },
-      {
-        "id": "zM9gDFSKUSE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0.2857142857142857
-      },
-      {
-        "id": "dcGHCd8AC50",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0
-      },
-      {
-        "id": "z85NS2rPSUo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
         "ctr": 0
       },
       {
         "id": "NBQdETBAX4E",
         "titulo": null,
         "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "e0CAK0zsn3U",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "bLrvm7dQLuw",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 9,
+        "ctr": 0
+      },
+      {
+        "id": "Ik1Z_4CDkJA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "C3Di-pkpvLk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "V3ZUm32rVLk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "nirzYs7-TIQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "FsWBNQLQSbs",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "9OT8Tg9rtCE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 8,
+        "ctr": 0
+      },
+      {
+        "id": "It07lW03rbY",
+        "titulo": null,
+        "formato": null,
         "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "hsUtCD2RudM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "jN4k73LrO_k",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "2QVWg7mp0T8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "fSjAOqhGD3E",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "lPBhmByljE8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "alLYtM_lWC8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "-PJ3SVAcx1U",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 7,
+        "ctr": 0
+      },
+      {
+        "id": "5AXSfq2sBiA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "NofbVRcGXpo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "SwsMv5cPMiU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "3MAhwwUGX2M",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "95nXhtUHmVQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
+        "ctr": 0
+      },
+      {
+        "id": "ZrthVsw6J6s",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 6,
         "ctr": 0
       },
       {
         "id": "fDpcU-hfFuY",
         "titulo": null,
         "formato": null,
-        "impressoes": 7,
+        "impressoes": 6,
         "ctr": 0
       },
       {
-        "id": "nN2hjqiR8ok",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0
-      },
-      {
-        "id": "tfqsrUS6I0o",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 7,
-        "ctr": 0
-      },
-      {
-        "id": "AQLw75OuHW8",
+        "id": "22IuNxBt22s",
         "titulo": null,
         "formato": null,
         "impressoes": 6,
         "ctr": 0
       },
       {
-        "id": "XBJgjfzc8fE",
+        "id": "zM9gDFSKUSE",
         "titulo": null,
         "formato": null,
         "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "5Hd13lmHwoA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
+        "ctr": 0.3333333333333333
       },
       {
         "id": "L4Q9CaKBr4g",
@@ -1534,133 +1506,49 @@
         "ctr": 0
       },
       {
-        "id": "mjORPpfeQzs",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "Bm4HH3XQ7co",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "YoMNcQqXXCk",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "PpSwyrVOoq4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "qFWkhnbyNiU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "TwD5IHo3ZzE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "7259bLLmh5g",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "e-3UxOrBbxg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 6,
-        "ctr": 0
-      },
-      {
-        "id": "-PJ3SVAcx1U",
+        "id": "Qqw8WUS-GLk",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "q6wghA85cMQ",
+        "id": "ygRFrW5Vr-0",
         "titulo": null,
         "formato": null,
         "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "tcG4xylilRc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "hsUtCD2RudM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "B-fuYEH5CfA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "KCGmsIOOOC4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 5,
-        "ctr": 0
-      },
-      {
-        "id": "HGS4NGVUQl4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
         "ctr": 0
       },
       {
         "id": "oxAyeIqHBdE",
         "titulo": null,
         "formato": null,
-        "impressoes": 4,
+        "impressoes": 5,
         "ctr": 0
       },
       {
-        "id": "gtclXX0YwFo",
+        "id": "4CfTKUgyAcE",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
         "ctr": 0
       },
       {
-        "id": "Skeq19QPBkE",
+        "id": "wUF7QxfG3eo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0.5
+      },
+      {
+        "id": "32HdE6zxnVs",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
         "ctr": 0
       },
       {
-        "id": "LoeJxCAycYA",
+        "id": "REOufRkw5kA",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1674,7 +1562,77 @@
         "ctr": 0
       },
       {
-        "id": "p6RFQTzJ340",
+        "id": "orqEbKZYN08",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "NazngqtIS3A",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "o84hT-8NoEE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "D8Vys28oB7k",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "HGS4NGVUQl4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "PpRxWY5oeqo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "tcG4xylilRc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "Skeq19QPBkE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "fS0k-WkRbNU",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "mjORPpfeQzs",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 4,
+        "ctr": 0
+      },
+      {
+        "id": "kDAkBAAlG3o",
         "titulo": null,
         "formato": null,
         "impressoes": 4,
@@ -1702,126 +1660,21 @@
         "ctr": 0
       },
       {
-        "id": "5oPhSeCeaFU",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "5t0sZbhyf3c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "6Txl4Ddw96M",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "GVM_UsxghkQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "MWdxfFy8Nug",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "lpzftbXWGPc",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "xXAo46905Js",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "6GYUhQFWBuA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "8VEFRvZQP1k",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "ZjwwlidG5Xg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "wUF7QxfG3eo",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0.5
-      },
-      {
-        "id": "XUVPEBcZK68",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "0xXemMB9l7g",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "_J4A3qljaB8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 4,
-        "ctr": 0
-      },
-      {
-        "id": "jN4k73LrO_k",
+        "id": "5Hd13lmHwoA",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "Ik1Z_4CDkJA",
+        "id": "EX-IlDW7ZjA",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "ape5oa93_Co",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 3,
-        "ctr": 0
-      },
-      {
-        "id": "472kfSszgA0",
+        "id": "IMDXi2KDfPM",
         "titulo": null,
         "formato": null,
         "impressoes": 3,
@@ -1835,63 +1688,287 @@
         "ctr": 0
       },
       {
-        "id": "LMIeL-v1tyU",
+        "id": "BdNiuhgQsXg",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "HFg0NNmx2xI",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "Sq99QOkDhW8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "ape5oa93_Co",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "B-fuYEH5CfA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "X-N6Fk6TykE",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "e-3UxOrBbxg",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
         "ctr": 0
       },
       {
         "id": "NLWgdFG22RQ",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 3,
         "ctr": 0
       },
       {
-        "id": "alLYtM_lWC8",
+        "id": "6U3NHXg4iLA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "E0hLFXJeVn8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "zodecbDoWHc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 3,
+        "ctr": 0
+      },
+      {
+        "id": "0xXemMB9l7g",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "e0CAK0zsn3U",
+        "id": "BWEmDq5GjRc",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "fVNp2MlrW84",
+        "id": "HKMKNY9qiJg",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "z3mYqCLP0hI",
+        "id": "NAoAHcU-tPc",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "2Xo48mtZvhM",
+        "id": "6YXcISESKdQ",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "PpRxWY5oeqo",
+        "id": "7259bLLmh5g",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
         "ctr": 0
       },
       {
-        "id": "fSjAOqhGD3E",
+        "id": "VLCj8S8lDLs",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "jUf_SxFt_Jw",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "u5YB-tUDhLo",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "5t0sZbhyf3c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "6xHWUxhr7q8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "EyTlgtP1r2M",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "Ya838OB0Ntc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "YBrT4lbmGqk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "q8igM7VJwzQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "vFz1F3VSQlk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "6C9VD4es4A4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "8miOg8K0Tw8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "DTzLpHu6F2k",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "G53os5k-gDY",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "R0jeX6C9B7c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "VbtDXoEDo6c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "iwMaA3Dqg6o",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "CPxwJQqnLB4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "IobLNhpk_ho",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "TaBd9ed_Ztc",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "rDYW-WK5-VA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "2lt_gow62xQ",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "FWW39zLG9M8",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "v5brKJNaZsE",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -1906,6 +1983,13 @@
       },
       {
         "id": "Y3J7psGxt-c",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "dcGHCd8AC50",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -1933,21 +2017,28 @@
         "ctr": 0
       },
       {
-        "id": "o84hT-8NoEE",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "EX-IlDW7ZjA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
         "id": "IRUXAGs4_TM",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "LoeJxCAycYA",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "p6RFQTzJ340",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "vADnCgLYWQE",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -1968,7 +2059,21 @@
         "ctr": 0
       },
       {
-        "id": "32HdE6zxnVs",
+        "id": "-lGphaDR6v4",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "Bm4HH3XQ7co",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "CeFsV-HRMew",
         "titulo": null,
         "formato": null,
         "impressoes": 2,
@@ -2010,6 +2115,20 @@
         "ctr": 0
       },
       {
+        "id": "YoMNcQqXXCk",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
+        "id": "ryJMWBzEqfY",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 2,
+        "ctr": 0
+      },
+      {
         "id": "3o8ptbjjv3g",
         "titulo": null,
         "formato": null,
@@ -2017,217 +2136,63 @@
         "ctr": 0
       },
       {
-        "id": "GmF9X1XbaLk",
+        "id": "HFp71A5xWhE",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
         "id": "Li-0BKBawOM",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "RJFM4oYdiD4",
+        "id": "SZT-fZ0yyvE",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "a_E3fIPO3Xk",
+        "id": "ZjwwlidG5Xg",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "wxRHeYmqFNU",
+        "id": "BNQNzCPifWw",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "ygRFrW5Vr-0",
+        "id": "qaClDlqmsJM",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "JM93ZIA_Upg",
+        "id": "0ygPIS1pxYM",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
-        "id": "T5WjFs_zbnw",
+        "id": "q6wghA85cMQ",
         "titulo": null,
         "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "zBOQpSNsZWY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "ZzyMe7K9Sqw",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "od_hwQcZlF8",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "xbV_DH3bl1M",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "s-2_o9PKpS0",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "6qSfh5Tex2A",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "h_JymS9qRlA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "oay7rBGNbyQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "58nudOsL44s",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "6C9VD4es4A4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "C17RU8CK7GA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "N9-kotGrm50",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "5HMn_ILgaeQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "WGcNSMJ9rh0",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "xFt7udrvc2M",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
+        "impressoes": 1,
         "ctr": 0
       },
       {
         "id": "DqEWGNCat7c",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 2,
-        "ctr": 0
-      },
-      {
-        "id": "CPxwJQqnLB4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "IMDXi2KDfPM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "IobLNhpk_ho",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "rDYW-WK5-VA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "2lt_gow62xQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "It07lW03rbY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "v5brKJNaZsE",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -2242,13 +2207,6 @@
       },
       {
         "id": "WAm6MZFTQwY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "X-N6Fk6TykE",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -2276,7 +2234,7 @@
         "ctr": 0
       },
       {
-        "id": "HFg0NNmx2xI",
+        "id": "9nU4-alIMjs",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -2304,77 +2262,14 @@
         "ctr": 0
       },
       {
+        "id": "472kfSszgA0",
+        "titulo": null,
+        "formato": null,
+        "impressoes": 1,
+        "ctr": 0
+      },
+      {
         "id": "bTob_l7j9h4",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "HKMKNY9qiJg",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "-kT7_2jFjBM",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "GZFtzkrcZDA",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "Goxqvh0N2VQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "LFhgTH_FKLI",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "0vWjiFuTroY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "EF5FRfqxqKQ",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "Mw1uWYgZOiY",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "XOCVmLuTxiI",
-        "titulo": null,
-        "formato": null,
-        "impressoes": 1,
-        "ctr": 0
-      },
-      {
-        "id": "ikMgK4rnawU",
         "titulo": null,
         "formato": null,
         "impressoes": 1,
@@ -3170,10 +3065,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 15,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 10,
-      "percentagemMedia": 0.6135,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3221,10 +3112,6 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 46,
-      "minutosTotais": 2,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 1.0248,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -3268,10 +3155,6 @@
       "duracaoSeg": 18,
       "comentarios": 1,
       "gostos": 0,
-      "views": 19,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 8,
-      "percentagemMedia": 0.467,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4173,7 +4056,7 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
-      "views": 7,
+      "views": 8,
       "minutosTotais": 0,
       "duracaoMediaSeg": 0,
       "percentagemMedia": 0,
@@ -4195,7 +4078,7 @@
       "duracaoMediaSeg": 0,
       "percentagemMedia": 0,
       "curva": null,
-      "erro": "sem dados suficientes (audiência pequena de mais)"
+      "erro": "Analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n"
     },
     {
       "slug": "loop-aniversario-do-filho-faca-isso",
@@ -4498,10 +4381,6 @@
       "duracaoSeg": 14,
       "comentarios": 1,
       "gostos": 0,
-      "views": 14,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4516,7 +4395,7 @@
       "comentarios": 1,
       "gostos": 0,
       "curva": null,
-      "erro": "sem dados suficientes (audiência pequena de mais)"
+      "erro": "Analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n"
     },
     {
       "slug": "loop-saque-no-cartao-voces-viram",
@@ -4528,10 +4407,6 @@
       "duracaoSeg": 17,
       "comentarios": 1,
       "gostos": 0,
-      "views": 57,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 8,
-      "percentagemMedia": 0.499,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4545,10 +4420,6 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 0,
-      "views": 5,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -4734,10 +4605,10 @@
       "duracaoSeg": 42,
       "comentarios": 1,
       "gostos": 0,
-      "views": 3,
+      "views": 4,
       "minutosTotais": 0,
-      "duracaoMediaSeg": 16,
-      "percentagemMedia": 0.38909999999999995,
+      "duracaoMediaSeg": 11,
+      "percentagemMedia": 0.26239999999999997,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5360,7 +5231,7 @@
       "duracaoSeg": 16,
       "comentarios": 2,
       "gostos": 0,
-      "views": 21,
+      "views": 22,
       "minutosTotais": 0,
       "duracaoMediaSeg": 8,
       "percentagemMedia": 0.5354,
@@ -5604,7 +5475,7 @@
       "duracaoSeg": 13,
       "comentarios": 1,
       "gostos": 0,
-      "views": 32,
+      "views": 33,
       "minutosTotais": 1,
       "duracaoMediaSeg": 11,
       "percentagemMedia": 0.8498,
@@ -5844,10 +5715,6 @@
       "duracaoSeg": 50,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -5964,10 +5831,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
-      "views": 40,
-      "minutosTotais": 1,
-      "duracaoMediaSeg": 15,
-      "percentagemMedia": 0.8271999999999999,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6127,10 +5990,6 @@
       "duracaoSeg": 43,
       "comentarios": 1,
       "gostos": 1,
-      "views": 21,
-      "minutosTotais": 3,
-      "duracaoMediaSeg": 28,
-      "percentagemMedia": 0.6541,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -6359,10 +6218,6 @@
       "duracaoSeg": 22,
       "comentarios": 1,
       "gostos": 0,
-      "views": 79,
-      "minutosTotais": 5,
-      "duracaoMediaSeg": 20,
-      "percentagemMedia": 0.9140999999999999,
       "curva": {
         "pontos": 100,
         "aos3s": 1.3571,
@@ -6591,10 +6446,6 @@
       "duracaoSeg": 20,
       "comentarios": 1,
       "gostos": 0,
-      "views": 4,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7532,11 +7383,11 @@
       "privacidade": "public",
       "duracaoSeg": 20,
       "comentarios": 1,
-      "gostos": 0,
-      "views": 7,
+      "gostos": 1,
+      "views": 18,
       "minutosTotais": 1,
       "duracaoMediaSeg": 13,
-      "percentagemMedia": 0.659,
+      "percentagemMedia": 0.6531,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7644,10 +7495,6 @@
       "duracaoSeg": 19,
       "comentarios": 1,
       "gostos": 0,
-      "views": 0,
-      "minutosTotais": 0,
-      "duracaoMediaSeg": 0,
-      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7730,6 +7577,10 @@
       "duracaoSeg": 16,
       "comentarios": 1,
       "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7752,9 +7603,309 @@
       "formato": "short",
       "foraDoRegisto": false,
       "publicadoEm": "2026-11-30",
+      "privacidade": "public",
+      "duracaoSeg": 18,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-reserva-emergencia-comeca-assim",
+      "videoId": "Kf8JLlMD0eQ",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-11-30",
+      "privacidade": "public",
+      "duracaoSeg": 21,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 3,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 6,
+      "percentagemMedia": 0.3074,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "derivativos",
+      "videoId": "6ql6dHjx2k4",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-01",
+      "privacidade": "public",
+      "duracaoSeg": 51,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 1,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-dez-vezes-sem-juros-depois-de-anos",
+      "videoId": "lPBhmByljE8",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-01",
+      "privacidade": "public",
+      "duracaoSeg": 23,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-decimo-terceiro-depois-de-anos",
+      "videoId": "3MAhwwUGX2M",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-02",
+      "privacidade": "public",
+      "duracaoSeg": 18,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 4,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "custo-de-oportunidade",
+      "videoId": "VLCj8S8lDLs",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-02",
+      "privacidade": "public",
+      "duracaoSeg": 61,
+      "comentarios": 1,
+      "gostos": 1,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-ipva-e-iptu-faca-isso",
+      "videoId": "C3Di-pkpvLk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-02",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 6,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-limpar-o-nome-nao-vai-acreditar",
+      "videoId": "V3ZUm32rVLk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-03",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-corte-r-30-no-seu-mercadinho-semanal",
+      "videoId": "BdNiuhgQsXg",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-03",
+      "privacidade": "public",
+      "duracaoSeg": 57,
+      "comentarios": 1,
+      "gostos": 3,
+      "views": 88,
+      "minutosTotais": 2,
+      "duracaoMediaSeg": 10,
+      "percentagemMedia": 0.18600000000000003,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-emprestimo-por-telefone-comeca-assim",
+      "videoId": "-JAJoXh3t0I",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-03",
+      "privacidade": "public",
+      "duracaoSeg": 21,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 54,
+      "minutosTotais": 5,
+      "duracaoMediaSeg": 13,
+      "percentagemMedia": 0.6585,
+      "curva": {
+        "pontos": 100,
+        "aos3s": 1.1111,
+        "aos25pc": 0.8889,
+        "aos50pc": 0.6111,
+        "aos75pc": 0.5,
+        "noFim": 0.3889,
+        "metadeSaiEmRatio": 0.5,
+        "metadeSaiEmSegundos": 11
+      },
+      "erro": null
+    },
+    {
+      "slug": "loop-trocar-divida-cara-e-serio-que",
+      "videoId": "Qqw8WUS-GLk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-04",
+      "privacidade": "public",
+      "duracaoSeg": 22,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 45,
+      "minutosTotais": 1,
+      "duracaoMediaSeg": 12,
+      "percentagemMedia": 0.5907,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-quanto-voce-perde-na-ducha-3-vazamentos-que-custam-r-150-ano",
+      "videoId": "SZT-fZ0yyvE",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-04",
+      "privacidade": "public",
+      "duracaoSeg": 50,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-remedio-todo-mes-ta-perdendo",
+      "videoId": "Epi9dyrERSk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-05",
+      "privacidade": "public",
+      "duracaoSeg": 20,
+      "comentarios": 1,
+      "gostos": 0,
+      "views": 15,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 5,
+      "percentagemMedia": 0.25,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-conta-so-das-contas-ta-perdendo",
+      "videoId": "Dig1GpANLAg",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-05",
+      "privacidade": "public",
+      "duracaoSeg": 19,
+      "comentarios": 1,
+      "gostos": 2,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "kw-como-eu-ganhei-r-500-de-volta-com-apps-de-cashback",
+      "videoId": "8ipU2T_w7Uk",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-05",
+      "privacidade": "public",
+      "duracaoSeg": 57,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-material-escolar-nunca-faca",
+      "videoId": "TvcNg_PlL2A",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-06",
+      "privacidade": "public",
+      "duracaoSeg": 21,
+      "comentarios": 1,
+      "gostos": 2,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-pagar-a-vista-se-parar",
+      "videoId": "G1AYeU44bwE",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-06",
+      "privacidade": "public",
+      "duracaoSeg": 20,
+      "comentarios": 1,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "dividendos",
+      "videoId": "6u6iCukz_a0",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-06",
+      "privacidade": "public",
+      "duracaoSeg": 54,
+      "comentarios": 0,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "loop-gas-acabou-voces-viram",
+      "videoId": "N0aj5j9GeiI",
+      "formato": "short",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-07",
       "privacidade": "private",
       "duracaoSeg": 18,
       "comentarios": 0,
+      "gostos": 0,
+      "curva": null,
+      "erro": "sem dados suficientes (audiência pequena de mais)"
+    },
+    {
+      "slug": "habitos-para-economizar-dinheiro",
+      "videoId": "0ooB737cpUY",
+      "formato": "longo",
+      "foraDoRegisto": false,
+      "publicadoEm": "2026-12-01",
+      "privacidade": "public",
+      "duracaoSeg": 561,
+      "comentarios": 1,
       "gostos": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
@@ -7769,6 +7920,10 @@
       "duracaoSeg": 569,
       "comentarios": 1,
       "gostos": 0,
+      "views": 0,
+      "minutosTotais": 0,
+      "duracaoMediaSeg": 0,
+      "percentagemMedia": 0,
       "curva": null,
       "erro": "sem dados suficientes (audiência pequena de mais)"
     },
@@ -7958,21 +8113,8 @@
       "duracaoSeg": 370,
       "comentarios": 1,
       "gostos": 0,
-      "views": 53,
-      "minutosTotais": 21,
-      "duracaoMediaSeg": 85,
-      "percentagemMedia": 0.23070000000000002,
-      "curva": {
-        "pontos": 100,
-        "aos3s": 0.9286,
-        "aos25pc": 0.2143,
-        "aos50pc": 0.1429,
-        "aos75pc": 0.1429,
-        "noFim": 0.1429,
-        "metadeSaiEmRatio": 0.09,
-        "metadeSaiEmSegundos": 33
-      },
-      "erro": null
+      "curva": null,
+      "erro": "Analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n"
     },
     {
       "slug": "educacao-financeira-como-fazer",
