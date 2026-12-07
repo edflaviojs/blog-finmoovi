@@ -1,7 +1,7 @@
 # 🗂️ Fila de Keywords (Fase 3)
 
-**Atualizado em:** 2026-11-30T19:48:17.361Z
-**Totais:** 85 pendente(s) · 121 usada(s) · 60 pulada(s)
+**Atualizado em:** 2026-12-07T20:19:57.876Z
+**Totais:** 88 pendente(s) · 121 usada(s) · 60 pulada(s)
 
 ## ⏳ Pendentes por fonte
 
@@ -52,7 +52,7 @@
 - o que levar para comer na praia para economizar
 - por que é importante economizar energia elétrica
 
-### Lacunas do GSC (prioridade 2) — 41
+### Lacunas do GSC (prioridade 2) — 44
 
 - o que significa valor em aberto
 - planilla flujo de caja
@@ -95,6 +95,9 @@
 - credit score
 - home broker
 - ticker
+- loan price
+- price tutorial
+- quantitative easing
 
 ### Autocomplete (prioridade 3) — 0
 
