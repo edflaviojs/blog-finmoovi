@@ -27,11 +27,11 @@ You get home after lunch, open your banking app, and notice the balance is way l
 - **Forgetfulness** – Small amounts don’t seem important at the moment, so memory fails you.  
 - **Complicated tools** – Spreadsheets require manual typing; apps that need you to photograph receipts can be slow or need an internet connection.
 
-That financial “drip” can keep you from hitting goals like building an emergency fund or taking that dream vacation.
+That financial “drip” can keep you from hitting goals like building an [emergency fund](/en/glossario/en-emergency-fund) or taking that dream vacation.
 
 ## How FinMoovi’s voice capture changes the game
 
-Picture this: you’re in line for a snack, you smell the fresh pastry and decide to buy it. Instead of opening a spreadsheet, you open FinMoovi, tap the microphone icon, and say, “Log snack, $2.5.” The app recognizes the phrase, turns the spoken amount into a number, tags it under “Food outside home,” and saves the entry instantly—even if your phone is offline, thanks to its **offline mode**. In a few seconds the expense is already in your daily report.
+Picture this: you’re in line for a snack, you smell the fresh pastry and decide to buy it. Instead of opening a spreadsheet, you open FinMoovi, tap the microphone icon, and say, “Log snack, $2.5.” The app recognizes the phrase, turns the spoken amount into a number, tags it under “Food outside home,” and saves the entry instantly—even if your phone is offline, thanks to its **offline mode**. In a few seconds the [expense](/en/glossario/en-expense) is already in your daily report.
 
 ![How FinMoovi’s voice capture changes the game](/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-2.webp)
 
@@ -49,10 +49,10 @@ Picture this: you’re in line for a snack, you smell the fresh pastry and decid
 |---------------------|--------------------|
 | You forget 5‑7 tiny purchases each day | Every purchase is logged in seconds |
 | Monthly balance shows “surprises” up to 20 % of income | Report shows exactly where every dollar went |
-| Planning relies on vague estimates | Savings goals adjust automatically |
+| [Planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips) relies on vague estimates | [Savings](/en/glossario/en-savings) goals adjust automatically |
 | You waste time trying to recall what you bought | The app does it while you go about your day |
 
-With automatic categorization, FinMoovi groups items like “Coffee,” “Transport,” and “Quick snack” into pie charts that give you an instant view of the “leak.” That visual cue brings peace of mind: you can see that cutting “Coffee out of the house” alone could free up cash while keeping the rest of your budget intact.
+With [automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances), FinMoovi groups items like “Coffee,” “Transport,” and “Quick snack” into pie charts that give you an instant view of the “leak.” That visual cue brings peace of mind: you can see that cutting “Coffee out of the house” alone could free up cash while keeping the rest of your budget intact.
 
 ## Numbers that build confidence
 
@@ -71,11 +71,11 @@ Those figures show that removing the typing barrier helps you develop a habit of
 
 ## Why FinMoovi stands out among finance apps
 
-Besides voice capture, FinMoovi offers:
+Besides [voice capture](/en/posts/en-do-you-also-lose-track-of-where-your-money-went-at-the-end), FinMoovi offers:
 
 ![Why FinMoovi stands out among finance apps](/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-6.webp)
 
-- **Multi‑currency**: Log expenses in different currencies without manual conversion.  
+- **[Multi‑currency](/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026)**: Log expenses in different currencies without manual conversion.  
 - **Visual cash‑flow**: See income and outgoes in interactive charts.  
 - **Balance alerts**: Get notified when you’re close to a category limit.  
 - **Goal planning**: Set targets (e.g., “Emergency fund”) and watch progress update automatically.
@@ -98,7 +98,7 @@ In under five minutes you’ll have a level of control that previously took hour
 The app records the phrase locally, converts the audio to text with an embedded model, and saves the entry. When you reconnect, it syncs to the cloud.
 
 ### Does FinMoovi recognize different currencies automatically?  
-Yes. Say “30 dollars” or “20 euros,” and the app identifies the currency and converts it to your base tracking currency, keeping a multi‑currency history.
+Yes. Say “30 dollars” or “20 euros,” and the app identifies the currency and converts it to your base tracking currency, keeping a [multi‑currency](/en/posts/en-do-you-lose-track-of-your-spending-when-traveling-using) history.
 
 ### Can I edit a voice‑created entry?  
 Absolutely. Tap the entry in the daily report, adjust the amount, category, or add notes.

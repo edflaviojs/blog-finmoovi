@@ -19,7 +19,7 @@ seo:
   keywords: ["microgastos","captura por voz","control de gastos","FinMoovi","presupuesto diario","categorización automática","finanzas personales","anotar gastos","control diario","registro rápido","finmoovi"]
 ---
 
-Llegas a casa después del almuerzo, abres la cuenta del banco y, de repente, notas que el saldo está mucho menor de lo que esperabas. No hay ninguna compra grande que lo justifique; son solo esos bocadillos, el café rápido, el billete de autobús que pagaste sin anotar. Esa sensación de “¿dónde se fue el dinero?” le ocurre a cualquiera que deja escapar los microgastos del registro. Lo entiendo: la prisa del día a día no deja espacio para anotar cada gasto en papel o en una hoja de cálculo, y al final del mes el presupuesto parece un agujero negro que lo engulle todo.
+Llegas a casa después del almuerzo, abres la cuenta del banco y, de repente, notas que el saldo está mucho menor de lo que esperabas. No hay ninguna compra grande que lo justifique; son solo esos bocadillos, el café rápido, el billete de autobús que pagaste sin anotar. Esa sensación de “¿dónde se fue el dinero?” le ocurre a cualquiera que deja escapar los microgastos del registro. Lo entiendo: la prisa del día a día no deja espacio para anotar cada [gasto](/es/glossario/es-gasto) en papel o en una hoja de cálculo, y al final del mes el presupuesto parece un agujero negro que lo engulle todo.
 
 ## ¿Por qué los microgastos se escapan de nuestro radar?
 
@@ -27,7 +27,7 @@ Llegas a casa después del almuerzo, abres la cuenta del banco y, de repente, no
 - **Olvido** – Los importes pequeños no parecen relevantes en el momento, así que la memoria falla.  
 - **Herramientas complicadas** – Las hojas de cálculo requieren escritura manual; las apps que piden foto del ticket pueden ser lentas o necesitar internet.
 
-Esta “gotera” financiera puede impedirte alcanzar metas como el fondo de emergencia o el viaje soñado.
+Esta “gotera” financiera puede impedirte alcanzar metas como el [fondo de emergencia](/es/glossario/es-fondo-de-emergencia) o el viaje soñado.
 
 ## Cómo la captura por voz de FinMoovi cambia el juego
 
@@ -40,7 +40,7 @@ Imagina la escena: estás en la fila del snack, hueles el pastel y decides compr
 1. **Abre FinMoovi** y toca el botón de voz (esquina inferior derecha).  
 2. **Habla**: “Almuerzo, 15 euros”. La app confirma la captura en pantalla.  
 3. **Ajusta** (si hace falta) la categoría o añade una etiqueta, como “Trabajo”.  
-4. **Guarda** – el registro aparece en tu flujo de caja al instante.  
+4. **Guarda** – el registro aparece en tu [flujo de caja](/es/glossario/es-flujo-de-caja) al instante.  
 5. **Revisa** al final del día en el panel “Resumen Diario”, donde todas las microdespesas aparecen agrupadas por categoría.
 
 ## Antes vs. Después: el impacto real en tu presupuesto
@@ -49,10 +49,10 @@ Imagina la escena: estás en la fila del snack, hueles el pastel y decides compr
 |-----------------------|--------------------------|
 | Olvidas 5‑7 microgastos al día | Cada compra se registra en segundos |
 | El saldo mensual tiene “sorpresas” de hasta el 20 % de tus ingresos | El informe muestra exactamente dónde se gastó el dinero |
-| La planificación mensual se basa en estimaciones vagas | Las metas de ahorro se ajustan automáticamente |
+| La planificación mensual se basa en estimaciones vagas | Las metas de [ahorro](/es/glossario/es-ahorro) se ajustan automáticamente |
 | Pierdes tiempo intentando recordar lo que compraste | La app lo hace mientras sigues tu rutina |
 
-Con la categorización automática, FinMoovi agrupa gastos como “Café”, “Transporte” y “Snack rápido” en gráficos de pastel que dan una visión instantánea del “goteo”. Esta visualización brinda tranquilidad: sabes que, si quieres ahorrar, puedes recortar el “Desayuno fuera de casa” y mantener el resto del presupuesto intacto.
+Con la categorización automática, FinMoovi agrupa gastos como “Café”, “Transporte” y “Snack rápido” en gráficos de pastel que dan una visión instantánea del “goteo”. Esta visualización brinda tranquilidad: sabes que, si quieres [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026), puedes recortar el “Desayuno fuera de casa” y mantener el resto del presupuesto intacto.
 
 ## Datos que inspiran confianza
 
@@ -66,12 +66,12 @@ Estos números demuestran que, al eliminar la barrera de la escritura, creas un 
 
 1. **Usa frases cortas** – “Snack, 10 euros” funciona mejor que “Compré un snack por diez euros”.  
 2. **Estandariza categorías** – Define nombres simples (Alimentación, Transporte) para que la app los reconozca rápido.  
-3. **Aprovecha el modo offline** – En lugares sin internet, la grabación se guarda y se sincroniza al reconectar.  
+3. **Aprovecha el [modo offline](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo)** – En lugares sin internet, la grabación se guarda y se sincroniza al reconectar.  
 4. **Revisa semanalmente** – Reserva 10 minutos el domingo para comprobar el informe y ajustar metas.
 
 ## Por qué FinMoovi se destaca entre las apps financieras
 
-Además de la captura por voz, FinMoovi ofrece:
+Además de la [captura por voz](/es/posts/es-captura-inteligente-por-voz-registra-tus-gastos-en-segundos), FinMoovi ofrece:
 
 ![Por qué FinMoovi se destaca entre las apps financieras](/images/posts/voce-esquece-as-microcompras-do-dia-e-so-ve-o-buraco-no-fim-6.webp)
 
@@ -88,7 +88,7 @@ Todo con una interfaz que requiere como máximo tres clics para registrar una co
 2. Activa el permiso de micrófono en la configuración.  
 3. Haz tu primer registro por voz al comprar un café.  
 4. Abre el panel “Resumen Diario” al final del día y observa la nueva entrada.  
-5. Define una meta sencilla, como “ahorrar el equivalente a un alquiler en 3 meses”.
+5. Define una meta sencilla, como “ahorrar el equivalente a un [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) en 3 meses”.
 
 En menos de cinco minutos ya tienes un control que antes te llevaba horas de hoja de cálculo o notas perdidas.
 
