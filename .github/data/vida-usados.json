@@ -1390,5 +1390,11 @@
     "gancho": "se-parar",
     "turno": "noite",
     "em": "2026-12-06T13:52:12.571Z"
+  },
+  {
+    "situacao": "vender-o-parado",
+    "gancho": "aconteceu-comigo",
+    "turno": "manha",
+    "em": "2026-12-07T15:56:54.749Z"
   }
 ]
