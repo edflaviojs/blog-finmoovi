@@ -1,0 +1,118 @@
+{
+  "slug": "loop-presente-de-natal-ninguem-fala",
+  "formato": "loop16",
+  "term": "O presente de Natal",
+  "category": "vida",
+  "keyword": "NATAL",
+  "valor": "R$ 1.100",
+  "situacao": "presente-de-natal",
+  "gancho": "ninguem-fala",
+  "ganchoFamilia": "ninguém fala",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "fumaca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Ninguém fala isso sobre presente de Natal, mas é real.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do Natal"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "presente",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Somei a lista da família toda. Mil e cem reais viraram fumaça.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Somei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.100 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Agora eu anoto tudo no caderninho antes de entrar na loja.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "anoto",
+          "visual": {
+            "type": "statement",
+            "text": "Agora eu anoto antes"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "caderninho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Comigo o presente de Natal sumiu caladinho, e ninguém fala.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Comigo",
+          "visual": {
+            "type": "statement",
+            "text": "Presente que some caladinho"
+          }
+        },
+        {
+          "anchor": "presente",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do Natal"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
