@@ -594,6 +594,72 @@
         "cena": "72",
         "boneco": "peso-leve"
       }
+    ],
+    "educacao-financeira-passos-sem": [
+      {
+        "cena": "2",
+        "boneco": "relogio"
+      },
+      {
+        "cena": "4",
+        "boneco": "ombros"
+      },
+      {
+        "cena": "6",
+        "boneco": "susto"
+      },
+      {
+        "cena": "10",
+        "boneco": "pensando"
+      },
+      {
+        "cena": "11",
+        "boneco": "carregar-peso"
+      },
+      {
+        "cena": "17",
+        "boneco": "facepalm"
+      },
+      {
+        "cena": "20",
+        "boneco": "bolsos-vazios"
+      },
+      {
+        "cena": "24",
+        "boneco": "contar-moedas"
+      },
+      {
+        "cena": "27",
+        "boneco": "bocejar"
+      },
+      {
+        "cena": "34",
+        "boneco": "puxar-cabelo"
+      },
+      {
+        "cena": "41",
+        "boneco": "sentar-derrotado"
+      },
+      {
+        "cena": "45",
+        "boneco": "ideia"
+      },
+      {
+        "cena": "49",
+        "boneco": "abracar-cofrinho"
+      },
+      {
+        "cena": "52",
+        "boneco": "apontar"
+      },
+      {
+        "cena": "66",
+        "boneco": "super-heroi"
+      },
+      {
+        "cena": "67",
+        "boneco": "suspiro-alivio"
+      }
     ]
   }
 }

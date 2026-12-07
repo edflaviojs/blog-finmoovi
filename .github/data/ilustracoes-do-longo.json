@@ -391,6 +391,32 @@
         "cena": "60",
         "figura": "ratoeira"
       }
+    ],
+    "educacao-financeira-passos-sem": [
+      {
+        "cena": "5",
+        "figura": "ralo"
+      },
+      {
+        "cena": "21",
+        "figura": "fumaca"
+      },
+      {
+        "cena": "28",
+        "figura": "bifurcacao"
+      },
+      {
+        "cena": "35",
+        "figura": "balde-furado"
+      },
+      {
+        "cena": "26",
+        "figura": "escorregao"
+      },
+      {
+        "cena": "38",
+        "figura": "guarda-chuva"
+      }
     ]
   }
 }

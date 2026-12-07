@@ -235,6 +235,36 @@
         "pista": "daqueles que a gente nem sente",
         "movimento": "aproxima-lento"
       }
+    ],
+    "educacao-financeira-passos-sem": [
+      {
+        "ficheiro": "manus/economizar-300-por-mes/susto.jpg",
+        "significado": "o susto de olhar a conta",
+        "tipo": "foto",
+        "pistas": [
+          "voce ja viu o dinheiro sumir"
+        ],
+        "usadoEm": [
+          "economizar-300-por-mes",
+          "educacao-financeira-passos-sem"
+        ],
+        "pista": "sabe quanto foi a minha parte",
+        "movimento": "aproxima"
+      },
+      {
+        "ficheiro": "manus/economizar-300-por-mes/virada.jpg",
+        "significado": "a saída que se abre",
+        "tipo": "foto",
+        "pistas": [
+          "eu ganho tres mil e quinhentos reais todo mes"
+        ],
+        "usadoEm": [
+          "economizar-300-por-mes",
+          "educacao-financeira-passos-sem"
+        ],
+        "pista": "eu peguei a calculadora do celular",
+        "movimento": "aproxima-lento"
+      }
     ]
   }
 }

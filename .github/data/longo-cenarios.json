@@ -249,6 +249,23 @@
       "cena": "o curso comprado numa promoção e nunca aberto",
       "promessa": "Você já jogou fora mais de mil e duzentos reais por ano em coisas que comprou e nunca abriu, e eu vou te provar isso",
       "em": "2026-11-30"
+    },
+    {
+      "slug": "educacao-financeira-passos-sem",
+      "cenarios": [
+        "o domingo",
+        "a conta de luz",
+        "o salário que cai na conta",
+        "a aposentadoria",
+        "o carro",
+        "a obra em casa"
+      ],
+      "fio": "cofre",
+      "elenco": "uma pessoa que acabou de se aposentar, olhando para trás",
+      "funcaoDoApp": "partilha",
+      "cena": "a vaquinha da família para a emergência de alguém",
+      "promessa": "Você deixa de ter quatro mil e duzentos reais guardados por ano, e eu vou te provar isso",
+      "em": "2026-12-07"
     }
   ]
 }
