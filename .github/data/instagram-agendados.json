@@ -39348,5 +39348,59 @@
         "publicaEmBR": "07/12 às 19h31"
       }
     }
+  },
+  "habitos-para-economizar-dinheiro": {
+    "midias": {
+      "video": {
+        "id": "af9ed021-e13f-4236-b167-70ea0eb528b5",
+        "name": "URBsjthrC8.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/URBsjthrC8.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": null,
+      "capaLarga": {
+        "id": "58af0dd6-90b0-4f62-948d-97cad89efa18",
+        "name": "kQEW4NRLuE.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/kQEW4NRLuE.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-07T23:00:00.000Z",
+    "publicaEmBR": "07/12 às 20h00",
+    "agendadoEm": "2026-12-07T02:27:48.986Z",
+    "atualizadoEm": "2026-12-07T02:27:50.779Z",
+    "redes": {
+      "facebook": {
+        "postId": "cmxcnhhlo00xzrocyoobcom8l",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-07T23:26:00.000Z",
+        "publicaEmBR": "07/12 às 20h26",
+        "midia": "o vídeo",
+        "caracteres": 577,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmxcnhidk00y0rocy5hk7folh",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-07T23:43:00.000Z",
+        "publicaEmBR": "07/12 às 20h43",
+        "midia": "o vídeo",
+        "caracteres": 608,
+        "limite": 3000
+      },
+      "bluesky": {
+        "postId": "cmxcnhizx00y1rocy4pe65mp9",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-08T00:47:00.000Z",
+        "publicaEmBR": "07/12 às 21h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 129,
+        "limite": 300
+      }
+    }
   }
 }
