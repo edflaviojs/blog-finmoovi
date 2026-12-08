@@ -1,0 +1,118 @@
+{
+  "slug": "loop-entrada-do-carro-comeca-assim",
+  "formato": "loop16",
+  "term": "Juntar a entrada do carro",
+  "category": "vida",
+  "keyword": "CARRO",
+  "valor": "R$ 8.000",
+  "situacao": "entrada-do-carro",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a juntar entrada de carro? Começa assim. Eu vi o anúncio ontem.",
+      "durationSec": 5.32,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Carro usado na cozinha"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "juntar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O vendedor pediu oito mil reais de entrada.",
+      "durationSec": 3.04,
+      "shots": [
+        {
+          "anchor": "vendedor",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "pediu",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 8.000 de entrada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí a gente entendeu. Degrau por degrau, todo mês.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "entendeu",
+          "visual": {
+            "type": "statement",
+            "text": "Degrau por degrau"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "Degrau",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então, quer juntar a entrada do carro? Começa assim.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "juntar",
+          "visual": {
+            "type": "statement",
+            "text": "Começa assim"
+          }
+        },
+        {
+          "anchor": "entrada",
+          "visual": {
+            "type": "statement",
+            "text": "Carro usado na cozinha"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

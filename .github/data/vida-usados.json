@@ -1402,5 +1402,11 @@
     "gancho": "ninguem-fala",
     "turno": "noite",
     "em": "2026-12-07T16:04:36.819Z"
+  },
+  {
+    "situacao": "entrada-do-carro",
+    "gancho": "comeca-assim",
+    "turno": "manha",
+    "em": "2026-12-08T15:46:43.769Z"
   }
 ]
