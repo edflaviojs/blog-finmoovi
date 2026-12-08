@@ -1,0 +1,220 @@
+{
+  "slug": "swaps",
+  "term": "swaps",
+  "category": "basico",
+  "keyword": "swap",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe o que é *swap* e como ele pode mexer na sua parcela?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "balanca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe o que é swap e como ele pode mexer na sua parcela? É uma troca. Um lado paga o que variou, o outro paga um valor combinado.",
+      "durationSec": 11.2,
+      "shots": [
+        {
+          "anchor": "swap",
+          "visual": {
+            "type": "statement",
+            "text": "SWAP"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "troca",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          }
+        },
+        {
+          "anchor": "variou",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "valor",
+          "visual": {
+            "type": "statement",
+            "text": "Valor combinado"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Isso acontece com gente comum. Você recebe em euro, paga aluguel em real, e um dia o euro cai.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "gente",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "euro",
+          "visual": {
+            "type": "number",
+            "text": "€ 3.000"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "aluguel",
+          "visual": {
+            "type": "number",
+            "text": "R$ 2.000"
+          }
+        },
+        {
+          "anchor": "euro",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "O aluguel é o mesmo, mas o seu salário encolheu. E o contrato não te avisa.",
+      "durationSec": 6.2,
+      "shots": [
+        {
+          "anchor": "mesmo",
+          "visual": {
+            "type": "statement",
+            "text": "Aluguel parado"
+          }
+        },
+        {
+          "anchor": "encolheu",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "avisa",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei meu aluguel e as parcelas no FinMoovi, e ele me mostrou o que é valor fixo e o que muda todo mês.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "lancei",
+          "visual": {
+            "type": "app",
+            "app": "fluxo",
+            "note": "Aluguel e parcelas lançados no mês"
+          }
+        },
+        {
+          "anchor": "valor",
+          "visual": {
+            "type": "statement",
+            "text": "Fixo x variável"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "muda",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "dias",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Swap é uma troca que segura a sua parcela, pra ela não ficar balançando. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "troca",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "balançando",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é tudo"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que muda na sua parcela",
+    "target": "app"
+  },
+  "totalDurationSec": 45.8
+}
