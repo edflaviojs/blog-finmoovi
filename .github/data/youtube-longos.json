@@ -482,7 +482,7 @@
         "salário acaba antes do mês",
         "educação financeira para iniciantes"
       ],
-      "estado": "proposto",
+      "estado": "publicado",
       "viralRef": {
         "videoId": "d4xfG3tX2_8",
         "title": "Alfabetização Financeira em 20 Minutos (O Que a Escola Não Te Ensinou)",
@@ -492,7 +492,9 @@
           "número concreto no título (\"20\")"
         ]
       },
-      "propostoEm": "2026-12-06T12:45:54.028Z"
+      "propostoEm": "2026-12-06T12:45:54.028Z",
+      "publicadoEm": "2026-12-08T02:34:39.362Z",
+      "videoId": "3J4UyGbJ5Y0"
     }
   ]
 }

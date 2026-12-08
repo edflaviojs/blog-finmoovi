@@ -204,9 +204,15 @@
     ]
   },
   "educacao-financeira-passos-sem": {
-    "estado": "reservado",
+    "videoId": "3J4UyGbJ5Y0",
+    "uploadedAt": "2026-12-08T02:34:39.362Z",
     "publishAt": "2026-12-13T22:00:00.000Z",
-    "reservadoEm": "2026-12-08T01:41:20.733Z",
-    "corrida": "47964566048"
+    "titulo": "Educação financeira em 5 passos sem precisar entender de economia",
+    "capitulos": 7,
+    "legendas": [
+      "pt",
+      "en",
+      "es"
+    ]
   }
 }
