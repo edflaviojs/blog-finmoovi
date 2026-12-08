@@ -2,6 +2,7 @@
 title: "Weekly Summary: Dollar at R$ 5.70 — Week 1 of december"
 description: "Weekly financial market summary: dollar, euro, Selic and tips for investors. Week 1 of december 2026."
 image: "/images/posts/cotacoes-semana-2026-12-07.webp"
+imageAlt: "Orange notebook, black calculator, white calculator, and coins on a white marble surface."
 category: "cotacoes"
 tags: ["quotes","dollar","euro","financial market","selic"]
 author: "FinMoovi"

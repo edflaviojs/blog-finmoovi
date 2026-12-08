@@ -2,6 +2,7 @@
 title: "Resumen Semanal: Dólar a R$ 5.70 — Semana 1 de diciembre"
 description: "Resumen semanal del mercado financiero: dólar, euro, Selic y consejos para inversores. Semana 1 de diciembre 2026."
 image: "/images/posts/cotacoes-semana-2026-12-07.webp"
+imageAlt: "Cuaderno marrón, calculadora, monedas y plantas sobre fondo blanco marmolado."
 category: "cotacoes"
 tags: ["cotizaciones","dólar","euro","mercado financiero","selic"]
 author: "FinMoovi"
