@@ -3358,5 +3358,25 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "cotacoes-semana-1-dezembro-2026",
+    "title": "Resumo Semanal: Dólar a R$ 5.70 — Semana 1 de dezembro",
+    "url": "https://blog.finmoovi.com/posts/cotacoes-semana-1-dezembro-2026",
+    "submittedAt": "2026-12-08T03:53:49.732Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1959653943
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
