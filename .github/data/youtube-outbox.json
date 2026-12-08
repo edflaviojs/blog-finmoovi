@@ -4,5 +4,11 @@
     "runId": "47952664969",
     "producedAt": "2026-12-08T00:24:28.651Z",
     "artifact": "short-swaps"
+  },
+  {
+    "fileSlug": "investimento",
+    "runId": "48135101502",
+    "producedAt": "2026-12-08T18:56:57.132Z",
+    "artifact": "short-investimento"
   }
 ]
