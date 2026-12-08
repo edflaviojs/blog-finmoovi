@@ -1408,5 +1408,11 @@
     "gancho": "comeca-assim",
     "turno": "manha",
     "em": "2026-12-08T15:46:43.769Z"
+  },
+  {
+    "situacao": "assinaturas-esquecidas",
+    "gancho": "ta-perdendo",
+    "turno": "noite",
+    "em": "2026-12-08T15:50:33.936Z"
   }
 ]

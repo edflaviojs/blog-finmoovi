@@ -1,0 +1,118 @@
+{
+  "slug": "loop-assinaturas-esquecidas-ta-perdendo",
+  "formato": "loop16",
+  "term": "As assinaturas que ninguém cancela",
+  "category": "vida",
+  "keyword": "ASSINATURA",
+  "valor": "R$ 95",
+  "situacao": "assinaturas-esquecidas",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda ignora a fatura, tá perdendo dinheiro. Comigo foi assim.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "ignora",
+          "visual": {
+            "type": "statement",
+            "text": "A fatura que ninguém olha"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "fatura",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri a minha. Noventa e cinco reais de assinatura que ninguém abria.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "Noventa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 95 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cancelei tudo no mesmo dia. Era um balde furado.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "Cancelei",
+          "visual": {
+            "type": "statement",
+            "text": "Cancelei tudo no mesmo dia"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "balde",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje eu olho a fatura, pra não ficar perdendo dinheiro.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "fatura",
+          "visual": {
+            "type": "statement",
+            "text": "Olha a fatura todo mês"
+          }
+        },
+        {
+          "anchor": "ficar",
+          "visual": {
+            "type": "statement",
+            "text": "A fatura que ninguém olha"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
