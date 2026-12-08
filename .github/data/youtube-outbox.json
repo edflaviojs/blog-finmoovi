@@ -4,5 +4,11 @@
     "runId": "47905704079",
     "producedAt": "2026-12-07T20:02:40.773Z",
     "artifact": "short-categoria-de-despesas-pessoais"
+  },
+  {
+    "fileSlug": "swaps",
+    "runId": "47952664969",
+    "producedAt": "2026-12-08T00:24:28.651Z",
+    "artifact": "short-swaps"
   }
 ]
