@@ -1,0 +1,200 @@
+{
+  "slug": "investimento",
+  "term": "investimento",
+  "category": "basico",
+  "keyword": "investir",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Seu dinheiro tá *parado na conta* ou tá trabalhando pra você?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Seu dinheiro tá parado na conta ou tá trabalhando pra você? A maioria deixa dormindo. Investir é pôr o dinheiro pra trabalhar.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "parado",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "maioria",
+          "visual": {
+            "type": "statement",
+            "text": "A maioria deixa dormindo"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "Investir",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Sobrou trezentos reais no mês, a gente deixa na conta e pensa que depois vê. Aí some.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "statement",
+            "text": "E some."
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Esse depois nunca chega. Em um ano são três mil e seiscentos reais parados, sem trabalhar um dia.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "depois",
+          "visual": {
+            "type": "icon",
+            "icon": "hourglass"
+          }
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 3600,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "trabalhar",
+          "visual": {
+            "type": "statement",
+            "text": "Nenhum dia de trabalho"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Fui ver os meus no FinMoovi e ele separou em duas linhas o que tava aplicado e o que tava parado.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "meus",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "Duas linhas: aplicado e parado"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "aplicado",
+          "visual": {
+            "type": "statement",
+            "text": "Aplicado x parado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Dinheiro parado só dorme, e investir é pôr ele pra trabalhar. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "parado",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "trabalhar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja quanto do seu dinheiro trabalha",
+    "target": "app"
+  },
+  "totalDurationSec": 40.7
+}
