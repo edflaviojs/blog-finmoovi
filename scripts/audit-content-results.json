@@ -1,5 +1,32 @@
 [
   {
+    "file": "en-quotes-week-1-december-2026.md",
+    "dir": "posts",
+    "severity": 3,
+    "issues": {
+      "currency": 6,
+      "brInstitutions": [],
+      "brProducts": [
+        "CDB",
+        "CDI",
+        "Selic"
+      ],
+      "geoRefs": [
+        "no Brasil"
+      ],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA"
+      ],
+      "ptLeftovers": [
+        "poupança",
+        "reais",
+        "investimentos"
+      ]
+    }
+  },
+  {
     "file": "en-quotes-week-1-november-2026.md",
     "dir": "posts",
     "severity": 3,
@@ -39,6 +66,26 @@
       "ptLeftovers": [
         "reais"
       ]
+    }
+  },
+  {
+    "file": "es-cotizaciones-semana-1-diciembre-2026.md",
+    "dir": "posts",
+    "severity": 3,
+    "issues": {
+      "currency": 6,
+      "brInstitutions": [],
+      "brProducts": [
+        "CDB",
+        "Selic"
+      ],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA"
+      ],
+      "ptLeftovers": []
     }
   },
   {
