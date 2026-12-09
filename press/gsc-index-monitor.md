@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-08T20:03:11.316Z
+Gerado em: 2026-12-09T23:09:28.310Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **539/1241** URLs indexadas
-- **224** não indexadas
-- **478** com erro na inspeção
-- **217** página(s) de conteúdo fora do índice há ≥7 dias
+- **894/1241** URLs indexadas
+- **347** não indexadas
+- **0** com erro na inspeção
+- **340** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,9 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 219
-- URL is unknown to Google: 3
-- Discovered - currently not indexed: 2
+- Crawled - currently not indexed: 342
+- Discovered - currently not indexed: 3
+- URL is unknown to Google: 2
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
