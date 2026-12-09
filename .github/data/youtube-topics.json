@@ -957,6 +957,36 @@
       "glossaryRef": "economia-no-mercado",
       "status": "pending",
       "sourceKeyword": "mercadinho economizar"
+    },
+    {
+      "id": "kw-desafio-r-200-no-supermercado-por-7-dias",
+      "theme": "Desafio: R$200 no supermercado por 7 dias",
+      "angle": "Mostro, em 45 segundos, como montar a lista, substituir marcas e usar cupons para gastar só R$200 em 7 dias de compras, comparando preços reais e revelando o truque que ninguém conta",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "economia-no-mercado",
+      "status": "pending",
+      "sourceKeyword": "mercado economizando"
+    },
+    {
+      "id": "kw-3-habitos-que-fazem-sua-conta-de-agua-cair-30",
+      "theme": "3 hábitos que fazem sua conta de água cair 30%",
+      "angle": "Mostra, em cenas rápidas de casa, três atitudes simples – fechar a torneira ao escovar os dentes, usar balde na lavagem do carro e reaproveitar água da chuva – e revela quanto cada uma economiza em reais na conta mensal, provocando o espectador a testar hoje mesmo",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "o que devemos fazer para economizar água"
+    },
+    {
+      "id": "kw-5-lanchinhos-baratos-que-salvam-seu-bolso-na-praia",
+      "theme": "5 lanchinhos baratos que salvam seu bolso na praia",
+      "angle": "Mostra, em ritmo rápido, 5 opções de comida que cabem no cooler e custam até R$3 cada, comparando o gasto de lanches comprados na orla (R$30+) com a lista econômica, incluindo dicas de como montar tudo em 2 minutos.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "economia",
+      "status": "pending",
+      "sourceKeyword": "o que levar para comer na praia para economizar"
     }
   ]
 }
