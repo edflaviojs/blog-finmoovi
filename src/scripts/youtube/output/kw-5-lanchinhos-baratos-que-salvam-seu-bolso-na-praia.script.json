@@ -1,0 +1,219 @@
+{
+  "slug": "kw-5-lanchinhos-baratos-que-salvam-seu-bolso-na-praia",
+  "term": "5 lanchinhos baratos que salvam seu bolso na praia",
+  "category": "mindset",
+  "keyword": "lanchinhos",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Quanto você gasta com lanche na praia só pra matar a *fome*?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "buraco",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quanto você gasta com lanche na praia só pra matar a fome? Trinta reais por pessoa, e olhe lá. Eu levo cinco lanchinhos de até três reais cada.",
+      "durationSec": 10.8,
+      "shots": [
+        {
+          "anchor": "gasta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30"
+          }
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "statement",
+            "text": "5 lanchinhos, até R$ 3"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Só que a fome bate, o cooler foi vazio, e aí é comprar tudo na barraca, um por um.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "cooler",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "vazio",
+          "visual": {
+            "type": "statement",
+            "text": "Cooler vazio"
+          }
+        },
+        {
+          "anchor": "barraca",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Então enche o cooler com ovo cozido, banana, pipoca de saquinho, bolacha de sal e pão com queijo. Dá até quinze reais, e a barraca cobra trinta num lanche só.",
+      "durationSec": 11.5,
+      "shots": [
+        {
+          "anchor": "cooler",
+          "visual": {
+            "type": "list",
+            "text": "Ovo, banana, pipoca, bolacha, pão"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "quinze",
+          "visual": {
+            "type": "number",
+            "text": "R$ 15"
+          }
+        },
+        {
+          "anchor": "barraca",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu pus os dois no FinMoovi e ele mostrou lado a lado. Trinta reais da barraca contra quinze do cooler. Montar leva dois minutos.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Comparativo lado a lado: barraca R$ 30 contra cooler R$ 15"
+          }
+        },
+        {
+          "anchor": "contra",
+          "visual": {
+            "type": "statement",
+            "text": "Metade do preço"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto sobra no seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "sobra",
+          "visual": {
+            "type": "statement",
+            "text": "Veja a sua sobra"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Na praia você gasta o que deixou de levar de casa. Economia é fazer o que você tem render mais. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "deixou",
+          "visual": {
+            "type": "statement",
+            "text": "O que ficou em casa"
+          }
+        },
+        {
+          "anchor": "render",
+          "visual": {
+            "type": "icon",
+            "icon": "growth"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Compare o seu lanche de praia",
+    "target": "app"
+  },
+  "totalDurationSec": 53.8
+}
