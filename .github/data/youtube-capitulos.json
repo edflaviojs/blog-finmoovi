@@ -4695,8 +4695,98 @@
           "titulo": "Resumo"
         }
       ]
+    },
+    {
+      "videoId": "fJyI-WKCanU",
+      "title": "Como transformar pouco dinheiro em uma fortuna com a força dos juros compostos",
+      "channel": "Sofia Abreu - Servidor que Investe",
+      "duracaoSeg": 1096,
+      "idioma": "pt",
+      "viewsPerDay": 8001,
+      "vistoEm": "2026-12-09",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O Poder Oculto do Tempo nos Investimentos"
+        },
+        {
+          "seg": 148,
+          "titulo": "Por que a Maioria das Pessoas Falha"
+        },
+        {
+          "seg": 213,
+          "titulo": "A Mecânica da Bola de Neve Financeira"
+        },
+        {
+          "seg": 439,
+          "titulo": "Montando seu Plano de Aposentadoria na Prática"
+        },
+        {
+          "seg": 835,
+          "titulo": "Os Três Inimigos Silenciosos do seu Dinheiro"
+        }
+      ]
+    },
+    {
+      "videoId": "SW-j_3_yIvM",
+      "title": "TODOS OS INVESTIMENTOS EM 24 MINUTOS | Educação Financeira ",
+      "channel": "Lisonário",
+      "duracaoSeg": 1421,
+      "idioma": "pt",
+      "viewsPerDay": 1144,
+      "vistoEm": "2026-12-09",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Por que a lista do banco parece outra língua"
+        },
+        {
+          "seg": 62,
+          "titulo": "As 3 perguntas para qualquer investimento"
+        },
+        {
+          "seg": 81,
+          "titulo": "O prédio dos investimentos"
+        },
+        {
+          "seg": 97,
+          "titulo": "Selic e CDI: os números que mandam em tudo"
+        },
+        {
+          "seg": 167,
+          "titulo": "Térreo: garantido pelo governo"
+        },
+        {
+          "seg": 386,
+          "titulo": "1º andar: protegido pelo FGC"
+        },
+        {
+          "seg": 616,
+          "titulo": "Os 2 falsos investimentos"
+        },
+        {
+          "seg": 704,
+          "titulo": "2º andar: empresas, fundos e previdência"
+        },
+        {
+          "seg": 888,
+          "titulo": "3º andar: a bolsa de valores"
+        },
+        {
+          "seg": 1058,
+          "titulo": "4º andar: imóvel, ouro e dólar"
+        },
+        {
+          "seg": 1169,
+          "titulo": "Cobertura: cripto e day trade"
+        },
+        {
+          "seg": 1319,
+          "titulo": "Resumo: onde colocar o seu dinheiro"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-08T15:01:24.481Z",
-  "total": 81
+  "atualizadoEm": "2026-12-09T17:31:09.612Z",
+  "total": 83
 }
