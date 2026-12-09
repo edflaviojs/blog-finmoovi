@@ -2429,5 +2429,12 @@
     "title": "SWAP explicado em 1 minuto",
     "formato": "short50",
     "publishAt": "2026-12-09T15:00:00.000Z"
+  },
+  "loop-delivery-de-sexta-se-parar": {
+    "videoId": "7YYZC5mVAZA",
+    "uploadedAt": "2026-12-09T03:55:40.933Z",
+    "title": "DELIVERY: R$ 320 que sumem nas sextas",
+    "formato": "loop16",
+    "publishAt": "2026-12-09T21:40:00.000Z"
   }
 }
