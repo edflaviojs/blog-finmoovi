@@ -39947,5 +39947,114 @@
         "publicaEmBR": "09/12 às 14h31"
       }
     }
+  },
+  "kw-quanto-voce-perde-na-ducha-3-vazamentos-que-custam-r-150-ano": {
+    "midias": {
+      "video": {
+        "id": "519d8077-537f-426b-8c9b-60cb1981d551",
+        "name": "u1V0uephqa.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/u1V0uephqa.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "1c65f497-d4e2-415c-a939-79f1482b7e90",
+        "name": "1ebVdtQnxV.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/1ebVdtQnxV.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "fbd90884-1529-4978-b550-9cc2566ce8c8",
+        "name": "zQXpAmUC9v.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/zQXpAmUC9v.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-09T22:00:00.000Z",
+    "publicaEmBR": "09/12 às 19h00",
+    "agendadoEm": "2026-12-09T01:19:56.616Z",
+    "atualizadoEm": "2026-12-09T01:20:05.025Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmxffxwo900zyrocyi764wh5t",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-09T22:00:00.000Z",
+        "publicaEmBR": "09/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 713,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmxffxxcj00zzrocy9wfcqr1g",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-09T22:12:00.000Z",
+        "publicaEmBR": "09/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 270,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmxffxy610100rocyvyvspl1t",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-09T22:26:00.000Z",
+        "publicaEmBR": "09/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 484,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmxffxyvs0101rocy72ybvkxl",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-09T22:43:00.000Z",
+        "publicaEmBR": "09/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 486,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmxffxzij0102rocykehx5yu8",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-09T22:58:00.000Z",
+        "publicaEmBR": "09/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 136,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmxffy1570103rocyq83rmc6v",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-09T23:31:00.000Z",
+        "publicaEmBR": "09/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 442,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmxffy2fp0104rocy1pol3348",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-09T23:47:00.000Z",
+        "publicaEmBR": "09/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 94,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmxffy30c0105rocy2cy80jwi",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-09T22:05:00.000Z",
+        "publicaEmBR": "09/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmxffy3d60106rocymcosvbem",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-09T22:31:00.000Z",
+        "publicaEmBR": "09/12 às 19h31"
+      }
+    }
   }
 }
