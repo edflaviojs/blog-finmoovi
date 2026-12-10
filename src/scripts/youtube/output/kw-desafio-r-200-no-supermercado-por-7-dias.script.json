@@ -1,0 +1,210 @@
+{
+  "slug": "kw-desafio-r-200-no-supermercado-por-7-dias",
+  "term": "Desafio: R$200 no supermercado por 7 dias",
+  "category": "mindset",
+  "keyword": "dias",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você consegue fazer o mercado de uma semana com só *duzentos reais*?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você consegue fazer o mercado de uma semana com só duzentos reais? Dá sim. Eu fiz sete dias assim, e o segredo não tava no cupom.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "Você",
+          "visual": {
+            "type": "statement",
+            "text": "Desafio de 7 dias"
+          }
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "segredo",
+          "visual": {
+            "type": "statement",
+            "text": "O truque não é cupom"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "A gente chega no mercado cansado, com fome, sem lista. Pega a marca que conhece. Pega o que tá no olho. Ninguém olha a prateleira de baixo.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "cansado",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "marca",
+          "visual": {
+            "type": "statement",
+            "text": "Piloto automático"
+          }
+        },
+        {
+          "anchor": "prateleira",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "slide"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Na prateleira de baixo, o mesmo arroz custava quinze reais a menos. Marca diferente, saco igual. E era assim em quase tudo.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "prateleira",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe lá embaixo"
+          }
+        },
+        {
+          "anchor": "quinze",
+          "visual": {
+            "type": "number",
+            "text": "- R$ 15"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "quase",
+          "visual": {
+            "type": "statement",
+            "text": "Vale pra quase tudo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu botei a lista no FinMoovi e ele somou item por item, com a marca cara e com a marca barata. Fechou em duzentos reais.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Lista de compras somada item por item, marca cara e marca barata"
+          }
+        },
+        {
+          "anchor": "marca",
+          "visual": {
+            "type": "statement",
+            "text": "Cara x barata"
+          }
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto sobra na sua lista? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5,
+      "shots": [
+        {
+          "anchor": "sobra",
+          "visual": {
+            "type": "statement",
+            "text": "Sobra mais do que você pensa"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "Teste grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Dá pra fazer o mercado da semana com duzentos reais, se você olhar a prateleira de baixo. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200"
+          }
+        },
+        {
+          "anchor": "prateleira",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é o que sobra"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Teste o FinMoovi por 7 dias grátis",
+    "target": "app"
+  },
+  "totalDurationSec": 52.7
+}
