@@ -1,0 +1,234 @@
+{
+  "slug": "kw-3-habitos-que-fazem-sua-conta-de-agua-cair-30",
+  "term": "3 hábitos que fazem sua conta de água cair 30%",
+  "category": "mindset",
+  "keyword": "conta",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto da sua conta de água *escorre pelo ralo* todo mês?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto da sua conta de água escorre pelo ralo todo mês? Bem mais do que você imagina, e sai do seu bolso.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "ralo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "mais",
+          "visual": {
+            "type": "statement",
+            "text": "Bem mais do que imagina"
+          }
+        },
+        {
+          "anchor": "bolso",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Esse dinheiro escorre na correria. Torneira aberta enquanto escova os dentes. Mangueira ligada pra lavar o carro. Chuva caindo e indo embora.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "escorre",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "aberta",
+          "visual": {
+            "type": "statement",
+            "text": "Torneira aberta"
+          }
+        },
+        {
+          "anchor": "ligada",
+          "visual": {
+            "type": "statement",
+            "text": "Mangueira ligada"
+          },
+          "sfx": "slide"
+        },
+        {
+          "anchor": "caindo",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que três hábitos seguram isso. Fechar a torneira na escova, lavar o carro com balde e guardar a água da chuva. Fiz os três por um mês, e a conta veio diferente.",
+      "durationSec": 12.7,
+      "shots": [
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "number",
+            "text": "3 hábitos"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "Fechar",
+          "visual": {
+            "type": "statement",
+            "text": "Fechar a torneira"
+          }
+        },
+        {
+          "anchor": "balde",
+          "visual": {
+            "type": "statement",
+            "text": "Balde no lugar da mangueira"
+          }
+        },
+        {
+          "anchor": "chuva",
+          "visual": {
+            "type": "statement",
+            "text": "Chuva guardada"
+          },
+          "sfx": "sparkle"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei a conta no FinMoovi, antes e depois, e ele mostrou setenta reais a menos no mês. Só com esses três hábitos.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "conta de água antes e depois dos hábitos"
+          }
+        },
+        {
+          "anchor": "setenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 70 a menos"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "icon",
+            "icon": "trophy"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto a sua cai? Procura FinMoovi. São sete dias grátis. Testa hoje mesmo.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "target"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "hoje",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "O que escorre pelo ralo é dinheiro seu, e três hábitos de casa seguram ele. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "ralo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja quanto sua conta de água cai",
+    "target": "app"
+  },
+  "totalDurationSec": 53.5
+}
