@@ -1,7 +1,7 @@
 # 🛡️ Fact Firewall — relatorio anti-alucinacao
 
-**Gerado em:** 2026-12-09T18:40:59.125Z
-**Posts:** 630 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 26
+**Gerado em:** 2026-12-10T20:33:39.875Z
+**Posts:** 633 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 28
 
 
 ## ⚠️ Flags (atribuicao a fonte sem link — verificar/linkar ou cortar)
@@ -37,6 +37,9 @@
 
 **consorcio-vs-financiamento-qual-vale-mais-a-pena-em-2026.md**
 - _As taxas de juros variam bastante, mas em 2026 a média global de juros para crédito ao consumo gira em torno de 12 % a 18 % ao ano, segundo dados da World Bank._
+
+**en-am-i-really-on-track-to-hit-my-2026-financial-goal.md**
+- _According to the OECD, more than 60 % of personal financial goals are abandoned within the first three months due to a lack of continuous monitoring._
 
 **en-consortium-vs-loan-which-is-better-in-2026.md**
 - _Interest rates vary widely, but in 2026 the global average for consumer credit hovers around 12 %–18 % per year, according to the World Bank._
@@ -85,6 +88,9 @@
 
 **por-que-nao-vejo-progresso-na-minha-poupanca.md**
 - _Segundo a Investopedia, o uso de **relatórios financeiros automatizados** aumenta a probabilidade de cumprimento de metas em até 35 % quando comparado a métodos manuais._
+
+**sera-que-estou-realmente-no-caminho-certo-para-alcancar.md**
+- _Segundo a OECD, mais de 60 % das metas financeiras pessoais são abandonadas nos primeiros três meses por falta de monitoramento constante._
 
 **voce-tambem-fica-sem-saber-para-onde-foi-seu-dinheiro-no-fim.md**
 - _- **Instituto Brasileiro de Geografia e Estatística (IBGE)** revelou que 22 % das famílias têm dificuldade para pagar contas mensais, muitas vezes por falta de controle de despesas._
