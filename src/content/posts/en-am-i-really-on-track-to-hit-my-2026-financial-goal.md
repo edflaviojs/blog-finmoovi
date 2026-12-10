@@ -3,6 +3,7 @@ title: "Am I Really on Track to Hit My 2026 Financial Goal?"
 description: "Learn how FinMoovi’s smart reports keep you on track with visual, offline goal tracking and stay financially stress‑free."
 tickerHeadline: "The truth about your financial progress"
 image: "/images/posts/sera-que-estou-realmente-no-caminho-certo-para-alcancar.webp"
+imageAlt: "Two women at a table with a laptop and tablet in a bright room."
 category: "ferramentas"
 locale: "en"
 tags: ["financial goals","goal tracking","smart reports","FinMoovi","expense control","offline planning","progress","travel","personal finance"]

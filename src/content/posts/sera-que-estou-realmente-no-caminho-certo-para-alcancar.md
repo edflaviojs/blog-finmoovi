@@ -3,6 +3,7 @@ title: "Será que estou realmente no caminho certo para alcançar minha meta fin
 description: "Descubra como acompanhar o progresso das suas metas com relatórios inteligentes do FinMoovi e manter a tranquilidade financeira."
 tickerHeadline: "A verdade sobre seu progresso financeiro"
 image: "/images/posts/sera-que-estou-realmente-no-caminho-certo-para-alcancar.webp"
+imageAlt: "Duas mulheres conversam em um sofá, uma segurando um tablet, com um laptop na mesa."
 category: "ferramentas"
 locale: "pt"
 tags: ["metas financeiras","acompanhamento de metas","relatórios inteligentes","FinMoovi","controle de gastos","planejamento offline","metas","progresso","acompanhamento","viagem","finmoovi","finanças pessoais"]

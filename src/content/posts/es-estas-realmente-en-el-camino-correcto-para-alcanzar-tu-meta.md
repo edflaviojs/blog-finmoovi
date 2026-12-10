@@ -3,6 +3,7 @@ title: "¿Estás realmente en el camino correcto para alcanzar tu meta financier
 description: "Descubre cómo seguir el progreso de tus metas con los informes inteligentes de FinMoovi y mantén la tranquilidad financiera."
 tickerHeadline: "La verdad sobre tu progreso financiero"
 image: "/images/posts/sera-que-estou-realmente-no-caminho-certo-para-alcancar.webp"
+imageAlt: "Dos mujeres en un sofá con una tableta y una laptop."
 category: "ferramentas"
 locale: "es"
 tags: ["metas financieras","seguimiento de metas","informes inteligentes","FinMoovi","control de gastos","planificación offline","metas","progreso","viaje","finanzas personales"]
