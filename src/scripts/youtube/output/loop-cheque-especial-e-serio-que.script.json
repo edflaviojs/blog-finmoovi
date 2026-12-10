@@ -1,0 +1,118 @@
+{
+  "slug": "loop-cheque-especial-e-serio-que",
+  "formato": "loop16",
+  "term": "O cheque especial",
+  "category": "vida",
+  "keyword": "ESPECIAL",
+  "valor": "R$ 210",
+  "situacao": "cheque-especial",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "areia-movedica",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando de cheque especial? Comigo foi mês passado.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do cheque"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando olhei, duzentos e dez reais de juros tinham ido embora.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "olhei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 210 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, eu nem vi entrar. Quanto mais mexia, mais afundava.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "entrar",
+          "visual": {
+            "type": "statement",
+            "text": "Eu nem vi entrar"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "Quanto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Ninguém fala do cheque especial, e ele entra caladinho.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "O vermelho entra caladinho"
+          }
+        },
+        {
+          "anchor": "cheque",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do cheque"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
