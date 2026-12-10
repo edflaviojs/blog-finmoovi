@@ -6879,6 +6879,11 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-08"
+    },
+    "sera-que-estou-realmente-no-caminho-certo-para-alcancar.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-10"
     }
   },
   "corrigidas": {
@@ -7563,6 +7568,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1376,
-  "ultimaCorrida": "2026-12-09"
+  "totalAcervo": 1377,
+  "ultimaCorrida": "2026-12-10"
 }
