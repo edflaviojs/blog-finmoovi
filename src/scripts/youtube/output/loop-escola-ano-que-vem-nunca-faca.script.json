@@ -1,0 +1,118 @@
+{
+  "slug": "loop-escola-ano-que-vem-nunca-faca",
+  "formato": "loop16",
+  "term": "A escola do ano que vem",
+  "category": "vida",
+  "keyword": "ESCOLA",
+  "valor": "R$ 900",
+  "situacao": "escola-ano-que-vem",
+  "gancho": "nunca-faca",
+  "ganchoFamilia": "nunca faça",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "relogio",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Nunca faça isso com a lista da escola. Chegou em novembro.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "escola",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "relogio"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri o papel. Novecentos reais de matrícula. Eu fiquei calado.",
+      "durationSec": 3.45,
+      "shots": [
+        {
+          "anchor": "papel",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "relogio"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Novecentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 900 só de matrícula"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Sentei com a minha mulher e a gente separou um pouquinho todo mês.",
+      "durationSec": 4.49,
+      "shots": [
+        {
+          "anchor": "Sentei",
+          "visual": {
+            "type": "statement",
+            "text": "Sentei com minha mulher"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "mulher",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "relogio"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Se a lista da escola chegar, nunca faça isso calado.",
+      "durationSec": 3.45,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "A lista da escola chegou"
+          }
+        },
+        {
+          "anchor": "escola",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
