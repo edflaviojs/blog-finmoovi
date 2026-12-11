@@ -40,5 +40,11 @@
     "runId": "48670079073",
     "producedAt": "2026-12-10T23:19:28.757Z",
     "artifact": "short-kw-3-habitos-que-fazem-sua-conta-de-agua-cair-30"
+  },
+  {
+    "fileSlug": "nyse",
+    "runId": "48711027291",
+    "producedAt": "2026-12-11T04:14:35.090Z",
+    "artifact": "short-nyse"
   }
 ]
