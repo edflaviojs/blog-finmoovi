@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-09T23:09:28.310Z
+Gerado em: 2026-12-11T01:05:34.576Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **894/1241** URLs indexadas
-- **347** não indexadas
+- **889/1244** URLs indexadas
+- **355** não indexadas
 - **0** com erro na inspeção
-- **340** página(s) de conteúdo fora do índice há ≥7 dias
+- **343** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,9 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 342
-- Discovered - currently not indexed: 3
-- URL is unknown to Google: 2
+- Crawled - currently not indexed: 350
+- Discovered - currently not indexed: 4
+- URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -27,6 +27,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/autor/ed-flavio/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/en/author/ed-flavio/` — Crawled - currently not indexed (desde 2026-11-17)
 - `https://blog.finmoovi.com/es/autor/ed-flavio/` — Crawled - currently not indexed (desde 2026-10-17)
+- `https://blog.finmoovi.com/estudos/endividamento-das-familias/` — Crawled - currently not indexed (desde 2026-12-04)
 - `https://blog.finmoovi.com/en/categorias/dicas/` — Crawled - currently not indexed (desde 2026-11-04)
 - `https://blog.finmoovi.com/en/categorias/ferramentas/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/en/categorias/orcamento/` — Crawled - currently not indexed (desde 2026-10-21)
@@ -71,4 +72,3 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — Discovered - currently not indexed (desde 2026-08-12)
-- `https://blog.finmoovi.com/posts/orcamento-com-salario-minimo-dicas-praticas/` — Crawled - currently not indexed (desde 2026-10-30)
