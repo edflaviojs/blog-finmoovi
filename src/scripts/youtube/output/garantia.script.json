@@ -1,0 +1,206 @@
+{
+  "slug": "garantia",
+  "term": "garantia",
+  "category": "basico",
+  "keyword": "garantia",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Sabe o que o *banco pode levar* se uma parcela atrasar?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "cofre",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Sabe o que o banco pode levar se uma parcela atrasar? O seu carro, se ele estiver em garantia.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "carro",
+          "visual": {
+            "type": "statement",
+            "text": "Seu carro na mesa"
+          }
+        },
+        {
+          "anchor": "garantia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Muita gente só descobre isso depois. Assina o contrato correndo, com a conta apertando, e ninguém lê a letrinha miúda.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "descobre",
+          "visual": {
+            "type": "statement",
+            "text": "Descobre tarde demais"
+          }
+        },
+        {
+          "anchor": "contrato",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "typewriter"
+        },
+        {
+          "anchor": "letrinha",
+          "visual": {
+            "type": "statement",
+            "text": "A letra miúda pesa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E aí o carro que você pagou com tanto custo fica preso. Você pega três mil emprestados, e quem responde é o seu carro.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "carro",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "preso",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "number",
+            "text": "R$ 3.000"
+          }
+        },
+        {
+          "anchor": "carro",
+          "visual": {
+            "type": "statement",
+            "text": "O carro paga a conta"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei meu empréstimo no FinMoovi e ele me mostrou a parcela do mês, com o carro anotado como garantia, bem na minha frente.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "empréstimo",
+          "visual": {
+            "type": "app",
+            "app": "fluxo",
+            "note": "Empréstimo lançado com a parcela do mês e o carro anotado como garantia"
+          }
+        },
+        {
+          "anchor": "garantia",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Se você atrasar, o banco pode levar o que você deu em garantia. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "garantia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "cofre"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, é dos outros"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que está em garantia no seu bolso",
+    "target": "app"
+  },
+  "totalDurationSec": 44.9
+}
