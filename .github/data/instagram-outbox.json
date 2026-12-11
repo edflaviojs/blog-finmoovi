@@ -40,5 +40,11 @@
     "runId": "48711027291",
     "producedAt": "2026-12-11T04:14:35.090Z",
     "artifact": "short-nyse"
+  },
+  {
+    "fileSlug": "garantia",
+    "runId": "48900547781",
+    "producedAt": "2026-12-11T23:52:04.612Z",
+    "artifact": "short-garantia"
   }
 ]
