@@ -1071,6 +1071,21 @@
     }
   },
   {
+    "file": "en-am-i-really-on-track-to-hit-my-2026-financial-goal.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "en-amortization.md",
     "dir": "glossario",
     "severity": 0,
@@ -9008,6 +9023,21 @@
   {
     "file": "es-equity.md",
     "dir": "glossario",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-estas-realmente-en-el-camino-correcto-para-alcanzar-tu-meta.md",
+    "dir": "posts",
     "severity": 0,
     "issues": {
       "currency": 0,
