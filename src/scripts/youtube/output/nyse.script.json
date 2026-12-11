@@ -1,0 +1,212 @@
+{
+  "slug": "nyse",
+  "term": "nyse",
+  "category": "basico",
+  "keyword": "nyse",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você já ouviu falar da *NYSE* no jornal e fingiu que entendeu?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "relogio",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você já ouviu falar da NYSE no jornal e fingiu que entendeu? Todo mundo finge. Mas ela mexe no preço do que você compra.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "NYSE",
+          "visual": {
+            "type": "statement",
+            "text": "NYSE?"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "fingiu",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "mexe",
+          "visual": {
+            "type": "statement",
+            "text": "Mexe no seu bolso"
+          },
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "NYSE é a bolsa de Nova York. Um mercadão onde gente compra e vende pedacinho de empresa, tipo Apple e Coca-Cola.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "bolsa",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "mercadão",
+          "visual": {
+            "type": "statement",
+            "text": "Um mercadão gigante"
+          }
+        },
+        {
+          "anchor": "pedacinho",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "Apple",
+          "visual": {
+            "type": "statement",
+            "text": "Apple. Coca-Cola."
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Funciona igual arroz no mercado. Muita gente querendo, o preço sobe. Ninguém querendo, cai. E isso muda a cada segundo.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "arroz",
+          "visual": {
+            "type": "statement",
+            "text": "Arroz no mercado"
+          }
+        },
+        {
+          "anchor": "sobe",
+          "visual": {
+            "type": "icon",
+            "icon": "growth"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "muda",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "relogio"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Quando as grandes empresas lá fora vão mal, o celular, o app e a assinatura que você paga podem ficar mais caros.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "grandes",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Seus gastos fixos e assinaturas num só lugar"
+          }
+        },
+        {
+          "anchor": "podem",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo pode ficar mais caro"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o que pesa no seu bolso? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "NYSE é o mercadão onde o preço das empresas do mundo muda, e isso chega no seu bolso. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "mercadão",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "muda",
+          "visual": {
+            "type": "statement",
+            "text": "Muda o tempo todo"
+          }
+        },
+        {
+          "anchor": "bolso",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que pesa no seu bolso",
+    "target": "app"
+  },
+  "totalDurationSec": 48.5
+}
