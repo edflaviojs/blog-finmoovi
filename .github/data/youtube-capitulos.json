@@ -4785,8 +4785,55 @@
           "titulo": "Resumo: onde colocar o seu dinheiro"
         }
       ]
+    },
+    {
+      "videoId": "fu_gGbL0u-Q",
+      "title": "A RIQUEZA da VIDA SIMPLES (Resumo do Livro)",
+      "channel": "Primo Pobre",
+      "duracaoSeg": 1012,
+      "idioma": "pt",
+      "viewsPerDay": 15292,
+      "vistoEm": "2026-12-11",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "ABERTURA"
+        },
+        {
+          "seg": 21,
+          "titulo": "QUEM É GUSTAVO CERBASI"
+        },
+        {
+          "seg": 79,
+          "titulo": "CURSO DE VIDA OU QUALIDADE DE VIDA"
+        },
+        {
+          "seg": 270,
+          "titulo": "O QUE É SER RICO?"
+        },
+        {
+          "seg": 421,
+          "titulo": "MINIMALISMO"
+        },
+        {
+          "seg": 597,
+          "titulo": "CASCATA DA CADEIA DE GASTOS"
+        },
+        {
+          "seg": 707,
+          "titulo": "REDUZA SEUS CUSTOS MAIS ALTOS"
+        },
+        {
+          "seg": 831,
+          "titulo": "MORAR NUMA CIDADE MAIS BARATA"
+        },
+        {
+          "seg": 970,
+          "titulo": "FINALIZAÇÃO"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-10T19:03:52.435Z",
-  "total": 83
+  "atualizadoEm": "2026-12-11T20:18:34.558Z",
+  "total": 84
 }
