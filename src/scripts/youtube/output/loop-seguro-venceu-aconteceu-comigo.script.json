@@ -1,0 +1,118 @@
+{
+  "slug": "loop-seguro-venceu-aconteceu-comigo",
+  "formato": "loop16",
+  "term": "O seguro que venceu",
+  "category": "vida",
+  "keyword": "SEGURO",
+  "valor": "R$ 2.300",
+  "situacao": "seguro-venceu",
+  "gancho": "aconteceu-comigo",
+  "ganchoFamilia": "aconteceu comigo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escudo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Seguro vencido pega você dormindo. Isso aconteceu comigo semana passada.",
+      "durationSec": 3.45,
+      "shots": [
+        {
+          "anchor": "Seguro",
+          "visual": {
+            "type": "statement",
+            "text": "Seguro venceu ontem"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "vencido",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Venceu ontem, o corretor avisou. Paguei dois mil e trezentos reais do bolso.",
+      "durationSec": 4.49,
+      "shots": [
+        {
+          "anchor": "Venceu",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "ontem",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 2.300 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Seguro é meu escudo. Agora eu confiro a data direitinho.",
+      "durationSec": 3.45,
+      "shots": [
+        {
+          "anchor": "Seguro",
+          "visual": {
+            "type": "statement",
+            "text": "Seguro é meu escudo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "escudo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Olha a data. Seguro vencido pega você dormindo, como pegou comigo.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Seguro",
+          "visual": {
+            "type": "statement",
+            "text": "Vencido pega dormindo"
+          }
+        },
+        {
+          "anchor": "vencido",
+          "visual": {
+            "type": "statement",
+            "text": "Seguro venceu ontem"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
