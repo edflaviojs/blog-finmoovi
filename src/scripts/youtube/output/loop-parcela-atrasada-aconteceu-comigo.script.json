@@ -1,0 +1,118 @@
+{
+  "slug": "loop-parcela-atrasada-aconteceu-comigo",
+  "formato": "loop16",
+  "term": "A parcela que atrasou",
+  "category": "vida",
+  "keyword": "ATRASO",
+  "valor": "R$ 45",
+  "situacao": "parcela-atrasada",
+  "gancho": "aconteceu-comigo",
+  "ganchoFamilia": "aconteceu comigo",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "domino",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Isso aconteceu comigo semana passada. O boleto venceu no sábado, banco fechado.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "aconteceu",
+          "visual": {
+            "type": "statement",
+            "text": "Venceu no sábado"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "domino"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Paguei na segunda. Veio quarenta e cinco reais de multa.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "Paguei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "domino"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "segunda",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 45 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, um boleto esquecido derruba o outro, igual dominó.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "boleto",
+          "visual": {
+            "type": "statement",
+            "text": "Um derruba o outro"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "esquecido",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "domino"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Sabe aquele boleto que venceu no sábado? Foi comigo, semana passada.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "boleto",
+          "visual": {
+            "type": "statement",
+            "text": "Boleto de sábado"
+          }
+        },
+        {
+          "anchor": "venceu",
+          "visual": {
+            "type": "statement",
+            "text": "Venceu no sábado"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
