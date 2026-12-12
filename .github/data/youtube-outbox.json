@@ -22,5 +22,11 @@
     "runId": "48900547781",
     "producedAt": "2026-12-11T23:52:04.579Z",
     "artifact": "short-garantia"
+  },
+  {
+    "fileSlug": "hipoteca",
+    "runId": "48927974311",
+    "producedAt": "2026-12-12T04:02:59.185Z",
+    "artifact": "short-hipoteca"
   }
 ]
