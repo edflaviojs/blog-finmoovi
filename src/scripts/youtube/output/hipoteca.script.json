@@ -1,0 +1,214 @@
+{
+  "slug": "hipoteca",
+  "term": "hipoteca",
+  "category": "basico",
+  "keyword": "hipoteca",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "O senhor sabe o que acontece com a sua casa se parar de pagar a *hipoteca*?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "mochila-pedras",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O senhor sabe o que acontece com a sua casa se parar de pagar a hipoteca? O banco pode ficar com ela. A casa é a garantia.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "casa",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "hipoteca",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "garantia",
+          "visual": {
+            "type": "statement",
+            "text": "A casa é a garantia"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quase ninguém lê isso direito. Tem a pressa de sair do aluguel, o sonho da casa própria, e uma pilha de papel pra assinar.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém lê o contrato"
+          }
+        },
+        {
+          "anchor": "pressa",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "pilha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Uma parcela de mil reais parece caber. Só que mil reais por mês são doze mil por ano. Em trinta anos, trezentos e sessenta mil.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "parcela",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.000"
+          }
+        },
+        {
+          "anchor": "doze",
+          "visual": {
+            "type": "number",
+            "text": "R$ 12.000 por ano"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 360000,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei a parcela no FinMoovi, e ele somou o ano inteiro de parcelas numa linha só. Aí deu pra ver o tamanho do compromisso.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "calculadora",
+            "note": "Parcela somada no ano inteiro"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "tamanho",
+          "visual": {
+            "type": "statement",
+            "text": "O peso real da dívida"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto a sua parcela pesa no ano? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "pesa",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Se parar de pagar, o banco leva a casa. Por isso conta a parcela antes de assinar. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "casa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Conta antes de assinar"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja quanto sua parcela pesa no ano",
+    "target": "app"
+  },
+  "totalDurationSec": 53.8
+}
