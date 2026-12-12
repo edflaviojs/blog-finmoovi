@@ -1456,5 +1456,11 @@
     "gancho": "ta-perdendo",
     "turno": "manha",
     "em": "2026-12-12T19:57:17.839Z"
+  },
+  {
+    "situacao": "fatura-maior",
+    "gancho": "comeca-assim",
+    "turno": "noite",
+    "em": "2026-12-12T20:00:39.712Z"
   }
 ]

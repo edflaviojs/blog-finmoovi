@@ -1,0 +1,118 @@
+{
+  "slug": "loop-fatura-maior-comeca-assim",
+  "formato": "loop16",
+  "term": "A fatura veio maior",
+  "category": "vida",
+  "keyword": "FATURA",
+  "valor": "R$ 1.900",
+  "situacao": "fatura-maior",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "bola-neve",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a conferir a fatura? Começa assim. Abri o aplicativo.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Abri o app e levei susto"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "conferir",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eu lembrava de menos, mas lá estava. Mil e novecentos reais",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "lembrava",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "menos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.900 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Era um gastinho aqui, outro ali, igual bola de neve.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "gastinho",
+          "visual": {
+            "type": "statement",
+            "text": "Gastinho aqui, outro ali"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "outro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje eu aprendi a conferir a fatura antes dela fechar.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "aprendi",
+          "visual": {
+            "type": "statement",
+            "text": "Confiro a fatura antes"
+          }
+        },
+        {
+          "anchor": "conferir",
+          "visual": {
+            "type": "statement",
+            "text": "Abri o app e levei susto"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
