@@ -1,0 +1,220 @@
+{
+  "slug": "high-yield",
+  "term": "high yield",
+  "category": "basico",
+  "keyword": "yield",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você já ouviu falar em *high yield* e ficou com medo de ser golpe?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "corda-bamba",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você já ouviu falar em high yield e ficou com medo de ser golpe? Golpe nenhum. Ele paga mais porque o risco de perder dinheiro também é maior.",
+      "durationSec": 10.8,
+      "shots": [
+        {
+          "anchor": "high",
+          "visual": {
+            "type": "statement",
+            "text": "High yield = golpe?"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "Golpe",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "risco",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "maior",
+          "visual": {
+            "type": "statement",
+            "text": "Mais retorno, mais risco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Esse risco o seu amigo esquece de contar no churrasco. Ele só fala do ganho.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "amigo",
+          "visual": {
+            "type": "icon",
+            "icon": "mind"
+          }
+        },
+        {
+          "anchor": "churrasco",
+          "visual": {
+            "type": "statement",
+            "text": "Só conta a parte boa"
+          }
+        },
+        {
+          "anchor": "ganho",
+          "visual": {
+            "type": "icon",
+            "icon": "growth"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Funciona assim. Você empresta mil reais pra uma empresa apertada, e se ela não pagar, o dinheiro some do seu bolso.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "empresta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.000"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "apertada",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "pagar",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Por isso eu botei esses mil reais no FinMoovi, e ele me mostrou o que tá preso e o que eu posso usar.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "botei",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Dinheiro preso e dinheiro livre separados"
+          }
+        },
+        {
+          "anchor": "preso",
+          "visual": {
+            "type": "statement",
+            "text": "Preso x disponível"
+          },
+          "sfx": "sparkle"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto do seu dinheiro tá preso? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "High yield paga mais porque o risco fica com você. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "paga",
+          "visual": {
+            "type": "statement",
+            "text": "Paga mais, risco é seu"
+          }
+        },
+        {
+          "anchor": "risco",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja quanto do seu dinheiro está preso",
+    "target": "app"
+  },
+  "totalDurationSec": 45.4
+}
