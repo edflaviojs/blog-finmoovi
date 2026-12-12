@@ -1,12 +1,12 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-11T01:05:34.576Z
+Gerado em: 2026-12-12T01:13:08.679Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **889/1244** URLs indexadas
-- **355** não indexadas
+- **887/1244** URLs indexadas
+- **357** não indexadas
 - **0** com erro na inspeção
 - **343** página(s) de conteúdo fora do índice há ≥7 dias
 
@@ -16,9 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 350
-- Discovered - currently not indexed: 4
-- URL is unknown to Google: 1
+- Crawled - currently not indexed: 352
+- URL is unknown to Google: 4
+- Discovered - currently not indexed: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -71,4 +71,4 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
-- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — Discovered - currently not indexed (desde 2026-08-12)
+- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — URL is unknown to Google (desde 2026-08-12)
