@@ -113,3 +113,8 @@ Your data is encrypted and stored on secure servers, following international pri
 ---
 
 **Ready to automate your [budgeting](/en/posts/en-financial-peace-of-mind-with-a-2026-app-for-everyday-life)? [Try FinMoovi free for 7 days](https://finmoovi.com) — it categorizes expenses automatically and generates reports with zero effort.**
+
+## See also
+
+If you're looking for **finmoovi.com**, see our more complete guide on the topic: [Mobills Alternative: Best Free Budget Apps Compared](/en/posts/en-5-alternatives-to-mobills-in-2026/)
+
