@@ -1,0 +1,118 @@
+{
+  "slug": "loop-reforma-banheiro-ta-perdendo",
+  "formato": "loop16",
+  "term": "A reforma que sempre adia",
+  "category": "vida",
+  "keyword": "REFORMA",
+  "valor": "R$ 1.400",
+  "situacao": "reforma-banheiro",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "ampulheta",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda faz que não vê, tá perdendo dinheiro. Meu azulejo soltou.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "perdendo",
+          "visual": {
+            "type": "statement",
+            "text": "Faz que não vê?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eu chamei o pedreiro e ele cobrou mil e quatrocentos reais pra consertar.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "chamei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "pedreiro",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.400 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Sabe, azulejo não se cola sozinho.",
+      "durationSec": 2.12,
+      "shots": [
+        {
+          "anchor": "azulejo",
+          "visual": {
+            "type": "statement",
+            "text": "Parado sai mais caro"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "sozinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Quem ainda faz que não vê o azulejo, tá perdendo dinheiro.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "azulejo",
+          "visual": {
+            "type": "statement",
+            "text": "Não ver também custa"
+          }
+        },
+        {
+          "anchor": "perdendo",
+          "visual": {
+            "type": "statement",
+            "text": "Faz que não vê?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
