@@ -1,0 +1,118 @@
+{
+  "slug": "loop-guardar-salario-curto-depois-de-anos",
+  "formato": "loop16",
+  "term": "Guardar com salário curto",
+  "category": "vida",
+  "keyword": "GUARDAR",
+  "valor": "R$ 50",
+  "situacao": "guardar-salario-curto",
+  "gancho": "depois-de-anos",
+  "ganchoFamilia": "depois de anos",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Depois de anos tentando, descobri isso. Meu dinheiro vazava, olha.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando guardar"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "descobri",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Na primeira semana separei R$ 50, e o resto escorreu comigo.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "primeira",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "semana",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 50"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí parei de olhar o que entrava. Fui ver o que saía.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "parei",
+          "visual": {
+            "type": "statement",
+            "text": "Olhei por onde saía"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "olhar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje tapo os furinhos primeiro. Anos tentando, e descobri isso.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "furinhos",
+          "visual": {
+            "type": "statement",
+            "text": "Tapei os furinhos"
+          }
+        },
+        {
+          "anchor": "primeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando guardar"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

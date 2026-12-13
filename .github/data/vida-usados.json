@@ -1462,5 +1462,11 @@
     "gancho": "comeca-assim",
     "turno": "noite",
     "em": "2026-12-12T20:00:39.712Z"
+  },
+  {
+    "situacao": "guardar-salario-curto",
+    "gancho": "depois-de-anos",
+    "turno": "manha",
+    "em": "2026-12-13T19:21:46.174Z"
   }
 ]
