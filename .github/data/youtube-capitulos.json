@@ -4939,8 +4939,51 @@
           "titulo": "Redes sociais e encerramento"
         }
       ]
+    },
+    {
+      "videoId": "hyUlFHfkSbU",
+      "title": "GERE SEU PRÓPRIO DINHEIRO: FOQUE NO BÁSICO E MUDE DE VIDA!",
+      "channel": "Domínio da Riqueza",
+      "duracaoSeg": 1408,
+      "idioma": "pt",
+      "viewsPerDay": 1048,
+      "vistoEm": "2026-12-13",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Educação financeira, geração de renda e a virada no YouTube"
+        },
+        {
+          "seg": 75,
+          "titulo": "O vídeo de amortização e o crescimento de 30 para 230 mil inscritos"
+        },
+        {
+          "seg": 195,
+          "titulo": "O tripé financeiro, renda extra e como parar de culpar apenas o cenário externo"
+        },
+        {
+          "seg": 355,
+          "titulo": "Linguagem simples, credibilidade com o público e modelo de negócios"
+        },
+        {
+          "seg": 691,
+          "titulo": "O que define pobreza financeira e o peso da organização no mês"
+        },
+        {
+          "seg": 834,
+          "titulo": "Estudar para sair da alienação e o passo a passo de 6 etapas"
+        },
+        {
+          "seg": 1118,
+          "titulo": "Renegociação, prioridades de consumo e renda extra na prática"
+        },
+        {
+          "seg": 1328,
+          "titulo": "Liberdade financeira: gerar o próprio dinheiro em vez de depender de outros"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-12T19:06:34.425Z",
-  "total": 85
+  "atualizadoEm": "2026-12-13T18:41:12.598Z",
+  "total": 86
 }
