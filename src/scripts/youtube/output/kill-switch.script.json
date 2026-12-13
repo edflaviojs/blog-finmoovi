@@ -1,0 +1,227 @@
+{
+  "slug": "kill-switch",
+  "term": "kill switch",
+  "category": "basico",
+  "keyword": "switch",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Se roubarem seu cartão agora, o senhor sabe *travar ele num botão só*?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escudo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se roubarem seu cartão agora, o senhor sabe travar ele num botão só? Esse botão existe, chama kill switch e trava tudo na hora. Quase ninguém sabe que tem.",
+      "durationSec": 11.2,
+      "shots": [
+        {
+          "anchor": "cartão",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "botão",
+          "visual": {
+            "type": "statement",
+            "text": "Um botão trava tudo"
+          }
+        },
+        {
+          "anchor": "kill",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Quase ninguém usa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Chega um aviso de compra que o senhor não fez. Dá desespero, né? Procura o telefone do banco e fica esperando na linha.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "aviso",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "desespero",
+          "visual": {
+            "type": "statement",
+            "text": "Compra que você não fez"
+          }
+        },
+        {
+          "anchor": "esperando",
+          "visual": {
+            "type": "icon",
+            "icon": "hourglass"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Enquanto o senhor espera, o ladrão compra. Trezentos reais num site, quarenta em outro, cento e cinquenta no terceiro. Tudo em dez minutos.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "espera",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "Trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "quarenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 40"
+          }
+        },
+        {
+          "anchor": "cinquenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei essas três compras no FinMoovi e ele me mostrou na hora a que eu nunca fiz. Dei o alerta ali mesmo.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "lancei",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Três compras lançadas e a suspeita destacada"
+          }
+        },
+        {
+          "anchor": "nunca",
+          "visual": {
+            "type": "statement",
+            "text": "Achou a compra falsa"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "alerta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o que sai da sua conta sem o senhor perceber? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Quem sabe apertar o botão na hora para o prejuízo no primeiro golpe. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "botão",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escudo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "prejuízo",
+          "visual": {
+            "type": "statement",
+            "text": "Pare o prejuízo no 1º golpe"
+          }
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, dinheiro alheio"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Teste o FinMoovi por 7 dias grátis",
+    "target": "app"
+  },
+  "totalDurationSec": 52.2
+}
