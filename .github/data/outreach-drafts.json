@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "createdAt": "2026-12-13T18:56:48.648Z",
+    "targetDomain": "mobills.com.br",
+    "sourcePage": "https://www.mobills.com.br/planilha-de-gastos/",
+    "brokenUrl": "https://twitter.com/share?url=https://www.mobills.com.br/blog/planilhas/planilha-de-gastos-imprimir/&amp;text=Mobills Finanças e Cartões - Planilha de gastos mensais: as melhores para 2027 com Download Grátis",
+    "anchorText": "",
+    "suggestedReplacement": "https://blog.finmoovi.com/posts/como-criar-orcamento-pessoal",
+    "emailPT": {
+      "subject": "Link quebrado no seu artigo — sugestão de substituição",
+      "body": "Olá,\n\nNotei que no artigo \"https://www.mobills.com.br/planilha-de-gastos/\" há um link quebrado apontando para \"https://twitter.com/share?url=https://www.mobills.com.br/blog/planilhas/planilha-de-gastos-imprimir/&amp;text=Mobills Finanças e Cartões - Planilha de gastos mensais: as melhores para 2027 com Download Grátis\" (retorna erro 403).\n\nTenho um artigo atualizado sobre o mesmo tema que pode ser uma boa substituição:\nhttps://blog.finmoovi.com/posts/como-criar-orcamento-pessoal\n\nEspero que ajude seus leitores!\n\nAtenciosamente,\nEquipe FinMoovi\nblog.finmoovi.com"
+    },
+    "emailEN": {
+      "subject": "Broken link in your article — replacement suggestion",
+      "body": "Hi there,\n\nI noticed that in your article \"https://www.mobills.com.br/planilha-de-gastos/\" there is a broken link pointing to \"https://twitter.com/share?url=https://www.mobills.com.br/blog/planilhas/planilha-de-gastos-imprimir/&amp;text=Mobills Finanças e Cartões - Planilha de gastos mensais: as melhores para 2027 com Download Grátis\" (returns error 403).\n\nI have an updated article on the same topic that could be a good replacement:\nhttps://blog.finmoovi.com/posts/como-criar-orcamento-pessoal\n\nHope it helps your readers!\n\nBest regards,\nFinMoovi Team\nblog.finmoovi.com"
+    },
+    "status": "draft"
+  }
+]
