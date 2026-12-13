@@ -10,5 +10,11 @@
     "runId": "49019101690",
     "producedAt": "2026-12-12T20:02:09.496Z",
     "artifact": "short-loop-fatura-maior-comeca-assim"
+  },
+  {
+    "fileSlug": "loop-saque-no-cartao-ninguem-fala",
+    "runId": "49152566988",
+    "producedAt": "2026-12-13T19:26:13.809Z",
+    "artifact": "short-loop-saque-no-cartao-ninguem-fala"
   }
 ]
