@@ -1,0 +1,206 @@
+{
+  "slug": "custo-de-vida-na-espanha",
+  "term": "custo de vida na espanha",
+  "category": "basico",
+  "keyword": "espanha",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto custa de *verdade* viver na Espanha?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto custa de verdade viver na Espanha? Muita gente chega com o salário contado e em três meses já tá apertada, sem entender por quê.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "statement",
+            "text": "O custo real"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "contado",
+          "visual": {
+            "type": "number",
+            "text": "€ contado"
+          }
+        },
+        {
+          "anchor": "meses",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O aluguel veio maior. A luz e a água chegaram no fim do mês. E ainda tem o cafezinho, o metrô, o chope no sábado.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "maior",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "cafezinho",
+          "visual": {
+            "type": "statement",
+            "text": "Pequenos gastos diários"
+          }
+        },
+        {
+          "anchor": "chope",
+          "visual": {
+            "type": "icon",
+            "icon": "coins"
+          },
+          "sfx": "coin"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cada coisinha dessas parece pequena. Só que ninguém somou. Quando eu somei, o café e o transporte sozinhos passaram de quatrocentos e cinquenta reais.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "pequena",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém soma"
+          }
+        },
+        {
+          "anchor": "somei",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 450,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "passaram",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei tudo no FinMoovi e ele separou em linhas. Moradia em primeiro, comida em segundo, e o transporte maior do que eu imaginava.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Gastos separados por categoria"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "comida",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "maior",
+          "visual": {
+            "type": "statement",
+            "text": "Transporte pesa mais"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Custo de vida na Espanha é tudo que você paga pra viver lá, não só o aluguel. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo que você paga"
+          }
+        },
+        {
+          "anchor": "aluguel",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja para onde vai o seu dinheiro",
+    "target": "app"
+  },
+  "totalDurationSec": 51.4
+}
