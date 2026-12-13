@@ -1,0 +1,118 @@
+{
+  "slug": "loop-saque-no-cartao-ninguem-fala",
+  "formato": "loop16",
+  "term": "Sacar dinheiro no cartão",
+  "category": "vida",
+  "keyword": "SAQUE",
+  "valor": "R$ 60",
+  "situacao": "saque-no-cartao",
+  "gancho": "ninguem-fala",
+  "ganchoFamilia": "ninguém fala",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Ninguém fala isso sobre o saque, mas é real. Madrugada, eu no caixa.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Saque no cartão, madrugada"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "saque",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Saquei do crédito. Quando vi, sessenta reais tinham ido embora.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Saquei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "crédito",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 60 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí percebi. Era uma ratoeira. Comigo foi assim, agora espero amanhecer.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "percebi",
+          "visual": {
+            "type": "statement",
+            "text": "Era uma ratoeira"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "ratoeira",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Sacar de madrugada? Ninguém fala isso, mas é real.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "Sacar",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala, mas é real"
+          }
+        },
+        {
+          "anchor": "madrugada",
+          "visual": {
+            "type": "statement",
+            "text": "Saque no cartão, madrugada"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
