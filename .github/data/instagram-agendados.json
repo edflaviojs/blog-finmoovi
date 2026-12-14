@@ -41691,5 +41691,59 @@
         "publicaEmBR": "14/12 às 19h31"
       }
     }
+  },
+  "educacao-financeira-passos-sem": {
+    "midias": {
+      "video": {
+        "id": "f524d3e6-7137-4ac1-9ae7-430cfb1f93a8",
+        "name": "NtPNkdCnaT.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/NtPNkdCnaT.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": null,
+      "capaLarga": {
+        "id": "abfa114b-952a-42dd-9cda-c85e835448f4",
+        "name": "Y8SRhfiFeb.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/Y8SRhfiFeb.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-14T23:00:00.000Z",
+    "publicaEmBR": "14/12 às 20h00",
+    "agendadoEm": "2026-12-14T09:30:34.451Z",
+    "atualizadoEm": "2026-12-14T09:30:36.709Z",
+    "redes": {
+      "facebook": {
+        "postId": "cmxn2o38701fyrocyf92k82jp",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-14T23:26:00.000Z",
+        "publicaEmBR": "14/12 às 20h26",
+        "midia": "o vídeo",
+        "caracteres": 595,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmxn2o59j01fzrocy0rkzpd44",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-14T23:43:00.000Z",
+        "publicaEmBR": "14/12 às 20h43",
+        "midia": "o vídeo",
+        "caracteres": 626,
+        "limite": 3000
+      },
+      "bluesky": {
+        "postId": "cmxn2o60z01g0rocyoncczdp5",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-15T00:47:00.000Z",
+        "publicaEmBR": "14/12 às 21h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 112,
+        "limite": 300
+      }
+    }
   }
 }
