@@ -1,0 +1,118 @@
+{
+  "slug": "loop-conta-de-luz-nunca-faca",
+  "formato": "loop16",
+  "term": "A conta de luz do verão",
+  "category": "vida",
+  "keyword": "LUZ",
+  "valor": "R$ 420",
+  "situacao": "conta-de-luz",
+  "gancho": "nunca-faca",
+  "ganchoFamilia": "nunca faça",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Nunca faça isso com a conta de luz. Comigo foi janeiro.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "Comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri o envelope. Quatrocentos e vinte reais de ventilador, escorrendo pelo ralo.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "envelope",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Quatrocentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 420 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, agora eu desligo da tomada ao sair.",
+      "durationSec": 2.9,
+      "shots": [
+        {
+          "anchor": "desligo",
+          "visual": {
+            "type": "statement",
+            "text": "Agora eu desligo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "tomada",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Nunca faça isso com a conta de luz, lembra de mim.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Lembra da conta de luz"
+          }
+        },
+        {
+          "anchor": "lembra",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
