@@ -265,6 +265,30 @@
         "pista": "eu peguei a calculadora do celular",
         "movimento": "aproxima-lento"
       }
+    ],
+    "economia-pessoal-para-nao": [
+      {
+        "ficheiro": "manus/organizar-salario-mes-dia/susto.jpg",
+        "significado": "o susto de olhar a conta",
+        "tipo": "foto",
+        "pistas": [
+          "voce ja passou por aquela surpresa"
+        ],
+        "usadoEm": [
+          "organizar-salario-mes-dia",
+          "economia-pessoal-para-nao"
+        ],
+        "pista": "e voce nem pergunta quanto a",
+        "movimento": "aproxima"
+      },
+      {
+        "ficheiro": "manus/economia-pessoal-para-nao/virada.jpg",
+        "nome": "a saída que se abre",
+        "significado": "a saída que se abre",
+        "tipo": "foto",
+        "movimento": "aproxima-lento",
+        "pista": "abri a calculadora e multipliquei os"
+      }
     ]
   }
 }

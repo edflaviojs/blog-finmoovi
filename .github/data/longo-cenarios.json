@@ -266,6 +266,18 @@
       "cena": "a vaquinha da família para a emergência de alguém",
       "promessa": "Você deixa de ter quatro mil e duzentos reais guardados por ano, e eu vou te provar isso",
       "em": "2026-12-07"
+    },
+    {
+      "slug": "economia-pessoal-para-nao",
+      "cenarios": [
+        "a fatura do cartão"
+      ],
+      "fio": "ratoeira",
+      "elenco": "duas amigas de trabalho, que ganham o mesmo e vivem diferente",
+      "funcaoDoApp": "cartoes",
+      "cena": "o dentista que apareceu como emergência",
+      "promessa": "Sua TV de mil e oitocentos reais custa dois mil duzentos e sessenta e oito em parcelas, e eu vou te provar isso.",
+      "em": "2026-12-14"
     }
   ]
 }

@@ -417,6 +417,32 @@
         "cena": "38",
         "figura": "guarda-chuva"
       }
+    ],
+    "economia-pessoal-para-nao": [
+      {
+        "cena": "5",
+        "figura": "fumaca"
+      },
+      {
+        "cena": "20",
+        "figura": "guarda-chuva"
+      },
+      {
+        "cena": "25",
+        "figura": "ratoeira"
+      },
+      {
+        "cena": "27",
+        "figura": "balanca"
+      },
+      {
+        "cena": "40",
+        "figura": "balde-furado"
+      },
+      {
+        "cena": "50",
+        "figura": "escada"
+      }
     ]
   }
 }

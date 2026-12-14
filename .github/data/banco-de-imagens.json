@@ -104,7 +104,8 @@
         "voce ja passou por aquela surpresa"
       ],
       "usadoEm": [
-        "organizar-salario-mes-dia"
+        "organizar-salario-mes-dia",
+        "economia-pessoal-para-nao"
       ]
     },
     {
@@ -193,6 +194,17 @@
       ],
       "usadoEm": [
         "controle-gastos-com-mil"
+      ]
+    },
+    {
+      "ficheiro": "manus/economia-pessoal-para-nao/virada.jpg",
+      "significado": "a saída que se abre",
+      "tipo": "foto",
+      "pistas": [
+        "abri a calculadora e multipliquei os"
+      ],
+      "usadoEm": [
+        "economia-pessoal-para-nao"
       ]
     }
   ],

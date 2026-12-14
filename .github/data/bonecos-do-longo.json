@@ -660,6 +660,72 @@
         "cena": "67",
         "boneco": "suspiro-alivio"
       }
+    ],
+    "economia-pessoal-para-nao": [
+      {
+        "cena": "4",
+        "boneco": "pensando"
+      },
+      {
+        "cena": "11",
+        "boneco": "bolsos-vazios"
+      },
+      {
+        "cena": "13",
+        "boneco": "contar-moedas"
+      },
+      {
+        "cena": "15",
+        "boneco": "susto"
+      },
+      {
+        "cena": "17",
+        "boneco": "rasgar-papel"
+      },
+      {
+        "cena": "21",
+        "boneco": "puxar-cabelo"
+      },
+      {
+        "cena": "24",
+        "boneco": "bracos-cruzados"
+      },
+      {
+        "cena": "25",
+        "boneco": "relogio"
+      },
+      {
+        "cena": "28",
+        "boneco": "carregar-peso"
+      },
+      {
+        "cena": "35",
+        "boneco": "morder-unhas"
+      },
+      {
+        "cena": "38",
+        "boneco": "ombros"
+      },
+      {
+        "cena": "47",
+        "boneco": "ideia"
+      },
+      {
+        "cena": "49",
+        "boneco": "facepalm"
+      },
+      {
+        "cena": "54",
+        "boneco": "apontar"
+      },
+      {
+        "cena": "60",
+        "boneco": "levantar"
+      },
+      {
+        "cena": "66",
+        "boneco": "super-heroi"
+      }
     ]
   }
 }
