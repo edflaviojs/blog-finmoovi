@@ -2534,5 +2534,12 @@
     "title": "NYSE explicado em 1 minuto",
     "formato": "short50",
     "publishAt": "2026-12-14T15:00:00.000Z"
+  },
+  "loop-parcela-atrasada-aconteceu-comigo": {
+    "videoId": "DSOV0CPEbSo",
+    "uploadedAt": "2026-12-14T08:14:38.120Z",
+    "title": "ATRASO: R$ 45 por boleto esquecido no sábado",
+    "formato": "loop16",
+    "publishAt": "2026-12-14T21:40:00.000Z"
   }
 }
