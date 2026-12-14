@@ -25,37 +25,35 @@ seo:
 
 *Source: AwesomeAPI — rates as of 12/7/2026*
 
-## Resumo da Semana no Mercado Financeiro Brasileiro (30/11 a 07/12/2026)
+## Weekly Summary of the Brazilian Financial Market (11/30 to 12/07/2026)
 
-### 1. Dólar e Euro – como se comportaram na semana
+### 1. Dollar and Euro – how they behaved during the week
 
-Nesta última semana o dólar ficou cotado em **R$ 5,70** e o euro em **R$ 6,17**. Não há variações diárias ou percentuais para relatar, mas o fato de os dois pares permanecerem estáveis ao redor desses valores indica que o mercado ainda está avaliando o cenário interno antes de fazer grandes ajustes. Em termos práticos, quem viaja ao exterior ou compra produtos importados continua pagando quase o mesmo preço de antes, sem surpresas de última hora.
+In the past week the dollar was quoted at **R$ 5.70** and the euro at **R$ 6.17**. There are no daily or percentage changes to report, but the fact that both pairs remained stable around these values indicates that the market is still assessing the domestic scenario before making major adjustments. In practical terms, anyone traveling abroad or buying imported products continues to pay almost the same price as before, without last‑minute surprises.
 
-### 2. Selic e o impacto nos seus investimentos
+### 2. Selic and the impact on your investments
 
-A taxa básica de juros – a [Selic](/en/glossario/en-selic) – segue em **13,75% ao ano**, conforme o último comunicado do Copom em 09/12/2026. Essa taxa alta ainda pesa sobre o custo do crédito e, ao mesmo tempo, deixa os títulos públicos e os CDBs de bancos mais atrativos para quem busca renda fixa. 
+The basic interest rate – the [Selic](/en/glossario/en-selic) – stays at **13.75% per year**, according to the latest Copom statement on 12/09/2026. This high rate still weighs on the cost of credit and, at the same time, makes public bonds and bank CDBs more attractive for those seeking fixed‑income investments.
 
-Para quem tem dinheiro guardado na poupança, a diferença é notória: a remuneração da poupança está atrelada a um percentual da Selic, então, com 13,75% ao ano, a taxa de juros real (descontado a inflação) ainda é positiva, mas não tão alta quanto a de um [CDB](/en/glossario/en-cdb) de 100% do [CDI](/en/glossario/en-cdi). Já os fundos de renda fixa que investem em títulos públicos tendem a render próximo da Selic, o que pode ser uma boa alternativa para quem quer segurança e liquidez.
+For people who keep money in a savings account, the difference is noticeable: the savings return is linked to a percentage of the Selic, so with 13.75% per year the real interest rate (after inflation) is still positive, but not as high as that of a [CDB](/en/glossario/en-cdb) yielding 100% of the [CDI](/en/glossario/en-cdi). Fixed‑income funds that invest in public bonds tend to earn close to the Selic, which can be a good alternative for those who want safety and liquidity.
 
-### 3. Dica prática para o investidor pessoa física
+### 3. Practical tip for the individual investor
 
-**Use a diversificação de moedas como proteção.** Se você tem parte da carteira em reais e outra em dólares ou euros, a estabilidade dos pares (R$ 5,70 e R$ 6,17) pode ajudar a reduzir a volatilidade geral. Uma forma simples de fazer isso é abrir uma conta em corretora que ofereça a negociação de moedas ou investir em fundos cambiais. 
+**Use currency diversification as protection.** If you have part of your portfolio in reais and another part in dollars or euros, the stability of the pairs (R$ 5.70 and R$ 6.17) can help reduce overall volatility. A simple way to do this is to open an account with a broker that offers currency trading or to invest in currency funds.
 
-Além disso, o aplicativo **FinMoovi** pode ser um aliado valioso: ele permite acompanhar a evolução dos seus investimentos em diferentes moedas, comparar o desempenho de títulos de renda fixa e ainda receber alertas quando a cotação do dólar ou euro mudar de forma significativa. Assim, você toma decisões mais informadas sem precisar ficar horas na frente de planilhas.
+In addition, the **FinMoovi** app can be a valuable ally: it lets you track the performance of your investments in different currencies, compare the returns of fixed‑income securities, and receive alerts when the dollar or euro rate changes significantly. That way, you make more informed decisions without spending hours in front of spreadsheets.
 
-### 4. O que observar na próxima semana
+### 4. What to watch next week
 
-- **Movimentos da taxa Selic:** Embora não haja anúncio oficial nesta semana, o nível de **13,75% ao ano** continua sendo o referencial. Fique de olho em possíveis comentários do Copom ou de analistas sobre a tendência da taxa, pois isso pode influenciar a atratividade da renda fixa e o custo do crédito.
+- **Movements in the Selic rate:** Although there is no official announcement this week, the level of **13.75% per year** remains the reference. Keep an eye on possible comments from Copom or analysts about the rate’s trend, as this can affect the attractiveness of fixed income and the cost of credit.
 
-- **Inflação acumulada (IPCA):** O índice de **4,63%** nos últimos 12 meses ainda está acima da meta de inflação, o que pode manter a pressão sobre a política monetária. Qualquer sinal de desaceleração ou aceleração da inflação será importante para quem tem investimentos atrelados ao CDI ou à taxa Selic.
+- **Accumulated inflation (IPCA):** The index of **4.63%** over the last 12 months is still above the inflation target, which may keep pressure on monetary policy. Any sign of slowdown or acceleration in inflation will be important for those with investments tied to the CDI or the Selic rate.
 
-- **Câmbio:** Embora o dólar e o euro estejam estáveis, eventos externos – como decisões de política monetária nos Estados Unidos ou na zona do euro – podem criar pressão sobre o real. Se houver notícias de aumento de juros nos EUA, por exemplo, o real pode sofrer desvalorização. O mesmo vale para notícias de crise política ou fiscal no Brasil, que costumam mexer com a confiança dos investidores.
+- **Exchange rate:** While the dollar and euro are stable, external events—such as monetary policy decisions in the United States or the eurozone—can create pressure on the real. If there is news of a rate hike in the U.S., for example, the real could depreciate. The same applies to news of political or fiscal crises in Brazil, which usually affect investor confidence.
 
-- **Fluxo de capitais:** O Brasil tem atraído recursos estrangeiros em busca de rendimentos mais altos. Caso haja aumento nos fluxos de entrada, a demanda por reais pode subir e, consequentemente, o real pode se fortalecer. O contrário também pode acontecer se houver saída de capitais.
+- **Capital flows:** Brazil has been attracting foreign capital in search of higher returns. If inbound flows increase, demand for reais may rise and the real could strengthen. The opposite could happen if there is an outflow of capital.
 
-**Em resumo**, a semana foi de estabilidade cambial e de manutenção da taxa Selic em 13,75% ao ano. Para quem busca proteger o [patrimônio](/en/glossario/en-patrimonio), a diversificação entre moedas e a escolha de produtos de renda fixa que acompanhem a Selic são estratégias sensatas. Use ferramentas como o FinMoovi para monitorar tudo em tempo real e estar pronto para reagir a qualquer mudança que o mercado traga na próxima semana.
-
+**In summary**, the week featured exchange‑rate stability and the Selic rate remaining at 13.75% per year. For those looking to protect their [patrimônio](/en/glossario/en-patrimonio), diversifying across currencies and choosing fixed‑income products that track the Selic are sensible strategies. Use tools like FinMoovi to monitor everything in real time and be ready to react to any market changes next week.
 
 ---
 **Ready to track your investments? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you'll have a clear view of where your money is going.**
-
