@@ -1,0 +1,206 @@
+{
+  "slug": "financas",
+  "term": "finanças",
+  "category": "basico",
+  "keyword": "finanças",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe *pra onde foi o seu salário* antes de acabar o mês?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "areia-movedica",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe pra onde foi o seu salário antes de acabar o mês? Finanças é só isso, e ninguém te ensinou. Eu também não sabia.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "onde",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "acabar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém ensina isso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Todo mundo acha que finanças é coisa de rico. Mas é a padaria, a conta de luz, o lanche no ônibus.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "finanças",
+          "visual": {
+            "type": "statement",
+            "text": "Não é coisa de rico"
+          }
+        },
+        {
+          "anchor": "padaria",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "lanche",
+          "visual": {
+            "type": "icon",
+            "icon": "coins"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Eu juntei essas coisinhas de um mês só. Mercado, delivery, assinatura esquecida. Deu novecentos reais que eu não lembrava de ter gastado.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "coisinhas",
+          "visual": {
+            "type": "statement",
+            "text": "Gastos pequenos, mês inteiro"
+          }
+        },
+        {
+          "anchor": "assinatura",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          }
+        },
+        {
+          "anchor": "novecentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 900,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "lembrava",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei tudo no FinMoovi e ele separou o que entrou e o que saiu. A linha do delivery ficou em primeiro lugar.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "app",
+            "app": "fluxo",
+            "note": "entradas e saídas separadas, delivery no topo"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "delivery",
+          "visual": {
+            "type": "statement",
+            "text": "Delivery em 1º"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu mês assim, separado? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5,
+      "shots": [
+        {
+          "anchor": "separado",
+          "visual": {
+            "type": "statement",
+            "text": "Seu mês, separado"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Seu salário vai pro que você não olha. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "olha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Teste o FinMoovi por 7 dias grátis",
+    "target": "app"
+  },
+  "totalDurationSec": 45.8
+}
