@@ -6884,6 +6884,11 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-10"
+    },
+    "indice-finmoovi-custo-de-vida-novembro-2026.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-14"
     }
   },
   "corrigidas": {
@@ -7568,6 +7573,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1377,
-  "ultimaCorrida": "2026-12-13"
+  "totalAcervo": 1378,
+  "ultimaCorrida": "2026-12-14"
 }
