@@ -214,5 +214,11 @@
       "en",
       "es"
     ]
+  },
+  "economia-pessoal-para-nao": {
+    "estado": "reservado",
+    "publishAt": "2026-12-20T22:00:00.000Z",
+    "reservadoEm": "2026-12-14T17:11:55.359Z",
+    "corrida": "49344249880"
   }
 }

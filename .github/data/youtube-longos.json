@@ -495,6 +495,58 @@
       "propostoEm": "2026-12-06T12:45:54.028Z",
       "publicadoEm": "2026-12-08T02:34:39.362Z",
       "videoId": "3J4UyGbJ5Y0"
+    },
+    {
+      "slug": "economia-pessoal-para-nao",
+      "titulo": "Economia pessoal para não cair em cilada de parcela sem ser expert",
+      "tema": "Entender economia básica para não cair em cilada de parcela no dia a dia",
+      "angulo": "A dor é quem ganha R$ 3.500 e fecha o mês sem entender por que a parcela de R$ 189 em 12 vezes parece barata e não é. Mostro a conta de uma TV de R$ 1.800 parcelada com juros embutidos contra o preço à vista, e como o custo de oportunidade explica onde o dinheiro vaza. No fim, a pessoa leva três perguntas simples para fazer antes de qualquer compra parcelada e passa a enxergar a cilada sozinha.",
+      "glossario": "custo-de-oportunidade",
+      "palavrasChave": [
+        "economia pessoal",
+        "cilada de parcela",
+        "compra parcelada com juros",
+        "custo de oportunidade",
+        "educação financeira básica"
+      ],
+      "estado": "proposto",
+      "viralRef": {
+        "videoId": "dBlRSjMnqdU",
+        "title": "Depois que Você Aprende Economia Ninguém Consegue te Fazer de Idiota",
+        "views": 216895,
+        "viewsPerDay": 7429,
+        "estrutura": [
+          "fala directamente com \"você\""
+        ]
+      },
+      "propostoEm": "2026-12-13T18:41:12.599Z"
+    },
+    {
+      "slug": "guardar-dinheiro-todo-mes",
+      "titulo": "Guardar dinheiro todo mês no automático sem depender de disciplina",
+      "tema": "Por que o dinheiro não sobra e como guardar um valor fixo todo mês no automático",
+      "angulo": "A dor é ganhar R$ 3.500 por mês, prometer a si mesmo que vai guardar o que sobrar e chegar no dia 30 com R$ 0. Eu conto o que vivi: passei anos tentando guardar no fim do mês, até fazer a conta de separar R$ 200 logo no dia em que o salário cai, e mostro o antes e depois do mês com números reais. No fim, a pessoa leva um passo a passo para automatizar a reserva e ver em quantos meses chega a R$ 2.400 guardados, sem depender de disciplina.",
+      "glossario": "controle-de-gastos",
+      "palavrasChave": [
+        "guardar dinheiro todo mês",
+        "como guardar dinheiro",
+        "dinheiro não sobra",
+        "reserva automática mensal",
+        "guardar dinheiro salário baixo"
+      ],
+      "estado": "proposto",
+      "viralRef": {
+        "videoId": "VEGRH5t-Tho",
+        "title": "A Psicologia Financeira: Como um Faxineiro Juntou R$ 40 MILHÕES (e Você Ainda Não)",
+        "views": 58353,
+        "viewsPerDay": 4203,
+        "estrutura": [
+          "número concreto no título (\"40 MIL\")",
+          "fala directamente com \"você\"",
+          "uma palavra em maiúsculas a marcar o tom"
+        ]
+      },
+      "propostoEm": "2026-12-13T18:41:12.599Z"
     }
   ]
 }
