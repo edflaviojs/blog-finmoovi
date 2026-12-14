@@ -19,10 +19,10 @@ seo:
   keywords: ["financial goals","goal tracking","smart reports","FinMoovi","expense control","offline planning","progress","travel","personal finance"]
 ---
 
-Have you ever caught yourself thinking you’re saving for that dream trip, only to open your bank account and have no clue how much you’ve actually set aside? Maria feels exactly the same: she decided to set aside roughly twice the cost of a daily coffee for a vacation, but every grocery run or bill payment makes the goal feel farther away. The simple answer is that without a visual, up‑to‑date tracker, we lose sight of our effort, end up quitting, or worse, overspend.
+Have you ever caught yourself thinking you’re [saving](/en/posts/en-how-to-build-a-budget-that-actually-works-in-2026) for that dream trip, only to open your bank account and have no clue how much you’ve actually set aside? Maria feels exactly the same: she decided to set aside roughly twice the cost of a daily coffee for a vacation, but every grocery run or bill payment makes the goal feel farther away. The simple answer is that without a visual, up‑to‑date tracker, we lose sight of our effort, end up quitting, or worse, overspend.
 
 ### The blind spot of unmonitored goals
-Most people set a target – whether it’s saving for a trip, buying an appliance, or building an emergency fund – and then leave the plan on paper or in a spreadsheet that rarely gets updated. According to the OECD, more than 60 % of personal financial goals are abandoned within the first three months due to a lack of continuous monitoring. When you can’t see progress, motivation evaporates and impulse purchases creep in. The result? More debt, less peace of mind.
+Most people set a target – whether it’s saving for a trip, buying an appliance, or building an [emergency fund](/en/glossario/en-emergency-fund) – and then leave the plan on paper or in a spreadsheet that rarely gets updated. According to the OECD, more than 60 % of personal financial goals are abandoned within the first three months due to a lack of continuous monitoring. When you can’t see progress, motivation evaporates and impulse purchases creep in. The result? More [debt](/en/glossario/en-debt), less peace of mind.
 
 ### How FinMoovi turns your goal into a live roadmap
 FinMoovi shows up like that friend who, instead of just saying “good luck,” actually points out the road in real time. When Maria opens the app, she sees a clean dashboard that tells her:
@@ -31,13 +31,13 @@ FinMoovi shows up like that friend who, instead of just saying “good luck,” 
 * **Projected finish date** – an estimate of when the goal will be met based on current spending.
 * **Adjustment suggestions** – automatic tips like “cut delivery spending by 2 %” or “switch to a cheaper phone plan.”
 
-Everything updates instantly because FinMoovi captures each expense by snapping a photo of the receipt or using a voice command, categorizes it automatically, and keeps the cash flow current – all offline, guaranteeing total privacy.
+Everything updates instantly because FinMoovi captures each [expense](/en/glossario/en-expense) by snapping a photo of the receipt or using a voice command, categorizes it automatically, and keeps the [cash flow](/en/glossario/en-cash-flow) current – all offline, guaranteeing total privacy.
 
 ### Quick 5‑minute setup: put your goal on the radar
 1. **Open FinMoovi** and tap **Goals**.  
 2. **Create your goal**: name it “Dream Trip” and set an approximate amount (for example, “about 10 months of rent”).  
 3. **Set the deadline**: choose the date you’d like to travel.  
-4. **Enable smart capture**: when you pay, snap a receipt photo or say “grocery expense.” The app categorizes it automatically.  
+4. **Enable [smart capture](/en/posts/en-how-freelancers-can-organize-their-finances-in-2026)**: when you pay, snap a receipt photo or say “grocery expense.” The app categorizes it automatically.  
 5. **Check the dashboard**: see the percent complete, the projection, and the suggestions. Trim a small expense (like one coffee a day) and watch the new projection appear in seconds.
 
 ### Before vs. After: what changes with FinMoovi
@@ -50,7 +50,7 @@ Everything updates instantly because FinMoovi captures each expense by snapping 
 | **Time spent** | Hours juggling receipts, spreadsheets, and statements. | 3 clicks to log and update the goal. |
 
 ### Smart reports: more than numbers, actionable insights
-FinMoovi’s reports aren’t just tables. They highlight consumption trends with charts that compare the current month to the previous one, and they flag “invisible expenses” – recurring charges you barely notice (e.g., a streaming subscription you forgot about). The app also lets you create “what‑if” scenarios – cut delivery spending and your goal date moves up by three weeks.
+FinMoovi’s [reports](/en/posts/en-do-you-also-lose-track-of-where-your-money-went-at-the-end) aren’t just tables. They highlight consumption trends with charts that compare the current month to the previous one, and they flag “invisible expenses” – recurring charges you barely notice (e.g., a streaming subscription you forgot about). The app also lets you create “what‑if” scenarios – cut delivery spending and your goal date moves up by three weeks.
 
 ### Photo and voice capture eliminates the “paper pile”
 Picture this: you’re at the checkout, pay the electricity bill, and instead of tucking the receipt away, you open FinMoovi, point the camera, and say “electricity bill.” In seconds the amount is logged, tagged as **Housing**, and instantly reflected on your goal dashboard. This simplicity stops paper from piling up and ensures no expense slips through the cracks.
@@ -59,7 +59,7 @@ Picture this: you’re at the checkout, pay the electricity bill, and instead of
 - **Trim a small luxury**: swapping a bakery snack for a homemade one can save the equivalent of one month’s rent.  
 - **Use digital coupons**: FinMoovi alerts you when there’s a promotion at your regular grocery store.  
 - **Review subscriptions**: the recurring‑charges report highlights services you haven’t used in the last three months.  
-- **Plan big purchases**: use the app’s “shopping list” mode; it shows the total in real time and warns you if the spend would exceed your monthly goal limit.
+- **Plan big purchases**: use the app’s “[shopping list](/en/glossario/en-shopping-list)” mode; it shows the total in real time and warns you if the spend would exceed your monthly goal limit.
 
 ### Numbers that underline why tracking matters
 - **60 %** of financial goals are dropped within the first three months (OECD).  
