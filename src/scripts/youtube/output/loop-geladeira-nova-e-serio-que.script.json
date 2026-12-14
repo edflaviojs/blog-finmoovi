@@ -1,0 +1,118 @@
+{
+  "slug": "loop-geladeira-nova-e-serio-que",
+  "formato": "loop16",
+  "term": "Trocar a geladeira",
+  "category": "vida",
+  "keyword": "GELADEIRA",
+  "valor": "R$ 2.600",
+  "situacao": "geladeira-nova",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando de geladeira barulhenta? A minha roncava.",
+      "durationSec": 4.15,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Geladeira barulhenta"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Comprei outra correndo. Foram dois mil e seiscentos reais de uma vez.",
+      "durationSec": 4.15,
+      "shots": [
+        {
+          "anchor": "Comprei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "outra",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 2.600 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Presta atenção. Ela avisou, só que eu fingi que não ouvi.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Presta",
+          "visual": {
+            "type": "statement",
+            "text": "Ela avisou antes"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "atenção",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Geladeira barulhenta, e ninguém falando disso. Eu também calei.",
+      "durationSec": 3.11,
+      "shots": [
+        {
+          "anchor": "Geladeira",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala disso"
+          }
+        },
+        {
+          "anchor": "barulhenta",
+          "visual": {
+            "type": "statement",
+            "text": "Geladeira barulhenta"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
