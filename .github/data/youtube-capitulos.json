@@ -4982,8 +4982,79 @@
           "titulo": "Liberdade financeira: gerar o próprio dinheiro em vez de depender de outros"
         }
       ]
+    },
+    {
+      "videoId": "-ON0zSJA5bQ",
+      "title": "Como Calcular PREÇO DE VENDA no Excel (Margem de Contribuição) | + Planilha de Precificação",
+      "channel": "Me Ensina",
+      "duracaoSeg": 793,
+      "idioma": "pt",
+      "viewsPerDay": 105,
+      "vistoEm": "2026-12-14",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Como calcular preço de venda no Excel (introdução e planilhas grátis)"
+        },
+        {
+          "seg": 73,
+          "titulo": "Estrutura da planilha de precificação"
+        },
+        {
+          "seg": 98,
+          "titulo": "Precificação pela margem de contribuição"
+        },
+        {
+          "seg": 165,
+          "titulo": "Exemplo prático: custos unitários de um produto"
+        },
+        {
+          "seg": 221,
+          "titulo": "Como calcular as despesas variáveis"
+        },
+        {
+          "seg": 263,
+          "titulo": "Como definir a margem de contribuição desejada"
+        },
+        {
+          "seg": 312,
+          "titulo": "Fórmula do preço de venda no Excel"
+        },
+        {
+          "seg": 383,
+          "titulo": "Como calcular o preço de venda sugerido"
+        },
+        {
+          "seg": 403,
+          "titulo": "Como calcular as despesas e a margem de contribuição"
+        },
+        {
+          "seg": 494,
+          "titulo": "Como utilizar e personalizar a calculadora de preços"
+        },
+        {
+          "seg": 566,
+          "titulo": "Como buscar dados de produtos automaticamente com PROCX"
+        },
+        {
+          "seg": 661,
+          "titulo": "Como calcular o preço de vários produtos em uma tabela"
+        },
+        {
+          "seg": 735,
+          "titulo": "Baixe grátis as duas planilhas de precificação"
+        },
+        {
+          "seg": 747,
+          "titulo": "Planilha profissional de precificação"
+        },
+        {
+          "seg": 762,
+          "titulo": "Curso de Excel e outros recursos do Me Ensina"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-13T18:41:12.598Z",
-  "total": 86
+  "atualizadoEm": "2026-12-14T20:14:08.824Z",
+  "total": 87
 }
