@@ -1,6 +1,6 @@
 # 📊 Relatório Semanal — FinMoovi Blog
 
-**Período:** 2026-12-01 a 2026-12-08
+**Período:** 2026-12-08 a 2026-12-15
 **Total de Pageviews:** 0
 
 ## 🏆 Páginas Mais Visitadas
@@ -12,35 +12,34 @@
 
 | País | Views |
 |------|-------|
-| CN | 179 |
-| PT | 75 |
-| US | 74 |
-| BR | 12 |
-| PH | 3 |
-| DE | 2 |
-| FR | 2 |
-| IN | 2 |
-| HK | 1 |
-| BO | 1 |
+| PT | 153 |
+| CN | 124 |
+| US | 116 |
+| SG | 44 |
+| DE | 17 |
+| JP | 15 |
+| FR | 12 |
+| GB | 12 |
+| HK | 5 |
+| IN | 4 |
 
 ## 🔗 Fontes de Tráfego (Referrers)
 
 | Referrer | Views |
 |----------|-------|
-| (direto) | 281 |
-| app.finmoovi.com | 65 |
-| www.google.com | 4 |
-| www.google.com.br | 3 |
-| finmoovi.com | 2 |
-| lm.facebook.com | 1 |
+| (direto) | 364 |
+| app.finmoovi.com | 141 |
+| m.baidu.com | 4 |
+| www.facebook.com | 4 |
+| www.google.com | 2 |
 | bing.com | 1 |
-| l.instagram.com | 1 |
-| gemini.google.com | 1 |
+| l.threads.com | 1 |
+| www.bing.com | 1 |
 
 ## 📝 Conteúdo Existente
 
-- **Total posts:** 630
-- **Por categoria:** ferramentas (37), dicas (100), orcamento (23), investimentos (25), cotacoes (25)
+- **Total posts:** 639
+- **Por categoria:** ferramentas (38), dicas (100), orcamento (23), investimentos (25), cotacoes (27)
 
 ## 💡 Sugestões de Conteúdo
 
@@ -53,4 +52,4 @@
   - "como sair do vermelho em 90 dias"
 
 ---
-*Gerado automaticamente em 2026-12-08T00:17:56.535Z*
+*Gerado automaticamente em 2026-12-15T08:15:25.140Z*
