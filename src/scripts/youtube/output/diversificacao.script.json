@@ -1,0 +1,206 @@
+{
+  "slug": "diversificacao",
+  "term": "diversificação",
+  "category": "basico",
+  "keyword": "diversificar",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você botaria o seu dinheiro todo num lugar só, *sem diversificar*?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "corda-bamba",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você botaria o seu dinheiro todo num lugar só, sem diversificar? Tem gente fazendo isso. E quando aquela empresa tropeça, o dinheiro todo tropeça junto.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "todo",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo num lugar só?"
+          }
+        },
+        {
+          "anchor": "tropeça",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "tropeça",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "E acontece fácil, sabe? Diversificar é espalhar o dinheiro em mais de um lugar. Só que um colega fala de uma ação, você gosta, e bota os quinhentos reais todos nela.",
+      "durationSec": 11.9,
+      "shots": [
+        {
+          "anchor": "espalhar",
+          "visual": {
+            "type": "statement",
+            "text": "Mais de um lugar"
+          }
+        },
+        {
+          "anchor": "ação",
+          "visual": {
+            "type": "icon",
+            "icon": "bulb"
+          }
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 500"
+          },
+          "sfx": "coin"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí a empresa entra em crise. Metade dos quinhentos reais some, e foi dinheiro que você levou o mês inteiro pra juntar.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "crise",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "Metade",
+          "visual": {
+            "type": "counter",
+            "from": 250,
+            "to": 500,
+            "prefix": "R$"
+          }
+        },
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "inteiro",
+          "visual": {
+            "type": "statement",
+            "text": "Um mês inteiro de esforço"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Por isso eu abri o FinMoovi e lancei tudo que eu tinha. Ele me mostrou uma linha só, a mesma empresa ocupando a carteira inteira.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "abri",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "Carteira com uma única linha ocupando 100%"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "mesma",
+          "visual": {
+            "type": "statement",
+            "text": "Uma empresa só"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver como estão os seus? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "Procura",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Então não bote tudo num lugar só. Dinheiro espalhado aguenta uma queda, e um lugar só não aguenta. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "lugar",
+          "visual": {
+            "type": "statement",
+            "text": "Espalhe seu dinheiro"
+          }
+        },
+        {
+          "anchor": "queda",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Tenha controle"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja se seu dinheiro está espalhado",
+    "target": "app"
+  },
+  "totalDurationSec": 53.8
+}
