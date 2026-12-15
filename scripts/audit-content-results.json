@@ -11,18 +11,14 @@
         "CDI",
         "Selic"
       ],
-      "geoRefs": [
-        "no Brasil"
-      ],
+      "geoRefs": [],
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
         "IPCA"
       ],
       "ptLeftovers": [
-        "poupança",
-        "reais",
-        "investimentos"
+        "reais"
       ]
     }
   },
@@ -188,6 +184,25 @@
       "brAcronyms": [
         "LCI",
         "LCA"
+      ],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "en-finmoovi-cost-of-living-index-november-2026.md",
+    "dir": "posts",
+    "severity": 2,
+    "issues": {
+      "currency": 2,
+      "brInstitutions": [
+        "IBGE"
+      ],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA"
       ],
       "ptLeftovers": []
     }
@@ -407,6 +422,25 @@
       "brAcronyms": [
         "LCI",
         "LCA"
+      ],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-indice-finmoovi-costo-de-vida-noviembre-2026.md",
+    "dir": "posts",
+    "severity": 2,
+    "issues": {
+      "currency": 2,
+      "brInstitutions": [
+        "IBGE"
+      ],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA"
       ],
       "ptLeftovers": []
     }
