@@ -216,9 +216,15 @@
     ]
   },
   "economia-pessoal-para-nao": {
-    "estado": "reservado",
+    "videoId": "-_XrLsVno-c",
+    "uploadedAt": "2026-12-15T10:52:31.453Z",
     "publishAt": "2026-12-20T22:00:00.000Z",
-    "reservadoEm": "2026-12-15T09:53:48.612Z",
-    "corrida": "49512434007"
+    "titulo": "Economia pessoal para não cair em cilada de parcela sem ser expert",
+    "capitulos": 7,
+    "legendas": [
+      "pt",
+      "en",
+      "es"
+    ]
   }
 }
