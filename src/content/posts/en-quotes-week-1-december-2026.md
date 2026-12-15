@@ -35,17 +35,17 @@ In the past week the dollar was quoted at **R$ 5.70** and the euro at **R$ 6
 
 The basic interest rate – the [Selic](/en/glossario/en-selic) – stays at **13.75% per year**, according to the latest Copom statement on 12/09/2026. This high rate still weighs on the cost of credit and, at the same time, makes public bonds and bank CDBs more attractive for those seeking fixed‑income investments.
 
-For people who keep money in a savings account, the difference is noticeable: the savings return is linked to a percentage of the Selic, so with 13.75% per year the real interest rate (after inflation) is still positive, but not as high as that of a [CDB](/en/glossario/en-cdb) yielding 100% of the [CDI](/en/glossario/en-cdi). Fixed‑income funds that invest in public bonds tend to earn close to the Selic, which can be a good alternative for those who want safety and liquidity.
+For people who keep money in a savings account, the difference is noticeable: the savings return is linked to a percentage of the Selic, so with 13.75% per year the [real interest rate](/en/glossario/en-real-interest-rate) (after inflation) is still positive, but not as high as that of a [CDB](/en/glossario/en-cdb) yielding 100% of the [CDI](/en/glossario/en-cdi). Fixed‑income funds that invest in public bonds tend to earn close to the Selic, which can be a good alternative for those who want safety and liquidity.
 
 ### 3. Practical tip for the individual investor
 
-**Use currency diversification as protection.** If you have part of your portfolio in reais and another part in dollars or euros, the stability of the pairs (R$ 5.70 and R$ 6.17) can help reduce overall volatility. A simple way to do this is to open an account with a broker that offers currency trading or to invest in currency funds.
+**Use currency [diversification](/en/glossario/en-diversification) as protection.** If you have part of your portfolio in reais and another part in dollars or euros, the stability of the pairs (R$ 5.70 and R$ 6.17) can help reduce overall [volatility](/en/glossario/en-volatility). A simple way to do this is to open an account with a broker that offers currency trading or to invest in currency funds.
 
 In addition, the **FinMoovi** app can be a valuable ally: it lets you track the performance of your investments in different currencies, compare the returns of fixed‑income securities, and receive alerts when the dollar or euro rate changes significantly. That way, you make more informed decisions without spending hours in front of spreadsheets.
 
 ### 4. What to watch next week
 
-- **Movements in the Selic rate:** Although there is no official announcement this week, the level of **13.75% per year** remains the reference. Keep an eye on possible comments from Copom or analysts about the rate’s trend, as this can affect the attractiveness of fixed income and the cost of credit.
+- **Movements in the Selic rate:** Although there is no official announcement this week, the level of **13.75% per year** remains the reference. Keep an eye on possible comments from Copom or analysts about the rate’s trend, as this can affect the attractiveness of [fixed income](/en/glossario/en-fixed-income) and the cost of credit.
 
 - **Accumulated inflation (IPCA):** The index of **4.63%** over the last 12 months is still above the inflation target, which may keep pressure on monetary policy. Any sign of slowdown or acceleration in inflation will be important for those with investments tied to the CDI or the Selic rate.
 
