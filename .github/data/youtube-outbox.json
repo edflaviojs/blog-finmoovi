@@ -34,5 +34,11 @@
     "runId": "49197732197",
     "producedAt": "2026-12-14T02:26:21.853Z",
     "artifact": "short-financas"
+  },
+  {
+    "fileSlug": "diversificacao",
+    "runId": "49445528253",
+    "producedAt": "2026-12-15T02:23:52.384Z",
+    "artifact": "short-diversificacao"
   }
 ]
