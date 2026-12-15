@@ -3398,5 +3398,45 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "cotacoes-semana-3-dezembro-2026",
+    "title": "Resumo Semanal: Dólar a R$ 5.76 — Semana 3 de dezembro",
+    "url": "https://blog.finmoovi.com/posts/cotacoes-semana-3-dezembro-2026",
+    "submittedAt": "2026-12-15T11:46:17.071Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1967520508
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
+  },
+  {
+    "slug": "indice-finmoovi-custo-de-vida-novembro-2026",
+    "title": "Índice FinMoovi do Custo de Vida — Novembro/2026",
+    "url": "https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-novembro-2026",
+    "submittedAt": "2026-12-15T11:46:17.639Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1967520511
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
