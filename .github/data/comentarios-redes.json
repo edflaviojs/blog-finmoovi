@@ -1,9 +1,32 @@
 {
-  "comentarios": [],
+  "comentarios": [
+    {
+      "id": "at://did:plc:yi75tgilvcbpesdvtxrxcb7m/app.bsky.feed.post/3n4pb35fk7325",
+      "rede": "Bluesky",
+      "autor": "advantage87.bsky.social",
+      "texto": "r$ 4.200, que dinheiro eu perdi",
+      "quando": "2026-12-15T10:38:27.310276+00:00",
+      "link": "https://bsky.app/profile/advantage87.bsky.social/post/3n4pb35fk7325",
+      "raiz": {
+        "uri": "at://did:plc:2fsu6ud7w6oywyhec2zvxcgr/app.bsky.feed.post/3n4o7zqnuee2w",
+        "cid": "bafyreigc7odxl7smhu45tdl5fxtro4a6ew56d2cwkvva7qpycybxpbljzq"
+      },
+      "pai": {
+        "uri": "at://did:plc:yi75tgilvcbpesdvtxrxcb7m/app.bsky.feed.post/3n4pb35fk7325",
+        "cid": "bafyreigz4kfqmo54duhclvn6vsbd3exnsyyozl2ulrsyz6yhutc2zcpqqm"
+      },
+      "motivo": "não pede o app — o dono decide o que dizer",
+      "automatica": false,
+      "rascunho": "Poxa, perder R$ 4.200 é realmente frustrante. Pode contar o que aconteceu pra gente entender melhor?",
+      "ehQueixa": false
+    }
+  ],
   "respondidos": {},
   "telegramOffset": 834227291,
   "telegramGrupos": [],
   "telegramDono": null,
-  "avisados": {},
-  "atualizadoEm": "2026-12-14T15:26:47.430Z"
+  "avisados": {
+    "at://did:plc:yi75tgilvcbpesdvtxrxcb7m/app.bsky.feed.post/3n4pb35fk7325": "2026-12-15T11:54:04.182Z"
+  },
+  "atualizadoEm": "2026-12-15T11:54:04.183Z"
 }
