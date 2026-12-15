@@ -2,6 +2,7 @@
 title: "FinMoovi Cost of Living Index — November/2026"
 description: "IPCA for November/2026 by expense group: overall index at 0.36% in the month and 4.82% over 12 months. Month-close exchange rates and tips to protect your budget."
 image: "/images/posts/indice-finmoovi-custo-de-vida-novembro-2026.webp"
+imageAlt: "Three smiling adults sit at a table, one holding a white smartphone."
 category: "cotacoes"
 tags: ["cost of living","ipca","inflation","quotes","budget"]
 author: "FinMoovi"

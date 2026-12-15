@@ -2,6 +2,7 @@
 title: "Índice FinMoovi del Costo de Vida — Noviembre/2026"
 description: "IPCA de noviembre/2026 por grupo de gasto: índice general en 0,36% en el mes y 4,82% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-novembro-2026.webp"
+imageAlt: "Tres personas sonríen en una oficina; un hombre sostiene un teléfono blanco y hay monedas sobre la mesa."
 category: "cotacoes"
 tags: ["costo de vida","ipca","inflación","cotizaciones","presupuesto"]
 author: "FinMoovi"
