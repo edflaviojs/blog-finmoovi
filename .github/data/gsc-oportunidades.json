@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-07T20:19:57.408Z",
+  "generatedAt": "2026-12-15T02:57:16.928Z",
   "siteUrl": "https://blog.finmoovi.com/",
   "period": {
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-07"
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-15"
   },
   "hasData": true,
   "totals": {
-    "queries": 1760,
-    "pages": 162,
-    "impressions": 13136,
+    "queries": 1731,
+    "pages": 160,
+    "impressions": 18599,
     "clicks": 1
   },
   "opportunities": {
     "strikingDistance": [
       {
         "query": "nasdaq",
-        "impressions": 3264,
+        "impressions": 8641,
         "clicks": 0,
-        "position": 6.6,
+        "position": 7.2,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/nasdaq/",
-            "impressions": 2658,
+            "impressions": 8035,
             "clicks": 0,
-            "position": 6.6
+            "position": 7.2
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-nasdaq/",
@@ -44,48 +44,132 @@
           "ok": false,
           "razao": "aparelho",
           "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 6.6,
-          "impressoesNoMercado": 2656,
-          "fracaoDoMercado": 81,
+          "posicaoNoMercado": 7.2,
+          "impressoesNoMercado": 8031,
+          "fracaoDoMercado": 93,
           "fracaoMovel": 0
         }
       },
       {
-        "query": "price online",
-        "impressions": 637,
+        "query": "credit score",
+        "impressions": 690,
         "clicks": 0,
-        "position": 7.4,
+        "position": 5.2,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 690,
+            "clicks": 0,
+            "position": 5.2
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 10% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 5.3,
+          "impressoesNoMercado": 676,
+          "fracaoDoMercado": 98,
+          "fracaoMovel": 10
+        }
+      },
+      {
+        "query": "price online",
+        "impressions": 636,
+        "clicks": 0,
+        "position": 6.2,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 637,
+            "impressions": 636,
             "clicks": 0,
-            "position": 7.4
+            "position": 6.2
           }
         ],
         "realidade": {
           "ok": false,
           "razao": "aparelho",
           "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 7.4,
-          "impressoesNoMercado": 637,
+          "posicaoNoMercado": 6.2,
+          "impressoesNoMercado": 636,
+          "fracaoDoMercado": 100,
+          "fracaoMovel": 0
+        }
+      },
+      {
+        "query": "equity",
+        "impressions": 296,
+        "clicks": 0,
+        "position": 15.6,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 265,
+            "clicks": 0,
+            "position": 14.3
+          },
+          {
+            "page": "https://blog.finmoovi.com/glossario/equity/",
+            "impressions": 26,
+            "clicks": 0,
+            "position": 30
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 7
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 4% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 14.8,
+          "impressoesNoMercado": 265,
+          "fracaoDoMercado": 90,
+          "fracaoMovel": 4
+        }
+      },
+      {
+        "query": "quantitative easing",
+        "impressions": 157,
+        "clicks": 0,
+        "position": 5.3,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
+            "impressions": 157,
+            "clicks": 0,
+            "position": 5.3
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 5.3,
+          "impressoesNoMercado": 157,
           "fracaoDoMercado": 100,
           "fracaoMovel": 0
         }
       },
       {
         "query": "what is equity",
-        "impressions": 240,
+        "impressions": 125,
         "clicks": 0,
-        "position": 6.9,
+        "position": 7.1,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 216,
+            "impressions": 101,
             "clicks": 0,
-            "position": 6.9
+            "position": 7.1
           },
           {
             "page": "https://blog.finmoovi.com/glossario/equity/",
@@ -97,35 +181,11 @@
         "realidade": {
           "ok": false,
           "razao": "mercado",
-          "motivo": "240 aparições, mas só 0% vêm do mercado en — há procura, mas não é a nossa",
+          "motivo": "125 aparições, mas só 0% vêm do mercado en — há procura, mas não é a nossa",
           "posicaoNoMercado": null,
           "impressoesNoMercado": 0,
           "fracaoDoMercado": 0,
           "fracaoMovel": 0
-        }
-      },
-      {
-        "query": "como sair das dívidas",
-        "impressions": 92,
-        "clicks": 0,
-        "position": 13.2,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/como-sair-das-dividas/",
-            "impressions": 92,
-            "clicks": 0,
-            "position": 13.2
-          }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 13.2,
-          "impressoesNoMercado": 92,
-          "fracaoDoMercado": 100,
-          "fracaoMovel": 63
         }
       },
       {
@@ -153,287 +213,215 @@
         }
       },
       {
-        "query": "quantitative easing",
-        "impressions": 67,
+        "query": "como sair das dívidas",
+        "impressions": 66,
         "clicks": 0,
-        "position": 5.3,
+        "position": 13.3,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
-            "impressions": 67,
+            "page": "https://blog.finmoovi.com/como-sair-das-dividas/",
+            "impressions": 66,
             "clicks": 0,
-            "position": 5.3
+            "position": 13.3
           }
         ],
         "realidade": {
           "ok": true,
           "razao": "real",
           "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 5.3,
-          "impressoesNoMercado": 67,
+          "posicaoNoMercado": 13.3,
+          "impressoesNoMercado": 66,
           "fracaoDoMercado": 100,
-          "fracaoMovel": 0
+          "fracaoMovel": 62
         }
       },
       {
-        "query": "valor em aberto significado",
-        "impressions": 41,
+        "query": "bravo score crédito",
+        "impressions": 46,
         "clicks": 0,
-        "position": 6.4,
+        "position": 9.7,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/posts/entenda-o-que-e-saldo-em-aberto-e-como-evita-lo/",
-            "impressions": 41,
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 46,
             "clicks": 0,
-            "position": 6.4
+            "position": 9.7
           }
         ],
         "realidade": {
           "ok": true,
           "razao": "real",
           "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 6.3,
-          "impressoesNoMercado": 40,
-          "fracaoDoMercado": 98,
-          "fracaoMovel": 70
+          "posicaoNoMercado": 9.7,
+          "impressoesNoMercado": 46,
+          "fracaoDoMercado": 100,
+          "fracaoMovel": 59
         }
       },
       {
-        "query": "planner financeiro",
+        "query": "crédito",
         "impressions": 38,
         "clicks": 0,
-        "position": 17.1,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/posts/planner-financeiro-como-montar-e-usar/",
-            "impressions": 38,
-            "clicks": 0,
-            "position": 17.1
-          }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 19,
-          "impressoesNoMercado": 33,
-          "fracaoDoMercado": 87,
-          "fracaoMovel": 12
-        }
-      },
-      {
-        "query": "el credito para que es?",
-        "impressions": 34,
-        "clicks": 0,
-        "position": 6,
+        "position": 19.1,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-credito/",
+            "impressions": 38,
+            "clicks": 0,
+            "position": 19.1
+          }
+        ],
+        "realidade": {
+          "ok": true,
+          "razao": "real",
+          "motivo": "passou os quatro cortes",
+          "posicaoNoMercado": 18.2,
+          "impressoesNoMercado": 35,
+          "fracaoDoMercado": 92,
+          "fracaoMovel": 60
+        }
+      },
+      {
+        "query": "home broker",
+        "impressions": 36,
+        "clicks": 0,
+        "position": 19,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/home-broker/",
             "impressions": 34,
             "clicks": 0,
-            "position": 6
+            "position": 18.3
+          },
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-home-broker/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 31
           }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 6,
-          "impressoesNoMercado": 34,
-          "fracaoDoMercado": 100,
-          "fracaoMovel": 0
-        }
+        ]
       },
       {
-        "query": "que es xetra",
-        "impressions": 31,
+        "query": "valor em aberto significado",
+        "impressions": 36,
         "clicks": 0,
-        "position": 8.6,
+        "position": 6.6,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
-            "impressions": 31,
+            "page": "https://blog.finmoovi.com/posts/entenda-o-que-e-saldo-em-aberto-e-como-evita-lo/",
+            "impressions": 36,
             "clicks": 0,
-            "position": 8.6
-          }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 8.6,
-          "impressoesNoMercado": 30,
-          "fracaoDoMercado": 97,
-          "fracaoMovel": 37
-        }
-      },
-      {
-        "query": "loan buy price",
-        "impressions": 29,
-        "clicks": 0,
-        "position": 5.6,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 29,
-            "clicks": 0,
-            "position": 5.6
+            "position": 6.6
           }
         ]
       },
       {
         "query": "yuan chino",
-        "impressions": 29,
+        "impressions": 34,
         "clicks": 0,
-        "position": 12,
+        "position": 9.3,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-yuan-tambien-conocido-como-renminbi/",
-            "impressions": 29,
+            "impressions": 34,
             "clicks": 0,
-            "position": 12
+            "position": 9.3
           }
         ]
       },
       {
-        "query": "capital en giro",
-        "impressions": 28,
+        "query": "planner financeiro",
+        "impressions": 32,
         "clicks": 0,
-        "position": 6.1,
+        "position": 19.9,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
-            "impressions": 28,
+            "page": "https://blog.finmoovi.com/posts/planner-financeiro-como-montar-e-usar/",
+            "impressions": 32,
             "clicks": 0,
-            "position": 6.1
-          }
-        ]
-      },
-      {
-        "query": "como sair das dividas",
-        "impressions": 28,
-        "clicks": 0,
-        "position": 19.7,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/como-sair-das-dividas/",
-            "impressions": 28,
-            "clicks": 0,
-            "position": 19.7
-          }
-        ]
-      },
-      {
-        "query": "xetra que es",
-        "impressions": 28,
-        "clicks": 0,
-        "position": 7.1,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
-            "impressions": 28,
-            "clicks": 0,
-            "position": 7.1
-          }
-        ]
-      },
-      {
-        "query": "bravo score crédito",
-        "impressions": 27,
-        "clicks": 0,
-        "position": 9.2,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
-            "impressions": 27,
-            "clicks": 0,
-            "position": 9.2
-          }
-        ]
-      },
-      {
-        "query": "alternatives to spreadsheet-based structured finance models",
-        "impressions": 22,
-        "clicks": 0,
-        "position": 5,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-alternatives-to-google-sheets-for-finance-updated-guide/",
-            "impressions": 22,
-            "clicks": 0,
-            "position": 5
+            "position": 19.9
           }
         ]
       },
       {
         "query": "calculadora previdencia",
-        "impressions": 21,
+        "impressions": 24,
         "clicks": 0,
-        "position": 13.2,
+        "position": 15,
         "ctr": 0,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/ferramentas/calculadora-aposentadoria/",
-            "impressions": 21,
+            "impressions": 24,
             "clicks": 0,
-            "position": 13.2
-          }
-        ]
-      },
-      {
-        "query": "hipoteca",
-        "impressions": 21,
-        "clicks": 0,
-        "position": 6.4,
-        "ctr": 0,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/hipoteca/",
-            "impressions": 21,
-            "clicks": 0,
-            "position": 6.4
+            "position": 15
           }
         ]
       },
       {
         "query": "to price online",
-        "impressions": 21,
+        "impressions": 23,
+        "clicks": 0,
+        "position": 8.7,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 23,
+            "clicks": 0,
+            "position": 8.7
+          }
+        ]
+      },
+      {
+        "query": "xetra que es",
+        "impressions": 23,
+        "clicks": 0,
+        "position": 6.7,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
+            "impressions": 23,
+            "clicks": 0,
+            "position": 6.7
+          }
+        ]
+      },
+      {
+        "query": "que es xetra",
+        "impressions": 22,
         "clicks": 0,
         "position": 8.8,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 21,
+            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
+            "impressions": 22,
             "clicks": 0,
             "position": 8.8
           }
         ]
       },
       {
-        "query": "which money saving apps are worth downloading in 2026?",
-        "impressions": 20,
+        "query": "reserva de valor",
+        "impressions": 21,
         "clicks": 0,
-        "position": 5.2,
+        "position": 16.2,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 20,
+            "page": "https://blog.finmoovi.com/es/glossario/es-reserva-de-valor/",
+            "impressions": 21,
             "clicks": 0,
-            "position": 5.2
+            "position": 16.2
           }
         ]
       },
@@ -453,53 +441,77 @@
         ]
       },
       {
-        "query": "price online me",
+        "query": "capital en giro",
         "impressions": 18,
         "clicks": 0,
-        "position": 5.3,
+        "position": 6.3,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
             "impressions": 18,
             "clicks": 0,
-            "position": 5.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/posts/como-usar-a-calculadora-sac-ou-price-para-organizar-seu/",
-            "impressions": 18,
-            "clicks": 0,
-            "position": 7.4
+            "position": 6.3
           }
         ]
       },
       {
-        "query": "best free money management app 2026",
-        "impressions": 17,
+        "query": "score de crédito",
+        "impressions": 18,
         "clicks": 0,
-        "position": 6.4,
+        "position": 17.3,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 17,
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 18,
             "clicks": 0,
-            "position": 6.4
+            "position": 17.3
           }
         ]
       },
       {
-        "query": "best personal finance app 2026",
-        "impressions": 17,
+        "query": "capital de inversion que es",
+        "impressions": 16,
         "clicks": 0,
-        "position": 6.9,
+        "position": 19.3,
         "ctr": 0,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 17,
+            "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
+            "impressions": 16,
             "clicks": 0,
-            "position": 6.9
+            "position": 19.3
+          }
+        ]
+      },
+      {
+        "query": "dolar 01/11/2026",
+        "impressions": 16,
+        "clicks": 0,
+        "position": 9.3,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/posts/cotacoes-semana-1-novembro-2026/",
+            "impressions": 16,
+            "clicks": 0,
+            "position": 9.3
+          }
+        ]
+      },
+      {
+        "query": "equity significado",
+        "impressions": 16,
+        "clicks": 0,
+        "position": 9.5,
+        "ctr": 0,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 16,
+            "clicks": 0,
+            "position": 9.5
           }
         ]
       }
@@ -507,17 +519,17 @@
     "lowCtr": [
       {
         "query": "nasdaq",
-        "impressions": 3264,
+        "impressions": 8641,
         "clicks": 0,
-        "position": 6.6,
+        "position": 7.2,
         "ctr": 0,
         "expectedCtr": 4,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/nasdaq/",
-            "impressions": 2658,
+            "impressions": 8035,
             "clicks": 0,
-            "position": 6.6
+            "position": 7.2
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-nasdaq/",
@@ -536,81 +548,175 @@
           "ok": false,
           "razao": "aparelho",
           "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 6.6,
-          "impressoesNoMercado": 2656,
-          "fracaoDoMercado": 81,
+          "posicaoNoMercado": 7.2,
+          "impressoesNoMercado": 8031,
+          "fracaoDoMercado": 93,
           "fracaoMovel": 0
         }
       },
       {
-        "query": "price online",
-        "impressions": 637,
+        "query": "credit score",
+        "impressions": 690,
         "clicks": 0,
-        "position": 7.4,
+        "position": 5.2,
         "ctr": 0,
-        "expectedCtr": 4,
+        "expectedCtr": 6,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 690,
+            "clicks": 0,
+            "position": 5.2
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 10% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 5.3,
+          "impressoesNoMercado": 676,
+          "fracaoDoMercado": 98,
+          "fracaoMovel": 10
+        }
+      },
+      {
+        "query": "price online",
+        "impressions": 636,
+        "clicks": 0,
+        "position": 6.2,
+        "ctr": 0,
+        "expectedCtr": 5,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 637,
+            "impressions": 636,
             "clicks": 0,
-            "position": 7.4
+            "position": 6.2
           }
         ],
         "realidade": {
           "ok": false,
           "razao": "aparelho",
           "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 7.4,
-          "impressoesNoMercado": 637,
+          "posicaoNoMercado": 6.2,
+          "impressoesNoMercado": 636,
           "fracaoDoMercado": 100,
           "fracaoMovel": 0
         }
       },
       {
         "query": "what is withdraw",
-        "impressions": 448,
+        "impressions": 405,
         "clicks": 0,
-        "position": 3.7,
+        "position": 3.9,
         "ctr": 0,
         "expectedCtr": 8,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/withdrawal/",
-            "impressions": 447,
+            "impressions": 405,
             "clicks": 0,
-            "position": 3.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-withdrawal/",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 9
+            "position": 3.9
           }
         ],
         "realidade": {
           "ok": false,
           "razao": "aparelho",
           "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 3.7,
-          "impressoesNoMercado": 447,
+          "posicaoNoMercado": 3.9,
+          "impressoesNoMercado": 405,
+          "fracaoDoMercado": 100,
+          "fracaoMovel": 0
+        }
+      },
+      {
+        "query": "quantitative easing",
+        "impressions": 157,
+        "clicks": 0,
+        "position": 5.3,
+        "ctr": 0,
+        "expectedCtr": 6,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
+            "impressions": 157,
+            "clicks": 0,
+            "position": 5.3
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 5.3,
+          "impressoesNoMercado": 157,
+          "fracaoDoMercado": 100,
+          "fracaoMovel": 0
+        }
+      },
+      {
+        "query": "price loan",
+        "impressions": 149,
+        "clicks": 0,
+        "position": 3.5,
+        "ctr": 0,
+        "expectedCtr": 11,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 149,
+            "clicks": 0,
+            "position": 3.5
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 3.5,
+          "impressoesNoMercado": 149,
+          "fracaoDoMercado": 100,
+          "fracaoMovel": 0
+        }
+      },
+      {
+        "query": "loan price",
+        "impressions": 139,
+        "clicks": 0,
+        "position": 3.6,
+        "ctr": 0,
+        "expectedCtr": 8,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 139,
+            "clicks": 0,
+            "position": 3.6
+          }
+        ],
+        "realidade": {
+          "ok": false,
+          "razao": "aparelho",
+          "motivo": "só 0% em telemóvel — assinatura de robô, não de gente",
+          "posicaoNoMercado": 3.6,
+          "impressoesNoMercado": 139,
           "fracaoDoMercado": 100,
           "fracaoMovel": 0
         }
       },
       {
         "query": "what is equity",
-        "impressions": 240,
+        "impressions": 125,
         "clicks": 0,
-        "position": 6.9,
+        "position": 7.1,
         "ctr": 0,
         "expectedCtr": 4,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 216,
+            "impressions": 101,
             "clicks": 0,
-            "position": 6.9
+            "position": 7.1
           },
           {
             "page": "https://blog.finmoovi.com/glossario/equity/",
@@ -622,122 +728,10 @@
         "realidade": {
           "ok": false,
           "razao": "mercado",
-          "motivo": "240 aparições, mas só 0% vêm do mercado en — há procura, mas não é a nossa",
+          "motivo": "125 aparições, mas só 0% vêm do mercado en — há procura, mas não é a nossa",
           "posicaoNoMercado": null,
           "impressoesNoMercado": 0,
           "fracaoDoMercado": 0,
-          "fracaoMovel": 0
-        }
-      },
-      {
-        "query": "credit score",
-        "impressions": 233,
-        "clicks": 0,
-        "position": 4.8,
-        "ctr": 0,
-        "expectedCtr": 6,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
-            "impressions": 233,
-            "clicks": 0,
-            "position": 4.8
-          }
-        ],
-        "realidade": {
-          "ok": false,
-          "razao": "aparelho",
-          "motivo": "só 4% em telemóvel — assinatura de robô, não de gente",
-          "posicaoNoMercado": 4.8,
-          "impressoesNoMercado": 232,
-          "fracaoDoMercado": 100,
-          "fracaoMovel": 4
-        }
-      },
-      {
-        "query": "loan price",
-        "impressions": 95,
-        "clicks": 0,
-        "position": 2.7,
-        "ctr": 0,
-        "expectedCtr": 11,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 95,
-            "clicks": 0,
-            "position": 2.7
-          }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 2.7,
-          "impressoesNoMercado": 95,
-          "fracaoDoMercado": 100,
-          "fracaoMovel": 0
-        }
-      },
-      {
-        "query": "price loan",
-        "impressions": 95,
-        "clicks": 0,
-        "position": 3.6,
-        "ctr": 0,
-        "expectedCtr": 8,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 95,
-            "clicks": 0,
-            "position": 3.6
-          }
-        ],
-        "realidade": {
-          "ok": true,
-          "razao": "real",
-          "motivo": "passou os quatro cortes",
-          "posicaoNoMercado": 3.6,
-          "impressoesNoMercado": 95,
-          "fracaoDoMercado": 100,
-          "fracaoMovel": 0
-        }
-      },
-      {
-        "query": "finmoovi.com alternatives",
-        "impressions": 89,
-        "clicks": 0,
-        "position": 1.1,
-        "ctr": 0,
-        "expectedCtr": 28,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
-            "impressions": 83,
-            "clicks": 0,
-            "position": 2.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your/",
-            "impressions": 81,
-            "clicks": 0,
-            "position": 2.4
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
-            "impressions": 67,
-            "clicks": 0,
-            "position": 2.8
-          }
-        ],
-        "realidade": {
-          "ok": false,
-          "razao": "amostra",
-          "motivo": "só 15 aparições no mercado en (mínimo 30) — ainda não dá para dizer nada",
-          "posicaoNoMercado": 1,
-          "impressoesNoMercado": 15,
-          "fracaoDoMercado": 17,
           "fracaoMovel": 0
         }
       },
@@ -792,238 +786,146 @@
         }
       },
       {
-        "query": "quantitative easing",
-        "impressions": 67,
+        "query": "bravo score crédito",
+        "impressions": 46,
         "clicks": 0,
-        "position": 5.3,
+        "position": 9.7,
         "ctr": 0,
-        "expectedCtr": 6,
+        "expectedCtr": 2.5,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
-            "impressions": 67,
-            "clicks": 0,
-            "position": 5.3
-          }
-        ]
-      },
-      {
-        "query": "finmoovi.com",
-        "impressions": 61,
-        "clicks": 0,
-        "position": 4.8,
-        "ctr": 0,
-        "expectedCtr": 6,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-manual-tracking-which-is-better-for-your-money/",
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
             "impressions": 46,
             "clicks": 0,
-            "position": 6.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
-            "impressions": 44,
-            "clicks": 0,
-            "position": 7.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/sobre/",
-            "impressions": 42,
-            "clicks": 0,
-            "position": 5.3
+            "position": 9.7
           }
         ]
       },
       {
         "query": "valor em aberto significado",
-        "impressions": 41,
+        "impressions": 36,
         "clicks": 0,
-        "position": 6.4,
+        "position": 6.6,
         "ctr": 0,
-        "expectedCtr": 5,
+        "expectedCtr": 4,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/posts/entenda-o-que-e-saldo-em-aberto-e-como-evita-lo/",
-            "impressions": 41,
+            "impressions": 36,
             "clicks": 0,
-            "position": 6.4
+            "position": 6.6
           }
         ]
       },
       {
-        "query": "el credito para que es?",
+        "query": "yuan chino",
         "impressions": 34,
         "clicks": 0,
-        "position": 6,
-        "ctr": 0,
-        "expectedCtr": 5,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-credito/",
-            "impressions": 34,
-            "clicks": 0,
-            "position": 6
-          }
-        ]
-      },
-      {
-        "query": "que es xetra",
-        "impressions": 31,
-        "clicks": 0,
-        "position": 8.6,
+        "position": 9.3,
         "ctr": 0,
         "expectedCtr": 2.8,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
-            "impressions": 31,
+            "page": "https://blog.finmoovi.com/es/glossario/es-yuan-tambien-conocido-como-renminbi/",
+            "impressions": 34,
             "clicks": 0,
-            "position": 8.6
-          }
-        ]
-      },
-      {
-        "query": "loan buy price",
-        "impressions": 29,
-        "clicks": 0,
-        "position": 5.6,
-        "ctr": 0,
-        "expectedCtr": 5,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 29,
-            "clicks": 0,
-            "position": 5.6
+            "position": 9.3
           }
         ]
       },
       {
         "query": "capital de giro",
-        "impressions": 28,
+        "impressions": 30,
         "clicks": 0,
-        "position": 4.4,
+        "position": 4,
         "ctr": 0,
         "expectedCtr": 8,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
-            "impressions": 28,
+            "impressions": 30,
             "clicks": 0,
-            "position": 4.4
+            "position": 4
           }
         ]
       },
       {
-        "query": "capital en giro",
-        "impressions": 28,
+        "query": "loan buy price",
+        "impressions": 25,
         "clicks": 0,
-        "position": 6.1,
+        "position": 2.5,
         "ctr": 0,
-        "expectedCtr": 5,
+        "expectedCtr": 11,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
-            "impressions": 28,
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 25,
             "clicks": 0,
-            "position": 6.1
+            "position": 2.5
           }
         ]
       },
       {
-        "query": "xetra que es",
-        "impressions": 28,
+        "query": "price to loan",
+        "impressions": 24,
         "clicks": 0,
-        "position": 7.1,
+        "position": 2.3,
         "ctr": 0,
-        "expectedCtr": 4,
+        "expectedCtr": 15,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
-            "impressions": 28,
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 24,
             "clicks": 0,
-            "position": 7.1
-          }
-        ]
-      },
-      {
-        "query": "bravo score crédito",
-        "impressions": 27,
-        "clicks": 0,
-        "position": 9.2,
-        "ctr": 0,
-        "expectedCtr": 2.8,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
-            "impressions": 27,
-            "clicks": 0,
-            "position": 9.2
-          }
-        ]
-      },
-      {
-        "query": "alternatives to spreadsheet-based structured finance models",
-        "impressions": 22,
-        "clicks": 0,
-        "position": 5,
-        "ctr": 0,
-        "expectedCtr": 6,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-alternatives-to-google-sheets-for-finance-updated-guide/",
-            "impressions": 22,
-            "clicks": 0,
-            "position": 5
-          }
-        ]
-      },
-      {
-        "query": "hipoteca",
-        "impressions": 21,
-        "clicks": 0,
-        "position": 6.4,
-        "ctr": 0,
-        "expectedCtr": 5,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/hipoteca/",
-            "impressions": 21,
-            "clicks": 0,
-            "position": 6.4
+            "position": 2.3
           }
         ]
       },
       {
         "query": "to price online",
-        "impressions": 21,
+        "impressions": 23,
+        "clicks": 0,
+        "position": 8.7,
+        "ctr": 0,
+        "expectedCtr": 2.8,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 23,
+            "clicks": 0,
+            "position": 8.7
+          }
+        ]
+      },
+      {
+        "query": "xetra que es",
+        "impressions": 23,
+        "clicks": 0,
+        "position": 6.7,
+        "ctr": 0,
+        "expectedCtr": 4,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
+            "impressions": 23,
+            "clicks": 0,
+            "position": 6.7
+          }
+        ]
+      },
+      {
+        "query": "que es xetra",
+        "impressions": 22,
         "clicks": 0,
         "position": 8.8,
         "ctr": 0,
         "expectedCtr": 2.8,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 21,
+            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
+            "impressions": 22,
             "clicks": 0,
             "position": 8.8
-          }
-        ]
-      },
-      {
-        "query": "which money saving apps are worth downloading in 2026?",
-        "impressions": 20,
-        "clicks": 0,
-        "position": 5.2,
-        "ctr": 0,
-        "expectedCtr": 6,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 20,
-            "clicks": 0,
-            "position": 5.2
           }
         ]
       },
@@ -1042,21 +944,119 @@
             "position": 8.4
           }
         ]
+      },
+      {
+        "query": "capital en giro",
+        "impressions": 18,
+        "clicks": 0,
+        "position": 6.3,
+        "ctr": 0,
+        "expectedCtr": 5,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-capital-de-giro/",
+            "impressions": 18,
+            "clicks": 0,
+            "position": 6.3
+          }
+        ]
+      },
+      {
+        "query": "stock ticket how",
+        "impressions": 18,
+        "clicks": 0,
+        "position": 4.8,
+        "ctr": 0,
+        "expectedCtr": 6,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/ticker/",
+            "impressions": 18,
+            "clicks": 0,
+            "position": 4.8
+          }
+        ]
+      },
+      {
+        "query": "finmoovi.com alternatives",
+        "impressions": 17,
+        "clicks": 0,
+        "position": 1.1,
+        "ctr": 0,
+        "expectedCtr": 28,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
+            "impressions": 15,
+            "clicks": 0,
+            "position": 1.1
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your/",
+            "impressions": 13,
+            "clicks": 0,
+            "position": 2.8
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
+            "impressions": 12,
+            "clicks": 0,
+            "position": 3.8
+          }
+        ]
+      },
+      {
+        "query": "price market loan",
+        "impressions": 17,
+        "clicks": 0,
+        "position": 4.9,
+        "ctr": 0,
+        "expectedCtr": 6,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 17,
+            "clicks": 0,
+            "position": 4.9
+          }
+        ]
+      },
+      {
+        "query": "price online me",
+        "impressions": 17,
+        "clicks": 0,
+        "position": 4,
+        "ctr": 0,
+        "expectedCtr": 8,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 17,
+            "clicks": 0,
+            "position": 4.5
+          },
+          {
+            "page": "https://blog.finmoovi.com/posts/como-usar-a-calculadora-sac-ou-price-para-organizar-seu/",
+            "impressions": 17,
+            "clicks": 0,
+            "position": 6.2
+          }
+        ]
       }
     ],
     "gaps": [
       {
         "query": "nasdaq",
-        "impressions": 3264,
+        "impressions": 8641,
         "clicks": 0,
-        "position": 6.6,
+        "position": 7.2,
         "suggestedSlug": "nasdaq",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/nasdaq/",
-            "impressions": 2658,
+            "impressions": 8035,
             "clicks": 0,
-            "position": 6.6
+            "position": 7.2
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-nasdaq/",
@@ -1073,53 +1073,134 @@
         ]
       },
       {
-        "query": "price online",
-        "impressions": 637,
+        "query": "credit score",
+        "impressions": 690,
         "clicks": 0,
-        "position": 7.4,
+        "position": 5.2,
+        "suggestedSlug": "credit-score",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 690,
+            "clicks": 0,
+            "position": 5.2
+          }
+        ]
+      },
+      {
+        "query": "price online",
+        "impressions": 636,
+        "clicks": 0,
+        "position": 6.2,
         "suggestedSlug": "price-online",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 637,
+            "impressions": 636,
             "clicks": 0,
-            "position": 7.4
+            "position": 6.2
           }
         ]
       },
       {
         "query": "what is withdraw",
-        "impressions": 448,
+        "impressions": 405,
         "clicks": 0,
-        "position": 3.7,
+        "position": 3.9,
         "suggestedSlug": "what-is-withdraw",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/withdrawal/",
-            "impressions": 447,
+            "impressions": 405,
             "clicks": 0,
-            "position": 3.7
+            "position": 3.9
+          }
+        ]
+      },
+      {
+        "query": "equity",
+        "impressions": 296,
+        "clicks": 0,
+        "position": 15.6,
+        "suggestedSlug": "equity",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 265,
+            "clicks": 0,
+            "position": 14.3
           },
           {
-            "page": "https://blog.finmoovi.com/en/glossario/en-withdrawal/",
-            "impressions": 1,
+            "page": "https://blog.finmoovi.com/glossario/equity/",
+            "impressions": 26,
             "clicks": 0,
-            "position": 9
+            "position": 30
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 7
+          }
+        ]
+      },
+      {
+        "query": "quantitative easing",
+        "impressions": 157,
+        "clicks": 0,
+        "position": 5.3,
+        "suggestedSlug": "quantitative-easing",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
+            "impressions": 157,
+            "clicks": 0,
+            "position": 5.3
+          }
+        ]
+      },
+      {
+        "query": "price loan",
+        "impressions": 149,
+        "clicks": 0,
+        "position": 3.5,
+        "suggestedSlug": "price-loan",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 149,
+            "clicks": 0,
+            "position": 3.5
+          }
+        ]
+      },
+      {
+        "query": "loan price",
+        "impressions": 139,
+        "clicks": 0,
+        "position": 3.6,
+        "suggestedSlug": "loan-price",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
+            "impressions": 139,
+            "clicks": 0,
+            "position": 3.6
           }
         ]
       },
       {
         "query": "what is equity",
-        "impressions": 240,
+        "impressions": 125,
         "clicks": 0,
-        "position": 6.9,
+        "position": 7.1,
         "suggestedSlug": "what-is-equity",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 216,
+            "impressions": 101,
             "clicks": 0,
-            "position": 6.9
+            "position": 7.1
           },
           {
             "page": "https://blog.finmoovi.com/glossario/equity/",
@@ -1130,176 +1211,92 @@
         ]
       },
       {
-        "query": "credit score",
-        "impressions": 233,
+        "query": "xetra",
+        "impressions": 111,
         "clicks": 0,
-        "position": 4.8,
-        "suggestedSlug": "credit-score",
+        "position": 22.3,
+        "suggestedSlug": "xetra",
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
-            "impressions": 233,
+            "page": "https://blog.finmoovi.com/en/glossario/en-xetra/",
+            "impressions": 111,
             "clicks": 0,
-            "position": 4.8
-          }
-        ]
-      },
-      {
-        "query": "equity",
-        "impressions": 179,
-        "clicks": 0,
-        "position": 25,
-        "suggestedSlug": "equity",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
-            "impressions": 122,
-            "clicks": 0,
-            "position": 22.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/glossario/equity/",
-            "impressions": 46,
-            "clicks": 0,
-            "position": 34.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 11,
-            "clicks": 0,
-            "position": 11.8
+            "position": 22.3
           }
         ]
       },
       {
         "query": "patrimonio",
-        "impressions": 110,
+        "impressions": 96,
         "clicks": 0,
-        "position": 57.8,
+        "position": 55,
         "suggestedSlug": "patrimonio",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-patrimonio/",
-            "impressions": 110,
+            "impressions": 96,
             "clicks": 0,
-            "position": 57.8
+            "position": 55
           }
         ]
       },
       {
-        "query": "xetra",
-        "impressions": 104,
+        "query": "gestión",
+        "impressions": 92,
         "clicks": 0,
-        "position": 30.7,
-        "suggestedSlug": "xetra",
+        "position": 46.5,
+        "suggestedSlug": "gestion",
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/glossario/en-xetra/",
-            "impressions": 104,
+            "page": "https://blog.finmoovi.com/es/glossario/es-gestion/",
+            "impressions": 92,
             "clicks": 0,
-            "position": 30.7
+            "position": 46.5
           }
         ]
       },
       {
         "query": "plan salud",
-        "impressions": 96,
+        "impressions": 92,
         "clicks": 0,
-        "position": 49.4,
+        "position": 44.2,
         "suggestedSlug": "plan-salud",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-plan-de-salud/",
-            "impressions": 96,
-            "clicks": 0,
-            "position": 49.4
-          }
-        ]
-      },
-      {
-        "query": "loan price",
-        "impressions": 95,
-        "clicks": 0,
-        "position": 2.7,
-        "suggestedSlug": "loan-price",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 95,
-            "clicks": 0,
-            "position": 2.7
-          }
-        ]
-      },
-      {
-        "query": "price loan",
-        "impressions": 95,
-        "clicks": 0,
-        "position": 3.6,
-        "suggestedSlug": "price-loan",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 95,
-            "clicks": 0,
-            "position": 3.6
-          }
-        ]
-      },
-      {
-        "query": "como sair das dívidas",
-        "impressions": 92,
-        "clicks": 0,
-        "position": 13.2,
-        "suggestedSlug": "como-sair-das-dividas",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/como-sair-das-dividas/",
             "impressions": 92,
             "clicks": 0,
-            "position": 13.2
-          }
-        ]
-      },
-      {
-        "query": "finmoovi.com alternatives",
-        "impressions": 89,
-        "clicks": 0,
-        "position": 1.1,
-        "suggestedSlug": "finmoovi-com-alternatives",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
-            "impressions": 83,
-            "clicks": 0,
-            "position": 2.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your/",
-            "impressions": 81,
-            "clicks": 0,
-            "position": 2.4
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
-            "impressions": 67,
-            "clicks": 0,
-            "position": 2.8
+            "position": 44.2
           }
         ]
       },
       {
         "query": "yuan",
-        "impressions": 84,
+        "impressions": 81,
         "clicks": 0,
-        "position": 24.5,
+        "position": 21.8,
         "suggestedSlug": "yuan",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-yuan-tambien-conocido-como-renminbi/",
-            "impressions": 84,
+            "impressions": 81,
             "clicks": 0,
-            "position": 24.5
+            "position": 21.8
+          }
+        ]
+      },
+      {
+        "query": "que es un prestamo",
+        "impressions": 77,
+        "clicks": 0,
+        "position": 50.4,
+        "suggestedSlug": "que-es-un-prestamo",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-prestamo/",
+            "impressions": 77,
+            "clicks": 0,
+            "position": 50.4
           }
         ]
       },
@@ -1319,17 +1316,17 @@
         ]
       },
       {
-        "query": "gestión",
-        "impressions": 71,
+        "query": "gestion",
+        "impressions": 74,
         "clicks": 0,
-        "position": 45.8,
+        "position": 47.2,
         "suggestedSlug": "gestion",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-gestion/",
-            "impressions": 71,
+            "impressions": 74,
             "clicks": 0,
-            "position": 45.8
+            "position": 47.2
           }
         ]
       },
@@ -1349,134 +1346,107 @@
         ]
       },
       {
-        "query": "quantitative easing",
-        "impressions": 67,
+        "query": "como sair das dívidas",
+        "impressions": 66,
         "clicks": 0,
-        "position": 5.3,
-        "suggestedSlug": "quantitative-easing",
+        "position": 13.3,
+        "suggestedSlug": "como-sair-das-dividas",
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/glossario/quantitative-easing/",
-            "impressions": 67,
+            "page": "https://blog.finmoovi.com/como-sair-das-dividas/",
+            "impressions": 66,
             "clicks": 0,
-            "position": 5.3
+            "position": 13.3
           }
         ]
       },
       {
-        "query": "gestion",
-        "impressions": 65,
+        "query": "que es el equity en finanzas",
+        "impressions": 62,
         "clicks": 0,
-        "position": 46.7,
-        "suggestedSlug": "gestion",
+        "position": 55.7,
+        "suggestedSlug": "que-es-el-equity-en-finanzas",
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-gestion/",
-            "impressions": 65,
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 62,
             "clicks": 0,
-            "position": 46.7
+            "position": 55.7
           }
         ]
       },
       {
         "query": "plan de salud definicion",
-        "impressions": 61,
+        "impressions": 60,
         "clicks": 0,
-        "position": 61.6,
+        "position": 58.9,
         "suggestedSlug": "plan-de-salud-definicion",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-plan-de-salud/",
-            "impressions": 61,
+            "impressions": 60,
             "clicks": 0,
-            "position": 61.6
-          }
-        ]
-      },
-      {
-        "query": "ticker",
-        "impressions": 58,
-        "clicks": 0,
-        "position": 37.8,
-        "suggestedSlug": "ticker",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-ticker/",
-            "impressions": 35,
-            "clicks": 0,
-            "position": 42.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/glossario/ticker/",
-            "impressions": 21,
-            "clicks": 0,
-            "position": 27.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-ticker/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 57
-          }
-        ]
-      },
-      {
-        "query": "valoracion",
-        "impressions": 55,
-        "clicks": 0,
-        "position": 44.6,
-        "suggestedSlug": "valoracion",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-valoracion/",
-            "impressions": 55,
-            "clicks": 0,
-            "position": 44.6
-          }
-        ]
-      },
-      {
-        "query": "investir na bolsa simulador",
-        "impressions": 54,
-        "clicks": 0,
-        "position": 74.7,
-        "suggestedSlug": "investir-na-bolsa-simulador",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/ferramentas/simulador-investimento/",
-            "impressions": 54,
-            "clicks": 0,
-            "position": 74.7
-          }
-        ]
-      },
-      {
-        "query": "que es un prestamo",
-        "impressions": 54,
-        "clicks": 0,
-        "position": 46.7,
-        "suggestedSlug": "que-es-un-prestamo",
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-prestamo/",
-            "impressions": 54,
-            "clicks": 0,
-            "position": 46.7
+            "position": 58.9
           }
         ]
       },
       {
         "query": "giro",
-        "impressions": 53,
+        "impressions": 52,
         "clicks": 0,
-        "position": 52.1,
+        "position": 50.6,
         "suggestedSlug": "giro",
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-giro/",
-            "impressions": 53,
+            "impressions": 52,
             "clicks": 0,
-            "position": 52.1
+            "position": 50.6
+          }
+        ]
+      },
+      {
+        "query": "renminbi",
+        "impressions": 51,
+        "clicks": 0,
+        "position": 26.9,
+        "suggestedSlug": "renminbi",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-yuan-tambien-conocido-como-renminbi/",
+            "impressions": 51,
+            "clicks": 0,
+            "position": 26.9
+          }
+        ]
+      },
+      {
+        "query": "valoracion",
+        "impressions": 47,
+        "clicks": 0,
+        "position": 39.2,
+        "suggestedSlug": "valoracion",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-valoracion/",
+            "impressions": 47,
+            "clicks": 0,
+            "position": 39.2
+          }
+        ]
+      },
+      {
+        "query": "bravo score crédito",
+        "impressions": 46,
+        "clicks": 0,
+        "position": 9.7,
+        "suggestedSlug": "bravo-score-credito",
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/score-de-credito/",
+            "impressions": 46,
+            "clicks": 0,
+            "position": 9.7
           }
         ]
       }
@@ -1484,13 +1454,13 @@
     "cannibalization": [
       {
         "query": "nasdaq",
-        "totalImpressions": 3264,
+        "totalImpressions": 8641,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/nasdaq/",
-            "impressions": 2658,
+            "impressions": 8035,
             "clicks": 0,
-            "position": 6.6
+            "position": 7.2
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-nasdaq/",
@@ -1507,200 +1477,38 @@
         ]
       },
       {
-        "query": "finmoovi.com alternatives",
-        "totalImpressions": 353,
+        "query": "equity",
+        "totalImpressions": 296,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
-            "impressions": 83,
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 265,
             "clicks": 0,
-            "position": 2.9
+            "position": 14.3
           },
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your/",
-            "impressions": 81,
+            "page": "https://blog.finmoovi.com/glossario/equity/",
+            "impressions": 26,
             "clicks": 0,
-            "position": 2.4
+            "position": 30
           },
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
-            "impressions": 67,
-            "clicks": 0,
-            "position": 2.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-6-best-financial-apps-for-freelancers-practical-guide-2026/",
-            "impressions": 52,
-            "clicks": 0,
-            "position": 6.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 24,
-            "clicks": 0,
-            "position": 8.1
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-organizze-which-is-better-in-2026/",
-            "impressions": 22,
-            "clicks": 0,
-            "position": 4.6
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-alternatives-to-google-sheets-for-finance-updated-guide/",
-            "impressions": 17,
-            "clicks": 0,
-            "position": 3
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-manual-tracking-which-is-better-for-your-money/",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 1
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-practical-alternative-to-google-finance-for-2026",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 8
-          }
-        ]
-      },
-      {
-        "query": "finmoovi.com",
-        "totalImpressions": 242,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-manual-tracking-which-is-better-for-your-money/",
-            "impressions": 46,
-            "clicks": 0,
-            "position": 6.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
-            "impressions": 44,
-            "clicks": 0,
-            "position": 7.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/sobre/",
-            "impressions": 42,
-            "clicks": 0,
-            "position": 5.3
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026/",
-            "impressions": 20,
-            "clicks": 0,
-            "position": 6.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-why-switch-from-a-spreadsheet-to-an-app-in-2026-real/",
-            "impressions": 16,
-            "clicks": 0,
-            "position": 8.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-6-best-financial-apps-for-freelancers-practical-guide-2026/",
-            "impressions": 15,
-            "clicks": 0,
-            "position": 8.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 3.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-how-to-keep-daily-expenses-under-control-and-avoid-surprises/",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 8.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-how-to-use-the-price-formula-to-split-purchases-without/",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 8.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-digital-bank-vs-major-bank-which-is-worth-it-in-2026/",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 8.4
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/sobre/",
+            "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
             "impressions": 5,
             "clicks": 0,
             "position": 7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-consortium-vs-loan-which-is-better-in-2026/",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 9.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/posts/es-como-usar-la-formula-price-para-fraccionar-compras-sin/",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 8.5
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-cost-of-living-index-october-2026/",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 9
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-retiro/",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 9.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/posts/es-como-seguir-el-progreso-de-tus-metas-financieras-sin-usar/",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 9.3
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-management/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 10
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 1
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-gasto/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 10
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/posts/es-como-hacer-que-tu-dinero-crezca-sin-esfuerzo-en-2026/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 8
           }
         ]
       },
       {
         "query": "what is equity",
-        "totalImpressions": 240,
+        "totalImpressions": 125,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 216,
+            "impressions": 101,
             "clicks": 0,
-            "position": 6.9
+            "position": 7.1
           },
           {
             "page": "https://blog.finmoovi.com/glossario/equity/",
@@ -1711,62 +1519,80 @@
         ]
       },
       {
-        "query": "equity",
-        "totalImpressions": 179,
+        "query": "finmoovi.com alternatives",
+        "totalImpressions": 67,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
-            "impressions": 122,
+            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
+            "impressions": 15,
             "clicks": 0,
-            "position": 22.5
+            "position": 1.1
           },
           {
-            "page": "https://blog.finmoovi.com/glossario/equity/",
-            "impressions": 46,
+            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-organizze-in-2026-options-to-manage-your/",
+            "impressions": 13,
             "clicks": 0,
-            "position": 34.8
+            "position": 2.8
           },
           {
-            "page": "https://blog.finmoovi.com/en/glossario/en-equity/",
-            "impressions": 11,
+            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
+            "impressions": 12,
             "clicks": 0,
-            "position": 11.8
+            "position": 3.8
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-6-best-financial-apps-for-freelancers-practical-guide-2026/",
+            "impressions": 9,
+            "clicks": 0,
+            "position": 7.2
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-organizze-which-is-better-in-2026/",
+            "impressions": 7,
+            "clicks": 0,
+            "position": 5.1
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-7-alternatives-to-google-sheets-for-finance-updated-guide/",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 5.5
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 8.6
           }
         ]
       },
       {
         "query": "ticker",
-        "totalImpressions": 58,
+        "totalImpressions": 40,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-ticker/",
-            "impressions": 35,
+            "impressions": 27,
             "clicks": 0,
-            "position": 42.9
+            "position": 40.9
           },
           {
             "page": "https://blog.finmoovi.com/glossario/ticker/",
-            "impressions": 21,
+            "impressions": 13,
             "clicks": 0,
-            "position": 27.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-ticker/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 57
+            "position": 31.5
           }
         ]
       },
       {
         "query": "home broker",
-        "totalImpressions": 45,
+        "totalImpressions": 36,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/home-broker/",
-            "impressions": 43,
+            "impressions": 34,
             "clicks": 0,
-            "position": 19.7
+            "position": 18.3
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-home-broker/",
@@ -1778,49 +1604,49 @@
       },
       {
         "query": "price online me",
-        "totalImpressions": 36,
+        "totalImpressions": 34,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/ferramentas/calculadora-financiamento/",
-            "impressions": 18,
+            "impressions": 17,
             "clicks": 0,
-            "position": 5.9
+            "position": 4.5
           },
           {
             "page": "https://blog.finmoovi.com/posts/como-usar-a-calculadora-sac-ou-price-para-organizar-seu/",
-            "impressions": 18,
+            "impressions": 17,
             "clicks": 0,
-            "position": 7.4
+            "position": 6.2
           }
         ]
       },
       {
         "query": "o que é home broker",
-        "totalImpressions": 20,
+        "totalImpressions": 22,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/home-broker/",
-            "impressions": 18,
+            "impressions": 17,
             "clicks": 0,
-            "position": 33.5
+            "position": 29.8
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-home-broker/",
-            "impressions": 2,
+            "impressions": 5,
             "clicks": 0,
-            "position": 37.5
+            "position": 16.8
           }
         ]
       },
       {
         "query": "otc",
-        "totalImpressions": 17,
+        "totalImpressions": 19,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/otc/",
-            "impressions": 13,
+            "impressions": 15,
             "clicks": 0,
-            "position": 43.6
+            "position": 46.4
           },
           {
             "page": "https://blog.finmoovi.com/en/glossario/en-otc/",
@@ -1837,110 +1663,80 @@
         ]
       },
       {
+        "query": "finmoovi.com",
+        "totalImpressions": 18,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-manual-tracking-which-is-better-for-your-money/",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 4.8
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-finmoovi-vs-mobills-which-to-choose-in-2026/",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 6.5
+          },
+          {
+            "page": "https://blog.finmoovi.com/",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 1
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/sobre/",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 6.3
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-mobills-in-2026/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 1
+          },
+          {
+            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 5
+          }
+        ]
+      },
+      {
         "query": "homebroker",
-        "totalImpressions": 15,
+        "totalImpressions": 17,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/glossario/home-broker/",
-            "impressions": 10,
+            "impressions": 9,
             "clicks": 0,
-            "position": 27.4
+            "position": 29.3
           },
           {
             "page": "https://blog.finmoovi.com/es/glossario/es-home-broker/",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 36
-          }
-        ]
-      },
-      {
-        "query": "robo advisor",
-        "totalImpressions": 15,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/robo-advisor/",
-            "impressions": 11,
-            "clicks": 0,
-            "position": 72.7
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-robo-advisor/",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 4.3
-          }
-        ]
-      },
-      {
-        "query": "como fazer um planner financeiro",
-        "totalImpressions": 12,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/categorias/orcamento/",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 44.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/posts/planner-financeiro-como-montar-e-usar/",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 56.7
-          }
-        ]
-      },
-      {
-        "query": "que es prestamo",
-        "totalImpressions": 11,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-prestamo/",
             "impressions": 8,
             "clicks": 0,
-            "position": 45.9
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-credito/",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 7
+            "position": 38.4
           }
         ]
       },
       {
-        "query": "que es préstamo",
+        "query": "mercado otc",
         "totalImpressions": 11,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-prestamo/",
+            "page": "https://blog.finmoovi.com/glossario/otc/",
             "impressions": 9,
             "clicks": 0,
-            "position": 35.2
+            "position": 52.8
           },
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-credito/",
+            "page": "https://blog.finmoovi.com/es/glossario/es-otc/",
             "impressions": 2,
             "clicks": 0,
-            "position": 8.5
-          }
-        ]
-      },
-      {
-        "query": "trading online xetra",
-        "totalImpressions": 11,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/glossario/en-xetra/",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 25.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 33.6
+            "position": 43.5
           }
         ]
       },
@@ -1963,86 +1759,50 @@
         ]
       },
       {
-        "query": "what money app tells me what to do next 2026",
-        "totalImpressions": 10,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 5.8
-          },
-          {
-            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026/",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 7.4
-          }
-        ]
-      },
-      {
-        "query": "equity significado",
-        "totalImpressions": 9,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
-            "impressions": 7,
-            "clicks": 0,
-            "position": 14.3
-          },
-          {
-            "page": "https://blog.finmoovi.com/glossario/equity/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 11
-          }
-        ]
-      },
-      {
-        "query": "mercado otc",
-        "totalImpressions": 9,
-        "pages": [
-          {
-            "page": "https://blog.finmoovi.com/glossario/otc/",
-            "impressions": 7,
-            "clicks": 0,
-            "position": 54
-          },
-          {
-            "page": "https://blog.finmoovi.com/es/glossario/es-otc/",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 43.5
-          }
-        ]
-      },
-      {
-        "query": "deprecia",
+        "query": "como fazer um planner financeiro",
         "totalImpressions": 8,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-depreciacion/",
-            "impressions": 6,
+            "page": "https://blog.finmoovi.com/categorias/orcamento/",
+            "impressions": 4,
             "clicks": 0,
-            "position": 75
+            "position": 18.5
           },
           {
-            "page": "https://blog.finmoovi.com/glossario/depreciacao/",
-            "impressions": 2,
+            "page": "https://blog.finmoovi.com/posts/planner-financeiro-como-montar-e-usar/",
+            "impressions": 4,
             "clicks": 0,
-            "position": 9.5
+            "position": 39.5
+          }
+        ]
+      },
+      {
+        "query": "tickers",
+        "totalImpressions": 8,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-ticker/",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 31.5
+          },
+          {
+            "page": "https://blog.finmoovi.com/glossario/ticker/",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 69.5
           }
         ]
       },
       {
         "query": "o que quer dizer saldo em conta",
-        "totalImpressions": 8,
+        "totalImpressions": 7,
         "pages": [
           {
             "page": "https://blog.finmoovi.com/posts/entenda-o-que-e-saldo-em-aberto-e-como-evita-lo/",
-            "impressions": 6,
+            "impressions": 5,
             "clicks": 0,
-            "position": 28.3
+            "position": 25.4
           },
           {
             "page": "https://blog.finmoovi.com/posts/entenda-o-saldo-pendente-e-como-regularizar-suas-contas/",
@@ -2053,56 +1813,128 @@
         ]
       },
       {
-        "query": "switch from spreadsheet budgeting to intelligent finance software. 2026",
-        "totalImpressions": 6,
+        "query": "trading online xetra",
+        "totalImpressions": 7,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026/",
+            "page": "https://blog.finmoovi.com/es/glossario/es-xetra/",
             "impressions": 4,
             "clicks": 0,
-            "position": 4.8
+            "position": 30.8
           },
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-why-switch-from-a-spreadsheet-to-an-app-in-2026-real/",
+            "page": "https://blog.finmoovi.com/en/glossario/en-xetra/",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 28.7
+          }
+        ]
+      },
+      {
+        "query": "¿qué es la gestión de gastos?",
+        "totalImpressions": 7,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-gestion/",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 9
+          },
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-gasto/",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 7.3
+          }
+        ]
+      },
+      {
+        "query": "mercados otc",
+        "totalImpressions": 5,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/glossario/otc/",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 58
+          },
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-otc/",
             "impressions": 2,
             "clicks": 0,
-            "position": 3
+            "position": 72
           }
         ]
       },
       {
-        "query": "tickers",
-        "totalImpressions": 6,
+        "query": "otc crypto",
+        "totalImpressions": 5,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/es/glossario/es-ticker/",
+            "page": "https://blog.finmoovi.com/es/glossario/es-otc/",
             "impressions": 3,
             "clicks": 0,
-            "position": 23
+            "position": 8.3
           },
           {
-            "page": "https://blog.finmoovi.com/glossario/ticker/",
-            "impressions": 3,
+            "page": "https://blog.finmoovi.com/glossario/otc/",
+            "impressions": 2,
             "clicks": 0,
-            "position": 70
+            "position": 7
           }
         ]
       },
       {
-        "query": "what apps help manage money digitally instead of manually? 2026",
-        "totalImpressions": 6,
+        "query": "otc trade",
+        "totalImpressions": 5,
         "pages": [
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-7-best-personal-finance-apps-2026-complete-guide-to-organize/",
+            "page": "https://blog.finmoovi.com/glossario/otc/",
             "impressions": 3,
             "clicks": 0,
-            "position": 4
+            "position": 66.7
           },
           {
-            "page": "https://blog.finmoovi.com/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026/",
-            "impressions": 3,
+            "page": "https://blog.finmoovi.com/en/glossario/en-otc/",
+            "impressions": 2,
             "clicks": 0,
-            "position": 3
+            "position": 42.5
+          }
+        ]
+      },
+      {
+        "query": "equity definição",
+        "totalImpressions": 4,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-equity/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 58
+          },
+          {
+            "page": "https://blog.finmoovi.com/glossario/equity/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 30.5
+          }
+        ]
+      },
+      {
+        "query": "o que é home broker?",
+        "totalImpressions": 4,
+        "pages": [
+          {
+            "page": "https://blog.finmoovi.com/es/glossario/es-home-broker/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 6.5
+          },
+          {
+            "page": "https://blog.finmoovi.com/glossario/home-broker/",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 32
           }
         ]
       }

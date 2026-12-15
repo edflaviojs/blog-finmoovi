@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:19:57.876Z",
+  "updatedAt": "2026-12-15T02:57:17.412Z",
   "sourceCursor": 1,
   "entries": [
     {
@@ -2602,6 +2602,14 @@
       "source": "gsc-gap",
       "status": "pending",
       "addedAt": "2026-12-07T20:19:57.458Z"
+    },
+    {
+      "keyword": "bravo score crédito",
+      "category": null,
+      "priority": 2,
+      "source": "gsc-gap",
+      "status": "pending",
+      "addedAt": "2026-12-15T02:57:16.997Z"
     }
   ]
 }
