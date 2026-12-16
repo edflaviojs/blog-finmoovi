@@ -1486,5 +1486,11 @@
     "gancho": "nunca-faca",
     "turno": "noite",
     "em": "2026-12-14T21:25:15.114Z"
+  },
+  {
+    "situacao": "viagem-fim-de-ano",
+    "gancho": "voces-viram",
+    "turno": "manha",
+    "em": "2026-12-16T00:37:53.957Z"
   }
 ]
