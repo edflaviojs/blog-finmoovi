@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-15T04:27:52.503Z
+Gerado em: 2026-12-16T03:28:42.651Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **893/1247** URLs indexadas
-- **354** não indexadas
-- **0** com erro na inspeção
-- **340** página(s) de conteúdo fora do índice há ≥7 dias
+- **535/1250** URLs indexadas
+- **219** não indexadas
+- **496** com erro na inspeção
+- **209** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,9 +16,8 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 349
-- URL is unknown to Google: 2
-- Discovered - currently not indexed: 3
+- Crawled - currently not indexed: 217
+- Discovered - currently not indexed: 2
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -71,4 +70,4 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
-- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — URL is unknown to Google (desde 2026-08-12)
+- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — Discovered - currently not indexed (desde 2026-08-12)
