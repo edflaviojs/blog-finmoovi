@@ -987,6 +987,36 @@
       "glossaryRef": "economia",
       "status": "pending",
       "sourceKeyword": "o que levar para comer na praia para economizar"
+    },
+    {
+      "id": "kw-por-que-e-importante-economizar-energia-eletrica",
+      "theme": "por que é importante economizar energia elétrica",
+      "angle": "Transformar \"por que é importante economizar energia elétrica\" num video pratico com numeros reais",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "por que é importante economizar energia elétrica"
+    },
+    {
+      "id": "kw-boleto-com-r-150-em-aberto-veja-o-que-fazer",
+      "theme": "Boleto com R$150 em aberto? Veja o que fazer",
+      "angle": "Mostro, em 45 segundos, como identificar um valor em aberto no seu extrato, entender por que ele apareceu e o passo a passo prático para quitar ou negociar, usando um exemplo real de R$150 que ficou pendente após um pagamento parcial",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "valor-em-aberto",
+      "status": "pending",
+      "sourceKeyword": "o que significa valor em aberto"
+    },
+    {
+      "id": "kw-como-usar-planilha-de-fluxo-de-caixa-pra-evitar-3-erros-fata",
+      "theme": "Como usar planilha de fluxo de caixa pra evitar 3 erros fatais",
+      "angle": "Mostra passo a passo em 45s usando números reais",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "planilla flujo de caja"
     }
   ]
 }
