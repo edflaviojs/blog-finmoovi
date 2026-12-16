@@ -3438,5 +3438,25 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem",
+    "title": "Como não esquecer o que gastou no almoço, lanche e passagem ao fim do dia?",
+    "url": "https://blog.finmoovi.com/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem",
+    "submittedAt": "2026-12-16T22:26:47.894Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1969134719
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
