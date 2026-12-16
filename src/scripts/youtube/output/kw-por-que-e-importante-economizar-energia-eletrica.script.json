@@ -1,0 +1,206 @@
+{
+  "slug": "kw-por-que-e-importante-economizar-energia-eletrica",
+  "term": "por que é importante economizar energia elétrica",
+  "category": "mindset",
+  "keyword": "importante",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe por que é importante *economizar energia elétrica* na sua casa?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe por que é importante economizar energia elétrica na sua casa? Porque tem dinheiro escorrendo da sua conta de luz, e você nem vê. Eu também não via.",
+      "durationSec": 11.2,
+      "shots": [
+        {
+          "anchor": "economizar",
+          "visual": {
+            "type": "icon",
+            "icon": "bulb"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Você nem vê"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Carregador na tomada o dia todo. Luz acesa no quarto vazio. Chuveiro ligado enquanto você procura o shampoo. Ninguém ensinou a gente a olhar pra isso.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "Carregador",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "quarto",
+          "visual": {
+            "type": "statement",
+            "text": "Quarto vazio, luz acesa"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "Chuveiro",
+          "visual": {
+            "type": "icon",
+            "icon": "fire"
+          }
+        },
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí eu somei. Noventa reais por mês a mais na conta de luz, só dessas coisinhas. Em um ano, mil e oitenta reais.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "somei",
+          "visual": {
+            "type": "statement",
+            "text": "Hora de somar"
+          }
+        },
+        {
+          "anchor": "Noventa",
+          "visual": {
+            "type": "number",
+            "text": "R$ 90 / mês"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "oitenta",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 1080,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Joguei a conta de luz no FinMoovi e ele marcou a linha da energia em primeiro lugar. Era a que mais pesava na minha casa.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "app",
+            "app": "smartcapture",
+            "note": "Conta de luz sendo lida e a linha de energia marcada em primeiro lugar"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "mais",
+          "visual": {
+            "type": "statement",
+            "text": "A maior da casa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver a sua? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Economizar luz importa porque é dinheiro que sai do seu bolso sem você ver. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "importa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        },
+        {
+          "anchor": "bolso",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja para onde sua energia vai",
+    "target": "app"
+  },
+  "totalDurationSec": 51.5
+}
