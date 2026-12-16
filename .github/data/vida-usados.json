@@ -1492,5 +1492,11 @@
     "gancho": "voces-viram",
     "turno": "manha",
     "em": "2026-12-16T00:37:53.957Z"
+  },
+  {
+    "situacao": "carro-quebrou",
+    "gancho": "voces-viram",
+    "turno": "noite",
+    "em": "2026-12-16T00:42:01.655Z"
   }
 ]
