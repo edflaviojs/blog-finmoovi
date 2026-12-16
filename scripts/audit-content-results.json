@@ -126,6 +126,27 @@
     }
   },
   {
+    "file": "es-cotizaciones-semana-3-diciembre-2026.md",
+    "dir": "posts",
+    "severity": 3,
+    "issues": {
+      "currency": 6,
+      "brInstitutions": [],
+      "brProducts": [
+        "CDB",
+        "Selic"
+      ],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA",
+        "LCI"
+      ],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "es-cotizaciones-semana-4-noviembre-2026.md",
     "dir": "posts",
     "severity": 3,
@@ -277,6 +298,39 @@
       ],
       "ptLeftovers": [
         "reais"
+      ]
+    }
+  },
+  {
+    "file": "en-quotes-week-3-december-2026.md",
+    "dir": "posts",
+    "severity": 2,
+    "issues": {
+      "currency": 4,
+      "brInstitutions": [],
+      "brProducts": [
+        "Tesouro Direto",
+        "CDB",
+        "CDI",
+        "Selic"
+      ],
+      "geoRefs": [
+        "no Brasil",
+        "brasileiros",
+        "brasileiro"
+      ],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [
+        "IPCA",
+        "LCI",
+        "LCA"
+      ],
+      "ptLeftovers": [
+        "ações",
+        "poupança",
+        "reais",
+        "investimentos"
       ]
     }
   },
