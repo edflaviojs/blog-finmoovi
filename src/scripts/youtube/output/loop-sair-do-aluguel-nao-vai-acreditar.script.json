@@ -1,0 +1,118 @@
+{
+  "slug": "loop-sair-do-aluguel-nao-vai-acreditar",
+  "formato": "loop16",
+  "term": "Sair do aluguel",
+  "category": "vida",
+  "keyword": "ALUGUEL",
+  "valor": "R$ 1.500",
+  "situacao": "sair-do-aluguel",
+  "gancho": "nao-vai-acreditar",
+  "ganchoFamilia": "não vai acreditar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você não vai acreditar, mas achei os recibos do aluguel.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "acreditar",
+          "visual": {
+            "type": "statement",
+            "text": "Achei os recibos do aluguel"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "achei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Foram mil e quinhentos reais que eu paguei e nunca voltaram.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "Foram",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.500 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Esse dinheiro foi pro ralo, e a casa nunca foi minha.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Foi pro ralo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Você não vai acreditar, mas olhei de novo esses recibos.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "acreditar",
+          "visual": {
+            "type": "statement",
+            "text": "Você não vai acreditar"
+          }
+        },
+        {
+          "anchor": "olhei",
+          "visual": {
+            "type": "statement",
+            "text": "Achei os recibos do aluguel"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
