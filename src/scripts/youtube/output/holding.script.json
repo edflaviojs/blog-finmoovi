@@ -1,0 +1,214 @@
+{
+  "slug": "holding",
+  "term": "holding",
+  "category": "basico",
+  "keyword": "holding",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto tem de *bens espalhados* por aí, sem ninguém organizar?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "mochila-pedras",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto tem de bens espalhados por aí, sem ninguém organizar? Holding é uma empresa que guarda tudo o que você tem num lugar só.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "bens",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "organizar",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "guarda",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo num lugar só"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Hoje cada coisa fica num canto. O contrato do aluguel numa gaveta, as ações num aplicativo, a nota da empresa no e-mail.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "canto",
+          "visual": {
+            "type": "statement",
+            "text": "Cada coisa num canto"
+          }
+        },
+        {
+          "anchor": "aluguel",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "ações",
+          "visual": {
+            "type": "icon",
+            "icon": "growth"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "nota",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí eu somei tudo. Deu trezentos mil reais, e eu achava que tinha uns cinquenta mil. Tudo solto.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "somei",
+          "visual": {
+            "type": "icon",
+            "icon": "mind"
+          }
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 300000,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "cinquenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 50 mil"
+          }
+        },
+        {
+          "anchor": "solto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu fiz essa soma no FinMoovi. Ele juntou tudo numa lista só e botou o apartamento em primeiro lugar.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "Lista com todos os bens somados"
+          }
+        },
+        {
+          "anchor": "apartamento",
+          "visual": {
+            "type": "statement",
+            "text": "Apartamento no topo"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Bens espalhados ninguém controla. Holding junta tudo num lugar só. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "espalhados",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        },
+        {
+          "anchor": "junta",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é o que protege"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja tudo o que você tem num lugar",
+    "target": "app"
+  },
+  "totalDurationSec": 43
+}
