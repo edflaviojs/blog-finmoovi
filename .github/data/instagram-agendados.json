@@ -42290,5 +42290,114 @@
         "publicaEmBR": "16/12 às 14h31"
       }
     }
+  },
+  "kw-desafio-r-200-no-supermercado-por-7-dias": {
+    "midias": {
+      "video": {
+        "id": "2f6f278b-0db3-480b-9b53-535083e3870c",
+        "name": "yDOm1VbQaC.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/yDOm1VbQaC.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "88703572-fe94-4fc0-adbc-c736aa10bade",
+        "name": "nBcXJM7QdZ.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/nBcXJM7QdZ.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "a2a7eec3-6ec3-4dc7-97f1-62aaf26edd30",
+        "name": "KQVTrztZGE.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/KQVTrztZGE.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-16T22:00:00.000Z",
+    "publicaEmBR": "16/12 às 19h00",
+    "agendadoEm": "2026-12-16T07:24:11.417Z",
+    "atualizadoEm": "2026-12-16T07:24:18.132Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmxpt1al501hhrocyt7j388kw",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-16T22:00:00.000Z",
+        "publicaEmBR": "16/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 759,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmxpt1bcn01hirocyv5apwqx9",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-16T22:12:00.000Z",
+        "publicaEmBR": "16/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 255,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmxpt1c5q01hjrocykle1yn3q",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-16T22:26:00.000Z",
+        "publicaEmBR": "16/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 530,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmxpt1cvc01hkrocy71a8ohrg",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-16T22:43:00.000Z",
+        "publicaEmBR": "16/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 436,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmxpt1dk701hlrocyppnivt1g",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-16T22:58:00.000Z",
+        "publicaEmBR": "16/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 122,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmxpt1enx01hmrocynizbmmj4",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-16T23:31:00.000Z",
+        "publicaEmBR": "16/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 412,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmxpt1fek01hnrocyckbifzaz",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-16T23:47:00.000Z",
+        "publicaEmBR": "16/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 80,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmxpt1fxj01horocyplrn4z2p",
+        "tipo": "capa",
+        "publicaEm": "2026-12-16T22:05:00.000Z",
+        "publicaEmBR": "16/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmxpt1g4501hprocymgqqmn8r",
+        "tipo": "capa",
+        "publicaEm": "2026-12-16T22:31:00.000Z",
+        "publicaEmBR": "16/12 às 19h31"
+      }
+    }
   }
 }
