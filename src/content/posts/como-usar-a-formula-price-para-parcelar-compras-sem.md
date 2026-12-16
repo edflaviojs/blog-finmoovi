@@ -1,6 +1,6 @@
 ---
-title: "Como usar a fórmula PRICE para parcelar compras sem surpresas em 2026"
-description: "Descubra passo a passo como calcular parcelas com a fórmula PRICE e evitar dívidas, usando o FinMoovi para simplificar tudo em poucos minutos."
+title: "Price tutorial: parcelar compras sem surpresas forma fácil"
+description: "Veja passo a passo da fórmula PRICE para calcular suas parcelas e eliminar juros surpresa. Siga o guia simples e ajuste seu orçamento em poucos minutos."
 tickerHeadline: "A fórmula que protege seu bolso"
 image: "/images/posts/como-usar-a-formula-price-para-parcelar-compras-sem.webp"
 imageAlt: "Casal sorrindo com tablet e canecas, em ambiente claro com plantas."
@@ -9,13 +9,14 @@ locale: "pt"
 tags: ["calculadora price","parcelamento","fórmula price","controle de parcelas","FinMoovi","planejamento financeiro","calculadora parcelamento price"]
 author: "FinMoovi"
 publishedAt: 2026-11-11
+updatedAt: "2026-12-16"
 readingTime: 6
 featured: false
 translationKey: "como-usar-a-formula-price-para-parcelar-compras-sem"
 scope: "universal"
 seo:
-  metaTitle: "Como usar a fórmula PRICE para parcelar compras sem surpresas em 2026"
-  metaDescription: "Descubra passo a passo como calcular parcelas com a fórmula PRICE e evitar dívidas, usando o FinMoovi para simplificar tudo em poucos minutos."
+  metaTitle: "Price tutorial: parcelar compras sem surpresas forma fácil"
+  metaDescription: "Veja passo a passo da fórmula PRICE para calcular suas parcelas e eliminar juros surpresa. Siga o guia simples e ajuste seu orçamento em poucos minutos."
   keywords: ["calculadora price","parcelamento","fórmula price","controle de parcelas","FinMoovi","planejamento financeiro","calculadora parcelamento price"]
 ---
 
