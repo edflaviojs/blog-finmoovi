@@ -2576,5 +2576,12 @@
     "title": "HIPOTECA explicado em 1 minuto",
     "formato": "short50",
     "publishAt": "2026-12-16T15:00:00.000Z"
+  },
+  "loop-saque-no-cartao-ninguem-fala": {
+    "videoId": "rZHAivhus1I",
+    "uploadedAt": "2026-12-16T08:48:10.086Z",
+    "title": "SAQUE: R$ 60 perdidos ao sacar à noite",
+    "formato": "loop16",
+    "publishAt": "2026-12-16T21:40:00.000Z"
   }
 }
