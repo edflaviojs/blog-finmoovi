@@ -17,7 +17,7 @@
       },
       "motivo": "não pede o app — o dono decide o que dizer",
       "automatica": false,
-      "rascunho": "Poxa, realmente dói perder R$ 4.200. Você pode contar o que aconteceu pra gente entender melhor?",
+      "rascunho": "Poxa, perder R$ 4.200 realmente dói. Pode contar o que aconteceu pra gente entender melhor?",
       "ehQueixa": false
     }
   ],
@@ -28,5 +28,5 @@
   "avisados": {
     "at://did:plc:yi75tgilvcbpesdvtxrxcb7m/app.bsky.feed.post/3n4pb35fk7325": "2026-12-15T11:54:04.182Z"
   },
-  "atualizadoEm": "2026-12-16T08:54:30.929Z"
+  "atualizadoEm": "2026-12-16T12:11:05.299Z"
 }
