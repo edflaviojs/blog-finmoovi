@@ -1,0 +1,118 @@
+{
+  "slug": "loop-pagar-o-minimo-nao-vai-acreditar",
+  "formato": "loop16",
+  "term": "Pagar só o mínimo",
+  "category": "vida",
+  "keyword": "MÍNIMO",
+  "valor": "R$ 90",
+  "situacao": "pagar-o-minimo",
+  "gancho": "nao-vai-acreditar",
+  "ganchoFamilia": "não vai acreditar",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você não vai acreditar, mas eu paguei só o mínimo.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "acreditar",
+          "visual": {
+            "type": "statement",
+            "text": "Paguei só o mínimo"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "paguei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando vi, noventa reais tinham sumido, e a conta crescendo.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "noventa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 90 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, parece pouco, só que prende. Agora pago tudo.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "parece",
+          "visual": {
+            "type": "statement",
+            "text": "O mínimo me prendeu"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "prende",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Paguei só o mínimo, e ele fechou em cima de mim.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "Paguei",
+          "visual": {
+            "type": "statement",
+            "text": "Você não vai acreditar"
+          }
+        },
+        {
+          "anchor": "mínimo",
+          "visual": {
+            "type": "statement",
+            "text": "Paguei só o mínimo"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
