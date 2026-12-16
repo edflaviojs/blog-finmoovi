@@ -34,5 +34,11 @@
     "runId": "49445528253",
     "producedAt": "2026-12-15T02:23:52.384Z",
     "artifact": "short-diversificacao"
+  },
+  {
+    "fileSlug": "holding",
+    "runId": "49701934674",
+    "producedAt": "2026-12-16T02:35:41.384Z",
+    "artifact": "short-holding"
   }
 ]
