@@ -2,6 +2,7 @@
 title: "Weekly Summary: Dollar at R$ 5.76 — Week 3 of december"
 description: "Weekly financial market summary: dollar, euro, Selic and tips for investors. Week 3 of december 2026."
 image: "/images/posts/cotacoes-semana-2026-12-15.webp"
+imageAlt: "Three people smiling while holding and exchanging stacks of cash."
 category: "cotacoes"
 tags: ["quotes","dollar","euro","financial market","selic"]
 author: "FinMoovi"

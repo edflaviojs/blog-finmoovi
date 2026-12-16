@@ -2,6 +2,7 @@
 title: "Resumo Semanal: Dólar a R$ 5.76 — Semana 3 de dezembro"
 description: "Resumo semanal do mercado financeiro: dólar, euro, Selic e dicas para investidores. Semana 3 de dezembro 2026."
 image: "/images/posts/cotacoes-semana-2026-12-15.webp"
+imageAlt: "Três pessoas sorrindo trocam notas de dólar em ambiente claro."
 category: "cotacoes"
 tags: ["cotações","dólar","euro","mercado financeiro","selic"]
 author: "FinMoovi"
