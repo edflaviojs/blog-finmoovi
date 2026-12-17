@@ -3,6 +3,7 @@ title: "How to Never Forget What You Spent on Lunch, Snacks, and Transit by Dayâ
 description: "Learn to log daily expenses in seconds with FinMooviâ€™s voice capture and gain financial peace of mind."
 tickerHeadline: "The trick that saves your wallet"
 image: "/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem.webp"
+imageAlt: "Laptop and monitors with colorful wave wallpapers on a desk with coffee cups."
 category: "ferramentas"
 locale: "en"
 tags: ["voice capture","expense tracking","FinMoovi","financial organization","smart reports","daily routine","offline apps","log spending","daily control","quick entry","personal finance"]

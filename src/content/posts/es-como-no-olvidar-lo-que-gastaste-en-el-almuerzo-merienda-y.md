@@ -3,6 +3,7 @@ title: "Cómo no olvidar lo que gastaste en el almuerzo, merienda y transporte a
 description: "Descubre cómo registrar tus gastos diarios en segundos con la captura por voz de FinMoovi y gana tranquilidad financiera."
 tickerHeadline: "El truco que salva tu bolsillo"
 image: "/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem.webp"
+imageAlt: "Portátiles y monitores con fondos coloridos junto a tazas de café en un escritorio."
 category: "ferramentas"
 locale: "es"
 tags: ["captura por voz","control de gastos","FinMoovi","organización financiera","informes inteligentes","rutina diaria","apps offline","anotar gastos","control diario","registro rápido","finmoovi","finanzas personales"]
