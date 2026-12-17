@@ -6904,6 +6904,26 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-15"
+    },
+    "como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-2.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-17"
+    },
+    "como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-4.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-17"
+    },
+    "como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-6.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-17"
+    },
+    "como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-17"
     }
   },
   "corrigidas": {
@@ -7588,6 +7608,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1381,
-  "ultimaCorrida": "2026-12-16"
+  "totalAcervo": 1385,
+  "ultimaCorrida": "2026-12-17"
 }
