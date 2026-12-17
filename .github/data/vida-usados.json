@@ -1516,5 +1516,11 @@
     "gancho": "faca-isso",
     "turno": "manha",
     "em": "2026-12-17T11:09:44.947Z"
+  },
+  {
+    "situacao": "dentista-das-criancas",
+    "gancho": "faca-isso",
+    "turno": "noite",
+    "em": "2026-12-17T11:12:55.548Z"
   }
 ]

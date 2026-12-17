@@ -1,0 +1,118 @@
+{
+  "slug": "loop-dentista-das-criancas-faca-isso",
+  "formato": "loop16",
+  "term": "O dentista das crianças",
+  "category": "vida",
+  "keyword": "DENTISTA",
+  "valor": "R$ 3.500",
+  "situacao": "dentista-das-criancas",
+  "gancho": "faca-isso",
+  "ganchoFamilia": "faça isso",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "buraco",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você quer evitar susto, FAÇA ISSO. Eu estava no dentista.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "evitar",
+          "visual": {
+            "type": "statement",
+            "text": "Dentista. Orçamento na mão."
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "susto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Aparelho da minha filha. Três mil e quinhentos reais Sem saber de onde tirar.",
+      "durationSec": 4.95,
+      "shots": [
+        {
+          "anchor": "Aparelho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "filha",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 3.500"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Em casa, abri o caderninho. O buraco parecia mais fundo.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "caderninho",
+          "visual": {
+            "type": "statement",
+            "text": "Cada vez mais fundo"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "buraco",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então, antes do susto no dentista, faça isso.",
+      "durationSec": 2.83,
+      "shots": [
+        {
+          "anchor": "susto",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe suas contas primeiro"
+          }
+        },
+        {
+          "anchor": "dentista",
+          "visual": {
+            "type": "statement",
+            "text": "Dentista. Orçamento na mão."
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
