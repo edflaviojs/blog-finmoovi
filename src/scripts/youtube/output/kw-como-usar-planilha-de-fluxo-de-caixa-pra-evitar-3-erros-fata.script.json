@@ -1,0 +1,214 @@
+{
+  "slug": "kw-como-usar-planilha-de-fluxo-de-caixa-pra-evitar-3-erros-fata",
+  "term": "Como usar planilha de fluxo de caixa pra evitar 3 erros fatais",
+  "category": "mindset",
+  "keyword": "planilha",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Por que o seu *dinheiro acaba antes do mês* e você nem sabe onde foi?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "escorregao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Por que o seu dinheiro acaba antes do mês e você nem sabe onde foi? Porque ninguém anotou. A planilha de fluxo de caixa, que é só anotar o que entra e o que sai, resolve isso e evita três erros.",
+      "durationSec": 15.8,
+      "shots": [
+        {
+          "anchor": "acaba",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          },
+          "sfx": "slide"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém anotou."
+          }
+        },
+        {
+          "anchor": "fluxo",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "statement",
+            "text": "3 erros fatais"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Os três erros são esses. Esquecer a conta pequena que se repete, contar com dinheiro que ainda não caiu, e parcelar sem olhar o mês que vem.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "Esquecer",
+          "visual": {
+            "type": "statement",
+            "text": "Conta pequena que repete"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Dinheiro que não caiu"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "parcelar",
+          "visual": {
+            "type": "statement",
+            "text": "Parcela do mês que vem"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cada um parece pequeno. Cinquenta reais por mês, e no ano são seiscentos que saíram sem eu ver.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "pequeno",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          }
+        },
+        {
+          "anchor": "Cinquenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 50"
+          }
+        },
+        {
+          "anchor": "seiscentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 600,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei tudo no FinMoovi e ele marcou em vermelho o dia em que o dinheiro ia faltar, antes de chegar.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "app",
+            "app": "fluxo",
+            "note": "Fluxo de caixa com o dia do saldo negativo marcado em vermelho"
+          }
+        },
+        {
+          "anchor": "vermelho",
+          "visual": {
+            "type": "statement",
+            "text": "Alerta antes de faltar"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "antes",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu mês? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.2,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Seu dinheiro acaba porque ninguém anotou o que sai. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.2,
+      "shots": [
+        {
+          "anchor": "acaba",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          },
+          "sfx": "slide"
+        },
+        {
+          "anchor": "anotou",
+          "visual": {
+            "type": "statement",
+            "text": "Anote o que sai"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja seu mês antes de acabar",
+    "target": "app"
+  },
+  "totalDurationSec": 51.6
+}
