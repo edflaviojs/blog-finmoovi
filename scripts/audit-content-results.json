@@ -3379,6 +3379,21 @@
     }
   },
   {
+    "file": "en-how-to-never-forget-what-you-spent-on-lunch-snacks-and.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "en-how-to-never-miss-a-bill-payment-deadline-simple-5-minute.md",
     "dir": "posts",
     "severity": 0,
@@ -3455,6 +3470,21 @@
   },
   {
     "file": "en-how-to-plan-your-finances-for-2026-in-5-simple-steps.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "en-how-to-plan-your-finances-for-the-new-year-2026-and-set.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
@@ -7894,6 +7924,21 @@
     }
   },
   {
+    "file": "es-como-no-olvidar-lo-que-gastaste-en-el-almuerzo-merienda-y.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "es-como-organizar-pagos-recurrentes-y-ganar-tranquilidad-en.md",
     "dir": "posts",
     "severity": 0,
@@ -7970,6 +8015,21 @@
   },
   {
     "file": "es-como-planificar-tus-finanzas-para-2026-en-5-pasos-simples.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-como-planificar-tus-finanzas-para-el-ano-nuevo-2026-y.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
