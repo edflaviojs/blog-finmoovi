@@ -1528,5 +1528,11 @@
     "gancho": "se-parar",
     "turno": "manha",
     "em": "2026-12-18T10:42:59.631Z"
+  },
+  {
+    "situacao": "mercado-subindo",
+    "gancho": "ninguem-fala",
+    "turno": "noite",
+    "em": "2026-12-18T10:46:15.723Z"
   }
 ]

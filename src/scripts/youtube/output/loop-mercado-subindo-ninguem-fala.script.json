@@ -1,0 +1,118 @@
+{
+  "slug": "loop-mercado-subindo-ninguem-fala",
+  "formato": "loop16",
+  "term": "O mercado que sobe toda semana",
+  "category": "vida",
+  "keyword": "MERCADO",
+  "valor": "R$ 640",
+  "situacao": "mercado-subindo",
+  "gancho": "ninguem-fala",
+  "ganchoFamilia": "ninguém fala",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Ninguém fala isso sobre o mercado, mas é real.",
+      "durationSec": 3.11,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do mercado"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "mercado",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Mesmo carrinho de sempre, e no caixa pra mim deu seiscentos e quarenta reais",
+      "durationSec": 4.84,
+      "shots": [
+        {
+          "anchor": "carrinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "caixa",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 640 no mesmo carrinho"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Calma, olha. Agora eu subo um degrau de cada vez.",
+      "durationSec": 3.45,
+      "shots": [
+        {
+          "anchor": "Calma",
+          "visual": {
+            "type": "statement",
+            "text": "Um degrau de cada vez"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "degrau",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Ninguém me avisou, mas o mercado sobe toda semana, é real.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "O mercado sobe, é real"
+          }
+        },
+        {
+          "anchor": "avisou",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do mercado"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
