@@ -3,6 +3,7 @@ title: "Cómo planificar tus finanzas para el año nuevo 2026 y establecer metas
 description: "Aprende en pocos pasos a organizar tu dinero para 2026, definir metas alcanzables y usar FinMoovi para crear el hábito del buen planning."
 tickerHeadline: "Meta financiera que cabe en tu bolsillo"
 image: "/images/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir.webp"
+imageAlt: "Escritorio de madera con laptop, monitor, taza de café, ratón y planta verde al fondo."
 category: "dicas"
 locale: "es"
 tags: ["planificación financiera","metas financieras","año nuevo finanzas"]

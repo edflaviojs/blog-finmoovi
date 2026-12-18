@@ -3,6 +3,7 @@ title: "How to Plan Your Finances for the New Year 2026 and Set Realistic Goals"
 description: "Learn quick steps to organize your money for 2026, set achievable goals, and use FinMoovi to turn planning into a habit."
 tickerHeadline: "Financial goal that fits your budget"
 image: "/images/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir.webp"
+imageAlt: "Laptop and monitor with colorful screens, white mug, and plant on a desk."
 category: "dicas"
 locale: "en"
 tags: ["financial planning","financial goals","new year finances"]
