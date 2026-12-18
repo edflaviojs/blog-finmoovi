@@ -3458,5 +3458,45 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026",
+    "title": "Como pagar o IPVA sem apertar o orçamento em 2026",
+    "url": "https://blog.finmoovi.com/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026",
+    "submittedAt": "2026-12-18T19:22:42.909Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1971080474
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
+  },
+  {
+    "slug": "como-planejar-as-financas-para-o-ano-novo-2026-e-definir",
+    "title": "Como planejar as finanças para o ano novo 2026 e definir metas realistas",
+    "url": "https://blog.finmoovi.com/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir",
+    "submittedAt": "2026-12-18T19:22:43.224Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1971080476
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
