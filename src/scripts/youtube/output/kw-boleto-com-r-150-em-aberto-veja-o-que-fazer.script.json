@@ -1,0 +1,226 @@
+{
+  "slug": "kw-boleto-com-r-150-em-aberto-veja-o-que-fazer",
+  "term": "Boleto com R$150 em aberto? Veja o que fazer",
+  "category": "mindset",
+  "keyword": "Boleto",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você pagou o boleto e ainda ficou devendo *cento e cinquenta reais*?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você pagou o boleto e ainda ficou devendo cento e cinquenta reais? Pois é. Tem gente que nem sabe que esse resto existe.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "pagou",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          }
+        },
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "gente",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        },
+        {
+          "anchor": "resto",
+          "visual": {
+            "type": "statement",
+            "text": "O resto invisível"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Acontece assim. Você paga uma parte, porque o mês apertou. Acha que tá tudo certo e esquece.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "paga",
+          "visual": {
+            "type": "statement",
+            "text": "Pagou só uma parte"
+          }
+        },
+        {
+          "anchor": "apertou",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "esquece",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que o resto não some. Os cento e cinquenta reais ficam lá, caladinhos, esperando, e o banco não avisa.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "resto",
+          "visual": {
+            "type": "statement",
+            "text": "O resto não some"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150"
+          }
+        },
+        {
+          "anchor": "caladinhos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém te avisa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu abri meu extrato no FinMoovi e ele marcou uma linha com cento e cinquenta reais em aberto, do boleto que paguei pela metade.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "extrato",
+          "visual": {
+            "type": "app",
+            "app": "extrato",
+            "note": "Linha marcada com R$ 150 em aberto"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "number",
+            "text": "R$ 150 em aberto"
+          }
+        },
+        {
+          "anchor": "paguei",
+          "visual": {
+            "type": "statement",
+            "text": "Boleto pago pela metade"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver se tem um resto assim na sua conta? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 6.2,
+      "shots": [
+        {
+          "anchor": "resto",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Boleto pago pela metade continua devendo, e você só descobre tarde. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "metade",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        },
+        {
+          "anchor": "descobre",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, dinheiro alheio"
+          },
+          "sfx": "boom"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra o resto escondido na sua conta",
+    "target": "app"
+  },
+  "totalDurationSec": 45.3
+}
