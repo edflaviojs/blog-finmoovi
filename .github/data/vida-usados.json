@@ -1522,5 +1522,11 @@
     "gancho": "faca-isso",
     "turno": "noite",
     "em": "2026-12-17T11:12:55.548Z"
+  },
+  {
+    "situacao": "reserva-emergencia",
+    "gancho": "se-parar",
+    "turno": "manha",
+    "em": "2026-12-18T10:42:59.631Z"
   }
 ]
