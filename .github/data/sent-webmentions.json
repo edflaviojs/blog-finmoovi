@@ -1894,5 +1894,23 @@
     "target": "https://www.investopedia.com/terms/f/financial-dashboard.asp",
     "status": "no-endpoint",
     "sentAt": "2026-11-27T19:12:34.586Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem/",
+    "target": "https://www.investopedia.com/terms/b/budgeting.asp",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-18T15:58:09.581Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-how-to-never-forget-what-you-spent-on-lunch-snacks-and/",
+    "target": "https://www.investopedia.com/terms/b/budgeting.asp",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-18T15:58:09.636Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-como-no-olvidar-lo-que-gastaste-en-el-almuerzo-merienda-y/",
+    "target": "https://www.investopedia.com/terms/b/budgeting.asp",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-18T15:58:09.647Z"
   }
 ]
