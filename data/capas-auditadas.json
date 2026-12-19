@@ -6944,6 +6944,11 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-18"
+    },
+    "como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-19"
     }
   },
   "corrigidas": {
@@ -7628,6 +7633,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1389,
-  "ultimaCorrida": "2026-12-18"
+  "totalAcervo": 1390,
+  "ultimaCorrida": "2026-12-19"
 }
