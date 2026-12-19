@@ -34,5 +34,11 @@
     "runId": "50301228347",
     "producedAt": "2026-12-18T13:09:16.012Z",
     "artifact": "short-kw-boleto-com-r-150-em-aberto-veja-o-que-fazer"
+  },
+  {
+    "fileSlug": "reserva-de-emergencia",
+    "runId": "50488029288",
+    "producedAt": "2026-12-19T12:43:49.288Z",
+    "artifact": "short-reserva-de-emergencia"
   }
 ]
