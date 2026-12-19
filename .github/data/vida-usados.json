@@ -1540,5 +1540,11 @@
     "gancho": "ta-perdendo",
     "turno": "manha",
     "em": "2026-12-19T10:14:01.398Z"
+  },
+  {
+    "situacao": "dez-vezes-sem-juros",
+    "gancho": "ta-perdendo",
+    "turno": "noite",
+    "em": "2026-12-19T10:17:21.695Z"
   }
 ]

@@ -1,0 +1,118 @@
+{
+  "slug": "loop-dez-vezes-sem-juros-ta-perdendo",
+  "formato": "loop16",
+  "term": "O sem juros que virou rombo",
+  "category": "vida",
+  "keyword": "PARCELA",
+  "valor": "R$ 780",
+  "situacao": "dez-vezes-sem-juros",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "mochila-pedras",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda faz parcelinha, tá perdendo dinheiro. Comigo foi assim.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "parcelinha",
+          "visual": {
+            "type": "statement",
+            "text": "Parcelinha te custa caro"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "perdendo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri a fatura. Setecentos e oitenta reais de parcelas, tudo junto.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "fatura",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Setecentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 780 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, cada parcela parecia pouquinho. Juntas, viraram pedra nas minhas costas.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "parcela",
+          "visual": {
+            "type": "statement",
+            "text": "Junto, virou pedra pesada"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "parecia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Quem ainda faz parcelinha, tá perdendo dinheiro e nem vê.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "parcelinha",
+          "visual": {
+            "type": "statement",
+            "text": "Parcelinha: dinheiro indo"
+          }
+        },
+        {
+          "anchor": "perdendo",
+          "visual": {
+            "type": "statement",
+            "text": "Parcelinha te custa caro"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
