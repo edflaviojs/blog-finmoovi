@@ -1,0 +1,227 @@
+{
+  "slug": "reserva-de-emergencia",
+  "term": "Reserva de Emergência",
+  "category": "basico",
+  "keyword": "Emergência",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "E se amanhã você *perder o emprego*, de onde sai o dinheiro da sua reserva de emergência?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "guarda-chuva",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "E se amanhã você perder o emprego, de onde sai o dinheiro da sua reserva de emergência? Muita gente descobre que não sai de lugar nenhum.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "perder",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "reserva",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "guarda-chuva"
+          }
+        },
+        {
+          "anchor": "nenhum",
+          "visual": {
+            "type": "number",
+            "text": "R$ 0"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Aí vem o aluguel, o mercado, a luz. O carro quebra. O filho adoece. Tudo junto, e a conta sempre chega, com reserva ou sem reserva.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "aluguel",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "quebra",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "A conta não espera"
+          }
+        },
+        {
+          "anchor": "reserva",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "guarda-chuva"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, se você gasta três mil por mês, só três meses parado já pedem nove mil. E quem tem dois mil guardados? Aguenta menos de um mês.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "gasta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 3.000"
+          }
+        },
+        {
+          "anchor": "pedem",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 9000,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "number",
+            "text": "R$ 2.000"
+          }
+        },
+        {
+          "anchor": "menos",
+          "visual": {
+            "type": "icon",
+            "icon": "hourglass"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu somei meus gastos no FinMoovi e ele me mostrou o total do mês. Daí multiplicou por três e mostrou o tamanho da minha reserva.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "somei",
+          "visual": {
+            "type": "app",
+            "app": "calculadora",
+            "note": "Gastos do mês somados e multiplicados por três"
+          }
+        },
+        {
+          "anchor": "multiplicou",
+          "visual": {
+            "type": "formula",
+            "text": "Gastos do mês × 3"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "reserva",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "guarda-chuva"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu número? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.2,
+      "shots": [
+        {
+          "anchor": "número",
+          "visual": {
+            "type": "icon",
+            "icon": "target"
+          }
+        },
+        {
+          "anchor": "dias",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Se perder o emprego amanhã, o dinheiro tem que já estar guardado, separado, esperando você. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "amanhã",
+          "visual": {
+            "type": "statement",
+            "text": "Antes da crise chegar"
+          }
+        },
+        {
+          "anchor": "separado",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "guarda-chuva"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "outros",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra o tamanho da sua reserva",
+    "target": "app"
+  },
+  "totalDurationSec": 52.7
+}
