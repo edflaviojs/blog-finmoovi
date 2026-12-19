@@ -3,6 +3,7 @@ title: "Cómo pagar el impuesto anual de circulación sin apretar el presupuesto
 description: "Descubre estrategias prácticas para liquidar el impuesto del coche sin sacrificar tu bolsillo y mantén tus finanzas bajo control."
 tickerHeadline: "El truco que salva tu salario"
 image: "/images/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp"
+imageAlt: "Agenda, calculadora, monedas y plantas verdes sobre superficie de mármol blanco."
 category: "orcamento"
 locale: "es"
 tags: ["impuesto anual de circulación","presupuesto","FinMoovi","planificación financiera","gastos anuales","control de gastos","impuesto parcelado","ahorro vehicular"]

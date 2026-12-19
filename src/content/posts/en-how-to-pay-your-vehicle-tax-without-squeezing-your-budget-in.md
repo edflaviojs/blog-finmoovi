@@ -3,6 +3,7 @@ title: "How to Pay Your Vehicle Tax Without Squeezing Your Budget in 2026"
 description: "Practical tips to cover vehicle tax without hurting your wallet and keep your finances on track."
 tickerHeadline: "The trick that saves your paycheck"
 image: "/images/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp"
+imageAlt: "Open planner, black calculator, scattered coins, and green plants on white marble."
 category: "orcamento"
 locale: "en"
 tags: ["vehicle tax","budget","FinMoovi","financial planning","annual expenses","expense control","tax installment"]

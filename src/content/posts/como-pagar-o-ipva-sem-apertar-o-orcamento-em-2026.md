@@ -3,6 +3,7 @@ title: "Como pagar o IPVA sem apertar o orçamento em 2026"
 description: "Descubra estratégias práticas para quitar o IPVA sem sacrificar seu bolso e mantenha as finanças sob controle."
 tickerHeadline: "O truque que salva seu salário"
 image: "/images/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp"
+imageAlt: "Caderno, calculadora, moedas e plantas sobre superfície de mármore branco."
 category: "orcamento"
 locale: "pt"
 tags: ["IPVA","orçamento","FinMoovi","planejamento financeiro","despesas anuais","controle de gastos","ipva","ipva parcelado"]
