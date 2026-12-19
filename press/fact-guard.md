@@ -1,7 +1,7 @@
 # 🛡️ Fact Firewall — relatorio anti-alucinacao
 
-**Gerado em:** 2026-12-18T10:56:03.796Z
-**Posts:** 645 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 28
+**Gerado em:** 2026-12-19T10:27:22.915Z
+**Posts:** 648 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 28
 
 
 ## ⚠️ Flags (atribuicao a fonte sem link — verificar/linkar ou cortar)
