@@ -1,0 +1,118 @@
+{
+  "slug": "loop-decimo-terceiro-ta-perdendo",
+  "formato": "loop16",
+  "term": "O 13º antes que suma",
+  "category": "vida",
+  "keyword": "13º",
+  "valor": "R$ 2.400",
+  "situacao": "decimo-terceiro",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "fumaca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda deixa o dinheiro solto, tá perdendo o fim de ano.",
+      "durationSec": 4.49,
+      "shots": [
+        {
+          "anchor": "deixa",
+          "visual": {
+            "type": "statement",
+            "text": "Dinheiro solto some"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Caiu dois mil e quatrocentos reais e, antes do carnaval, sumiu.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "quatrocentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 2.400 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Virou fumaça. Agora no dia que cai, eu separo o aluguel.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Virou",
+          "visual": {
+            "type": "statement",
+            "text": "Virou fumaça"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "fumaça",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Dinheiro solto no fim do ano, comigo, nunca mais.",
+      "durationSec": 3.11,
+      "shots": [
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Solto, nunca mais"
+          }
+        },
+        {
+          "anchor": "solto",
+          "visual": {
+            "type": "statement",
+            "text": "Dinheiro solto some"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
