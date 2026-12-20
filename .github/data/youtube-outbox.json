@@ -34,5 +34,11 @@
     "runId": "50488029288",
     "producedAt": "2026-12-19T12:43:49.288Z",
     "artifact": "short-reserva-de-emergencia"
+  },
+  {
+    "fileSlug": "yield",
+    "runId": "50626479341",
+    "producedAt": "2026-12-20T12:46:08.583Z",
+    "artifact": "short-yield"
   }
 ]
