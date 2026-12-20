@@ -1,0 +1,118 @@
+{
+  "slug": "loop-limpar-o-nome-comeca-assim",
+  "formato": "loop16",
+  "term": "Limpar o nome",
+  "category": "vida",
+  "keyword": "NOME",
+  "valor": "R$ 380",
+  "situacao": "limpar-o-nome",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "buraco",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a limpar o nome? Começa assim. Meu cartão foi recusado na loja.",
+      "durationSec": 4.95,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Cartão recusado na loja"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "limpar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eram trezentos e oitenta reais de dívida velha sujando meu nome.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "oitenta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 380 sujaram meu nome"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, paguei caladinho e saí do buraco.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "paguei",
+          "visual": {
+            "type": "statement",
+            "text": "Fui lá e resolvi"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "caladinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje meu cartão passa na loja. Limpar o nome começa assim.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "cartão",
+          "visual": {
+            "type": "statement",
+            "text": "Nome limpo, cartão passa"
+          }
+        },
+        {
+          "anchor": "passa",
+          "visual": {
+            "type": "statement",
+            "text": "Cartão recusado na loja"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
