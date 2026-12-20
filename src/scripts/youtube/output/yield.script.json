@@ -1,0 +1,197 @@
+{
+  "slug": "yield",
+  "term": "yield",
+  "category": "basico",
+  "keyword": "yield",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto o seu dinheiro rende parado na conta?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "montanha-russa",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto o seu dinheiro rende parado na conta? Nada. Yield é o que ele te devolve por ficar guardado.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "Nada",
+          "visual": {
+            "type": "number",
+            "text": "R$ 0"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "devolve",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Yield quer dizer rendimento. Você põe mil reais num lugar e ele te paga uma parte por isso. Ninguém explica direito.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "rendimento",
+          "visual": {
+            "type": "statement",
+            "text": "Yield = rendimento"
+          }
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.000"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "icon",
+            "icon": "mind"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que o rendimento muda de lugar pra lugar. Dois jeitos de guardar os mesmos mil reais podem pagar bem diferente no fim do ano.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "muda",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "Dois",
+          "visual": {
+            "type": "statement",
+            "text": "Mesmo valor, destinos diferentes"
+          }
+        },
+        {
+          "anchor": "pagar",
+          "visual": {
+            "type": "chart",
+            "text": "Rendimento no fim do ano"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei o que tenho guardado no FinMoovi e ele me mostrou o que rende e o que fica parado. Tinha trezentos reais dormindo.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "balanco",
+            "note": "O que rende e o que fica parado"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300 parados"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto do seu dinheiro tá parado? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Dinheiro parado na conta não rende nada pra você. Quem não olha o rendimento deixa o ganho pros outros. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "parado",
+          "visual": {
+            "type": "icon",
+            "icon": "hourglass"
+          }
+        },
+        {
+          "anchor": "rendimento",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "montanha-russa"
+          }
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, o ganho é alheio"
+          },
+          "sfx": "boom"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Descubra quanto seu dinheiro rende",
+    "target": "app"
+  },
+  "totalDurationSec": 50.4
+}
