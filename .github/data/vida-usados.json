@@ -1552,5 +1552,11 @@
     "gancho": "comeca-assim",
     "turno": "manha",
     "em": "2026-12-20T10:19:05.735Z"
+  },
+  {
+    "situacao": "ipva-e-iptu",
+    "gancho": "comeca-assim",
+    "turno": "noite",
+    "em": "2026-12-20T10:23:20.301Z"
   }
 ]

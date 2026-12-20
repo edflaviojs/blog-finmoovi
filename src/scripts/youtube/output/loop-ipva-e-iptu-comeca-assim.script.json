@@ -1,0 +1,118 @@
+{
+  "slug": "loop-ipva-e-iptu-comeca-assim",
+  "formato": "loop16",
+  "term": "IPVA e IPTU de janeiro",
+  "category": "vida",
+  "keyword": "JANEIRO",
+  "valor": "R$ 1.600",
+  "situacao": "ipva-e-iptu",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "avalanche",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a evitar susto? Começa assim. Comigo, os carnês chegaram juntos.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Dois carnês, mesma semana"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "evitar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri na cozinha e vi mil e seiscentos reais de vez.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "cozinha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "seiscentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.600 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Foi uma avalanche. Agora eu separo um pouquinho todo mês.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "avalanche",
+          "visual": {
+            "type": "statement",
+            "text": "Veio tudo de uma vez"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "separo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "avalanche"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Quer aprender a evitar susto? Começa assim, guardando antes.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Guarde antes de janeiro"
+          }
+        },
+        {
+          "anchor": "evitar",
+          "visual": {
+            "type": "statement",
+            "text": "Dois carnês, mesma semana"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
