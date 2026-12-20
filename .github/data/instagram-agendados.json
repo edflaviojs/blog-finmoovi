@@ -43925,5 +43925,114 @@
         "publicaEmBR": "21/12 às 14h31"
       }
     }
+  },
+  "high-yield": {
+    "midias": {
+      "video": {
+        "id": "ad58b041-06b4-4d3d-8c3f-a65696f9ce5a",
+        "name": "lHFrm2k0b0.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/lHFrm2k0b0.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "cd683ed7-5de7-4e49-8280-414d14bcc39e",
+        "name": "mN8uW81NFV.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/mN8uW81NFV.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "ad3ed359-e945-4da3-9e53-60ed4a914caa",
+        "name": "Nn4vFMKP6N.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/Nn4vFMKP6N.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-20T22:00:00.000Z",
+    "publicaEmBR": "20/12 às 19h00",
+    "agendadoEm": "2026-12-20T19:22:55.616Z",
+    "atualizadoEm": "2026-12-20T19:23:03.353Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmxw8gzzo01mjrocyim9yqzzq",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-20T22:00:00.000Z",
+        "publicaEmBR": "20/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 617,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmxw8h0se01mkrocyybv795lc",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-20T22:12:00.000Z",
+        "publicaEmBR": "20/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 255,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmxw8h1lm01mlrocy4no2xh4l",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-20T22:26:00.000Z",
+        "publicaEmBR": "20/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 388,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmxw8h2f301mmrocy84t5sex1",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-20T22:43:00.000Z",
+        "publicaEmBR": "20/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 375,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmxw8h33401mnrocydm2f8tkh",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-20T22:58:00.000Z",
+        "publicaEmBR": "20/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 128,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmxw8h48m01morocydxbd00q0",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-20T23:31:00.000Z",
+        "publicaEmBR": "20/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 372,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmxw8h56801mprocyj8ncz3af",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-20T23:47:00.000Z",
+        "publicaEmBR": "20/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 86,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmxw8h67901mqrocylpa2lqhp",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-20T22:05:00.000Z",
+        "publicaEmBR": "20/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmxw8h6ej01mrrocy77qj6uz1",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-20T22:31:00.000Z",
+        "publicaEmBR": "20/12 às 19h31"
+      }
+    }
   }
 }
