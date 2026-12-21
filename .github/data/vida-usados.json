@@ -1558,5 +1558,11 @@
     "gancho": "comeca-assim",
     "turno": "noite",
     "em": "2026-12-20T10:23:20.301Z"
+  },
+  {
+    "situacao": "trocar-divida-cara",
+    "gancho": "nunca-faca",
+    "turno": "manha",
+    "em": "2026-12-21T12:09:33.442Z"
   }
 ]
