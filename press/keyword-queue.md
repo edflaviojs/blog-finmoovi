@@ -1,6 +1,6 @@
 # 🗂️ Fila de Keywords (Fase 3)
 
-**Atualizado em:** 2026-12-15T02:57:17.412Z
+**Atualizado em:** 2026-12-21T16:25:25.033Z
 **Totais:** 89 pendente(s) · 121 usada(s) · 60 pulada(s)
 
 ## ⏳ Pendentes por fonte
