@@ -1,0 +1,118 @@
+{
+  "slug": "loop-emprestimo-por-telefone-nunca-faca",
+  "formato": "loop16",
+  "term": "O empréstimo que o banco ofereceu",
+  "category": "vida",
+  "keyword": "EMPRÉSTIMO",
+  "valor": "R$ 5.000",
+  "situacao": "emprestimo-por-telefone",
+  "gancho": "nunca-faca",
+  "ganchoFamilia": "nunca faça",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "areia-movedica",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Nunca faça isso com o telefone no fim do mês.",
+      "durationSec": 3.71,
+      "shots": [
+        {
+          "anchor": "telefone",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "telefone",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O banco ligou oferecendo cinco reais.000, e eu quase aceitei.",
+      "durationSec": 3.71,
+      "shots": [
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "ligou",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 5.000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cada dívida nova me puxava mais pra baixo.",
+      "durationSec": 2.97,
+      "shots": [
+        {
+          "anchor": "dívida",
+          "visual": {
+            "type": "statement",
+            "text": "Cada dívida puxa mais"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "puxava",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Telefone tocando no fim do mês? Nunca faça o que eu quase fiz.",
+      "durationSec": 4.82,
+      "shots": [
+        {
+          "anchor": "Telefone",
+          "visual": {
+            "type": "statement",
+            "text": "Telefone tocou? Calma"
+          }
+        },
+        {
+          "anchor": "tocando",
+          "visual": {
+            "type": "statement",
+            "text": "Nunca faça isso"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
