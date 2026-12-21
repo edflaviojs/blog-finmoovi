@@ -314,11 +314,7 @@
         "CDI",
         "Selic"
       ],
-      "geoRefs": [
-        "no Brasil",
-        "brasileiros",
-        "brasileiro"
-      ],
+      "geoRefs": [],
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
@@ -327,10 +323,7 @@
         "LCA"
       ],
       "ptLeftovers": [
-        "ações",
-        "poupança",
-        "reais",
-        "investimentos"
+        "reais"
       ]
     }
   },
@@ -3440,6 +3433,21 @@
   },
   {
     "file": "en-how-to-organize-your-monthly-expenses-quickly-and-securely.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "en-how-to-pay-your-vehicle-tax-without-squeezing-your-budget-in.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
@@ -7970,6 +7978,21 @@
   },
   {
     "file": "es-como-organizar-tus-gastos-mensuales-con-facilidad-y.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-como-pagar-el-impuesto-anual-de-circulacion-sin-apretar-el.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
