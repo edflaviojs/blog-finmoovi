@@ -278,6 +278,19 @@
       "cena": "o dentista que apareceu como emergência",
       "promessa": "Sua TV de mil e oitocentos reais custa dois mil duzentos e sessenta e oito em parcelas, e eu vou te provar isso.",
       "em": "2026-12-14"
+    },
+    {
+      "slug": "guardar-dinheiro-todo-mes",
+      "cenarios": [
+        "o mercado",
+        "o salário que cai na conta"
+      ],
+      "fio": "balde-furado",
+      "elenco": "uma mãe de família, que faz a conta da casa e sabe de cor o que falta",
+      "funcaoDoApp": "multi-moeda",
+      "cena": "o churrasco de fim de semana que junta a família toda",
+      "promessa": "Você deixa de juntar dois mil e quatrocentos reais por ano por causa de um churrasco por mês, e eu vou te provar isso.",
+      "em": "2026-12-21"
     }
   ]
 }

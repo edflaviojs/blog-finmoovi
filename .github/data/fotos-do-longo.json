@@ -289,6 +289,36 @@
         "movimento": "aproxima-lento",
         "pista": "abri a calculadora e multipliquei os"
       }
+    ],
+    "guardar-dinheiro-todo-mes": [
+      {
+        "ficheiro": "manus/como-juntar-mil-reais/susto.jpg",
+        "significado": "o susto de olhar a conta",
+        "tipo": "foto",
+        "pistas": [
+          "voce sabe quanto vai de corrida"
+        ],
+        "usadoEm": [
+          "como-juntar-mil-reais",
+          "guardar-dinheiro-todo-mes"
+        ],
+        "pista": "voce sabe quanto custa um churrasco",
+        "movimento": "aproxima"
+      },
+      {
+        "ficheiro": "manus/como-juntar-mil-reais/virada.jpg",
+        "significado": "a saída que se abre",
+        "tipo": "foto",
+        "pistas": [
+          "eu peguei a calculadora do celular"
+        ],
+        "usadoEm": [
+          "como-juntar-mil-reais",
+          "guardar-dinheiro-todo-mes"
+        ],
+        "pista": "eu peguei a caneta de novo",
+        "movimento": "aproxima-lento"
+      }
     ]
   }
 }

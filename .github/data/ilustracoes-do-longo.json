@@ -443,6 +443,32 @@
         "cena": "50",
         "figura": "escada"
       }
+    ],
+    "guardar-dinheiro-todo-mes": [
+      {
+        "cena": "22",
+        "figura": "fumaca"
+      },
+      {
+        "cena": "20",
+        "figura": "ampulheta"
+      },
+      {
+        "cena": "33",
+        "figura": "semente"
+      },
+      {
+        "cena": "39",
+        "figura": "ralo"
+      },
+      {
+        "cena": "44",
+        "figura": "cofre"
+      },
+      {
+        "cena": "61",
+        "figura": "domino"
+      }
     ]
   }
 }

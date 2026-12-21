@@ -726,6 +726,72 @@
         "cena": "66",
         "boneco": "super-heroi"
       }
+    ],
+    "guardar-dinheiro-todo-mes": [
+      {
+        "cena": "1",
+        "boneco": "ombros"
+      },
+      {
+        "cena": "5",
+        "boneco": "contar-moedas"
+      },
+      {
+        "cena": "9",
+        "boneco": "pensando"
+      },
+      {
+        "cena": "14",
+        "boneco": "bracos-cruzados"
+      },
+      {
+        "cena": "21",
+        "boneco": "puxar-cabelo"
+      },
+      {
+        "cena": "26",
+        "boneco": "bolsos-vazios"
+      },
+      {
+        "cena": "30",
+        "boneco": "sentar-derrotado"
+      },
+      {
+        "cena": "35",
+        "boneco": "susto"
+      },
+      {
+        "cena": "38",
+        "boneco": "escorregar-banana"
+      },
+      {
+        "cena": "43",
+        "boneco": "morder-unhas"
+      },
+      {
+        "cena": "45",
+        "boneco": "ideia"
+      },
+      {
+        "cena": "48",
+        "boneco": "proteger"
+      },
+      {
+        "cena": "51",
+        "boneco": "abracar-cofrinho"
+      },
+      {
+        "cena": "62",
+        "boneco": "comemorar"
+      },
+      {
+        "cena": "64",
+        "boneco": "super-heroi"
+      },
+      {
+        "cena": "66",
+        "boneco": "suspiro-alivio"
+      }
     ]
   }
 }
