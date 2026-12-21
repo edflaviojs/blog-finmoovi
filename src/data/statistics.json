@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:10:12.030Z",
+  "updatedAt": "2026-12-21T17:20:26.166Z",
   "selic": {
     "value": "13.75",
     "unit": "% a.a.",
@@ -13,25 +13,25 @@
     "url": "https://www.ibge.gov.br"
   },
   "cdi": {
-    "value": "0.46",
+    "value": "0.71",
     "unit": "% a.a.",
     "source": "Banco Central do Brasil",
     "url": "https://www.bcb.gov.br"
   },
   "usdBrl": {
-    "value": "5.7686",
+    "value": "5.6807",
     "unit": "BRL",
     "source": "Banco Central do Brasil (PTAX)",
     "url": "https://www.bcb.gov.br"
   },
   "eurBrl": {
-    "value": "6.2019",
+    "value": "6.0671",
     "unit": "BRL",
     "source": "ExchangeRate API",
     "url": "https://www.exchangerate-api.com"
   },
   "poupanca": {
-    "value": "0.6109",
+    "value": "0.6111",
     "unit": "% a.m.",
     "source": "Banco Central do Brasil",
     "url": "https://www.bcb.gov.br"
