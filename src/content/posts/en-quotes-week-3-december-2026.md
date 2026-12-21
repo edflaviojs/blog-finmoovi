@@ -25,34 +25,32 @@ seo:
 
 *Source: AwesomeAPI — rates as of 12/15/2026*
 
-## Resumo da Semana no Mercado Financeiro Brasileiro (08/12/2026 – 15/12/2026)
+## Weekly Summary of the Brazilian Financial Market (12/08/2026 – 12/15/2026)
 
-### 1. Dólar e Euro: como se comportaram?
+### 1. Dollar and Euro: how did they behave?
 
-Nesta semana o **dólar** ficou cotado em **R$ 5,76** e o **euro** em **R$ 6,20**. Não há dados de variação diária, mas o fato de ambos permanecerem nos mesmos níveis indica um mercado relativamente estável, sem grandes pressões externas. Para quem tem gastos em [moeda](/en/glossario/en-moeda) estrangeira ou pensa em comprar um bem importado, a mensagem é simples: o custo de conversão não mudou de forma significativa nos últimos dias.
+This week the **dollar** was quoted at **R$ 5.76** and the **euro** at **R$ 6.20**. There are no daily variation data, but the fact that both stayed at the same levels indicates a relatively stable market, without major external pressures. For anyone with expenses in foreign [currency](/en/glossario/en-moeda) or thinking of buying an imported good, the message is simple: the conversion cost hasn’t changed significantly in the last few days.
 
-### 2. Selic e o impacto nos seus investimentos
+### 2. Selic and its impact on your investments
 
-A taxa [Selic](/en/glossario/en-selic), que serve de referência para a maioria dos investimentos de renda fixa no Brasil, continua em **13,75% ao ano** (conforme o último comunicado do Copom). Essa taxa alta ainda favorece os papéis que pagam juros prefixados ou pós‑fixados atrelados ao [CDI](/en/glossario/en-cdi), pois eles acompanham a rentabilidade da taxa básica. Por outro lado, fundos de renda fixa mais conservadores podem apresentar retornos menores do que em períodos de Selic mais baixa.
+The [Selic](/en/glossario/en-selic) rate, which serves as a reference for most fixed‑income investments in Brazil, remains at **13.75% per year** (according to the latest Copom statement). This high rate still favors securities that pay fixed or floating interest linked to the [CDI](/en/glossario/en-cdi), because they track the basic rate’s return. On the other hand, more conservative fixed‑income funds may deliver lower returns than in periods of lower Selic.
 
-Para quem tem dinheiro aplicado em CDBs, LCIs/LCAs ou [Tesouro Direto](/en/glossario/en-tesouro-direto), a Selic alta significa que o rendimento bruto desses títulos tende a ser mais atrativo que o de poupança ou de investimentos de renda variável que dependem de dividendos. Mas lembre‑se de observar o prazo: títulos de longo prazo podem sofrer mais com a volatilidade de juros futuros, enquanto os de curto prazo acompanham a taxa de perto.
+For those who have money invested in CDBs, LCIs/LCAs or [Tesouro Direto](/en/glossario/en-tesouro-direto), a high Selic means the gross yield of these securities tends to be more attractive than savings accounts or equity investments that depend on dividends. But remember to watch the term: long‑term bonds can be more affected by future‑interest volatility, while short‑term ones follow the rate closely.
 
-### 3. Dica prática para o investidor pessoa física
+### 3. Practical tip for the individual investor
 
-**Use um aplicativo que consolide suas contas em diferentes moedas.** Se você tem investimentos em dólar, euro ou até mesmo em cripto, acompanhar tudo em um só lugar evita surpresas na hora de converter ou rebalancear a carteira. O **FinMoovi** é uma opção que permite monitorar a evolução dos seus ativos em reais, dólares e euros, com alertas de variação e relatórios simples. Assim, você consegue decidir o melhor momento para comprar ou vender sem precisar abrir várias planilhas.
+**Use an app that consolidates your accounts in different currencies.** If you have investments in dollars, euros or even crypto, tracking everything in one place avoids surprises when converting or rebalancing the portfolio. **FinMoovi** is an option that lets you monitor the performance of your assets in reais, dollars and euros, with variation alerts and simple reports. That way, you can decide the best moment to buy or sell without having to open multiple spreadsheets.
 
-### 4. O que observar na próxima semana?
+### 4. What to watch next week?
 
-- **Taxas de juros internacionais:** Embora não possamos citar números específicos, fique de olho nas decisões do Federal Reserve, do Banco Central Europeu e do Banco da Inglaterra. Mudanças nessas instituições costumam influenciar o fluxo de capitais e, consequentemente, a cotação do dólar e do euro aqui no Brasil.
-- **Indicadores de inflação:** O IPCA acumulado em 12 meses está em **4,82%**. Qualquer sinal de aceleração ou desaceleração da inflação pode pressionar o Banco Central a rever a Selic em um futuro próximo. Enquanto isso, acompanhe notícias sobre preços de alimentos, energia e combustíveis, que são os principais motores da inflação doméstica.
-- **Cenário político‑econômico:** Debates sobre reformas fiscais ou mudanças na política de gastos públicos podem mudar a percepção de risco dos investidores e, com isso, afetar tanto a taxa de câmbio quanto o apetite por renda fixa ou variável.
-- **Fluxo de capitais:** A entrada ou saída de recursos estrangeiros no mercado de ações e títulos brasileiros costuma reagir a eventos globais. Se houver notícias de alta volatilidade nos mercados internacionais, pode ser um bom momento para revisar a alocação de risco da sua carteira.
+- **International interest rates:** While we can’t quote specific numbers, keep an eye on decisions from the Federal Reserve, the European Central Bank and the Bank of England. Changes at these institutions usually influence capital flows and, consequently, the dollar and euro exchange rates here in Brazil.
+- **Inflation indicators:** The 12‑month accumulated IPCA is at **4.82%**. Any sign of acceleration or slowdown in inflation could pressure the Central Bank to revise the Selic in the near future. Meanwhile, follow news on food, energy and fuel prices, which are the main drivers of domestic inflation.
+- **Political‑economic scenario:** Debates over fiscal reforms or changes in public spending policy can alter investors’ risk perception and, with that, affect both the exchange rate and the appetite for fixed‑income or equity assets.
+- **Capital flows:** The inflow or outflow of foreign resources into the Brazilian stock and bond markets usually reacts to global events. If there’s news of high volatility in international markets, it may be a good time to review the risk allocation of your portfolio.
 
-### Conclusão
+### Conclusion
 
-A semana foi marcada por estabilidade nas principais moedas e por uma Selic ainda elevada, o que favorece os investimentos de renda fixa. Use ferramentas como o FinMoovi para manter o controle das suas posições em diferentes moedas e fique atento aos sinais externos que podem mudar o cenário nos próximos dias. Assim, você toma decisões mais informadas e protege seu [patrimônio](/en/glossario/en-patrimonio) contra surpresas. Boa semana de investimentos!
-
+The week was marked by stability in the main currencies and a still‑high Selic, which favors fixed‑income investments. Use tools like FinMoovi to keep control of your positions in different currencies and stay alert to external signals that could change the scenario in the coming days. That way, you make more informed decisions and protect your [wealth](/en/glossario/en-patrimonio) from surprises. Have a great investment week!
 
 ---
 **Ready to track your investments? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you'll have a clear view of where your money is going.**
-
