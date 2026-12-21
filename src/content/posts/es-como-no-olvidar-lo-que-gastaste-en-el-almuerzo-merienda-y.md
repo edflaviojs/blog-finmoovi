@@ -25,11 +25,11 @@ Llegas a casa después de una jornada ajetreada, abres la cartera para ver si a�
 
 ## Por qué este olvido complica el presupuesto  
 
-Cuando no registras cada gasto, ocurren dos cosas:  
+Cuando no registras cada [gasto](/es/glossario/es-gasto), ocurren dos cosas:  
 
 ![Por qué este olvido complica el presupuesto](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-2.webp)  
 
-1. **Acumulación de pequeños escapes** – un almuerzo de precio medio, una merienda barata y el billete pueden parecer insignificantes por separado, pero sumados a lo largo de semanas representan una parte considerable de lo que podrías destinar al fondo de emergencia o a un objetivo mayor.  
+1. **Acumulación de pequeños escapes** – un almuerzo de precio medio, una merienda barata y el billete pueden parecer insignificantes por separado, pero sumados a lo largo de semanas representan una parte considerable de lo que podrías destinar al [fondo de emergencia](/es/glossario/es-fondo-de-emergencia) o a un objetivo mayor.  
 2. **Dificultad para identificar patrones** – sin datos es imposible notar que gastas más en transportes los días de lluvia o que el precio de la merienda varía según la zona de la ciudad. Esta falta de visibilidad impide ajustes rápidos y genera frustración.  
 
 La mayoría todavía recurre a hojas de cálculo o anotaciones manuales, que exigen tiempo y disciplina.  
@@ -57,10 +57,10 @@ En pocos clics tienes el día entero registrado, sin papel, sin hoja de cálculo
 | **Antes de usar FinMoovi** | **Después de usar FinMoovi** |
 |----------------------------|------------------------------|
 | Anotaciones dispersas en papeles o apps genéricas. | Registro centralizado, todo dentro de una sola app. |
-| Pérdida de tiempo al teclear cada valor. | Captura por voz en segundos, sin tecleo. |
+| Pérdida de tiempo al teclear cada valor. | [Captura por voz](/es/posts/es-captura-inteligente-por-voz-registra-tus-gastos-en-segundos) en segundos, sin tecleo. |
 | Dudas frecuentes sobre dónde se fue el dinero. | Informes visuales que muestran el porcentaje de cada categoría. |
 | Dependencia de internet para usar hojas online. | Funciona offline, sincroniza cuando haya conexión. |
-| Falta de consistencia en las categorías. | Categorización automática basada en IA. |
+| Falta de consistencia en las categorías. | [Categorización automática](/es/posts/es-categorizacion-automatica-de-gastos-con-ia-ordena-tus) basada en IA. |
 
 ![Antes × Después: la diferencia práctica](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-4.webp)  
 
@@ -70,10 +70,10 @@ En pocos clics tienes el día entero registrado, sin papel, sin hoja de cálculo
 La simple acción de decir “Almuerzo veintisiete” elimina la barrera psicológica de abrir una app y teclear. Esta reducción de fricción aumenta la frecuencia de registro, lo que a su vez genera más datos y mayor confianza en tus decisiones financieras.  
 
 ### Visión instantánea de los gastos  
-Con los informes de FinMoovi, puedes ver, en un gráfico circular, que la alimentación representa casi la mitad de los gastos diarios. Esta visualización rápida permite decidir, en ese mismo momento, si vale la pena cambiar la merienda por una fruta en casa.  
+Con los informes de FinMoovi, puedes ver, en un [gráfico](/es/glossario/es-grafico) circular, que la alimentación representa casi la mitad de los gastos diarios. Esta visualización rápida permite decidir, en ese mismo momento, si vale la pena cambiar la merienda por una fruta en casa.  
 
 ### Control en múltiples monedas  
-Si sueles viajar o recibir pagos en diferentes divisas, FinMoovi convierte automáticamente usando tipos de cambio actualizados (cuando hay conexión). Incluso offline, guarda el valor original y realiza la conversión al sincronizar.  
+Si sueles viajar o recibir pagos en diferentes divisas, FinMoovi convierte automáticamente usando tipos de [cambio](/es/glossario/es-cambio) actualizados (cuando hay conexión). Incluso offline, guarda el valor original y realiza la conversión al sincronizar.  
 
 ### Seguridad y privacidad  
 Al funcionar offline, tus datos permanecen solo en tu dispositivo hasta que decidas sincronizarlos con la nube. Así proteges tu información contra filtraciones indeseadas.  
@@ -89,7 +89,7 @@ Al funcionar offline, tus datos permanecen solo en tu dispositivo hasta que deci
 
 ## Datos que respaldan  
 
-Un informe del Banco Mundial indica que la mayoría de las familias de ingresos medios gastan alrededor del 15 % de sus ingresos en alimentación fuera de casa. Cuando este porcentaje supera lo esperado, la capacidad de ahorrar disminuye significativamente. Herramientas que facilitan el registro diario, como la captura por voz de FinMoovi, ayudan a mantener este porcentaje bajo control.  
+Un informe del Banco Mundial indica que la mayoría de las familias de ingresos medios gastan alrededor del 15 % de sus ingresos en alimentación fuera de casa. Cuando este porcentaje supera lo esperado, la capacidad de [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) disminuye significativamente. Herramientas que facilitan el registro diario, como la [captura por voz](/es/posts/es-como-evitar-perder-gastos-durante-el-dia-usando-la-voz) de FinMoovi, ayudan a mantener este porcentaje bajo control.  
 
 Para profundizar en el impacto de registrar gastos, consulta este artículo de [Investopedia sobre budgeting basics](https://www.investopedia.com/terms/b/budgeting.asp).  
 

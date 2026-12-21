@@ -19,7 +19,7 @@ seo:
   keywords: ["planificación financiera","metas financieras","año nuevo finanzas"]
 ---
 
-Imagina la escena: es fin de diciembre, la mesa de la cocina está llena de facturas, el móvil vibra con recordatorios de compras impulsivas y, entre un sorbo de café y otro, piensas: “Si no cambio ahora, el próximo año será la misma confusión”. Esa sensación de estar ahogado en gastos inesperados es más común de lo que parece, y el primer paso para salir de ese ciclo es transformar la ansiedad en acción concreta.  
+Imagina la escena: es fin de diciembre, la mesa de la cocina está llena de facturas, el móvil vibra con recordatorios de compras impulsivas y, entre un sorbo de café y otro, piensas: “Si no [cambio](/es/glossario/es-cambio) ahora, el próximo año será la misma confusión”. Esa sensación de estar ahogado en gastos inesperados es más común de lo que parece, y el primer paso para salir de ese ciclo es transformar la ansiedad en acción concreta.  
 
 En el momento en que abres **FinMoovi**, la pantalla muestra un resumen sencillo de lo que ha entrado y salido en los últimos días. La captura inteligente de facturas – basta apuntar la cámara o grabar la voz – ya categoriza todo: supermercado, transporte, ocio. En menos de cinco minutos tienes una visión clara y puedes comenzar a trazar metas que realmente tengan sentido para tu realidad.  
 
@@ -27,12 +27,12 @@ En el momento en que abres **FinMoovi**, la pantalla muestra un resumen sencillo
 
 ## Define lo que realmente importa  
 
-Antes de colocar números en una hoja, pregúntate: ¿qué áreas, si se controlan mejor, mejorarían tu calidad de vida? Puede ser crear un fondo de emergencia, pagar una deuda, viajar, o simplemente reducir el gasto en cafés diarios. El secreto está en elegir metas que sean **específicas**, **medibles**, **alcanzables**, **relevantes** y **temporales** (la famosa técnica SMART).  
+Antes de colocar números en una hoja, pregúntate: ¿qué áreas, si se controlan mejor, mejorarían tu calidad de vida? Puede ser crear un [fondo de emergencia](/es/glossario/es-fondo-de-emergencia), pagar una [deuda](/es/glossario/es-deuda), viajar, o simplemente reducir el [gasto](/es/glossario/es-gasto) en cafés diarios. El secreto está en elegir metas que sean **específicas**, **medibles**, **alcanzables**, **relevantes** y **temporales** (la famosa técnica SMART).  
 
-- **Específica:** “Voy a ahorrar el equivalente a dos veces el precio de un alquiler” en lugar de “voy a ahorrar más”.  
+- **Específica:** “Voy a [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) el equivalente a dos veces el precio de un alquiler” en lugar de “voy a ahorrar más”.  
 - **Medible:** Usa indicadores simples, como “ahorrar el valor de un café al día”.  
 - **Alcanzable:** Si hoy gastas el equivalente a tres cafés al día, la meta de reducir a dos es realista.  
-- **Relevante:** Relaciona la meta con tu objetivo mayor, por ejemplo “viajar en vacaciones”.  
+- **Relevante:** Relaciona la meta con tu objetivo mayor, por ejemplo “viajar en [vacaciones](/es/posts/es-5-consejos-para-reorganizar-tus-finanzas-en-vacaciones)”.  
 - **Temporal:** Define un plazo, por ejemplo “hasta el 31 de marzo”.  
 
 ## Crea un presupuesto visual que dé paz mental  
@@ -43,7 +43,7 @@ Un presupuesto tradicional lleno de números puede ser intimidante. En FinMoovi,
 
 1. **Enumera las categorías principales** – vivienda, alimentación, transporte, ocio, salud y deudas.  
 2. **Asigna un límite** basado en tu consumo actual, ajustado a la nueva meta. Por ejemplo, si sueles gastar el equivalente a un alquiler en alimentación, reduce a “un alquiler menos un café al día”.  
-3. **Haz seguimiento diario** – la app actualiza el gráfico con cada nueva transacción capturada.  
+3. **Haz seguimiento diario** – la app actualiza el [gráfico](/es/glossario/es-grafico) con cada nueva transacción capturada.  
 
 Este método evita la sensación de “estoy recortando todo”. Ves lo que está dentro del límite y lo que aún tiene margen para pequeños gustos, manteniendo la motivación.  
 
@@ -78,7 +78,7 @@ Aunque tengas el mejor plan, la rutina puede hacerte olvidar revisar el presupue
 ![Mantén la disciplina con recordatorios y alertas](/images/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir-6.webp)  
 
 ## Empieza hoy  
-No esperes a la víspera del año para poner tus finanzas en marcha. Abre FinMoovi ahora, captura esa factura que está en tu cajón y da el primer paso hacia un 2026 más organizado. Cada pequeño ajuste se acumula, y en pocos meses verás la diferencia en tu bolsillo y en tu tranquilidad.  
+No esperes a la víspera del año para poner tus [finanzas](/es/glossario/es-finanzas) en marcha. Abre FinMoovi ahora, captura esa factura que está en tu cajón y da el primer paso hacia un 2026 más organizado. Cada pequeño ajuste se acumula, y en pocos meses verás la diferencia en tu bolsillo y en tu tranquilidad.  
 
 ## Preguntas frecuentes  
 

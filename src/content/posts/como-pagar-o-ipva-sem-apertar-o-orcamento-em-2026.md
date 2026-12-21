@@ -19,11 +19,11 @@ seo:
   keywords: ["IPVA","orçamento","FinMoovi","planejamento financeiro","despesas anuais","controle de gastos","ipva","ipva parcelado"]
 ---
 
-Você acabou de abrir a porta da garagem, coloca o carro na frente do espelho e, de repente, lembra que o IPVA está chegando. Na cabeça já rola a conta: o valor parece o mesmo de um aluguel pequeno ou o preço de um café por dia durante todo o mês. O medo de ter que cortar a conta de luz, adiar a viagem de fim de semana ou até deixar de pagar a parcela do celular começa a apertar. Essa sensação de “vou ter que escolher entre o carro e o resto da vida” é mais comum do que você imagina, mas há um caminho para pagar o imposto sem sacrificar o resto do orçamento.
+Você acabou de abrir a porta da garagem, coloca o carro na frente do espelho e, de repente, lembra que o IPVA está chegando. Na cabeça já rola a conta: o valor parece o mesmo de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026) pequeno ou o preço de um café por dia durante todo o mês. O medo de ter que cortar a conta de luz, adiar a viagem de fim de semana ou até deixar de pagar a parcela do celular começa a apertar. Essa sensação de “vou ter que escolher entre o carro e o resto da vida” é mais comum do que você imagina, mas há um caminho para pagar o imposto sem sacrificar o resto do orçamento.
 
 ### 1. Entenda o que realmente pesa no seu bolso
 
-Antes de qualquer plano, é preciso saber exatamente quanto o IPVA representa no seu fluxo de caixa. Abra o FinMoovi, tire uma foto da última nota de pagamento ou da fatura do imposto (a captura inteligente do app reconhece o valor automaticamente) e deixe que ele categorize a despesa como “Impostos – Veículo”. Em poucos segundos você verá o impacto relativo: talvez seja equivalente a duas vezes o gasto que você tem com lazer semanal ou a quase metade da sua reserva de emergência. Essa visualização ajuda a colocar a conta em perspectiva, sem precisar fazer cálculos na cabeça.
+Antes de qualquer plano, é preciso saber exatamente quanto o IPVA representa no seu [fluxo de caixa](/glossario/fluxo-de-caixa). Abra o FinMoovi, tire uma foto da última nota de pagamento ou da fatura do imposto (a [captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi) do app reconhece o valor automaticamente) e deixe que ele categorize a [despesa](/glossario/despesa) como “Impostos – Veículo”. Em poucos segundos você verá o impacto relativo: talvez seja equivalente a duas vezes o gasto que você tem com lazer semanal ou a quase metade da sua [reserva de emergência](/ferramentas/calculadora-reserva). Essa visualização ajuda a colocar a conta em perspectiva, sem precisar fazer cálculos na cabeça.
 
 ### 2. Crie uma meta mensal para o IPVA
 
@@ -34,7 +34,7 @@ Antes de qualquer plano, é preciso saber exatamente quanto o IPVA representa no
 4. **Indique o valor total (importado automaticamente).**
 5. **Salve e deixe o app gerar o valor mensal sugerido.**
 
-Com a meta criada, o app já mostra quanto você precisa guardar a cada mês – algo como “um lanche de padaria” por dia. Essa quantia entra como uma “despesa fixa” no seu orçamento, mas como é uma poupança programada, não aparece como gasto real até o pagamento.
+Com a meta criada, o app já mostra quanto você precisa guardar a cada mês – algo como “um lanche de padaria” por dia. Essa quantia entra como uma “despesa fixa” no seu orçamento, mas como é uma [poupança](/glossario/poupanca) programada, não aparece como gasto real até o pagamento.
 
 ### 3. Ajuste categorias de despesas não essenciais
 
@@ -54,7 +54,7 @@ Um dos maiores vilões da reserva de longo prazo é o esquecimento. Ative, no pr
 
 ### 5. Aproveite oportunidades de pagamento parcelado sem juros
 
-Alguns estados permitem parcelar o IPVA em até 3 vezes sem juros. Se essa opção estiver disponível, faça o seguinte:
+Alguns estados permitem parcelar o IPVA em até 3 vezes sem [juros](/glossario/juros). Se essa opção estiver disponível, faça o seguinte:
 
 1. **Divida o valor total da meta mensal por 3.**
 2. **Ajuste a meta no FinMoovi para “IPVA – Parcela 1/3”.**
@@ -86,7 +86,7 @@ Essas pequenas mudanças somam rapidamente e dão espaço para a reserva do IPVA
 ### 9. Como o FinMoovi transforma a experiência
 
 - **Captura inteligente**: tire foto da nota do IPVA e o app já categoriza.
-- **Planejamento mensal**: cria metas automáticas com valores realistas.
+- **Planejamento mensal**: cria [metas](/posts/como-acompanhar-o-progresso-das-suas-metas-financeiras-sem) automáticas com valores realistas.
 - **Alertas de saldo**: lembra você de reservar o “café diário”.
 - **Relatórios de fluxo de caixa**: visualiza o progresso e permite ajustes rápidos.
 

@@ -27,12 +27,12 @@ No momento em que você abre o FinMoovi, a tela mostra um resumo simples do que 
 
 ## Defina o que realmente importa
 
-Antes de colocar números na planilha, pergunte a si mesmo: quais são as áreas que, se melhor controladas, vão melhorar a qualidade de vida? Pode ser ter uma reserva para emergências, pagar uma dívida, viajar, ou simplesmente reduzir o gasto com cafés diários. O segredo está em escolher metas que sejam **específicas**, **mensuráveis**, **alcanzáveis**, **relevantes** e **temporais** (a famosa técnica SMART).
+Antes de colocar números na planilha, pergunte a si mesmo: quais são as áreas que, se melhor controladas, vão melhorar a qualidade de vida? Pode ser ter uma reserva para emergências, pagar uma [dívida](/glossario/divida), viajar, ou simplesmente reduzir o gasto com cafés diários. O segredo está em escolher metas que sejam **específicas**, **mensuráveis**, **alcanzáveis**, **relevantes** e **temporais** (a famosa técnica SMART).
 
-- **Específica:** “Vou guardar o equivalente a duas vezes o preço de um aluguel” ao invés de “vou economizar mais”.
+- **Específica:** “Vou guardar o equivalente a duas vezes o preço de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026)” ao invés de “vou economizar mais”.
 - **Mensurável:** Use indicadores simples, como “economizar o valor de um café por dia”.
 - **Alcanzável:** Se hoje você gasta o equivalente a três cafés por dia, a meta de reduzir para dois é realista.
-- **Relevante:** Relacione a meta ao seu objetivo maior, como “viajar nas férias”.
+- **Relevante:** Relacione a meta ao seu objetivo maior, como “viajar nas [férias](/posts/5-dicas-para-reorganizar-suas-financas-nas-ferias)”.
 - **Temporal:** Defina um prazo, por exemplo “até 31 de março”.
 
 ## Crie um orçamento visual que dê paz mental
@@ -45,13 +45,13 @@ Um orçamento tradicional cheio de números pode ser intimidante. No FinMoovi, o
 
 1. **Liste as categorias principais** – moradia, alimentação, transporte, lazer, saúde e dívidas.
 2. **Atribua um limite** baseado no seu consumo atual, ajustado para a nova meta. Por exemplo, se você costuma gastar o equivalente a um aluguel em alimentação, reduza para “um aluguel menos um café por dia”.
-3. **Acompanhe diariamente** – o app atualiza o gráfico a cada nova transação capturada.
+3. **Acompanhe diariamente** – o app atualiza o [gráfico](/glossario/grafico) a cada nova transação capturada.
 
 Esse método evita a sensação de “estou cortando tudo”. Você vê o que está dentro do limite e o que ainda tem margem para pequenas indulgências, mantendo a motivação.
 
 ## Use a multimoeda para quem tem renda ou despesas no exterior
 
-Se você recebe parte do salário em dólares, euros ou outra moeda, o FinMoovi permite registrar tudo em **multimoeda**, convertendo automaticamente pelos valores de mercado. Assim, não há surpresas quando o câmbio oscila. Isso é útil para quem mora em Portugal, Espanha, EUA ou Reino Unido, onde o início do ano também acontece em 01/01.
+Se você recebe parte do salário em dólares, euros ou outra [moeda](/glossario/moeda), o FinMoovi permite registrar tudo em **multimoeda**, convertendo automaticamente pelos valores de mercado. Assim, não há surpresas quando o [câmbio](/glossario/cambio) oscila. Isso é útil para quem mora em Portugal, Espanha, EUA ou Reino Unido, onde o início do ano também acontece em 01/01.
 
 - **Dica prática:** configure a taxa de câmbio automática nas opções do app e veja o total consolidado em sua moeda de referência. Assim, ao planejar a meta de “um salário mínimo” você tem clareza real do poder de compra.
 
@@ -77,7 +77,7 @@ Esse recurso funciona como um “freio” mental: ao ver o total subir, você re
 
 ## Mantenha a disciplina com lembretes e alertas
 
-Mesmo com o melhor planejamento, a rotina pode fazer a gente esquecer de revisar o orçamento. Configure **alertas de saldo** no FinMoovi para receber notificações quando estiver próximo do limite de alguma categoria ou quando a reserva de emergência cair abaixo de um determinado patamar. Esses lembretes curtos ajudam a manter a atenção sem ser invasivo.
+Mesmo com o melhor planejamento, a rotina pode fazer a gente esquecer de revisar o orçamento. Configure **alertas de saldo** no FinMoovi para receber notificações quando estiver próximo do limite de alguma categoria ou quando a [reserva de emergência](/ferramentas/calculadora-reserva) cair abaixo de um determinado patamar. Esses lembretes curtos ajudam a manter a atenção sem ser invasivo.
 
 ![Mantenha a disciplina com lembretes e alertas](/images/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir-6.webp)
 
@@ -101,4 +101,4 @@ Sim, a funcionalidade multimoeda permite registrar receitas e despesas em dólar
 
 ---
 
-**Quer ver isso funcionando na prática? [Comece grátis com o FinMoovi](https://finmoovi.com) — 7 dias para organizar suas finanças sem complicação.**
+**Quer ver isso funcionando na prática? [Comece grátis com o FinMoovi](https://finmoovi.com) — 7 dias para organizar suas [finanças](/glossario/financas) sem complicação.**

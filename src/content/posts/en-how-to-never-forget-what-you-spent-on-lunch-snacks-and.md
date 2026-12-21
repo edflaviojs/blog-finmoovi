@@ -21,15 +21,15 @@ seo:
 
 ## The day lunch turned into a mystery  
 
-You get home after a hectic day, open your wallet to see if you can still cover the electricity bill, and suddenly realize you have no clue how much you spent on lunch, the afternoon snack, and the bus fare. The “where did my money go?” feeling hits hard, and the only clues are vague memories: “I grabbed something quick, maybe a sandwich, and took the bus that usually costs less than $5.” No notes, no receipt photo, the exact numbers slip away. I’ve been there, and I know how this uncertainty can mess up your monthly budgeting.  
+You get home after a hectic day, open your wallet to see if you can still cover the electricity bill, and suddenly realize you have no clue how much you spent on lunch, the afternoon snack, and the bus fare. The “where did my money go?” feeling hits hard, and the only clues are vague memories: “I grabbed something quick, maybe a sandwich, and took the bus that usually costs less than $5.” No notes, no receipt photo, the exact numbers slip away. I’ve been there, and I know how this uncertainty can mess up your [monthly budgeting](/en/posts/en-discover-a-simple-app-to-organize-your-finances-in-2026).  
 
 ## Why forgetting these small costs hurts your budget  
 
-When you don’t log every expense, two things happen:  
+When you don’t log every [expense](/en/glossario/en-expense), two things happen:  
 
 ![Why forgetting these small costs hurts your budget](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-2.webp)  
 
-1. **Accumulation of tiny leaks** – a mid‑range lunch, a cheap snack, and a bus ride may seem insignificant on their own, but week after week they become a sizable chunk of money that could have gone to an emergency fund or a bigger goal.  
+1. **Accumulation of tiny leaks** – a mid‑range lunch, a cheap snack, and a bus ride may seem insignificant on their own, but week after week they become a sizable chunk of money that could have gone to an [emergency fund](/en/glossario/en-emergency-fund) or a bigger goal.  
 2. **Hard to spot patterns** – without data you can’t see that you spend more on transport on rainy days or that snack prices vary by neighborhood. This lack of visibility blocks quick adjustments and leads to frustration.  
 
 Most people still rely on spreadsheets or handwritten notes, which demand time and discipline.  
@@ -40,7 +40,7 @@ Picture this: you finish the day, feel too tired to sit at a computer, and think
 
 > “Lunch twenty‑seven, snack five, bus fare four point two.”  
 
-The app understands your speech, extracts the amounts, creates three separate entries, and automatically places them in the “Food” and “Transport” categories. In under ten seconds, the data is ready in smart reports that, for example, show that 40 % of your daily spending is on food. Everything works offline, so you don’t need an internet connection or external servers.  
+The app understands your speech, extracts the amounts, creates three separate entries, and automatically places them in the “Food” and “Transport” categories. In under ten seconds, the data is ready in [smart reports](/en/posts/en-am-i-really-on-track-to-hit-my-2026-financial-goal) that, for example, show that 40 % of your daily spending is on food. Everything works offline, so you don’t need an internet connection or external servers.  
 
 ### 5‑minute step‑by‑step  
 
@@ -57,7 +57,7 @@ A few taps and the whole day is logged—no paper, no spreadsheet, no stress.
 | **Before using FinMoovi** | **After using FinMoovi** |
 |---------------------------|--------------------------|
 | Notes scattered on paper or generic apps. | Centralized log, everything inside one app. |
-| Time wasted typing each amount. | Voice capture in seconds, no typing. |
+| Time wasted typing each amount. | [Voice capture](/en/posts/en-do-small-purchases-slip-your-mind-close-the-money-leak-with) in seconds, no typing. |
 | Frequent doubts about where the money went. | Visual reports showing the percentage of each category. |
 | Need internet to use online spreadsheets. | Works offline, syncs when you’re online. |
 | Inconsistent categories. | Automatic AI‑based categorization. |
@@ -70,7 +70,7 @@ A few taps and the whole day is logged—no paper, no spreadsheet, no stress.
 Simply saying “Lunch twenty‑seven” removes the psychological barrier of opening an app and typing. Less friction means you’ll log more often, giving you richer data and greater confidence in your financial choices.  
 
 ### Instant view of spending  
-FinMoovi’s reports let you see, for instance, a pie chart where food accounts for almost half of daily expenses. That quick visual cue lets you decide on the spot whether to swap a snack for a home‑made fruit.  
+FinMoovi’s reports let you see, for instance, a pie [chart](/en/glossario/en-chart) where food accounts for almost half of daily expenses. That quick visual cue lets you decide on the spot whether to swap a snack for a home‑made fruit.  
 
 ### Multi‑currency support  
 If you travel or receive payments in different currencies, FinMoovi automatically converts using up‑to‑date exchange rates (when online). Offline, it saves the original amount and converts later during sync.  
@@ -89,9 +89,9 @@ Because the app works offline, your data stays on your device until you choose t
 
 ## Data that backs it up  
 
-A World Bank report notes that middle‑income households typically spend about 15 % of their income on meals away from home. When that share rises, saving power drops sharply. Tools that simplify daily logging, like FinMoovi’s voice capture, help keep this percentage in check.  
+A World Bank report notes that middle‑income households typically spend about 15 % of their income on meals away from home. When that share rises, saving power drops sharply. Tools that simplify daily logging, like FinMoovi’s [voice capture](/en/posts/en-do-you-also-lose-track-of-where-your-money-went-at-the-end), help keep this percentage in check.  
 
-To dive deeper into the impact of expense tracking, read this article from [Investopedia about budgeting basics](https://www.investopedia.com/terms/b/budgeting.asp).  
+To dive deeper into the impact of [expense tracking](/en/posts/en-5-signs-you-need-a-finance-app), read this article from [Investopedia about budgeting basics](https://www.investopedia.com/terms/b/budgeting.asp).  
 
 ## Try it and feel the difference  
 

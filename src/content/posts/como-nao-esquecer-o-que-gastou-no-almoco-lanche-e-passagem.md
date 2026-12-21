@@ -25,13 +25,13 @@ Você chegou em casa depois de um dia corrido, abriu a carteira para conferir se
 
 ## Por que esse esquecimento atrapalha o orçamento
 
-Quando você não registra cada despesa, duas coisas acontecem:
+Quando você não registra cada [despesa](/glossario/despesa), duas coisas acontecem:
 
 ![Por que esse esquecimento atrapalha o orçamento](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-2.webp)
 
 
 
-1. **Acúmulo de pequenos vazamentos** – um almoço de preço médio, um lanche barato e a passagem podem parecer insignificantes isoladamente, mas somados ao longo de semanas, eles representam uma parte considerável do que poderia ser destinado à reserva de emergência ou a um objetivo maior.
+1. **Acúmulo de pequenos vazamentos** – um almoço de preço médio, um lanche barato e a passagem podem parecer insignificantes isoladamente, mas somados ao longo de semanas, eles representam uma parte considerável do que poderia ser destinado à [reserva de emergência](/ferramentas/calculadora-reserva) ou a um objetivo maior.
 2. **Dificuldade para identificar padrões** – sem dados, fica impossível perceber que você está gastando mais em transportes nos dias de chuva ou que o preço do lanche varia conforme a região da cidade. Essa falta de visibilidade impede ajustes rápidos e gera frustração.
 
  Mas a maioria ainda recorre a planilhas ou anotações manuais, que exigem tempo e disciplina.
@@ -59,10 +59,10 @@ Em poucos cliques você tem o dia inteiro registrado, sem papel, sem planilha e 
 | **Antes de usar o FinMoovi** | **Depois de usar o FinMoovi** |
 |------------------------------|------------------------------|
 | Anotações espalhadas em papéis ou apps genéricos. | Registro centralizado, tudo dentro de um só app. |
-| Perda de tempo ao digitar cada valor. | Captura por voz em segundos, sem digitação. |
+| Perda de tempo ao digitar cada valor. | [Captura por voz](/posts/como-acompanhar-o-progresso-das-suas-metas-financeiras-sem) em segundos, sem digitação. |
 | Dúvidas frequentes sobre onde o dinheiro foi. | Relatórios visuais que mostram a porcentagem de cada categoria. |
 | Dependência de internet para usar planilhas online. | Funciona offline, sincroniza quando houver conexão. |
-| Falta de consistência nas categorias. | Categorização automática baseada em IA. |
+| Falta de consistência nas categorias. | [Categorização automática](/posts/categorizacao-automatica-de-gastos-com-ia-como-deixar-suas) baseada em IA. |
 
 ![Antes × Depois: a diferença prática](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-4.webp)
 
@@ -74,10 +74,10 @@ Em poucos cliques você tem o dia inteiro registrado, sem papel, sem planilha e 
 A simples ação de falar “Almoço vinte e sete” elimina a barreira psicológica de abrir um app e digitar. Essa redução de atrito aumenta a frequência de registro, o que, por sua vez, gera mais dados e mais confiança nas suas decisões financeiras.
 
 ### Visão instantânea das despesas
-Com os relatórios do FinMoovi, você pode ver, em um gráfico de pizza, que a alimentação representa quase metade dos gastos diários. Essa visualização rápida permite decidir, naquele mesmo momento, se vale a pena trocar o lanche por uma fruta em casa.
+Com os relatórios do FinMoovi, você pode ver, em um [gráfico](/glossario/grafico) de pizza, que a alimentação representa quase metade dos gastos diários. Essa visualização rápida permite decidir, naquele mesmo momento, se vale a pena trocar o lanche por uma fruta em casa.
 
 ### Controle em múltiplas moedas
-Se você costuma viajar ou receber pagamentos em diferentes moedas, o FinMoovi converte automaticamente usando taxas de câmbio atualizadas (quando houver conexão). Mesmo offline, ele salva o valor original e faz a conversão quando sincroniza.
+Se você costuma viajar ou receber pagamentos em diferentes moedas, o FinMoovi converte automaticamente usando taxas de [câmbio](/glossario/cambio) atualizadas (quando houver conexão). Mesmo offline, ele salva o valor original e faz a conversão quando sincroniza.
 
 ### Segurança e privacidade
 Como o app funciona offline, seus dados ficam armazenados apenas no seu dispositivo até que você decida sincronizar com a nuvem. Isso protege sua informação contra vazamentos indesejados.
@@ -87,7 +87,7 @@ Como o app funciona offline, seus dados ficam armazenados apenas no seu disposit
 1. **Defina um horário fixo** – por exemplo, logo após o jantar, abra o app e registre o dia. A constância cria um hábito quase automático.
 2. **Use categorias personalizadas** – se “Lanche” não for suficiente, crie subcategorias como “Café da tarde” ou “Petiscos”. O app aprende com suas escolhas.
 3. **Acompanhe o “custo diário médio”** – o FinMoovi mostra a média dos últimos 30 dias; se o número subir, investigue quais categorias estão pesando mais.
-4. **Combine com metas mensais** – estabeleça um limite para “Alimentação” e veja o progresso em tempo real no painel de metas.
+4. **Combine com [metas mensais](/posts/como-freelancers-podem-organizar-as-financas-em-2026)** – estabeleça um limite para “Alimentação” e veja o progresso em tempo real no painel de metas.
 
 ![Dicas práticas para transformar o hábito em rotina](/images/posts/como-nao-esquecer-o-que-gastou-no-almoco-lanche-e-passagem-6.webp)
 
@@ -95,7 +95,7 @@ Como o app funciona offline, seus dados ficam armazenados apenas no seu disposit
 
 ## Dados que dão respaldo
 
-Um relatório da World Bank indica que a maioria das famílias de renda média gastam cerca de 15 % da renda em alimentação fora de casa. Quando esse percentual ultrapassa o esperado, a capacidade de poupar diminui significativamente. Ferramentas que facilitam o registro diário, como a captura por voz do FinMoovi, ajudam a manter esse percentual sob controle.
+Um relatório da World Bank indica que a maioria das famílias de renda média gastam cerca de 15 % da renda em alimentação fora de casa. Quando esse percentual ultrapassa o esperado, a capacidade de poupar diminui significativamente. Ferramentas que facilitam o registro diário, como a [captura por voz](/posts/como-parar-de-perder-gastos-no-meio-do-dia-usando-a-voz) do FinMoovi, ajudam a manter esse percentual sob controle.
 
 Para aprofundar o impacto de registrar despesas, veja este artigo da [Investopedia sobre budgeting basics](https://www.investopedia.com/terms/b/budgeting.asp).
 

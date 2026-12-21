@@ -23,18 +23,18 @@ You’ve just opened the garage door, parked the car in front of the mirror, and
 
 ### 1. Know exactly how it hits your cash flow  
 
-Before any plan, you need to know precisely how much the vehicle tax represents in your cash flow. Open FinMoovi, snap a photo of the latest tax bill (the app’s smart capture reads the amount automatically) and let it categorize the expense as **Taxes – Vehicle**. In seconds you’ll see the relative impact: maybe it’s twice what you spend on weekly leisure or almost half of your emergency reserve. This visual helps you put the bill in perspective without doing mental math.
+Before any plan, you need to know precisely how much the vehicle tax represents in your [cash flow](/en/glossario/en-cash-flow). Open FinMoovi, snap a photo of the latest tax bill (the app’s smart capture reads the amount automatically) and let it categorize the [expense](/en/glossario/en-expense) as **Taxes – Vehicle**. In seconds you’ll see the relative impact: maybe it’s twice what you spend on weekly leisure or almost half of your emergency reserve. This visual helps you put the bill in perspective without doing mental math.
 
 ### 2. Set a monthly goal for the tax  
 
 #### How to do it in 5 minutes on FinMoovi:  
-1. **Go to “Monthly Planning”.**  
+1. **Go to “Monthly [Planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips)”.**  
 2. **Tap “New Goal”.**  
 3. **Name it “Vehicle Tax 2026” and set a 12‑month horizon.**  
 4. **Enter the total amount (imported automatically).**  
 5. **Save and let the app suggest a monthly saving amount.**  
 
-With the goal created, the app shows how much you need to set aside each month – something like “the cost of a bakery snack” per day. This amount appears as a **fixed expense** in your budget, but because it’s a programmed saving, it doesn’t show up as a real outflow until you actually pay.
+With the goal created, the app shows how much you need to set aside each month – something like “the cost of a bakery snack” per day. This amount appears as a **[fixed expense](/en/glossario/en-fixed-expense)** in your budget, but because it’s a programmed saving, it doesn’t show up as a real outflow until you actually pay.
 
 ### 3. Trim non‑essential expense categories  
 
@@ -54,13 +54,13 @@ One of the biggest enemies of long‑term saving is forgetting. Activate, within
 
 ### 5. Take advantage of interest‑free installment options  
 
-Some jurisdictions allow the vehicle tax to be split into up to three interest‑free installments. If that’s available, do the following:
+Some jurisdictions allow the vehicle tax to be split into up to three [interest](/en/glossario/en-interest)‑free [installments](/en/glossario/en-installments). If that’s available, do the following:
 
 1. **Divide the total goal amount by 3.**  
 2. **Adjust the goal in FinMoovi to “Vehicle Tax – Installment 1/3”.**  
 3. **Set a payment reminder for the 10th of each month.**  
 
-That way you keep the discipline of setting aside a “daily coffee” and spread the bill over three months, avoiding the panic of “all at once”.
+That way you keep the discipline of setting aside a “daily coffee” and [spread](/en/glossario/en-spread) the bill over three months, avoiding the panic of “all at once”.
 
 ### 6. Build a “Vehicle Emergency Fund”  
 
@@ -88,7 +88,7 @@ These small changes add up fast and create room for the tax reserve without sacr
 - **Smart capture**: snap a photo of the tax bill and the app categorizes it.  
 - **Monthly planning**: auto‑creates realistic goals.  
 - **Balance alerts**: nudges you to set aside the “daily coffee”.  
-- **Cash‑flow reports**: show progress and allow quick adjustments.  
+- **Cash‑flow reports**: show [progress](/en/posts/en-am-i-really-on-track-to-hit-my-2026-financial-goal) and allow quick adjustments.  
 
 All of this in a few clicks, no messy spreadsheets or handwritten notes required.
 

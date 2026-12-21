@@ -19,11 +19,11 @@ seo:
   keywords: ["impuesto anual de circulación","presupuesto","FinMoovi","planificación financiera","gastos anuales","control de gastos","impuesto parcelado","ahorro vehicular"]
 ---
 
-Has abierto la puerta del garaje, miras el coche y, de repente, recuerdas que se acerca el pago del impuesto anual de circulación. En tu cabeza ya suena la cuenta: el importe parece igual al alquiler de un pequeño piso o al precio de un café al día durante todo el mes. El miedo a tener que recortar la luz, posponer la escapada de fin de semana o incluso dejar de pagar la cuota del móvil empieza a apretar. Esa sensación de “tendré que elegir entre el coche y el resto de mi vida” es más común de lo que imaginas, pero hay un camino para pagar el impuesto sin sacrificar el resto del presupuesto.
+Has abierto la puerta del garaje, miras el coche y, de repente, recuerdas que se acerca el pago del impuesto anual de circulación. En tu cabeza ya suena la cuenta: el importe parece igual al [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) de un pequeño piso o al precio de un café al día durante todo el mes. El miedo a tener que recortar la luz, posponer la escapada de fin de semana o incluso dejar de pagar la cuota del móvil empieza a apretar. Esa sensación de “tendré que elegir entre el coche y el resto de mi vida” es más común de lo que imaginas, pero hay un camino para pagar el impuesto sin sacrificar el resto del presupuesto.
 
 ### 1. Entiende lo que realmente pesa en tu bolsillo  
 
-Antes de cualquier plan, necesitas saber exactamente cuánto representa el impuesto anual de circulación en tu flujo de caja. Abre **FinMoovi**, toma una foto de la última factura del impuesto (la captura inteligente de la app reconoce el valor automáticamente) y deja que la categorice como **“Impuestos – Vehículo”**. En pocos segundos verás el impacto relativo: quizá sea equivalente a dos veces lo que gastas en ocio semanal o a casi la mitad de tu fondo de emergencia. Esta visualización te ayuda a poner la cuenta en perspectiva, sin tener que hacer cálculos mentales.
+Antes de cualquier plan, necesitas saber exactamente cuánto representa el impuesto anual de circulación en tu [flujo de caja](/es/glossario/es-flujo-de-caja). Abre **FinMoovi**, toma una foto de la última factura del impuesto (la [captura inteligente](/es/posts/es-cansado-de-perder-horas-en-hojas-de-calculo-asi-finmoovi-lo) de la app reconoce el valor automáticamente) y deja que la categorice como **“Impuestos – Vehículo”**. En pocos segundos verás el impacto relativo: quizá sea equivalente a dos veces lo que gastas en ocio semanal o a casi la mitad de tu [fondo de emergencia](/es/glossario/es-fondo-de-emergencia). Esta visualización te ayuda a poner la cuenta en perspectiva, sin tener que hacer cálculos mentales.
 
 ### 2. Crea una meta mensual para el impuesto  
 
@@ -34,7 +34,7 @@ Antes de cualquier plan, necesitas saber exactamente cuánto representa el impue
 4. **Indica el valor total (importado automáticamente).**  
 5. **Guarda y deja que la app genere el importe mensual sugerido.**  
 
-Con la meta creada, la app te muestra cuánto necesitas ahorrar cada mes – algo como “un café de panadería” al día. Esa cantidad entra como una **“gasto fijo”** en tu presupuesto, pero al ser un ahorro programado no aparece como gasto real hasta el momento del pago.
+Con la meta creada, la app te muestra cuánto necesitas [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) cada mes – algo como “un café de panadería” al día. Esa cantidad entra como una **“[gasto fijo](/es/glossario/es-gasto-fijo)”** en tu presupuesto, pero al ser un [ahorro](/es/glossario/es-ahorro) programado no aparece como [gasto](/es/glossario/es-gasto) real hasta el momento del pago.
 
 ### 3. Ajusta categorías de gastos no esenciales  
 

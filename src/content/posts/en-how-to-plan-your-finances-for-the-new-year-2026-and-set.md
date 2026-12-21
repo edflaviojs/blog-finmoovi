@@ -19,15 +19,15 @@ seo:
   keywords: ["financial planning","financial goals","new year finances"]
 ---
 
-Imagine the scene: it’s the end of December, the kitchen table is piled with bills, your phone buzzes with reminders of impulse purchases, and between sips of coffee you think, “If I don’t change now, next year will be the same mess.” That feeling of being drowned by unexpected expenses is more common than you think, and the first step out of the cycle is turning anxiety into concrete action.
+Imagine the scene: it’s the end of December, the kitchen table is piled with bills, your phone buzzes with [reminders](/en/posts/en-forgot-to-pay-a-bill-how-to-fix-it-in-2026) of impulse purchases, and between sips of coffee you think, “If I don’t change now, next year will be the same mess.” That feeling of being drowned by unexpected expenses is more common than you think, and the first step out of the cycle is turning anxiety into concrete action.
 
-When you open FinMoovi, the home screen shows a simple summary of what came in and went out over the past few days. The smart receipt capture—just point the camera or record your voice—automatically categorizes everything: groceries, transport, entertainment. In under five minutes you have a clear picture and can start setting goals that truly fit your reality.
+When you open FinMoovi, the home screen shows a simple summary of what came in and went out over the past few days. The smart [receipt capture](/en/posts/en-how-to-cut-grocery-costs-and-still-eat-well)—just point the camera or record your voice—automatically categorizes everything: groceries, transport, entertainment. In under five minutes you have a clear picture and can start setting goals that truly fit your reality.
 
 **5‑minute micro‑action:** open FinMoovi, snap a photo of the latest receipt you have on hand, and let the app classify it automatically. Done— you’ve taken the first step toward seeing where your money goes.
 
 ## Define What Really Matters  
 
-Before you start filling spreadsheets, ask yourself: which areas, if better controlled, would improve your quality of life? It could be building an emergency fund, paying off a debt, traveling, or simply cutting daily coffee spending. The secret is choosing goals that are **Specific**, **Measurable**, **Achievable**, **Relevant**, and **Time‑bound** (the classic SMART technique).
+Before you start filling spreadsheets, ask yourself: which areas, if better controlled, would improve your quality of life? It could be building an [emergency fund](/en/glossario/en-emergency-fund), paying off a [debt](/en/glossario/en-debt), traveling, or simply cutting daily coffee spending. The secret is choosing goals that are **Specific**, **Measurable**, **Achievable**, **Relevant**, and **Time‑bound** (the classic SMART technique).
 
 - **Specific:** “I’ll save the equivalent of two months’ rent” instead of “I’ll save more.”
 - **Measurable:** Use simple indicators, like “save the cost of one coffee per day.”
@@ -43,7 +43,7 @@ A traditional spreadsheet full of numbers can be intimidating. In FinMoovi, the 
 
 1. **List the main categories** – housing, food, transport, leisure, health, and debts.  
 2. **Assign a limit** based on your current spending, adjusted for the new goal. For instance, if you usually spend the equivalent of one month’s rent on food, reduce it to “one rent minus one coffee per day.”  
-3. **Track daily** – the app updates the chart with every new transaction captured.  
+3. **Track daily** – the app updates the [chart](/en/glossario/en-chart) with every new transaction captured.  
 
 This method avoids the feeling of “I’m cutting everything.” You see what stays within the limit and where you still have room for small treats, keeping motivation high.
 
@@ -51,7 +51,7 @@ This method avoids the feeling of “I’m cutting everything.” You see what s
 
 If part of your salary comes in dollars, euros, or another currency, FinMoovi lets you record everything in **multicurrency**, automatically converting at market rates. No surprises when exchange rates move. This is handy for anyone living in the U.S., Europe, the U.K., or any country where the new year also starts on January 1.
 
-- **Practical tip:** enable automatic exchange‑rate updates in the app settings and view the consolidated total in your home currency. That way, when you set a goal like “one minimum wage,” you know exactly what purchasing power that represents.
+- **Practical tip:** enable automatic exchange‑rate updates in the app settings and view the consolidated total in your home currency. That way, when you set a goal like “one [minimum wage](/en/posts/en-budgeting-with-minimum-wage-practical-tips),” you know exactly what purchasing power that represents.
 
 ## Plan Monthly Milestones and Track Progress  
 
@@ -61,7 +61,7 @@ Breaking an annual goal into monthly steps makes it feel less daunting. FinMoovi
 
 - **January:** save the equivalent of one coffee per day.  
 - **February:** cut the electricity bill by 10 %.  
-- **March:** pay the first installment of a credit‑card debt.  
+- **March:** pay the first installment of a [credit](/en/glossario/en-credit)‑card debt.  
 
 Each month the app generates a simple report showing what was achieved and what’s still pending. If something didn’t go as planned, just adjust next month’s target—flexibility that prevents frustration.
 
@@ -83,7 +83,7 @@ Don’t wait for the new year to get your finances on track. Open FinMoovi now, 
 
 ## Frequently Asked Questions  
 
-**How do I set a spending limit without exact numbers?**  
+**How do I set a [spending limit](/en/glossario/en-spending-limit) without exact numbers?**  
 Use everyday references like “the price of a coffee per day” or “about one month’s rent.” These comparisons create intuitive limits without needing precise figures.  
 
 **What if I can’t meet a monthly goal?**  
