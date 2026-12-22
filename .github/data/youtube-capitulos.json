@@ -5276,8 +5276,82 @@
           "titulo": "Erro 3"
         }
       ]
+    },
+    {
+      "videoId": "EzQEny7ZjcU",
+      "title": "Mudou tudo agora! Como receber o PRÊMIO DA MEGA SENA HOJE?",
+      "channel": "10 Conto Educação Financeira",
+      "duracaoSeg": 782,
+      "idioma": "pt",
+      "viewsPerDay": 29413,
+      "vistoEm": "2026-12-22",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Novas regras para receber o prêmio da Mega-Sena"
+        },
+        {
+          "seg": 51,
+          "titulo": "Qual o prazo para resgatar o prêmio da loteria?"
+        },
+        {
+          "seg": 96,
+          "titulo": "Dicas de segurança antes de ir na Caixa Econômica"
+        },
+        {
+          "seg": 173,
+          "titulo": "Prêmios acima de R$ 10 mil: prazo D+2 e comprovante impresso"
+        },
+        {
+          "seg": 240,
+          "titulo": "Como receber apostas feitas pelo Internet Banking Caixa"
+        },
+        {
+          "seg": 278,
+          "titulo": "Limites para receber na lotérica e regras do bolão"
+        },
+        {
+          "seg": 433,
+          "titulo": "Limite de isenção do Imposto de Renda e resgate online"
+        },
+        {
+          "seg": 576,
+          "titulo": "Novidade: como receber prêmio da loteria online via Pix (passo a passo)"
+        }
+      ]
+    },
+    {
+      "videoId": "7MuUuZpj_FE",
+      "title": "Como Começar A Investir Com Pouco Dinheiro Em 2027",
+      "channel": "Gonçalo Malheiro",
+      "duracaoSeg": 1580,
+      "idioma": "pt",
+      "viewsPerDay": 1793,
+      "vistoEm": "2026-12-22",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Porque é que tens medo de começar"
+        },
+        {
+          "seg": 155,
+          "titulo": "Pergunta 1: Em Que Investir"
+        },
+        {
+          "seg": 954,
+          "titulo": "Pergunta 2: Onde Investir"
+        },
+        {
+          "seg": 1406,
+          "titulo": "Pergunta 3: Quanto Investir"
+        },
+        {
+          "seg": 1516,
+          "titulo": "Resumo"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-21T11:23:21.057Z",
-  "total": 92
+  "atualizadoEm": "2026-12-22T10:55:22.375Z",
+  "total": 94
 }
