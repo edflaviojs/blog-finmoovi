@@ -536,7 +536,7 @@
         "reserva automática mensal",
         "guardar dinheiro salário baixo"
       ],
-      "estado": "proposto",
+      "estado": "publicado",
       "viralRef": {
         "videoId": "VEGRH5t-Tho",
         "title": "A Psicologia Financeira: Como um Faxineiro Juntou R$ 40 MILHÕES (e Você Ainda Não)",
@@ -548,7 +548,9 @@
           "uma palavra em maiúsculas a marcar o tom"
         ]
       },
-      "propostoEm": "2026-12-13T18:41:12.599Z"
+      "propostoEm": "2026-12-13T18:41:12.599Z",
+      "publicadoEm": "2026-12-22T01:11:28.445Z",
+      "videoId": "yOE4q3wieE4"
     }
   ]
 }

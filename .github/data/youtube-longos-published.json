@@ -228,9 +228,15 @@
     ]
   },
   "guardar-dinheiro-todo-mes": {
-    "estado": "reservado",
+    "videoId": "yOE4q3wieE4",
+    "uploadedAt": "2026-12-22T01:11:28.444Z",
     "publishAt": "2026-12-27T22:00:00.000Z",
-    "reservadoEm": "2026-12-22T00:21:33.640Z",
-    "corrida": "50933975422"
+    "titulo": "Guardar dinheiro todo mês no automático sem depender de disciplina",
+    "capitulos": 7,
+    "legendas": [
+      "pt",
+      "en",
+      "es"
+    ]
   }
 }
