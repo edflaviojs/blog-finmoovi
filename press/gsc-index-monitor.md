@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-21T17:39:41.285Z
+Gerado em: 2026-12-22T15:33:35.755Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **863/1259** URLs indexadas
-- **396** não indexadas
-- **0** com erro na inspeção
-- **344** página(s) de conteúdo fora do índice há ≥7 dias
+- **483/1259** URLs indexadas
+- **259** não indexadas
+- **517** com erro na inspeção
+- **207** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,8 +16,7 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 393
-- Discovered - currently not indexed: 2
+- Crawled - currently not indexed: 258
 - URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
@@ -62,6 +61,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/economize-na-conta-de-energia/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/posts/economize-na-conta-do-mercado/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/educacao-financeira-para-criancas/` — Crawled - currently not indexed (desde 2026-11-06)
+- `https://blog.finmoovi.com/posts/entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-12-15)
 - `https://blog.finmoovi.com/posts/estrategias-simples-para-economizar-no-dia-a-dia-em-2026/` — Crawled - currently not indexed (desde 2026-11-12)
 - `https://blog.finmoovi.com/posts/etfs-o-que-sao-e-como-investir-de-forma-simples-e-rentavel/` — Crawled - currently not indexed (desde 2026-11-07)
 - `https://blog.finmoovi.com/posts/evite-compras-por-impulso/` — Crawled - currently not indexed (desde 2026-11-10)
@@ -70,5 +70,4 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
 - `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
 - `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
-- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — Discovered - currently not indexed (desde 2026-08-12)
-- `https://blog.finmoovi.com/posts/orcamento-com-salario-minimo-dicas-praticas/` — Crawled - currently not indexed (desde 2026-10-30)
+- `https://blog.finmoovi.com/posts/negociar-descontos-em-contas-fixas/` — URL is unknown to Google (desde 2026-08-12)
