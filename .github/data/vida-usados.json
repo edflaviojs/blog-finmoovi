@@ -1570,5 +1570,11 @@
     "gancho": "nunca-faca",
     "turno": "noite",
     "em": "2026-12-21T12:12:36.043Z"
+  },
+  {
+    "situacao": "conta-so-das-contas",
+    "gancho": "depois-de-anos",
+    "turno": "manha",
+    "em": "2026-12-22T11:55:40.292Z"
   }
 ]
