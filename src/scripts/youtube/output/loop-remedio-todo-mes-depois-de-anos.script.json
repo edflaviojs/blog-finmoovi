@@ -1,0 +1,118 @@
+{
+  "slug": "loop-remedio-todo-mes-depois-de-anos",
+  "formato": "loop16",
+  "term": "O remédio de todo mês",
+  "category": "vida",
+  "keyword": "REMÉDIO",
+  "valor": "R$ 260",
+  "situacao": "remedio-todo-mes",
+  "gancho": "depois-de-anos",
+  "ganchoFamilia": "depois de anos",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Depois de anos tentando, descobri isso. Comigo foi no remédio.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando, descobri"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "descobri",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Olha, duzentos e sessenta reais todo mês, e eu nem via.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "sessenta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 260 todo mês"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que não dá para adiar. Agora separo primeiro, caladinho.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "adiar",
+          "visual": {
+            "type": "statement",
+            "text": "Separo o remédio primeiro"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "separo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Anos tentando, e o buraco era o remédio que eu não via.",
+      "durationSec": 4.24,
+      "shots": [
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "O buraco que eu não via"
+          }
+        },
+        {
+          "anchor": "buraco",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando, descobri"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}
