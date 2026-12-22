@@ -6949,6 +6949,11 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-19"
+    },
+    "cotacoes-semana-2026-12-21.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-22"
     }
   },
   "corrigidas": {
@@ -7633,6 +7638,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1390,
-  "ultimaCorrida": "2026-12-21"
+  "totalAcervo": 1391,
+  "ultimaCorrida": "2026-12-22"
 }
