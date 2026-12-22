@@ -140,8 +140,7 @@
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
-        "IPCA",
-        "LCI"
+        "IPCA"
       ],
       "ptLeftovers": []
     }
@@ -309,21 +308,26 @@
       "currency": 4,
       "brInstitutions": [],
       "brProducts": [
-        "Tesouro Direto",
         "CDB",
-        "CDI",
         "Selic"
       ],
-      "geoRefs": [],
+      "geoRefs": [
+        "no Brasil",
+        "brasileiros",
+        "brasileiro",
+        "brasileiras"
+      ],
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
-        "IPCA",
-        "LCI",
-        "LCA"
+        "IPCA"
       ],
       "ptLeftovers": [
-        "reais"
+        "ações",
+        "poupança",
+        "reais",
+        "investimentos",
+        "valor"
       ]
     }
   },
