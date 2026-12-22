@@ -1,0 +1,196 @@
+{
+  "slug": "cdb",
+  "term": "cdb",
+  "category": "basico",
+  "keyword": "cdb",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quem *empresta dinheiro* no CDB?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "gangorra",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quem empresta dinheiro no CDB? É você. O banco é quem pede.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "quem",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "você",
+          "visual": {
+            "type": "statement",
+            "text": "Quem empresta é você"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Você entrega mil reais pro banco, ele agradece e pega esse dinheiro pra emprestar a outra pessoa.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.000"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "pega",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "outra",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E essa pessoa paga pro banco mais do que o banco paga pra você. Essa diferença fica toda com ele.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "paga",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "banco",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "diferença",
+          "visual": {
+            "type": "statement",
+            "text": "A diferença é dele"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Fui olhar os meus no FinMoovi. Ele pôs os mil reais numa linha só, com o nome do banco e a data de tirar.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "CDB numa linha só, com banco e data de resgate"
+          }
+        },
+        {
+          "anchor": "nome",
+          "visual": {
+            "type": "statement",
+            "text": "Banco + data de resgate"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "CDB é você emprestando pro banco, e quem empresta precisa saber pra quem. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "emprestando",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "empresta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja seus CDBs numa tela só",
+    "target": "app"
+  },
+  "totalDurationSec": 40.3
+}
