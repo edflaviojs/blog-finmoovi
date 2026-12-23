@@ -1017,6 +1017,36 @@
       "glossaryRef": null,
       "status": "pending",
       "sourceKeyword": "planilla flujo de caja"
+    },
+    {
+      "id": "kw-finmoovi-technologia",
+      "theme": "finmoovi technologia",
+      "angle": "Transformar \"finmoovi technologia\" num video pratico com numeros reais",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "finmoovi technologia"
+    },
+    {
+      "id": "kw-5-erros-ao-comprar-ativos-financeiros-hoje",
+      "theme": "5 erros ao comprar ativos financeiros hoje",
+      "angle": "Mostra rapidamente 5 armadilhas comuns que as pessoas caem ao investir em ações, fundos ou CDBs, usando exemplos como R$5.000 investidos e perdas de até 30%. O vídeo dá dicas práticas de como evitar cada erro, tudo em menos de 55 segundos.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "ativos-financeiros",
+      "status": "pending",
+      "sourceKeyword": "activos financieros"
+    },
+    {
+      "id": "kw-3-contas-que-deixam-r-2-500-em-aberto-sem-voce-perceber",
+      "theme": "3 contas que deixam R$2.500 em aberto sem você perceber",
+      "angle": "Mostra, em ritmo rápido, como descobrir valores em aberto nas suas contas (cartão, empréstimo, boleto), usando exemplos reais de R$800, R$1.200 e R$500 que ficam pendentes e geram juros. Cada item aparece na tela, o narrador aponta onde conferir e dá a dica prática de fechar a brecha antes que vire dívida.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "valor-em-aberto",
+      "status": "pending",
+      "sourceKeyword": "valor em aberto significado"
     }
   ]
 }
