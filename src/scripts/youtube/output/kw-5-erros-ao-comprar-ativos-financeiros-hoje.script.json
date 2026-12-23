@@ -1,0 +1,213 @@
+{
+  "slug": "kw-5-erros-ao-comprar-ativos-financeiros-hoje",
+  "term": "5 erros ao comprar ativos financeiros hoje",
+  "category": "mindset",
+  "keyword": "erros",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você ia investir o seu dinheiro hoje sem saber esses *cinco erros*?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "semente",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você ia investir o seu dinheiro hoje sem saber esses cinco erros? Tem gente que entra achando que é seguro e sai com menos.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "statement",
+            "text": "5 erros comuns"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "seguro",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        },
+        {
+          "anchor": "menos",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Ninguém ensinou isso na escola. Um amigo falou, o gerente ofereceu, e a gente foi.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "amigo",
+          "visual": {
+            "type": "statement",
+            "text": "Palpite de amigo"
+          }
+        },
+        {
+          "anchor": "gerente",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E foi assim que eu caí nos cinco. Comprei porque um amigo mandou, botei tudo num lugar só, nunca olhei a taxa que cobram, vendi no susto quando caiu, e investi o dinheiro do aluguel.",
+      "durationSec": 13.5,
+      "shots": [
+        {
+          "anchor": "Comprei",
+          "visual": {
+            "type": "statement",
+            "text": "Erro 1: copiar o amigo"
+          },
+          "sfx": "typewriter"
+        },
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        },
+        {
+          "anchor": "taxa",
+          "visual": {
+            "type": "icon",
+            "icon": "coins"
+          }
+        },
+        {
+          "anchor": "caiu",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Aí eu lancei meus investimentos no FinMoovi e ele me mostrou tudo numa tela só. Quase tudo meu estava num único lugar.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "investimentos",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Carteira completa de investimentos numa tela só"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "único",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo concentrado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Investir sem conhecer esses cinco erros é deixar o seu dinheiro na sorte. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "erros",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "sorte",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é o que protege"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja seus investimentos numa tela só",
+    "target": "app"
+  },
+  "totalDurationSec": 48.5
+}
