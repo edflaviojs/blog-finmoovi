@@ -1,0 +1,118 @@
+{
+  "slug": "loop-material-escolar-nao-vai-acreditar",
+  "formato": "loop16",
+  "term": "O material escolar",
+  "category": "vida",
+  "keyword": "MATERIAL",
+  "valor": "R$ 550",
+  "situacao": "material-escolar",
+  "gancho": "nao-vai-acreditar",
+  "ganchoFamilia": "não vai acreditar",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "mochila-pedras",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você não vai acreditar, mas comigo aconteceu na papelaria.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "acreditar",
+          "visual": {
+            "type": "statement",
+            "text": "Na papelaria, lista na mão"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando vi, quinhentos e cinquenta reais tinham ido embora só na lista.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "cinquenta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 550 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Calma, respirei. Levei só o que a professora pediu.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "Calma",
+          "visual": {
+            "type": "statement",
+            "text": "Agora levo só o essencial"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "respirei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "mochila-pedras"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Na papelaria, lista sem calculadora comigo não passa. Você não vai acreditar.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "papelaria",
+          "visual": {
+            "type": "statement",
+            "text": "Lista na mão, e a conta"
+          }
+        },
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "Na papelaria, lista na mão"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
