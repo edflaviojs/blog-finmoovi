@@ -1,14 +1,5 @@
 {
   "dias": {
-    "2026-09-22": {
-      "groq|texto": 188972,
-      "Cloudflare Workers AI|visao": 37,
-      "cloudflare|texto": 127025,
-      "Cloudflare Workers AI|imagem": 26,
-      "together|voz": 445,
-      "cerebras|texto": 0,
-      "kie.ai|visao": 0
-    },
     "2026-09-23": {
       "groq|texto": 70384,
       "Cloudflare Workers AI|visao": 22,
@@ -1010,88 +1001,67 @@
       "kie.ai|visao": 0,
       "nvidia|texto": 0,
       "gemini|texto": 0
+    },
+    "2026-12-23": {
+      "groq|texto": 21346,
+      "groq|voz": 496,
+      "claude|texto": 61235,
+      "Groq|visao": 5735,
+      "cerebras|texto": 0,
+      "kie.ai|visao": 0,
+      "nvidia|texto": 0
     }
   },
   "relatorio": {
-    "dia": "2026-12-22",
+    "dia": "2026-12-23",
     "horas": 24,
-    "geradoEm": "2026-12-22T12:35:10.572Z",
+    "geradoEm": "2026-12-23T12:11:26.965Z",
     "linhas": [
       {
         "fornecedor": "groq",
         "tipo": "texto",
-        "chamadas": 139,
-        "recusas": 3,
-        "quanto": 54492,
+        "chamadas": 39,
+        "recusas": 0,
+        "quanto": 21346,
         "unidade": "fichas",
         "custo": null,
-        "salto": 2.224980605120248
+        "salto": 0.728039017925443
       },
       {
         "fornecedor": "groq",
         "tipo": "voz",
-        "chamadas": 80,
-        "recusas": 29,
-        "quanto": 3333,
+        "chamadas": 14,
+        "recusas": 0,
+        "quanto": 496,
         "unidade": "unidades",
         "custo": null,
-        "salto": 5.620573355817875
-      },
-      {
-        "fornecedor": "groq-20b",
-        "tipo": "texto",
-        "chamadas": 35,
-        "recusas": 0,
-        "quanto": 12447,
-        "unidade": "fichas",
-        "custo": null,
-        "salto": null
+        "salto": 0.5
       },
       {
         "fornecedor": "claude",
         "tipo": "texto",
-        "chamadas": 7,
+        "chamadas": 13,
         "recusas": 0,
-        "quanto": 38789,
+        "quanto": 61235,
         "unidade": "fichas",
         "custo": null,
-        "salto": 0.24979576441148874
+        "salto": 0.60410823761539
       },
       {
-        "fornecedor": "Cloudflare Workers AI",
+        "fornecedor": "Groq",
         "tipo": "visao",
-        "chamadas": 4,
-        "recusas": 0,
-        "quanto": 4,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": 0.5714285714285714
-      },
-      {
-        "fornecedor": "Cloudflare Workers AI",
-        "tipo": "imagem",
         "chamadas": 3,
         "recusas": 0,
-        "quanto": 3,
-        "unidade": "unidades",
+        "quanto": 5735,
+        "unidade": "fichas",
         "custo": null,
-        "salto": 0.8571428571428571
-      },
-      {
-        "fornecedor": "manus",
-        "tipo": "imagem",
-        "chamadas": 1,
-        "recusas": 0,
-        "quanto": 17,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": null
+        "salto": 1.000828934165176
       },
       {
         "fornecedor": "cerebras",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 16,
+        "recusas": 13,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1111,37 +1081,22 @@
         "fornecedor": "nvidia",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 55,
-        "quanto": 0,
-        "unidade": "unidades",
-        "custo": null,
-        "salto": null
-      },
-      {
-        "fornecedor": "gemini",
-        "tipo": "texto",
-        "chamadas": 0,
-        "recusas": 3,
+        "recusas": 20,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
         "salto": null
       }
     ],
-    "alarmes": [
-      "groq"
-    ],
+    "alarmes": [],
     "custoTotal": 0,
     "semPreco": [
       "groq",
-      "groq-20b",
       "claude",
-      "Cloudflare Workers AI",
-      "manus",
+      "Groq",
       "cerebras",
       "kie.ai",
-      "nvidia",
-      "gemini"
+      "nvidia"
     ],
     "saldo": {
       "saldo": -0.54,
@@ -1150,5 +1105,5 @@
     },
     "saldoMotivo": null
   },
-  "atualizadoEm": "2026-12-22T12:35:10.572Z"
+  "atualizadoEm": "2026-12-23T12:11:26.965Z"
 }
