@@ -1,0 +1,213 @@
+{
+  "slug": "kw-3-contas-que-deixam-r-2-500-em-aberto-sem-voce-perceber",
+  "term": "3 contas que deixam R$2.500 em aberto sem você perceber",
+  "category": "mindset",
+  "keyword": "perceber",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto *dinheiro tá em aberto* nas suas contas sem você perceber?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto dinheiro tá em aberto nas suas contas sem você perceber? São dois mil e quinhentos reais, em três contas que parecem pagas.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 2500,
+            "prefix": "R$"
+          }
+        },
+        {
+          "anchor": "parecem",
+          "visual": {
+            "type": "statement",
+            "text": "Parecem pagas. Não estão."
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "São a fatura do cartão, a parcela do empréstimo e um boleto que ficou pra depois. Ninguém faz por mal.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "fatura",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          }
+        },
+        {
+          "anchor": "parcela",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "boleto",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          }
+        },
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém faz por mal"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha só. Oitocentos reais no cartão, mil e duzentos no empréstimo, quinhentos no boleto. Dá dois mil e quinhentos, e o juro correndo.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "Oitocentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 800"
+          }
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 1.200"
+          }
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 500"
+          }
+        },
+        {
+          "anchor": "juro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei as três no FinMoovi e ele mostrou cada uma em vermelho, com o valor que faltava e o dia.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "joguei",
+          "visual": {
+            "type": "app",
+            "app": "cartoes",
+            "note": "Três contas em vermelho, com valor e data"
+          }
+        },
+        {
+          "anchor": "vermelho",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo em vermelho"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o que tá em aberto nas suas? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.8,
+      "shots": [
+        {
+          "anchor": "aberto",
+          "visual": {
+            "type": "statement",
+            "text": "Veja o que está aberto"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Fica em aberto aquilo que você deixou pra depois. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.2,
+      "shots": [
+        {
+          "anchor": "deixou",
+          "visual": {
+            "type": "statement",
+            "text": "O que fica pra depois, fica aberto"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que está em aberto nas suas contas",
+    "target": "app"
+  },
+  "totalDurationSec": 46.2
+}
