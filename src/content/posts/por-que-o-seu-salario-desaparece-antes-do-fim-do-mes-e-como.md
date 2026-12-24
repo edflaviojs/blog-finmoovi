@@ -3,6 +3,7 @@ title: "Por que o seu salário desaparece antes do fim do mês e como impedir is
 description: "Descubra como a categorização automática do FinMoovi devolve o controle das finanças e evita o sumiço do dinheiro no fim do mês."
 tickerHeadline: "O mistério do salário que evapora"
 image: "/images/posts/por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como.webp"
+imageAlt: "Casal sorridente analisando documentos financeiros em ambiente doméstico com plantas."
 category: "ferramentas"
 locale: "pt"
 tags: ["categorização automática","controle de gastos","finanças pessoais","app financeiro","relatório de despesas","organização financeira","categorizar gastos","relatórios","controle de despesas","visão financeira","finmoovi"]
