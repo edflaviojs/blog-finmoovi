@@ -1594,5 +1594,11 @@
     "gancho": "nao-vai-acreditar",
     "turno": "noite",
     "em": "2026-12-23T11:49:26.999Z"
+  },
+  {
+    "situacao": "plano-de-saude-subiu",
+    "gancho": "se-parar",
+    "turno": "manha",
+    "em": "2026-12-24T11:50:38.860Z"
   }
 ]

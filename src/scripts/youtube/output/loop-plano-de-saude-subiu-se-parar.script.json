@@ -1,0 +1,118 @@
+{
+  "slug": "loop-plano-de-saude-subiu-se-parar",
+  "formato": "loop16",
+  "term": "O plano de saúde que subiu",
+  "category": "vida",
+  "keyword": "PLANO",
+  "valor": "R$ 240",
+  "situacao": "plano-de-saude-subiu",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "bola-neve",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de abrir a carta? Comigo, mês passado.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "A carta do plano chegou"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Abri tarde. Eram duzentos e quarenta reais a mais.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "tarde",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 240 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, agora eu abro tudo antes da bola de neve.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "Olha",
+          "visual": {
+            "type": "statement",
+            "text": "Eu deixava rolar caladinho"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "agora",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Parei de abrir a carta, e o plano fez o resto.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "Parei",
+          "visual": {
+            "type": "statement",
+            "text": "Parei de abrir a carta"
+          }
+        },
+        {
+          "anchor": "abrir",
+          "visual": {
+            "type": "statement",
+            "text": "A carta do plano chegou"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
