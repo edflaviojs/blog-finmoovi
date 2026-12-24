@@ -6421,6 +6421,21 @@
     }
   },
   {
+    "file": "en-why-your-paycheck-vanishes-before-month-end-and-how-to-stop.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "en-withdrawal.md",
     "dir": "glossario",
     "severity": 0,
@@ -11147,6 +11162,21 @@
   },
   {
     "file": "es-por-que-sigues-olvidando-la-fecha-de-vencimiento-de-tus.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-por-que-tu-salario-desaparece-antes-de-fin-de-mes-y-como.md",
     "dir": "posts",
     "severity": 0,
     "issues": {
