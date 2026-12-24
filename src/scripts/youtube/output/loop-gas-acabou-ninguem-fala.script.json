@@ -1,0 +1,118 @@
+{
+  "slug": "loop-gas-acabou-ninguem-fala",
+  "formato": "loop16",
+  "term": "O gás que acabou",
+  "category": "vida",
+  "keyword": "GÁS",
+  "valor": "R$ 130",
+  "situacao": "gas-acabou",
+  "gancho": "ninguem-fala",
+  "ganchoFamilia": "ninguém fala",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "escorregao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Ninguém fala isso sobre gás, mas é real. Acabou no meu almoço.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "O gás acabou no almoço"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "Acabou",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Corri e paguei cento e trinta reais num botijão, com a panela esperando.",
+      "durationSec": 4.7,
+      "shots": [
+        {
+          "anchor": "Corri",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "paguei",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 130 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, o gás não avisa. Eu separo um pouquinho.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "avisa",
+          "visual": {
+            "type": "statement",
+            "text": "O gás não avisa"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "separo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escorregao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Gás acabando domingo, ninguém fala. Mas é real.",
+      "durationSec": 2.9,
+      "shots": [
+        {
+          "anchor": "acabando",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala, mas é real"
+          }
+        },
+        {
+          "anchor": "domingo",
+          "visual": {
+            "type": "statement",
+            "text": "O gás acabou no almoço"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

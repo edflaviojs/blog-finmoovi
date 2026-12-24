@@ -1600,5 +1600,11 @@
     "gancho": "se-parar",
     "turno": "manha",
     "em": "2026-12-24T11:50:38.860Z"
+  },
+  {
+    "situacao": "gas-acabou",
+    "gancho": "ninguem-fala",
+    "turno": "noite",
+    "em": "2026-12-24T11:53:25.832Z"
   }
 ]
