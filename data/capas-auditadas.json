@@ -6954,6 +6954,26 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-22"
+    },
+    "por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-2.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-24"
+    },
+    "por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-4.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-24"
+    },
+    "por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-6.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-24"
+    },
+    "por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-24"
     }
   },
   "corrigidas": {
@@ -7638,6 +7658,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1391,
-  "ultimaCorrida": "2026-12-23"
+  "totalAcervo": 1395,
+  "ultimaCorrida": "2026-12-24"
 }
