@@ -1,0 +1,220 @@
+{
+  "slug": "kw-finmoovi-technologia",
+  "term": "finmoovi technologia",
+  "category": "mindset",
+  "keyword": "finmoovi",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto do seu dinheiro *some todo mês sem você ver?*"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "fumaca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto do seu dinheiro some todo mês sem você ver? Eu somei o meu no FinMoovi e levei um susto.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "somei",
+          "visual": {
+            "type": "statement",
+            "text": "Somei tudo"
+          }
+        },
+        {
+          "anchor": "susto",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Susto porque eram coisinhas. Um streaming, um aplicativo de música, uma academia que ninguém vai. Cada uma parecia pequena.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "coisinhas",
+          "visual": {
+            "type": "statement",
+            "text": "Só coisinhas"
+          }
+        },
+        {
+          "anchor": "academia",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "pequena",
+          "visual": {
+            "type": "statement",
+            "text": "Parecia pouco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que pequena não era. Trinta, quarenta, vinte e cinco, e mais umas outras. Somando tudo, deu noventa e cinco reais todo mês saindo da minha conta.",
+      "durationSec": 10.4,
+      "shots": [
+        {
+          "anchor": "Trinta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 30"
+          }
+        },
+        {
+          "anchor": "quarenta",
+          "visual": {
+            "type": "number",
+            "text": "R$ 40"
+          }
+        },
+        {
+          "anchor": "vinte",
+          "visual": {
+            "type": "number",
+            "text": "R$ 25"
+          }
+        },
+        {
+          "anchor": "noventa",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 95,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu joguei essas cobranças no FinMoovi e ele mostrou todas juntas, em ordem, com a academia em primeiro lugar.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "cobranças",
+          "visual": {
+            "type": "app",
+            "app": "cartoes",
+            "note": "Cobranças recorrentes listadas juntas, em ordem"
+          }
+        },
+        {
+          "anchor": "academia",
+          "visual": {
+            "type": "icon",
+            "icon": "target"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver a lista da sua conta? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "statement",
+            "text": "Sua lista, sem surpresa"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "O dinheiro que some do seu bolso todo mês é o que você paga sem ver. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "some",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        },
+        {
+          "anchor": "paga",
+          "visual": {
+            "type": "statement",
+            "text": "Pagar sem ver"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja sua lista de cobranças no FinMoovi",
+    "target": "app"
+  },
+  "totalDurationSec": 47.3
+}
