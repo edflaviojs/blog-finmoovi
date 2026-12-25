@@ -1,0 +1,118 @@
+{
+  "slug": "loop-aniversario-do-filho-se-parar",
+  "formato": "loop16",
+  "term": "Aniversário do filho",
+  "category": "vida",
+  "keyword": "ANIVERSÁRIO",
+  "valor": "R$ 800",
+  "situacao": "aniversario-do-filho",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "bolha",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de contar a festa? Comigo foi sábado.",
+      "durationSec": 4.7,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "Parou de contar a festa?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Fechei a conta. Oitocentos reais só no bolo e salgado.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "Fechei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 800 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, estourou meu mês. Hoje conto antes de prometer.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "estourou",
+          "visual": {
+            "type": "statement",
+            "text": "A festa estourou meu mês"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "conto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bolha"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Se você parar de contar a festa, o mês estoura.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "statement",
+            "text": "Parou de contar? Estoura."
+          }
+        },
+        {
+          "anchor": "contar",
+          "visual": {
+            "type": "statement",
+            "text": "Parou de contar a festa?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
