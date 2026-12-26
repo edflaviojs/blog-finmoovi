@@ -1,0 +1,118 @@
+{
+  "slug": "loop-dividir-sem-brigar-faca-isso",
+  "formato": "loop16",
+  "term": "Dividir as contas sem brigar",
+  "category": "vida",
+  "keyword": "CASAL",
+  "valor": "R$ 3.200",
+  "situacao": "dividir-sem-brigar",
+  "gancho": "faca-isso",
+  "ganchoFamilia": "faça isso",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "gangorra",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você quer parar de brigar por conta, FAÇA ISSO.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "statement",
+            "text": "Domingo, briga de novo"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "brigar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Comigo eram três mil e duzentos reais de contas, e cada um jurava pagar mais.",
+      "durationSec": 5.3,
+      "shots": [
+        {
+          "anchor": "Comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 3.200 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Percebi. A gente não anotava nada. Agora eu anoto na hora.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "Percebi",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém tinha anotado"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "anotava",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "gangorra"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Quer parar de brigar por conta? Anota.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "statement",
+            "text": "Anotar acabou a briga"
+          }
+        },
+        {
+          "anchor": "brigar",
+          "visual": {
+            "type": "statement",
+            "text": "Domingo, briga de novo"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

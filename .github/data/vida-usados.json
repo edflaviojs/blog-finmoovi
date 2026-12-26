@@ -1618,5 +1618,11 @@
     "gancho": "se-parar",
     "turno": "noite",
     "em": "2026-12-25T11:45:46.646Z"
+  },
+  {
+    "situacao": "dividir-sem-brigar",
+    "gancho": "faca-isso",
+    "turno": "manha",
+    "em": "2026-12-26T11:12:53.939Z"
   }
 ]
