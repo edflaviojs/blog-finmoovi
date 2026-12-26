@@ -1,0 +1,118 @@
+{
+  "slug": "loop-delivery-de-sexta-faca-isso",
+  "formato": "loop16",
+  "term": "O delivery de toda sexta",
+  "category": "vida",
+  "keyword": "DELIVERY",
+  "valor": "R$ 320",
+  "situacao": "delivery-de-sexta",
+  "gancho": "faca-isso",
+  "ganchoFamilia": "faça isso",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você quer fechar o mês, FAÇA ISSO. Olhe sua sexta.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "fechar",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe a sua sexta"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "sexta",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Somei no meu aplicativo. Trezentos e vinte reais se foram só em jantar.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "Somei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "aplicativo",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 320 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Eu não tava com fome, tava cansado. Agora cozinho.",
+      "durationSec": 3.18,
+      "shots": [
+        {
+          "anchor": "cansado",
+          "visual": {
+            "type": "statement",
+            "text": "Era cansaço, não fome"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "cozinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então, se você quer fechar o mês, olhe sua sexta.",
+      "durationSec": 3.53,
+      "shots": [
+        {
+          "anchor": "fechar",
+          "visual": {
+            "type": "statement",
+            "text": "Feche o mês pela sexta"
+          }
+        },
+        {
+          "anchor": "sexta",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe a sua sexta"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

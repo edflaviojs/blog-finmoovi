@@ -1624,5 +1624,11 @@
     "gancho": "faca-isso",
     "turno": "manha",
     "em": "2026-12-26T11:12:53.939Z"
+  },
+  {
+    "situacao": "delivery-de-sexta",
+    "gancho": "faca-isso",
+    "turno": "noite",
+    "em": "2026-12-26T11:15:46.849Z"
   }
 ]
