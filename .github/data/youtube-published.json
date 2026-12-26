@@ -2807,5 +2807,12 @@
     "title": "YIELD: quanto seu dinheiro rende em 1 minuto",
     "formato": "short50",
     "publishAt": "2026-12-27T15:00:00.000Z"
+  },
+  "loop-gas-acabou-ninguem-fala": {
+    "videoId": "58A_6jsygPk",
+    "uploadedAt": "2026-12-26T22:23:18.151Z",
+    "title": "GÁS: R$ 130 no domingo sem avisar",
+    "formato": "loop16",
+    "publishAt": "2026-12-27T21:40:00.000Z"
   }
 }
