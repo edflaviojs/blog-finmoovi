@@ -5523,8 +5523,39 @@
           "titulo": "Bônus: ações para 2027"
         }
       ]
+    },
+    {
+      "videoId": "OoP26kZCxBQ",
+      "title": "Como investir em dólar: Proteja seu patrimônio da desvalorização do Real",
+      "channel": "Sofia Abreu - Sereno Capital",
+      "duracaoSeg": 674,
+      "idioma": "pt",
+      "viewsPerDay": 596,
+      "vistoEm": "2026-12-26",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O cenário atual da alta do dólar"
+        },
+        {
+          "seg": 65,
+          "titulo": "O perigo de movimentos bruscos na carteira"
+        },
+        {
+          "seg": 188,
+          "titulo": "Motivos para investir em moeda forte"
+        },
+        {
+          "seg": 296,
+          "titulo": "Rota 1: Investindo em dólar via Brasil"
+        },
+        {
+          "seg": 554,
+          "titulo": "Rota 2: Investindo diretamente no exterior"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-25T11:15:14.156Z",
-  "total": 97
+  "atualizadoEm": "2026-12-26T10:44:29.210Z",
+  "total": 98
 }
