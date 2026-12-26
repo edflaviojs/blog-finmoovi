@@ -1,0 +1,236 @@
+{
+  "slug": "zona-franca",
+  "term": "zona franca",
+  "category": "basico",
+  "keyword": "franca",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você já se perguntou por que o mesmo *celular é mais barato* na zona franca?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "balanca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você já se perguntou por que o mesmo celular é mais barato na zona franca? Lá, parte do imposto não é cobrada. Na loja da sua rua, é.",
+      "durationSec": 10.8,
+      "shots": [
+        {
+          "anchor": "celular",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "zona",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "imposto",
+          "visual": {
+            "type": "statement",
+            "text": "Imposto fora do preço"
+          }
+        },
+        {
+          "anchor": "loja",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Zona franca é um cantinho do país onde a empresa paga menos imposto. Aí sobra no preço.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "cantinho",
+          "visual": {
+            "type": "statement",
+            "text": "Um cantinho com desconto"
+          }
+        },
+        {
+          "anchor": "menos",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "sobra",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Sabe aquele aparelho de oitocentos reais? Lá ele sai por seiscentos. Duzentos reais que você nem viu ir embora.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "oitocentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 800"
+          }
+        },
+        {
+          "anchor": "seiscentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 600"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "Duzentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 200,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "embora",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu botei esse aparelho no FinMoovi e ele separou numa linha chamada eletrônicos, bem maior que as outras.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "botei",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "FinMoovi",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Linha de eletrônicos bem maior que as outras categorias"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "maior",
+          "visual": {
+            "type": "statement",
+            "text": "Eletrônicos pesam mais"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Quer",
+          "visual": {
+            "type": "statement",
+            "text": "Quer ver o seu?"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "O celular custa menos porque o imposto fica de fora. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "custa",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          }
+        },
+        {
+          "anchor": "imposto",
+          "visual": {
+            "type": "statement",
+            "text": "Imposto fica de fora"
+          }
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          }
+        },
+        {
+          "anchor": "outros",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, perde"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja para onde vai o seu dinheiro",
+    "target": "app"
+  },
+  "totalDurationSec": 41.8
+}
