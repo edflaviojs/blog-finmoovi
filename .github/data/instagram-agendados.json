@@ -45941,5 +45941,114 @@
         "publicaEmBR": "27/12 às 14h31"
       }
     }
+  },
+  "kw-por-que-e-importante-economizar-energia-eletrica": {
+    "midias": {
+      "video": {
+        "id": "693b581b-8523-4757-99fb-b5b082bd3488",
+        "name": "G7Bqdm9giT.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/G7Bqdm9giT.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "3a88b189-3e5f-4674-9342-737f2b23f013",
+        "name": "itKpn70h24.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/itKpn70h24.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "1db29994-0ec0-44c0-a525-ad043d062de8",
+        "name": "dtlxHhdnLL.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/dtlxHhdnLL.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-26T22:00:00.000Z",
+    "publicaEmBR": "26/12 às 19h00",
+    "agendadoEm": "2026-12-26T19:26:39.064Z",
+    "atualizadoEm": "2026-12-26T19:26:45.947Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmy4t8wn901sarocy2nk5fzlp",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-26T22:00:00.000Z",
+        "publicaEmBR": "26/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 724,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmy4t8x8301sbrocyaw0ya8oa",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-26T22:12:00.000Z",
+        "publicaEmBR": "26/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 274,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmy4t8ydf01scrocy77blalyu",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-26T22:26:00.000Z",
+        "publicaEmBR": "26/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 495,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmy4t8z6z01sdrocywf18i9ls",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-26T22:43:00.000Z",
+        "publicaEmBR": "26/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 497,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmy4t8ztl01serocy9037d717",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-26T22:58:00.000Z",
+        "publicaEmBR": "26/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 135,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmy4t90p501sfrocy0jlcpfpy",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-26T23:31:00.000Z",
+        "publicaEmBR": "26/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 466,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmy4t918t01sgrocy129acttv",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-26T23:47:00.000Z",
+        "publicaEmBR": "26/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 93,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmy4t91ky01shrocyv1gawn9m",
+        "tipo": "capa",
+        "publicaEm": "2026-12-26T22:05:00.000Z",
+        "publicaEmBR": "26/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmy4t923u01sirocy9atric72",
+        "tipo": "capa",
+        "publicaEm": "2026-12-26T22:31:00.000Z",
+        "publicaEmBR": "26/12 às 19h31"
+      }
+    }
   }
 }
