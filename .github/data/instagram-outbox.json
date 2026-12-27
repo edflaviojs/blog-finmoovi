@@ -58,5 +58,11 @@
     "runId": "51954558423",
     "producedAt": "2026-12-26T13:34:52.856Z",
     "artifact": "short-zona-franca"
+  },
+  {
+    "fileSlug": "categoria-de-despesas-empresa",
+    "runId": "52117371994",
+    "producedAt": "2026-12-27T13:48:24.120Z",
+    "artifact": "short-categoria-de-despesas-empresa"
   }
 ]
