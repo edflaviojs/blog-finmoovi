@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-26T14:42:53.459Z
+Gerado em: 2026-12-27T15:13:32.971Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **474/1262** URLs indexadas
-- **313** não indexadas
-- **475** com erro na inspeção
-- **227** página(s) de conteúdo fora do índice há ≥7 dias
+- **781/1262** URLs indexadas
+- **481** não indexadas
+- **0** com erro na inspeção
+- **362** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,7 +16,8 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 312
+- Crawled - currently not indexed: 478
+- Discovered - currently not indexed: 2
 - URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
@@ -47,6 +48,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/como-reduzir-gastos-fixos-mensais-de-forma-eficaz/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/como-transformar-a-bagunca-das-contas-em-controle-visual-em/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em/` — Crawled - currently not indexed (desde 2026-11-15)
+- `https://blog.finmoovi.com/posts/como-transformar-o-caos-financeiro-em-controle-com-a-tecnica/` — Crawled - currently not indexed (desde 2026-12-20)
 - `https://blog.finmoovi.com/posts/como-usar-credito-sem-sufocar-seu-orcamento-5-passos/` — Crawled - currently not indexed (desde 2026-10-20)
 - `https://blog.finmoovi.com/posts/consorcio-vs-financiamento-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-16)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-1-julho-2026/` — Crawled - currently not indexed (desde 2026-11-07)
@@ -68,6 +70,5 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/evite-compras-por-impulso/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/posts/fundos-imobiliarios-para-iniciantes-guia-completo/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-julho-2026/` — Crawled - currently not indexed (desde 2026-11-14)
+- `https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-junho-2026/` — Crawled - currently not indexed (desde 2026-12-20)
 - `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
-- `https://blog.finmoovi.com/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026/` — Crawled - currently not indexed (desde 2026-11-01)
-- `https://blog.finmoovi.com/posts/migrando-da-planilha-para-um-app-financeiro/` — Crawled - currently not indexed (desde 2026-11-01)
