@@ -46268,5 +46268,114 @@
         "publicaEmBR": "28/12 às 14h31"
       }
     }
+  },
+  "kw-como-usar-planilha-de-fluxo-de-caixa-pra-evitar-3-erros-fata": {
+    "midias": {
+      "video": {
+        "id": "013aae06-f655-4907-beff-69a7cf2390d7",
+        "name": "ZZ1D6UEaJk.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/ZZ1D6UEaJk.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": {
+        "id": "d1369601-8da4-49a2-a921-3b1f626ad443",
+        "name": "XmntXGtfWW.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/XmntXGtfWW.jpeg",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capaLarga": {
+        "id": "9f057679-4ba4-493c-9da5-c05836982deb",
+        "name": "2lAqk5LwR7.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/2lAqk5LwR7.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-27T22:00:00.000Z",
+    "publicaEmBR": "27/12 às 19h00",
+    "agendadoEm": "2026-12-27T19:50:39.737Z",
+    "atualizadoEm": "2026-12-27T19:50:47.698Z",
+    "redes": {
+      "instagram": {
+        "postId": "cmy69jmvc01t8rocytd760qz8",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-27T22:00:00.000Z",
+        "publicaEmBR": "27/12 às 19h00",
+        "midia": "o vídeo",
+        "caracteres": 734,
+        "limite": 2200
+      },
+      "zernio-tiktok": {
+        "postId": "cmy69jnif01t9rocycfnz55pv",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-27T22:12:00.000Z",
+        "publicaEmBR": "27/12 às 19h12",
+        "midia": "o vídeo",
+        "caracteres": 268,
+        "limite": 2200
+      },
+      "facebook": {
+        "postId": "cmy69joa401tarocyi5axrjv8",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-27T22:26:00.000Z",
+        "publicaEmBR": "27/12 às 19h26",
+        "midia": "o vídeo",
+        "caracteres": 505,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmy69jp1001tbrocywi1qig34",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-27T22:43:00.000Z",
+        "publicaEmBR": "27/12 às 19h43",
+        "midia": "o vídeo",
+        "caracteres": 507,
+        "limite": 3000
+      },
+      "threads": {
+        "postId": "cmy69jq9j01tcrocyo2b1lu11",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-27T22:58:00.000Z",
+        "publicaEmBR": "27/12 às 19h58",
+        "midia": "o vídeo",
+        "caracteres": 131,
+        "limite": 500
+      },
+      "pinterest": {
+        "postId": "cmy69jrq101tdrocybax6esrf",
+        "canal": "finmoovi",
+        "publicaEm": "2026-12-27T23:31:00.000Z",
+        "publicaEmBR": "27/12 às 20h31",
+        "midia": "vídeo primeiro, capa depois: a ordem que o Pinterest exige",
+        "caracteres": 462,
+        "limite": 500
+      },
+      "bluesky": {
+        "postId": "cmy69js9901terocybu5gl2vx",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-27T23:47:00.000Z",
+        "publicaEmBR": "27/12 às 20h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 89,
+        "limite": 300
+      },
+      "instagram-story": {
+        "postId": "cmy69jsvc01tfrocyyqm7rw8k",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-27T22:05:00.000Z",
+        "publicaEmBR": "27/12 às 19h05"
+      },
+      "facebook-story": {
+        "postId": "cmy69jt5l01tgrocyxyvl8i79",
+        "tipo": "vídeo",
+        "publicaEm": "2026-12-27T22:31:00.000Z",
+        "publicaEmBR": "27/12 às 19h31"
+      }
+    }
   }
 }
