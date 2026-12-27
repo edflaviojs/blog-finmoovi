@@ -1,0 +1,118 @@
+{
+  "slug": "loop-presente-de-natal-e-serio-que",
+  "formato": "loop16",
+  "term": "O presente de Natal",
+  "category": "vida",
+  "keyword": "NATAL",
+  "valor": "R$ 1.100",
+  "situacao": "presente-de-natal",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "fumaca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando de presente de Natal?",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do Natal"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Fiz a lista da família e mil e cem reais viraram fumaça comigo.",
+      "durationSec": 4.7,
+      "shots": [
+        {
+          "anchor": "lista",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "família",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.100 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Agora eu anoto tudo antes, aqui em casa.",
+      "durationSec": 2.9,
+      "shots": [
+        {
+          "anchor": "anoto",
+          "visual": {
+            "type": "statement",
+            "text": "Agora eu anoto antes"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "anoto",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "fumaca"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Ninguém fala, mas o Natal chega e o presente leva tudo.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "O presente leva tudo"
+          }
+        },
+        {
+          "anchor": "Natal",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém fala do Natal"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
