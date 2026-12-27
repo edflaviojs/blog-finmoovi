@@ -1,0 +1,222 @@
+{
+  "slug": "categoria-de-despesas-empresa",
+  "term": "categoria de despesas empresa",
+  "category": "basico",
+  "keyword": "empresa",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe pra *onde foi o dinheiro* da sua empresa no fim do mês?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "buraco",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe pra onde foi o dinheiro da sua empresa no fim do mês? Eu fechei o caixa e faltavam dois mil reais.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "onde",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "caixa",
+          "visual": {
+            "type": "statement",
+            "text": "Caixa fechado. Faltou."
+          }
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "number",
+            "text": "- R$ 2.000"
+          },
+          "sfx": "alert"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Foi o café do escritório, o anúncio no celular, o programa que renova sozinho. Tudo misturado na mesma lista.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "café",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          }
+        },
+        {
+          "anchor": "programa",
+          "visual": {
+            "type": "icon",
+            "icon": "clock"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "misturado",
+          "visual": {
+            "type": "list",
+            "text": "Café · Anúncio · Programas"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Aí eu separei em gavetas. Só o anúncio e os programas somavam novecentos reais. Eu nunca tinha somado.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "gavetas",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "programas",
+          "visual": {
+            "type": "statement",
+            "text": "Anúncio + programas"
+          }
+        },
+        {
+          "anchor": "novecentos",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 900,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "nunca",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Joguei tudo no FinMoovi e ele agrupou por categoria. Marketing ficou em primeiro lugar, com seiscentos reais.",
+      "durationSec": 6.5,
+      "shots": [
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Despesas agrupadas por categoria"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "primeiro",
+          "visual": {
+            "type": "statement",
+            "text": "Marketing lidera"
+          }
+        },
+        {
+          "anchor": "seiscentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 600"
+          },
+          "sfx": "coin"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver as gavetas da sua empresa? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5,
+      "shots": [
+        {
+          "anchor": "gavetas",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "O dinheiro da empresa foi pra onde você nunca separou numa gaveta. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "onde",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "buraco"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "gaveta",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja as gavetas da sua empresa",
+    "target": "app"
+  },
+  "totalDurationSec": 41.8
+}
