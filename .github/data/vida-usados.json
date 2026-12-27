@@ -1630,5 +1630,11 @@
     "gancho": "faca-isso",
     "turno": "noite",
     "em": "2026-12-26T11:15:46.849Z"
+  },
+  {
+    "situacao": "vender-o-parado",
+    "gancho": "ta-perdendo",
+    "turno": "manha",
+    "em": "2026-12-27T11:20:30.031Z"
   }
 ]

@@ -1,0 +1,118 @@
+{
+  "slug": "loop-vender-o-parado-ta-perdendo",
+  "formato": "loop16",
+  "term": "Vender o que está parado",
+  "category": "vida",
+  "keyword": "VENDER",
+  "valor": "R$ 700",
+  "situacao": "vender-o-parado",
+  "gancho": "ta-perdendo",
+  "ganchoFamilia": "tá perdendo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "semente",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Se você ainda guarda tralha, tá perdendo dinheiro. Olha minha garagem.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "guarda",
+          "visual": {
+            "type": "statement",
+            "text": "Garagem cheia, grana parada"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "tralha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Vendi o que ninguém usava. Setecentos reais na mão.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "Vendi",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 700 só vendendo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Sabe a bicicleta velha? Virou o mercado das crianças.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "bicicleta",
+          "visual": {
+            "type": "statement",
+            "text": "Bicicleta velha: mercado"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "velha",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "semente"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje minha garagem tá vazia, e dinheiro parado ali, nunca mais.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "garagem",
+          "visual": {
+            "type": "statement",
+            "text": "Garagem vazia, nada parado"
+          }
+        },
+        {
+          "anchor": "vazia",
+          "visual": {
+            "type": "statement",
+            "text": "Garagem cheia, grana parada"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
