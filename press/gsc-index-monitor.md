@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-27T15:13:32.971Z
+Gerado em: 2026-12-28T18:34:08.174Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **781/1262** URLs indexadas
-- **481** não indexadas
+- **721/1262** URLs indexadas
+- **541** não indexadas
 - **0** com erro na inspeção
-- **362** página(s) de conteúdo fora do índice há ≥7 dias
+- **382** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,7 +16,7 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 478
+- Crawled - currently not indexed: 538
 - Discovered - currently not indexed: 2
 - URL is unknown to Google: 1
 
@@ -38,6 +38,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/7-melhores-apps-de-controle-financeiro-2026-guia-completo/` — Crawled - currently not indexed (desde 2026-11-07)
 - `https://blog.finmoovi.com/posts/cansado-de-anotar-cada-gasto-a-mao-e-perder-a-nocao-do-seu/` — Crawled - currently not indexed (desde 2026-11-16)
 - `https://blog.finmoovi.com/posts/cashback-inteligente/` — Crawled - currently not indexed (desde 2026-11-14)
+- `https://blog.finmoovi.com/posts/como-cortar-a-conta-de-luz-e-ganhar-tranquilidade/` — Crawled - currently not indexed (desde 2026-12-21)
 - `https://blog.finmoovi.com/posts/como-criar-orcamento-pessoal/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/como-economizar-no-supermercado-em-2026-dicas-reais/` — Crawled - currently not indexed (desde 2026-10-27)
 - `https://blog.finmoovi.com/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto/` — Crawled - currently not indexed (desde 2026-11-08)
@@ -58,17 +59,16 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cotacoes-semana-3-junho-2026/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-maio-2026/` — Crawled - currently not indexed (desde 2026-10-27)
 - `https://blog.finmoovi.com/posts/dia-dos-pais-planeje-gastos-sem-apertar-o-orcamento/` — Crawled - currently not indexed (desde 2026-11-08)
+- `https://blog.finmoovi.com/posts/dicas-para-controlar-gastos-no-cartao-de-credito/` — Crawled - currently not indexed (desde 2026-12-21)
 - `https://blog.finmoovi.com/posts/diferenca-entre-investir-e-poupar/` — Crawled - currently not indexed (desde 2026-10-25)
 - `https://blog.finmoovi.com/posts/domine-seus-gastos-guia-pratico-de-controle-financeiro-para/` — Crawled - currently not indexed (desde 2026-12-18)
 - `https://blog.finmoovi.com/posts/economizar-nas-compras-do-supermercado/` — Crawled - currently not indexed (desde 2026-10-31)
 - `https://blog.finmoovi.com/posts/economize-na-conta-de-energia/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/posts/economize-na-conta-do-mercado/` — Crawled - currently not indexed (desde 2026-10-29)
+- `https://blog.finmoovi.com/posts/economize-nas-ferias/` — Crawled - currently not indexed (desde 2026-12-21)
 - `https://blog.finmoovi.com/posts/educacao-financeira-para-criancas/` — Crawled - currently not indexed (desde 2026-11-06)
 - `https://blog.finmoovi.com/posts/entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-12-15)
 - `https://blog.finmoovi.com/posts/estrategias-simples-para-economizar-no-dia-a-dia-em-2026/` — Crawled - currently not indexed (desde 2026-11-12)
 - `https://blog.finmoovi.com/posts/etfs-o-que-sao-e-como-investir-de-forma-simples-e-rentavel/` — Crawled - currently not indexed (desde 2026-11-07)
 - `https://blog.finmoovi.com/posts/evite-compras-por-impulso/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/posts/fundos-imobiliarios-para-iniciantes-guia-completo/` — Crawled - currently not indexed (desde 2026-10-29)
-- `https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-julho-2026/` — Crawled - currently not indexed (desde 2026-11-14)
-- `https://blog.finmoovi.com/posts/indice-finmoovi-custo-de-vida-junho-2026/` — Crawled - currently not indexed (desde 2026-12-20)
-- `https://blog.finmoovi.com/posts/investimentos-para-o-segundo-semestre-estrategias-praticas/` — Crawled - currently not indexed (desde 2026-08-07)
