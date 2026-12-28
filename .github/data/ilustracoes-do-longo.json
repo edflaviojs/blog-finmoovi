@@ -469,6 +469,32 @@
         "cena": "61",
         "figura": "domino"
       }
+    ],
+    "liberdade-financeira-como-calcular": [
+      {
+        "cena": "4",
+        "figura": "bola-neve"
+      },
+      {
+        "cena": "17",
+        "figura": "ralo"
+      },
+      {
+        "cena": "21",
+        "figura": "fumaca"
+      },
+      {
+        "cena": "25",
+        "figura": "buraco"
+      },
+      {
+        "cena": "37",
+        "figura": "ampulheta"
+      },
+      {
+        "cena": "66",
+        "figura": "domino"
+      }
     ]
   }
 }

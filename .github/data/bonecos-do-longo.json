@@ -792,6 +792,72 @@
         "cena": "66",
         "boneco": "suspiro-alivio"
       }
+    ],
+    "liberdade-financeira-como-calcular": [
+      {
+        "cena": "2",
+        "boneco": "pensando"
+      },
+      {
+        "cena": "3",
+        "boneco": "contar-moedas"
+      },
+      {
+        "cena": "14",
+        "boneco": "susto"
+      },
+      {
+        "cena": "16",
+        "boneco": "ombros"
+      },
+      {
+        "cena": "19",
+        "boneco": "correr"
+      },
+      {
+        "cena": "22",
+        "boneco": "relogio"
+      },
+      {
+        "cena": "24",
+        "boneco": "bracos-cruzados"
+      },
+      {
+        "cena": "30",
+        "boneco": "puxar-cabelo"
+      },
+      {
+        "cena": "34",
+        "boneco": "bocejar"
+      },
+      {
+        "cena": "36",
+        "boneco": "bolsos-vazios"
+      },
+      {
+        "cena": "41",
+        "boneco": "pesadelo-dividas"
+      },
+      {
+        "cena": "43",
+        "boneco": "apontar"
+      },
+      {
+        "cena": "47",
+        "boneco": "facepalm"
+      },
+      {
+        "cena": "50",
+        "boneco": "ideia"
+      },
+      {
+        "cena": "63",
+        "boneco": "super-heroi"
+      },
+      {
+        "cena": "67",
+        "boneco": "proteger"
+      }
     ]
   }
 }

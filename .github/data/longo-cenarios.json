@@ -291,6 +291,22 @@
       "cena": "o churrasco de fim de semana que junta a família toda",
       "promessa": "Você deixa de juntar dois mil e quatrocentos reais por ano por causa de um churrasco por mês, e eu vou te provar isso.",
       "em": "2026-12-21"
+    },
+    {
+      "slug": "liberdade-financeira-como-calcular",
+      "cenarios": [
+        "o domingo",
+        "a conta de luz",
+        "o mercado",
+        "o aluguel",
+        "a viagem"
+      ],
+      "fio": "fumaca",
+      "elenco": "um casal recém-casado, a juntar duas vidas financeiras numa só",
+      "funcaoDoApp": "compras",
+      "cena": "o almoço fora, todo dia útil, sem ninguém somar",
+      "promessa": "Almoçar fora todo dia útil custa a um casal dezoito mil quatrocentos e oitenta reais por ano, e eu vou te provar isso.",
+      "em": "2026-12-28"
     }
   ]
 }
