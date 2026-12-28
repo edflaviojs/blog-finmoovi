@@ -308,26 +308,16 @@
       "currency": 4,
       "brInstitutions": [],
       "brProducts": [
-        "CDB",
-        "Selic"
+        "CDB"
       ],
-      "geoRefs": [
-        "no Brasil",
-        "brasileiros",
-        "brasileiro",
-        "brasileiras"
-      ],
+      "geoRefs": [],
       "ptWordsCount": 0,
       "brBrands": [],
       "brAcronyms": [
         "IPCA"
       ],
       "ptLeftovers": [
-        "ações",
-        "poupança",
-        "reais",
-        "investimentos",
-        "valor"
+        "reais"
       ]
     }
   },
