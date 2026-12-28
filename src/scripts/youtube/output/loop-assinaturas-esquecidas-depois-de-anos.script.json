@@ -1,0 +1,118 @@
+{
+  "slug": "loop-assinaturas-esquecidas-depois-de-anos",
+  "formato": "loop16",
+  "term": "As assinaturas que ninguém cancela",
+  "category": "vida",
+  "keyword": "ASSINATURA",
+  "valor": "R$ 95",
+  "situacao": "assinaturas-esquecidas",
+  "gancho": "depois-de-anos",
+  "ganchoFamilia": "depois de anos",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Depois de anos tentando, descobri isso. Comigo foi no mês passado.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Abri a fatura e travei"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "descobri",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Quando vi, noventa e cinco reais tinham ido embora com assinatura que ninguém abria.",
+      "durationSec": 4.95,
+      "shots": [
+        {
+          "anchor": "noventa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 95 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Cancelei tudo na hora, pelo meu celular.",
+      "durationSec": 2.47,
+      "shots": [
+        {
+          "anchor": "Cancelei",
+          "visual": {
+            "type": "statement",
+            "text": "Cancelei tudo na hora"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "celular",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Agora eu olho a fatura. Depois de anos tentando, descobri isso.",
+      "durationSec": 3.89,
+      "shots": [
+        {
+          "anchor": "fatura",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe a fatura de perto"
+          }
+        },
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Abri a fatura e travei"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

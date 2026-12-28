@@ -1648,5 +1648,11 @@
     "gancho": "depois-de-anos",
     "turno": "manha",
     "em": "2026-12-28T13:33:34.290Z"
+  },
+  {
+    "situacao": "assinaturas-esquecidas",
+    "gancho": "depois-de-anos",
+    "turno": "noite",
+    "em": "2026-12-28T13:37:46.447Z"
   }
 ]
