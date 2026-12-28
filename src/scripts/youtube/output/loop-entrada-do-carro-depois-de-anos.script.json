@@ -1,0 +1,118 @@
+{
+  "slug": "loop-entrada-do-carro-depois-de-anos",
+  "formato": "loop16",
+  "term": "Juntar a entrada do carro",
+  "category": "vida",
+  "keyword": "CARRO",
+  "valor": "R$ 8.000",
+  "situacao": "entrada-do-carro",
+  "gancho": "depois-de-anos",
+  "ganchoFamilia": "depois de anos",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Depois de anos tentando, descobri isso. Eu, olhando o carro usado.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando o carro"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "descobri",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O vendedor pediu oito mil reais de entrada. Eu fiquei calado.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "vendedor",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "pediu",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 8.000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Então a gente guardou um pouquinho, um degrauzinho de cada vez.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "guardou",
+          "visual": {
+            "type": "statement",
+            "text": "Um degrau de cada vez"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "pouquinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje olho o carro. Anos tentando, e descobri isso.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "carro",
+          "visual": {
+            "type": "statement",
+            "text": "Descobri isso"
+          }
+        },
+        {
+          "anchor": "tentando",
+          "visual": {
+            "type": "statement",
+            "text": "Anos tentando o carro"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
