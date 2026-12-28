@@ -551,6 +551,31 @@
       "propostoEm": "2026-12-13T18:41:12.599Z",
       "publicadoEm": "2026-12-22T01:11:28.445Z",
       "videoId": "yOE4q3wieE4"
+    },
+    {
+      "slug": "liberdade-financeira-como-calcular",
+      "titulo": "Liberdade financeira como calcular o seu número sem largar o emprego",
+      "tema": "Como calcular o número da sua liberdade financeira com uma conta simples de gastos mensais",
+      "angulo": "A dor é achar que liberdade financeira é coisa de quem ganha muito e que ninguém explica o caminho direito. O vídeo mostra a conta feita: quem gasta R$ 3.500 por mês precisa de cerca de R$ 700 mil investidos rendendo 0,5% ao mês, e também quanto guardar por mês (R$ 500, R$ 800) para chegar lá e em quantos anos. No fim, a pessoa sai com o próprio número calculado e um primeiro passo que cabe no orçamento dela.",
+      "glossario": "educacao-financeira",
+      "palavrasChave": [
+        "liberdade financeira",
+        "como calcular liberdade financeira",
+        "quanto preciso para viver de renda",
+        "independência financeira passo a passo",
+        "renda passiva com pouco dinheiro"
+      ],
+      "estado": "proposto",
+      "viralRef": {
+        "videoId": "8PGUTKP8WuI",
+        "title": "Liberdade financeira não é difícil. Só te explicaram errado.",
+        "views": 352315,
+        "viewsPerDay": 14335,
+        "estrutura": [
+          "título afirmativo simples, sem número nem pergunta"
+        ]
+      },
+      "propostoEm": "2026-12-27T10:50:39.999Z"
     }
   ]
 }
