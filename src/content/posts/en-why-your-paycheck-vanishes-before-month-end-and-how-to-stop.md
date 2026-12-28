@@ -25,11 +25,11 @@ You get your paycheck, pay the rent, fill up the car, grab a quick snack, and wh
 
 Imagine Maria, who earns roughly a minimum‑wage salary plus an occasional bonus. On day 1 she deposits the payment, pays rent (about one‑third of her income), and still needs to put gas in the car to get to work. In the afternoon she decides to buy a coffee and a sandwich, spending the price of a snack per day. By the end of the week an electricity bill higher than usual shows up, and on top of that she has a streaming subscription she barely uses.
 
-When the calendar flips to the last day, Maria opens her bank statement and sees an almost‑zero balance. She tries to recall each expense, but memory fails. Guilt, anxiety, and the feeling of being “in the red” without knowing why become a monthly loop. According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected debt.
+When the calendar flips to the last day, Maria opens her bank statement and sees an almost‑zero balance. She tries to recall each [expense](/en/glossario/en-expense), but memory fails. Guilt, anxiety, and the feeling of being “in the red” without knowing why become a monthly loop. According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected [debt](/en/glossario/en-debt).
 
 ## How FinMoovi’s automatic categorization breaks the cycle  
 
-This is where FinMoovi’s star feature shines: **automatic categorization**. The app uses artificial intelligence to recognize, from a photo of a receipt or a voice command, the nature of the expense and instantly places it into predefined categories — housing, transport, food, entertainment, etc. No spreadsheets, no manual entry, no constant internet; everything works offline and syncs when you’re online.
+This is where FinMoovi’s star feature shines: **[automatic categorization](/en/posts/en-automatic-expense-categorization-with-ai-keep-your-finances)**. The app uses artificial intelligence to recognize, from a photo of a receipt or a voice command, the nature of the expense and instantly places it into predefined categories — housing, transport, food, entertainment, etc. No spreadsheets, no manual entry, no constant internet; everything works offline and syncs when you’re online.
 
 ![How automatic categorization breaks the cycle](/images/posts/por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-2.webp)
 
@@ -38,14 +38,14 @@ This is where FinMoovi’s star feature shines: **automatic categorization**. Th
 1. **Capture the receipt** – When you pay rent, snap a photo of the invoice or say “March rent”. FinMoovi reads the document and links the amount.  
 2. **Confirm the category** – In less than two seconds the app suggests “Housing”. Tap to confirm, or adjust with a single tap if needed.  
 3. **Repeat for other expenses** – Every grocery run, every fuel stop, every snack gets a quick record.  
-4. **Open the report** – At month‑end, go to the “Overview” tab. The app generates a pie chart and a list of categories with totals, all powered by AI.  
+4. **Open the report** – At month‑end, go to the “Overview” tab. The app generates a pie [chart](/en/glossario/en-chart) and a list of categories with totals, all powered by AI.  
 5. **Spot overspending** – Notice “Food” is 30 % above the average of the last three months? Decide to cut back on snacks or find cheaper options.
 
 ## Before vs. after: what changes with FinMoovi  
 
 | Situation | Before FinMoovi | After FinMoovi |
 |-----------|----------------|----------------|
-| **Overall view** | Fuzzy memory, messy spreadsheets, hours spent trying to recall. | Instant reports, clear charts, a few taps. |
+| **Overall view** | Fuzzy memory, messy spreadsheets, hours spent trying to recall. | Instant [reports](/en/posts/en-do-you-also-lose-track-of-where-your-money-went-at-the-end), clear charts, a few taps. |
 | **Time spent** | 2‑3 hours per month compiling data manually. | 10‑15 minutes of capture and automatic review. |
 | **Accuracy** | Typos, wrong categories, missed expenses. | AI reads text and voice with >95 % accuracy, auto‑categorizes. |
 | **Control** | Surprise charges, feeling of “money disappearing”. | Category limits, decisions based on real data. |
@@ -53,7 +53,7 @@ This is where FinMoovi’s star feature shines: **automatic categorization**. Th
 
 ## Data that backs the technology  
 
-- **Artificial Intelligence**: *Investopedia* reports that AI in personal finance can cut expense‑classification time by up to 90 % and improve category accuracy by about 20 % compared with manual methods.
+- **Artificial Intelligence**: *Investopedia* reports that AI in personal [finance](/en/glossario/en-finance) can cut expense‑classification time by up to 90 % and improve category accuracy by about 20 % compared with manual methods.
 
 ![Data supporting the technology](/images/posts/por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-4.webp)
 
@@ -61,7 +61,7 @@ This is where FinMoovi’s star feature shines: **automatic categorization**. Th
 
 1. **30‑day capture challenge** – For a month, photograph or voice‑record **every** expense. At the end, open the report and see exactly how much you spent in each area.  
 2. **Cut 10 % from “Entertainment”** – If the report shows “Entertainment” above average, set a goal to reduce it by 10 % and use FinMoovi’s limit alerts to warn you when you’re close.  
-3. **Monthly goal planning** – Create an “Emergency fund” goal inside the app. FinMoovi will show how much you need to save from each category to hit the target by next month.
+3. **Monthly goal [planning](/en/posts/en-budgeting-with-minimum-wage-practical-tips)** – Create an “[Emergency fund](/en/glossario/en-emergency-fund)” goal inside the app. FinMoovi will show how much you need to save from each category to hit the target by next month.
 
 ## Why automatic categorization makes a difference  
 

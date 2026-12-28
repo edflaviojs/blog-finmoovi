@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="transparent"/>
+  <rect x="30" y="30" width="1140" height="570" rx="20" fill="rgba(128,128,128,0.06)" stroke="rgba(128,128,128,0.15)" stroke-width="1"/>
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  
+  <circle cx="1020" cy="94.5" r="69.1601089015603" fill="#8B5CF6" opacity="0.03"/>
+  <circle cx="180" cy="504" r="69.78406643727794" fill="#EC4899" opacity="0.04"/>
+  <rect x="160" y="280.8026189543307" width="60" height="239.19738104566932" rx="4" fill="url(#barGrad)" opacity="0.86"/>
+  <rect x="250" y="385.6959399860352" width="60" height="134.30406001396477" rx="4" fill="url(#barGrad)" opacity="0.92"/>
+  <rect x="340" y="416.4873752370477" width="60" height="103.51262476295233" rx="4" fill="url(#barGrad)" opacity="0.63"/>
+  <rect x="430" y="163.75089419074357" width="60" height="356.24910580925643" rx="4" fill="url(#barGrad)" opacity="0.75"/>
+  <rect x="520" y="399.80411199852824" width="60" height="120.19588800147176" rx="4" fill="url(#barGrad)" opacity="0.91"/>
+  <rect x="610" y="425.4835351463407" width="60" height="94.51646485365927" rx="4" fill="url(#barGrad)" opacity="0.85"/>
+  <rect x="700" y="325.7470165938139" width="60" height="194.2529834061861" rx="4" fill="url(#barGrad)" opacity="0.76"/>
+  <rect x="790" y="215.51211179234087" width="60" height="304.4878882076591" rx="4" fill="url(#barGrad)" opacity="0.83"/>
+</svg>

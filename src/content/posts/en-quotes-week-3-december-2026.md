@@ -33,13 +33,13 @@ This week the dollar closed at **R$ 5.68** and the euro at **R$ 6.06**. Ther
 
 ### 2. Selic and its impact on investments
 
-The [Selic](/en/glossario/en-selic) rate remains at **13.75% per year** (according to the latest Copom statement). This rate is still the benchmark for the return of almost all fixed‑income investments in the country. When the Selic is high, government bonds, CDBs and DI funds tend to offer more attractive returns, but at the same time the cost of credit for companies and consumers also becomes more expensive.
+The [Selic](/en/glossario/en-selic) rate remains at **13.75% per year** (according to the latest Copom statement). This rate is still the benchmark for the return of almost all fixed‑income investments in the country. When the Selic is high, government bonds, CDBs and DI funds tend to offer more attractive returns, but at the same time the cost of [credit](/en/glossario/en-credit) for companies and consumers also becomes more expensive.
 
-For those who have money saved in a savings account or in securities whose yield is linked to the Selic, the good news is that the remuneration stays above inflation measured by the IPCA, which is **4.82%** accumulated over the last 12 months. This helps preserve purchasing power, even though the return is not as high as some more aggressive fixed‑income products.
+For those who have money saved in a [savings](/en/glossario/en-savings) account or in securities whose yield is linked to the Selic, the good news is that the remuneration stays above [inflation](/en/glossario/en-inflation) measured by the IPCA, which is **4.82%** accumulated over the last 12 months. This helps preserve purchasing power, even though the return is not as high as some more aggressive fixed‑income products.
 
 ### 3. Practical tip for the individual investor
 
-**Use diversification across currencies**. Even if the dollar and euro are stable, keeping part of your [wealth](/en/glossario/en-patrimonio) in assets denominated in different currencies can protect against possible devaluations of the real. A simple way to do this is to open an account with a broker that offers the purchase of international securities or currency funds.
+**Use [diversification](/en/glossario/en-diversification) across currencies**. Even if the dollar and euro are stable, keeping part of your [wealth](/en/glossario/en-patrimonio) in assets denominated in different currencies can protect against possible devaluations of the real. A simple way to do this is to open an account with a broker that offers the purchase of international securities or currency funds.
 
 Another useful tool is **FinMoovi**, which lets you track the performance of your investments in reais, dollars and euros in real time, all in one place. That way, you instantly see how the exchange‑rate variation (even if minimal) affects the total value of your portfolio.
 
@@ -51,7 +51,7 @@ Another useful tool is **FinMoovi**, which lets you track the performance of you
 
 - **Capital flows**: Movements of foreign investors into Brazilian stocks and bonds usually react to the global scenario. If there is news of higher risk appetite, there may be buying pressure on the real; if risk recedes, the real could depreciate again.
 
-- **Corporate events**: Quarterly results of large Brazilian companies often generate volatility in stock prices and, consequently, impact investor confidence.
+- **Corporate events**: Quarterly results of large Brazilian companies often generate [volatility](/en/glossario/en-volatility) in stock prices and, consequently, impact investor confidence.
 
 In short, the week was marked by currency stability and the Selic remains at **13.75% per year**, keeping fixed‑income returns above the **4.82%** inflation rate. For those looking to protect their wealth, diversifying across currencies and using tools like FinMoovi are simple and effective steps. Stay tuned to global news and domestic indicators, and adjust your strategy as the scenario evolves. Happy reading and good investing!
 

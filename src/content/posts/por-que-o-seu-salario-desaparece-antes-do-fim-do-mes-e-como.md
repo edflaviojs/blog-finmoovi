@@ -19,7 +19,7 @@ seo:
   keywords: ["categorização automática","controle de gastos","finanças pessoais","app financeiro","relatório de despesas","organização financeira","categorizar gastos","relatórios","controle de despesas","visão financeira","finmoovi"]
 ---
 
-Você recebe o salário, paga o aluguel, abastece o carro, compra aquele lanche rápido e, quando chega a conta do último dia, não faz ideia de onde foi cada centavo. A sensação de abrir a fatura, olhar o extrato e perceber que o dinheiro sumiu como mágica é mais comum do que parece. Eu já passei por isso e sei como é frustrante não conseguir responder à pergunta “o que eu gastei?”. A boa notícia é que, com a tecnologia certa, você pode parar de adivinhar e começar a enxergar exatamente para onde vai seu dinheiro — tudo isso sem precisar de internet.
+Você recebe o salário, paga o [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026), abastece o carro, compra aquele lanche rápido e, quando chega a conta do último dia, não faz ideia de onde foi cada centavo. A sensação de abrir a fatura, olhar o extrato e perceber que o dinheiro sumiu como mágica é mais comum do que parece. Eu já passei por isso e sei como é frustrante não conseguir responder à pergunta “o que eu gastei?”. A boa notícia é que, com a tecnologia certa, você pode parar de adivinhar e começar a enxergar exatamente para onde vai seu dinheiro — tudo isso sem precisar de internet.
 
 ## A dor de não saber para onde vai o dinheiro
 
@@ -29,7 +29,7 @@ Quando o calendário avança para o último dia, Maria abre o extrato bancário 
 
 ## Como a categorização automática do FinMoovi quebra esse ciclo
 
-É aqui que entra a funcionalidade estrela do FinMoovi: **categorização automática**. O app usa inteligência artificial para reconhecer, a partir de uma foto da nota fiscal ou de um comando de voz, a natureza da despesa e já a classifica em categorias pré-definidas — moradia, transporte, alimentação, lazer, etc. Não é preciso abrir planilhas, digitar valores ou conectar a internet; tudo funciona offline e sincroniza quando houver conexão.
+É aqui que entra a funcionalidade estrela do FinMoovi: **[categorização automática](/posts/categorizacao-automatica-de-gastos-com-ia-como-deixar-suas)**. O app usa inteligência artificial para reconhecer, a partir de uma foto da nota fiscal ou de um comando de voz, a natureza da [despesa](/glossario/despesa) e já a classifica em categorias pré-definidas — moradia, transporte, alimentação, lazer, etc. Não é preciso abrir planilhas, digitar valores ou conectar a internet; tudo funciona offline e sincroniza quando houver conexão.
 
 ![Como a categorização automática do FinMoovi quebra esse ciclo](/images/posts/por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-2.webp)
 
@@ -40,7 +40,7 @@ Quando o calendário avança para o último dia, Maria abre o extrato bancário 
 1. **Capture a nota** – Ao pagar o aluguel, tire uma foto da fatura ou fale “Aluguel de março”. O FinMoovi reconhece o documento e associa ao valor.
 2. **Confirme a categoria** – Em menos de dois segundos o app sugere “Moradia”. Se estiver correto, confirme com um toque; se não, ajuste em um clique.
 3. **Repita para outras despesas** – Cada compra no supermercado, cada abastecimento ou cada lanche tem seu momento de registro rápido.
-4. **Acesse o relatório** – No final do mês, abra a aba “Visão Geral”. O app gera um gráfico de pizza e uma lista de categorias com os totais, tudo alimentado pela IA.
+4. **Acesse o relatório** – No final do mês, abra a aba “Visão Geral”. O app gera um [gráfico](/glossario/grafico) de pizza e uma lista de categorias com os totais, tudo alimentado pela IA.
 5. **Identifique excessos** – Veja que “Alimentação” está 30 % acima da média dos últimos três meses. Decida reduzir o número de lanches ou buscar opções mais econômicas.
 
 ## Antes vs depois: o que muda com o FinMoovi
@@ -50,12 +50,12 @@ Quando o calendário avança para o último dia, Maria abre o extrato bancário 
 | **Visão geral** | Memória falha, planilhas confusas, horas gastas tentando lembrar. | Relatórios instantâneos, gráficos claros, tudo em poucos cliques. |
 | **Tempo gasto** | 2‑3 horas por mês para compilar dados manualmente. | 10‑15 minutos de captura e revisão automática. |
 | **Precisão** | Erros de digitação, categorias equivocadas, gastos perdidos. | IA reconhece texto e voz com >95 % de acurácia, categorização automática. |
-| **Controle** | Surpresas na fatura, sensação de “dinheiro que desaparece”. | Alertas de limites por categoria, decisões baseadas em dados reais. |
+| **Controle** | Surpresas na fatura, sensação de “dinheiro que desaparece”. | [Alertas](/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto) de limites por categoria, decisões baseadas em dados reais. |
 | **Conexão** | Necessita internet constante para planilhas online. | Funciona offline; sincroniza quando houver rede, ideal para quem viaja. |
 
 ## Dados que dão respaldo à tecnologia
 
-- **Inteligência Artificial**: De acordo com a *Investopedia*, a IA aplicada a finanças pessoais pode reduzir o tempo de classificação de despesas em até 90 % e melhorar a precisão das categorias em cerca de 20 % em relação ao método manual.
+- **Inteligência Artificial**: De acordo com a *Investopedia*, a IA aplicada a [finanças](/glossario/financas) pessoais pode reduzir o tempo de classificação de despesas em até 90 % e melhorar a precisão das categorias em cerca de 20 % em relação ao método manual.
 
 ![Dados que dão respaldo à tecnologia](/images/posts/por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como-4.webp)
 
@@ -65,7 +65,7 @@ Quando o calendário avança para o último dia, Maria abre o extrato bancário 
 
 1. **Desafio dos 30 dias de captura** – Por um mês, tire foto ou use a voz para registrar **todas** as despesas. No final, abra o relatório e veja quanto você realmente gastou em cada área.
 2. **Corte de 10 % no “Lazer”** – Se o relatório mostrar que “Lazer” está acima da média, defina uma meta de reduzir 10 % e use o alerta de limite do FinMoovi para ser avisado quando estiver perto do teto.
-3. **Planejamento de meta mensal** – Crie uma meta de “Reserva de emergência” dentro do app. O FinMoovi mostrará quanto você precisa economizar por categoria para alcançar o objetivo até o próximo mês.
+3. **Planejamento de meta mensal** – Crie uma meta de “[Reserva de emergência](/ferramentas/calculadora-reserva)” dentro do app. O FinMoovi mostrará quanto você precisa economizar por categoria para alcançar o objetivo até o próximo mês.
 
 ## Por que a categorização automática faz a diferença
 
@@ -81,7 +81,7 @@ Quando o calendário avança para o último dia, Maria abre o extrato bancário 
 ## Como começar agora (5 minutos)
 
 1. Baixe o FinMoovi (disponível para Android e iOS).
-2. Abra o app e, na primeira tela, escolha “Captura inteligente”.
+2. Abra o app e, na primeira tela, escolha “[Captura inteligente](/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi)”.
 3. Tire uma foto da sua última conta de luz ou diga “Conta de luz de março”.
 4. Confirme a categoria sugerida e repita para mais duas despesas.
 5. Vá até “Visão Geral” e veja o gráfico que já está pronto.
