@@ -1,7 +1,7 @@
 # 🗂️ Fila de Keywords (Fase 3)
 
-**Atualizado em:** 2026-12-21T16:25:25.033Z
-**Totais:** 89 pendente(s) · 121 usada(s) · 60 pulada(s)
+**Atualizado em:** 2026-12-28T17:21:12.224Z
+**Totais:** 90 pendente(s) · 121 usada(s) · 60 pulada(s)
 
 ## ⏳ Pendentes por fonte
 
@@ -52,7 +52,7 @@
 - o que levar para comer na praia para economizar
 - por que é importante economizar energia elétrica
 
-### Lacunas do GSC (prioridade 2) — 45
+### Lacunas do GSC (prioridade 2) — 46
 
 - o que significa valor em aberto
 - planilla flujo de caja
@@ -99,6 +99,7 @@
 - price tutorial
 - quantitative easing
 - bravo score crédito
+- patrimônio líquido
 
 ### Autocomplete (prioridade 3) — 0
 

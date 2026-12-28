@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:25:25.033Z",
+  "updatedAt": "2026-12-28T17:21:12.224Z",
   "sourceCursor": 1,
   "entries": [
     {
@@ -2610,6 +2610,14 @@
       "source": "gsc-gap",
       "status": "pending",
       "addedAt": "2026-12-15T02:57:16.997Z"
+    },
+    {
+      "keyword": "patrimônio líquido",
+      "category": null,
+      "priority": 2,
+      "source": "gsc-gap",
+      "status": "pending",
+      "addedAt": "2026-12-28T17:21:11.653Z"
     }
   ]
 }
