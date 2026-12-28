@@ -25,37 +25,36 @@ seo:
 
 *Source: AwesomeAPI — rates as of 12/21/2026*
 
-## Resumo da Semana no Mercado Financeiro Brasileiro (14/12/2026 a 21/12/2026)
+## Weekly Summary of the Brazilian Financial Market (12/14/2026 to 12/21/2026)
 
-### 1. Dólar e Euro – Como se comportaram?
+### 1. Dollar and Euro – How did they behave?
 
-Nesta semana o dólar terminou cotado em **R$ 5,68** e o euro em **R$ 6,06**. Não houve notícias de grandes oscilações nos pares, o que indica que o mercado manteve a [moeda](/en/glossario/en-moeda) americana e a moeda europeia em patamares estáveis ao longo dos últimos dias. Para quem acompanha a conta bancária, isso significa que o preço da viagem ao exterior ou a compra de um gadget importado não mudou de forma brusca nesta semana.
+This week the dollar closed at **R$ 5.68** and the euro at **R$ 6.06**. There were no news of major fluctuations in the pairs, which indicates that the market kept the [currency](/en/glossario/en-moeda) American and the European currency at stable levels over the past few days. For anyone watching their bank account, this means that the price of an overseas trip or the purchase of an imported gadget did not change abruptly this week.
 
-### 2. Selic e o impacto nos investimentos
+### 2. Selic and its impact on investments
 
-A taxa [Selic](/en/glossario/en-selic) continua em **13,75% ao ano** (conforme o último comunicado do Copom). Essa taxa ainda é a referência para a rentabilidade de quase todos os investimentos de renda fixa no país. Quando a Selic está alta, os títulos públicos, CDBs e fundos DI tendem a oferecer retornos mais atrativos, mas, ao mesmo tempo, o custo do crédito para empresas e consumidores também fica mais caro. 
+The [Selic](/en/glossario/en-selic) rate remains at **13.75% per year** (according to the latest Copom statement). This rate is still the benchmark for the return of almost all fixed‑income investments in the country. When the Selic is high, government bonds, CDBs and DI funds tend to offer more attractive returns, but at the same time the cost of credit for companies and consumers also becomes more expensive.
 
-Para quem tem dinheiro guardado em poupança ou em títulos com rendimento atrelado à Selic, a boa notícia é que a remuneração permanece acima da inflação medida pelo IPCA, que está em **4,82%** acumulado nos últimos 12 meses. Isso ajuda a preservar o poder de compra, ainda que o rendimento não seja tão alto quanto o de alguns produtos de renda fixa mais agressivos.
+For those who have money saved in a savings account or in securities whose yield is linked to the Selic, the good news is that the remuneration stays above inflation measured by the IPCA, which is **4.82%** accumulated over the last 12 months. This helps preserve purchasing power, even though the return is not as high as some more aggressive fixed‑income products.
 
-### 3. Dica prática para o investidor pessoa física
+### 3. Practical tip for the individual investor
 
-**Use a diversificação entre moedas**. Mesmo que o dólar e o euro estejam estáveis, manter uma parte do [patrimônio](/en/glossario/en-patrimonio) em ativos denominados em moedas diferentes pode proteger contra eventuais desvalorizações do real. Uma forma simples de fazer isso é abrir uma conta em corretora que ofereça a compra de títulos internacionais ou fundos cambiais. 
+**Use diversification across currencies**. Even if the dollar and euro are stable, keeping part of your [wealth](/en/glossario/en-patrimonio) in assets denominated in different currencies can protect against possible devaluations of the real. A simple way to do this is to open an account with a broker that offers the purchase of international securities or currency funds.
 
-Outra ferramenta útil é o **FinMoovi**, que permite acompanhar o desempenho dos seus investimentos em reais, dólares e euros em tempo real, tudo em um só lugar. Assim, você vê de imediato como a variação cambial (mesmo que mínima) afeta o valor total da sua carteira.
+Another useful tool is **FinMoovi**, which lets you track the performance of your investments in reais, dollars and euros in real time, all in one place. That way, you instantly see how the exchange‑rate variation (even if minimal) affects the total value of your portfolio.
 
-### 4. O que observar na próxima semana?
+### 4. What to watch next week?
 
-- **Decisões de política monetária no exterior**: Embora não tenhamos números aqui, fique de olho nas reuniões do Federal Reserve, do Banco Central Europeu e do Banco da Inglaterra. Qualquer mudança nas taxas desses bancos pode influenciar o humor do mercado cambial e, indiretamente, a cotação do real.
+- **Monetary policy decisions abroad**: Although we don’t have numbers here, keep an eye on the meetings of the Federal Reserve, the European Central Bank and the Bank of England. Any change in those banks’ rates can influence the mood of the currency market and, indirectly, the real’s exchange rate.
 
-- **Indicadores de inflação e atividade econômica no Brasil**: O IPCA já está em **4,82%** acumulado, mas novos dados de consumo ou produção podem mudar a expectativa dos investidores sobre a Selic no futuro. 
+- **Inflation and economic activity indicators in Brazil**: The IPCA is already at **4.82%** accumulated, but new consumption or production data can change investors’ expectations about the Selic in the future.
 
-- **Fluxos de capital**: Movimentos de investidores estrangeiros para ações e títulos brasileiros costumam reagir ao cenário global. Se houver notícias de maior apetite por risco, pode haver pressão de compra no real; se o risco recuar, o real pode se desvalorizar novamente.
+- **Capital flows**: Movements of foreign investors into Brazilian stocks and bonds usually react to the global scenario. If there is news of higher risk appetite, there may be buying pressure on the real; if risk recedes, the real could depreciate again.
 
-- **Eventos corporativos**: Resultados trimestrais de grandes empresas brasileiras costumam gerar volatilidade nos preços das ações e, por consequência, impactar a confiança dos investidores. 
+- **Corporate events**: Quarterly results of large Brazilian companies often generate volatility in stock prices and, consequently, impact investor confidence.
 
-Em resumo, a semana foi de estabilidade cambial e a Selic continua no patamar de **13,75% ao ano**, mantendo a rentabilidade da renda fixa acima da inflação de **4,82%**. Para quem quer proteger o patrimônio, diversificar entre moedas e usar ferramentas como o FinMoovi são passos simples e eficazes. Fique atento às notícias globais e aos indicadores internos, e ajuste sua estratégia conforme o cenário evolui. Boa leitura e bons investimentos!
+In short, the week was marked by currency stability and the Selic remains at **13.75% per year**, keeping fixed‑income returns above the **4.82%** inflation rate. For those looking to protect their wealth, diversifying across currencies and using tools like FinMoovi are simple and effective steps. Stay tuned to global news and domestic indicators, and adjust your strategy as the scenario evolves. Happy reading and good investing!
 
 
 ---
 **Ready to track your investments? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you'll have a clear view of where your money is going.**
-
