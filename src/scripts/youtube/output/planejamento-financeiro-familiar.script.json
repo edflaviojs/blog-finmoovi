@@ -1,0 +1,219 @@
+{
+  "slug": "planejamento-financeiro-familiar",
+  "term": "planejamento financeiro familiar",
+  "category": "basico",
+  "keyword": "planejar",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "O senhor e a família sabem pra *onde vai o dinheiro da casa* todo mês?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "bifurcacao",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O senhor e a família sabem pra onde vai o dinheiro da casa todo mês? Ninguém sabe. Cada um acha que o outro sabe.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "onde",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém sabe."
+          }
+        },
+        {
+          "anchor": "acha",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Planejar o dinheiro da família é somar tudo junto. Mas um paga a luz, outro faz o mercado, outro parcela o tênis do filho. Cada um num caderninho, ou só na cabeça.",
+      "durationSec": 12.3,
+      "shots": [
+        {
+          "anchor": "somar",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "paga",
+          "visual": {
+            "type": "statement",
+            "text": "Três pessoas, três contas"
+          }
+        },
+        {
+          "anchor": "tênis",
+          "visual": {
+            "type": "icon",
+            "icon": "card"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "caderninho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E aí chega o fim do mês e falta dinheiro, mesmo com o salário de dois entrando. A conta nunca foi somada junta.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "falta",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "dois",
+          "visual": {
+            "type": "statement",
+            "text": "Dois salários. E falta."
+          }
+        },
+        {
+          "anchor": "somada",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém somou tudo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu coloquei tudo da minha casa no FinMoovi. Deu dois mil reais só de gasto fixo, e trezentos de coisa que ninguém lembrava.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "gastos da casa somados em um só lugar"
+          }
+        },
+        {
+          "anchor": "reais",
+          "visual": {
+            "type": "number",
+            "text": "R$ 2.000"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "+ R$ 300 esquecidos"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver os números da sua casa? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5,
+      "shots": [
+        {
+          "anchor": "números",
+          "visual": {
+            "type": "statement",
+            "text": "Os números da sua casa"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Cada um sabe o seu pedaço, mas ninguém sabe o total da casa. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "pedaço",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bifurcacao"
+          }
+        },
+        {
+          "anchor": "total",
+          "visual": {
+            "type": "statement",
+            "text": "O total, ninguém sabe"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja os números da sua casa",
+    "target": "app"
+  },
+  "totalDurationSec": 51.8
+}
