@@ -46377,5 +46377,59 @@
         "publicaEmBR": "27/12 às 19h31"
       }
     }
+  },
+  "guardar-dinheiro-todo-mes": {
+    "midias": {
+      "video": {
+        "id": "9ece7691-721a-4e02-933f-9a03ac1379f1",
+        "name": "FV8kyBemmt.mp4",
+        "originalName": null,
+        "path": "https://media.help4desk.com/FV8kyBemmt.mp4",
+        "thumbnail": null,
+        "alt": null
+      },
+      "capa": null,
+      "capaLarga": {
+        "id": "32c1c34a-d82f-4d6e-bc91-a157682f5d76",
+        "name": "ZxKxe7ORi2.jpeg",
+        "originalName": null,
+        "path": "https://media.help4desk.com/ZxKxe7ORi2.jpeg",
+        "thumbnail": null,
+        "alt": null
+      }
+    },
+    "publicaEm": "2026-12-28T23:00:00.000Z",
+    "publicaEmBR": "28/12 às 20h00",
+    "agendadoEm": "2026-12-28T00:54:02.796Z",
+    "atualizadoEm": "2026-12-28T00:54:04.540Z",
+    "redes": {
+      "facebook": {
+        "postId": "cmy6kdshn01throcyxgax6pef",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-28T23:26:00.000Z",
+        "publicaEmBR": "28/12 às 20h26",
+        "midia": "o vídeo",
+        "caracteres": 539,
+        "limite": 63206
+      },
+      "linkedin-page": {
+        "postId": "cmy6kdt6201tirocyjf249uk5",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-28T23:43:00.000Z",
+        "publicaEmBR": "28/12 às 20h43",
+        "midia": "o vídeo",
+        "caracteres": 570,
+        "limite": 3000
+      },
+      "bluesky": {
+        "postId": "cmy6kdtse01tjrocyky33eu4l",
+        "canal": "FinMoovi",
+        "publicaEm": "2026-12-29T00:47:00.000Z",
+        "publicaEmBR": "28/12 às 21h47",
+        "midia": "vai a capa DEITADA (o Bluesky não publica vídeo, e a em pé ficaria cortada no feed)",
+        "caracteres": 128,
+        "limite": 300
+      }
+    }
   }
 }
