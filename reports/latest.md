@@ -1,6 +1,6 @@
 # 📊 Relatório Semanal — FinMoovi Blog
 
-**Período:** 2026-12-14 a 2026-12-21
+**Período:** 2026-12-21 a 2026-12-28
 **Total de Pageviews:** 0
 
 ## 🏆 Páginas Mais Visitadas
@@ -12,29 +12,34 @@
 
 | País | Views |
 |------|-------|
-| CN | 344 |
-| US | 198 |
-| PT | 191 |
-| SG | 24 |
-| BR | 14 |
-| GB | 11 |
-| DE | 10 |
-| FR | 8 |
-| JP | 8 |
-| CO | 4 |
+| CN | 1062 |
+| US | 279 |
+| PT | 33 |
+| SG | 30 |
+| GB | 20 |
+| JP | 14 |
+| DE | 13 |
+| BR | 10 |
+| FR | 9 |
+| SE | 6 |
 
 ## 🔗 Fontes de Tráfego (Referrers)
 
 | Referrer | Views |
 |----------|-------|
-| (direto) | 730 |
-| app.finmoovi.com | 210 |
-| bing.com | 10 |
+| (direto) | 1456 |
+| app.finmoovi.com | 30 |
+| m.baidu.com | 10 |
+| www.facebook.com | 8 |
+| m.facebook.com | 6 |
+| www.google.com | 4 |
+| bing.com | 2 |
+| help4desk.com | 1 |
 
 ## 📝 Conteúdo Existente
 
-- **Total posts:** 648
-- **Por categoria:** ferramentas (39), dicas (101), orcamento (24), investimentos (25), cotacoes (27)
+- **Total posts:** 654
+- **Por categoria:** ferramentas (40), dicas (101), orcamento (24), investimentos (25), cotacoes (28)
 
 ## 💡 Sugestões de Conteúdo
 
@@ -47,4 +52,4 @@
   - "como sair do vermelho em 90 dias"
 
 ---
-*Gerado automaticamente em 2026-12-21T20:02:33.323Z*
+*Gerado automaticamente em 2026-12-28T21:20:30.146Z*
