@@ -2,6 +2,7 @@
 title: "Resumen Semanal: Dólar a R$ 5.65 — Semana 4 de diciembre"
 description: "Resumen semanal del mercado financiero: dólar, euro, Selic y consejos para inversores. Semana 4 de diciembre 2026."
 image: "/images/posts/cotacoes-semana-2026-12-28.webp"
+imageAlt: "Cartera de cuero marrón, calculadora, monedas y ramas verdes sobre fondo blanco."
 category: "cotacoes"
 tags: ["cotizaciones","dólar","euro","mercado financiero","selic"]
 author: "FinMoovi"
