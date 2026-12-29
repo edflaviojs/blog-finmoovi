@@ -565,7 +565,7 @@
         "independência financeira passo a passo",
         "renda passiva com pouco dinheiro"
       ],
-      "estado": "proposto",
+      "estado": "publicado",
       "viralRef": {
         "videoId": "8PGUTKP8WuI",
         "title": "Liberdade financeira não é difícil. Só te explicaram errado.",
@@ -575,7 +575,9 @@
           "título afirmativo simples, sem número nem pergunta"
         ]
       },
-      "propostoEm": "2026-12-27T10:50:39.999Z"
+      "propostoEm": "2026-12-27T10:50:39.999Z",
+      "publicadoEm": "2026-12-29T02:48:12.551Z",
+      "videoId": "zPKCPwsArhk"
     }
   ]
 }

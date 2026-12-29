@@ -240,9 +240,15 @@
     ]
   },
   "liberdade-financeira-como-calcular": {
-    "estado": "reservado",
+    "videoId": "zPKCPwsArhk",
+    "uploadedAt": "2026-12-29T02:48:12.550Z",
     "publishAt": "2027-01-03T22:00:00.000Z",
-    "reservadoEm": "2026-12-29T01:43:24.459Z",
-    "corrida": "52427234188"
+    "titulo": "Liberdade financeira como calcular o seu número sem largar o emprego",
+    "capitulos": 7,
+    "legendas": [
+      "pt",
+      "en",
+      "es"
+    ]
   }
 }
