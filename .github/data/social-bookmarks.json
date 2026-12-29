@@ -3518,5 +3518,25 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "cotacoes-semana-4-dezembro-2026",
+    "title": "Resumo Semanal: Dólar a R$ 5.65 — Semana 4 de dezembro",
+    "url": "https://blog.finmoovi.com/posts/cotacoes-semana-4-dezembro-2026",
+    "submittedAt": "2026-12-29T00:00:39.241Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1982736806
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
