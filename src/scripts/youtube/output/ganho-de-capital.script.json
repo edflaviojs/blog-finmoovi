@@ -1,0 +1,206 @@
+{
+  "slug": "ganho-de-capital",
+  "term": "Ganho de Capital",
+  "category": "impostos",
+  "keyword": "Capital",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você vendeu algo por *mais do que pagou*?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "bola-neve",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você vendeu algo por mais do que pagou? A Receita pode querer uma parte, e quase ninguém lembra.",
+      "durationSec": 6.9,
+      "shots": [
+        {
+          "anchor": "vendeu",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "Receita",
+          "visual": {
+            "type": "statement",
+            "text": "A Receita quer sua parte?"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "quase",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eu não lembrava. Vendi uma moto por vinte e oito mil, tinha pagado vinte mil. Isso é ganho de capital.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "Vendi",
+          "visual": {
+            "type": "number",
+            "text": "R$ 28.000"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "tinha",
+          "visual": {
+            "type": "number",
+            "text": "R$ 20.000"
+          }
+        },
+        {
+          "anchor": "ganho",
+          "visual": {
+            "type": "statement",
+            "text": "Lucro tem nome técnico"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Esses oito mil de lucro a Receita olha. E sem o papel da compra, ela acha que você pagou zero.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "oito",
+          "visual": {
+            "type": "counter",
+            "from": 0,
+            "to": 8000,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "papel",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "pagou",
+          "visual": {
+            "type": "number",
+            "text": "Custo: R$ 0"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Aí eu lancei no FinMoovi, e ele pôs o custo de vinte mil do lado da venda de vinte e oito.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "lancei",
+          "visual": {
+            "type": "app",
+            "app": "calculadora",
+            "note": "Custo de R$ 20.000 ao lado da venda de R$ 28.000"
+          }
+        },
+        {
+          "anchor": "lado",
+          "visual": {
+            "type": "statement",
+            "text": "Compra e venda lado a lado"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 3.8,
+      "shots": [
+        {
+          "anchor": "Procura",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Vendeu mais caro, a Receita pode querer uma parte, e sem comprovante ela quer em cima de tudo. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "caro",
+          "visual": {
+            "type": "icon",
+            "icon": "money"
+          }
+        },
+        {
+          "anchor": "comprovante",
+          "visual": {
+            "type": "statement",
+            "text": "Sem papel, imposto sobre tudo"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "bola-neve"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é o seu escudo"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Controle seu ganho de capital sem susto",
+    "target": "app"
+  },
+  "totalDurationSec": 43.8
+}
