@@ -1,0 +1,118 @@
+{
+  "slug": "loop-aposentadoria-por-conta-aconteceu-comigo",
+  "formato": "loop16",
+  "term": "Aposentadoria de quem é autônomo",
+  "category": "vida",
+  "keyword": "APOSENTADORIA",
+  "valor": "R$ 180",
+  "situacao": "aposentadoria-por-conta",
+  "gancho": "aconteceu-comigo",
+  "ganchoFamilia": "aconteceu comigo",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "ampulheta",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Isso aconteceu comigo semana passada. Pedi a aposentadoria e ouvi. Nunca contribuiu.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "aconteceu",
+          "visual": {
+            "type": "statement",
+            "text": "Fui pedir aposentadoria"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eram cento e oitenta reais por mês. Deixei pra depois.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "cento",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "oitenta",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 180 nunca paguei"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Olha, calma. Agora guardo um pouquinho todo mês, caladinho.",
+      "durationSec": 3.26,
+      "shots": [
+        {
+          "anchor": "calma",
+          "visual": {
+            "type": "statement",
+            "text": "Agora guardo caladinho"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "guardo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Comigo aconteceu. A aposentadoria que deixei pra depois chegou semana passada.",
+      "durationSec": 3.98,
+      "shots": [
+        {
+          "anchor": "Comigo",
+          "visual": {
+            "type": "statement",
+            "text": "Deixei pra depois"
+          }
+        },
+        {
+          "anchor": "aconteceu",
+          "visual": {
+            "type": "statement",
+            "text": "Fui pedir aposentadoria"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
