@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-28T18:34:08.174Z
+Gerado em: 2026-12-29T16:15:07.899Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **721/1262** URLs indexadas
-- **541** não indexadas
-- **0** com erro na inspeção
-- **382** página(s) de conteúdo fora do índice há ≥7 dias
+- **403/1265** URLs indexadas
+- **332** não indexadas
+- **530** com erro na inspeção
+- **245** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,8 +16,7 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 538
-- Discovered - currently not indexed: 2
+- Crawled - currently not indexed: 331
 - URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
@@ -40,11 +39,17 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cashback-inteligente/` — Crawled - currently not indexed (desde 2026-11-14)
 - `https://blog.finmoovi.com/posts/como-cortar-a-conta-de-luz-e-ganhar-tranquilidade/` — Crawled - currently not indexed (desde 2026-12-21)
 - `https://blog.finmoovi.com/posts/como-criar-orcamento-pessoal/` — Crawled - currently not indexed (desde 2026-10-29)
+- `https://blog.finmoovi.com/posts/como-criar-um-modelo-excel-para-financas-pessoais-em-2026-e/` — Crawled - currently not indexed (desde 2026-12-22)
+- `https://blog.finmoovi.com/posts/como-domar-os-gastos-e-ganhar-tranquilidade-em-2026/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-economizar-no-supermercado-em-2026-dicas-reais/` — Crawled - currently not indexed (desde 2026-10-27)
+- `https://blog.finmoovi.com/posts/como-escolher-o-app-ideal-para-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-12-22)
+- `https://blog.finmoovi.com/posts/como-evitar-compras-por-impulso-e-proteger-seu-bolso/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/como-garantir-financiamento-para-seus-projetos-sem-dor-de/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026/` — Crawled - currently not indexed (desde 2026-11-17)
+- `https://blog.finmoovi.com/posts/como-montar-um-orcamento-que-realmente-funciona-em-2026/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-organizar-seu-dinheiro-com-um-app-facil-de-usar/` — Crawled - currently not indexed (desde 2026-11-09)
+- `https://blog.finmoovi.com/posts/como-organizar-suas-despesas-mensais-com-facilidade-e/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-pequenas-acoes-podem-mudar-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-reduzir-gastos-fixos-mensais-de-forma-eficaz/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/como-transformar-a-bagunca-das-contas-em-controle-visual-em/` — Crawled - currently not indexed (desde 2026-11-08)
@@ -58,6 +63,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cotacoes-semana-3-julho-2026/` — Crawled - currently not indexed (desde 2026-10-29)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-3-junho-2026/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-maio-2026/` — Crawled - currently not indexed (desde 2026-10-27)
+- `https://blog.finmoovi.com/posts/cotacoes-semana-5-junho-2026/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/dia-dos-pais-planeje-gastos-sem-apertar-o-orcamento/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/dicas-para-controlar-gastos-no-cartao-de-credito/` — Crawled - currently not indexed (desde 2026-12-21)
 - `https://blog.finmoovi.com/posts/diferenca-entre-investir-e-poupar/` — Crawled - currently not indexed (desde 2026-10-25)
@@ -65,10 +71,3 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/economizar-nas-compras-do-supermercado/` — Crawled - currently not indexed (desde 2026-10-31)
 - `https://blog.finmoovi.com/posts/economize-na-conta-de-energia/` — Crawled - currently not indexed (desde 2026-11-10)
 - `https://blog.finmoovi.com/posts/economize-na-conta-do-mercado/` — Crawled - currently not indexed (desde 2026-10-29)
-- `https://blog.finmoovi.com/posts/economize-nas-ferias/` — Crawled - currently not indexed (desde 2026-12-21)
-- `https://blog.finmoovi.com/posts/educacao-financeira-para-criancas/` — Crawled - currently not indexed (desde 2026-11-06)
-- `https://blog.finmoovi.com/posts/entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-12-15)
-- `https://blog.finmoovi.com/posts/estrategias-simples-para-economizar-no-dia-a-dia-em-2026/` — Crawled - currently not indexed (desde 2026-11-12)
-- `https://blog.finmoovi.com/posts/etfs-o-que-sao-e-como-investir-de-forma-simples-e-rentavel/` — Crawled - currently not indexed (desde 2026-11-07)
-- `https://blog.finmoovi.com/posts/evite-compras-por-impulso/` — Crawled - currently not indexed (desde 2026-11-10)
-- `https://blog.finmoovi.com/posts/fundos-imobiliarios-para-iniciantes-guia-completo/` — Crawled - currently not indexed (desde 2026-10-29)
