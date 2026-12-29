@@ -58,5 +58,11 @@
     "runId": "52342553391",
     "producedAt": "2026-12-28T17:07:29.856Z",
     "artifact": "short-planejamento-financeiro-familiar"
+  },
+  {
+    "fileSlug": "ganho-de-capital",
+    "runId": "52550095752",
+    "producedAt": "2026-12-29T15:20:40.985Z",
+    "artifact": "short-ganho-de-capital"
   }
 ]
