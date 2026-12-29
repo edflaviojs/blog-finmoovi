@@ -1,7 +1,7 @@
 # 🛡️ Fact Firewall — relatorio anti-alucinacao
 
-**Gerado em:** 2026-12-28T13:54:05.763Z
-**Posts:** 651 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 30
+**Gerado em:** 2026-12-29T13:17:18.039Z
+**Posts:** 654 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 30
 
 
 ## ⚠️ Flags (atribuicao a fonte sem link — verificar/linkar ou cortar)
@@ -75,7 +75,7 @@
 - _According to the OECD, households that use automatic expense‑tracking tools save on average 20 % more of their income by year‑end._
 
 **en-why-your-paycheck-vanishes-before-month-end-and-how-to-stop.md**
-- _According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected debt._
+- _According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected [debt](/en/glossario/en-debt)._
 
 **indice-finmoovi-custo-de-vida-junho-2026.md**
 - _Em junho de 2026, o custo de vida subiu 0,16 % segundo o IPCA geral divulgado pelo IBGE, indicando um aumento modesto nos preços ao consumidor naquele mês._
@@ -94,7 +94,7 @@
 
 **por-que-o-seu-salario-desaparece-antes-do-fim-do-mes-e-como.md**
 - _Segundo a *World Bank*, aproximadamente 45 % das famílias em todo o mundo relatam dificuldade em acompanhar seus gastos mensais, o que aumenta o risco de endividamento inesperado._
-- _- **Inteligência Artificial**: De acordo com a *Investopedia*, a IA aplicada a finanças pessoais pode reduzir o tempo de classificação de despesas em até 90 % e melhorar a precisão das categorias em c_
+- _- **Inteligência Artificial**: De acordo com a *Investopedia*, a IA aplicada a [finanças](/glossario/financas) pessoais pode reduzir o tempo de classificação de despesas em até 90 % e melhorar a preci_
 
 **sera-que-estou-realmente-no-caminho-certo-para-alcancar.md**
 - _Segundo a OECD, mais de 60 % das metas financeiras pessoais são abandonadas nos primeiros três meses por falta de monitoramento constante._
