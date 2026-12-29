@@ -1,0 +1,118 @@
+{
+  "slug": "loop-emprestar-pra-parente-aconteceu-comigo",
+  "formato": "loop16",
+  "term": "Emprestar dinheiro pra parente",
+  "category": "vida",
+  "keyword": "EMPRESTAR",
+  "valor": "R$ 500",
+  "situacao": "emprestar-pra-parente",
+  "gancho": "aconteceu-comigo",
+  "ganchoFamilia": "aconteceu comigo",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "corda-bamba",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Isso aconteceu comigo semana passada. Meu primo pediu dinheiro.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "aconteceu",
+          "visual": {
+            "type": "statement",
+            "text": "Meu primo pediu ajuda"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "comigo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Eu emprestei quinhentos reais e até hoje nunca voltou.",
+      "durationSec": 3.42,
+      "shots": [
+        {
+          "anchor": "emprestei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "quinhentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 500"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Minha casa já anda na corda-bamba. Não sou rede de ninguém.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "corda-bamba",
+          "visual": {
+            "type": "statement",
+            "text": "Minha casa já está apertada"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "corda-bamba"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Hoje, se alguém pede dinheiro, eu lembro o que aconteceu comigo.",
+      "durationSec": 4.18,
+      "shots": [
+        {
+          "anchor": "alguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ligou prometendo pagar"
+          }
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Meu primo pediu ajuda"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}
