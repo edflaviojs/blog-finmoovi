@@ -6974,6 +6974,16 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-24"
+    },
+    "cotacoes-semana-2026-12-28.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-29"
+    },
+    "es-cotizaciones-semana-4-diciembre-2026-inline-3.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-29"
     }
   },
   "corrigidas": {
@@ -7658,6 +7668,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1395,
-  "ultimaCorrida": "2026-12-28"
+  "totalAcervo": 1397,
+  "ultimaCorrida": "2026-12-29"
 }
