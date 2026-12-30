@@ -1,0 +1,205 @@
+{
+  "slug": "kw-3-erros-ao-escolher-ativos-financeiros-e-como-evita-los",
+  "term": "3 erros ao escolher ativos financeiros e como evitá‑los",
+  "category": "mindset",
+  "keyword": "erros",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você deixa *todo o seu dinheiro em CDB* e acha que tá investindo direito?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você deixa todo o seu dinheiro em CDB e acha que tá investindo direito? Tá cometendo o primeiro de três erros. Eu também cometia.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "todo",
+          "visual": {
+            "type": "statement",
+            "text": "Tudo em CDB?"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "primeiro",
+          "visual": {
+            "type": "number",
+            "text": "1º erro"
+          }
+        },
+        {
+          "anchor": "também",
+          "visual": {
+            "type": "icon",
+            "icon": "mind"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Esse erro vem da pressa. O gerente oferece CDB, você aceita. Ninguém explicou o resto. Aí vem o segundo erro. Botar tudo num lugar só.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "pressa",
+          "visual": {
+            "type": "icon",
+            "icon": "bank"
+          }
+        },
+        {
+          "anchor": "Ninguém",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém explicou"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "segundo",
+          "visual": {
+            "type": "number",
+            "text": "2º erro"
+          }
+        },
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E o terceiro passa batido. Os preços sobem, e o seu dinheiro parado compra menos coisa a cada mês.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "terceiro",
+          "visual": {
+            "type": "number",
+            "text": "3º erro"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "sobem",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "compra",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Eu lancei meus investimentos no FinMoovi e ele me mostrou tudo num lugar só, com o CDB sozinho ocupando quase a tela inteira.",
+      "durationSec": 8.8,
+      "shots": [
+        {
+          "anchor": "meus",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Carteira com o CDB ocupando quase tudo"
+          }
+        },
+        {
+          "anchor": "sozinho",
+          "visual": {
+            "type": "statement",
+            "text": "CDB sozinho domina"
+          },
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver como estão os seus? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Dinheiro todo num lugar só e parado perde força. Espalhe e confira se ele acompanha os preços. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 9.2,
+      "shots": [
+        {
+          "anchor": "parado",
+          "visual": {
+            "type": "icon",
+            "icon": "hourglass"
+          }
+        },
+        {
+          "anchor": "Espalhe",
+          "visual": {
+            "type": "statement",
+            "text": "Espalhe e confira"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "icon",
+            "icon": "shield"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja onde seu dinheiro está parado",
+    "target": "app"
+  },
+  "totalDurationSec": 48.7
+}
