@@ -1047,6 +1047,36 @@
       "glossaryRef": "valor-em-aberto",
       "status": "pending",
       "sourceKeyword": "valor em aberto significado"
+    },
+    {
+      "id": "kw-3-erros-ao-escolher-ativos-financeiros-e-como-evita-los",
+      "theme": "3 erros ao escolher ativos financeiros e como evitá‑los",
+      "angle": "Mostra rapidamente três erros que a gente costuma cometer ao escolher onde investir o dinheiro – como comprar só CDBs, ignorar a diversificação e deixar a inflação comer seu rendimento – e dá um toque prático de como corrigir cada um em menos de 50 segundos.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": "ativos-financeiros",
+      "status": "pending",
+      "sourceKeyword": "activos financiero"
+    },
+    {
+      "id": "kw-3-erros-ao-escolher-ativos-financeiros",
+      "theme": "3 erros ao escolher ativos financeiros",
+      "angle": "Mostro, em 45 segundos, 3 erros comuns que as pessoas cometem ao escolher onde investir seu dinheiro – como comprar ações caras demais, deixar a poupança render menos de R$10 por mês e ignorar a diversificação – e dou dicas rápidas de como corrigir cada um.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "ativos financeiros"
+    },
+    {
+      "id": "kw-como-cortar-r-200-na-sua-lista-de-supermercado",
+      "theme": "Como cortar R$200 na sua lista de supermercado",
+      "angle": "Mostro, em 45 segundos, a diferença entre a compra sem controle e com pequenas trocas: troco marca premium por genérica, troco 5 itens por versões econômicas e uso cupom. Apresento os valores antes e depois (ex.: de R$850 pra R$650) e dou a dica prática de revisar o carrinho antes de fechar.",
+      "pillar": "mindset",
+      "source": "keyword-queue",
+      "glossaryRef": null,
+      "status": "pending",
+      "sourceKeyword": "control de gastos en compras"
     }
   ]
 }
