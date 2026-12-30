@@ -3538,5 +3538,25 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta",
+    "title": "Sua meta de carro nunca sai do papel? Veja o que está faltando",
+    "url": "https://blog.finmoovi.com/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta",
+    "submittedAt": "2026-12-30T20:59:21.886Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1985247269
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
