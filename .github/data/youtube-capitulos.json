@@ -5597,8 +5597,51 @@
           "titulo": "Resumo dos 6 passos"
         }
       ]
+    },
+    {
+      "videoId": "pNNIYNKKj5Q",
+      "title": "É ASSIM QUE VOCÊ JUNTA 3 MIL DE RESERVA PARA COMEÇAR 2027 COM PAZ | PRIMO POBRE",
+      "channel": "Domínio da Riqueza",
+      "duracaoSeg": 1460,
+      "idioma": "pt",
+      "viewsPerDay": 4095,
+      "vistoEm": "2026-12-30",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O que é reserva de emergência e por que parar de depender de terceiros"
+        },
+        {
+          "seg": 109,
+          "titulo": "Imprevistos, empréstimos e o ciclo de endividamento"
+        },
+        {
+          "seg": 244,
+          "titulo": "Caixinhas, meta ideal de seis meses e degrau inicial de R$ 3 mil"
+        },
+        {
+          "seg": 332,
+          "titulo": "Renda extra, mentalidade e pesquisa com o público"
+        },
+        {
+          "seg": 535,
+          "titulo": "Educação financeira: trabalho, simplicidade e investimento"
+        },
+        {
+          "seg": 601,
+          "titulo": "Conhecimento, livros e o custo da alienação"
+        },
+        {
+          "seg": 884,
+          "titulo": "Ostentação, \"eu mereço\" e evolução por etapas"
+        },
+        {
+          "seg": 1407,
+          "titulo": "Dívidas, atalhos e respeito ao processo"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-29T11:51:35.613Z",
-  "total": 99
+  "atualizadoEm": "2026-12-30T11:26:47.889Z",
+  "total": 100
 }
