@@ -1,0 +1,118 @@
+{
+  "slug": "loop-cheque-especial-comeca-assim",
+  "formato": "loop16",
+  "term": "O cheque especial",
+  "category": "vida",
+  "keyword": "ESPECIAL",
+  "valor": "R$ 210",
+  "situacao": "cheque-especial",
+  "gancho": "comeca-assim",
+  "ganchoFamilia": "começa assim",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "areia-movedica",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Quer aprender a não cair no vermelho? Começa assim. Comigo foi ontem.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "aprender",
+          "visual": {
+            "type": "statement",
+            "text": "Caí no vermelho sem ver"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "vermelho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Nem vi entrar. Duzentos e dez reais de juros foram embora, caladinho.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "entrar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "Duzentos",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 210 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Quanto mais eu mexia sem olhar, mais afundava.",
+      "durationSec": 2.9,
+      "shots": [
+        {
+          "anchor": "Quanto",
+          "visual": {
+            "type": "statement",
+            "text": "Mexia sem olhar, afundava"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "mexia",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "areia-movedica"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Agora olho a conta antes, pra não cair no vermelho.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "conta",
+          "visual": {
+            "type": "statement",
+            "text": "Olho a conta primeiro"
+          }
+        },
+        {
+          "anchor": "vermelho",
+          "visual": {
+            "type": "statement",
+            "text": "Caí no vermelho sem ver"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.2
+}

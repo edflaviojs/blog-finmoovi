@@ -1672,5 +1672,11 @@
     "gancho": "e-serio-que",
     "turno": "manha",
     "em": "2026-12-30T12:06:31.030Z"
+  },
+  {
+    "situacao": "cheque-especial",
+    "gancho": "comeca-assim",
+    "turno": "noite",
+    "em": "2026-12-30T12:19:42.848Z"
   }
 ]
