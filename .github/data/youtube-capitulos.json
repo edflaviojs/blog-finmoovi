@@ -5640,8 +5640,125 @@
           "titulo": "Dívidas, atalhos e respeito ao processo"
         }
       ]
+    },
+    {
+      "videoId": "TEKLGPZ4K4g",
+      "title": "Pai Rico, Pai Pobre: O Livro INTEIRO em 12 Minutos (e o Segredo Que o Autor Escondeu)",
+      "channel": "Dinheiro Desenhado",
+      "duracaoSeg": 759,
+      "idioma": "pt",
+      "viewsPerDay": 10958,
+      "vistoEm": "2026-12-31",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Dois pais, dois destinos"
+        },
+        {
+          "seg": 58,
+          "titulo": "Quem é o pai rico e quem é o pai pobre"
+        },
+        {
+          "seg": 106,
+          "titulo": "Lição 1: Os ricos não trabalham por dinheiro"
+        },
+        {
+          "seg": 240,
+          "titulo": "Lição 2: Ativos x Passivos e a corrida dos ratos"
+        },
+        {
+          "seg": 356,
+          "titulo": "Lição 3: Cuide do seu próprio negócio"
+        },
+        {
+          "seg": 439,
+          "titulo": "Lição 4: Os impostos e o poder das empresas"
+        },
+        {
+          "seg": 492,
+          "titulo": "Lição 5: Os ricos inventam dinheiro"
+        },
+        {
+          "seg": 556,
+          "titulo": "Lição 6: Trabalhe para aprender, não por dinheiro"
+        },
+        {
+          "seg": 618,
+          "titulo": "Os 5 obstáculos"
+        },
+        {
+          "seg": 659,
+          "titulo": "Como começar: 5 passos"
+        },
+        {
+          "seg": 696,
+          "titulo": "O segredo que o autor nunca revelou"
+        }
+      ]
+    },
+    {
+      "videoId": "dr9F1o5wsgQ",
+      "title": "TESOURO IPCA +8% OU TESOURO PREFIXADO 15%? Não cometa esse erro!",
+      "channel": "FONTE DA FORTUNA - Alexandre Winkler",
+      "duracaoSeg": 1529,
+      "idioma": "pt",
+      "viewsPerDay": 10314,
+      "vistoEm": "2026-12-31",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Introdução: Tesouro Prefixado ou IPCA+?"
+        },
+        {
+          "seg": 160,
+          "titulo": "Por que as taxas mudam? Marcação a mercado na prática"
+        },
+        {
+          "seg": 735,
+          "titulo": "Os riscos do Prefixado e do IPCA+"
+        },
+        {
+          "seg": 1008,
+          "titulo": "Quatro erros ao investir no Tesouro Direto"
+        },
+        {
+          "seg": 1196,
+          "titulo": "Quando escolher Prefixado, IPCA+ ou Selic?"
+        }
+      ]
+    },
+    {
+      "videoId": "jNm9WDGL8zQ",
+      "title": "SE VOCÊ FOR ASSISTIR SÓ UM VÍDEO DE FINANÇAS, QUE SEJA ESSE",
+      "channel": "O Primo Rico",
+      "duracaoSeg": 911,
+      "idioma": "pt",
+      "viewsPerDay": 7063,
+      "vistoEm": "2026-12-31",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O caminho real para a construção de riqueza"
+        },
+        {
+          "seg": 40,
+          "titulo": "O custo invisível da generosidade"
+        },
+        {
+          "seg": 228,
+          "titulo": "A importância de aceitar a humilhação"
+        },
+        {
+          "seg": 386,
+          "titulo": "A tirania dos quatro minutos"
+        },
+        {
+          "seg": 771,
+          "titulo": "O custo real de cada compra"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-30T11:26:47.889Z",
-  "total": 100
+  "atualizadoEm": "2026-12-31T11:45:41.206Z",
+  "total": 103
 }

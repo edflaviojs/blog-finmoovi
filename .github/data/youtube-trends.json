@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-30T11:26:47.891Z",
+  "generatedAt": "2026-12-31T11:45:41.207Z",
   "periodDays": 60,
-  "totalAnalyzed": 98,
+  "totalAnalyzed": 103,
   "contagem": {
-    "shorts": 54,
+    "shorts": 59,
     "longos": 44,
-    "naoPortugues": 6
+    "naoPortugues": 5
   },
   "aggregate": {
-    "topPattern": "statement",
-    "avgViewsPerDay": 4661,
+    "topPattern": "number-focused",
+    "avgViewsPerDay": 5709,
     "titleStats": {
-      "percentWithNumber": 55,
-      "percentWithQuestion": 14,
-      "avgWordCount": 12,
+      "percentWithNumber": 51,
+      "percentWithQuestion": 25,
+      "avgWordCount": 11,
       "avgCharCount": 70
     },
     "pillarHeat": {
-      "mindset": 262494.7749165991,
-      "controle": 97506.10894041062,
-      "investimento": 90291.66088474137,
-      "ferramentas": 6459.5716885457805
+      "mindset": 419390.1039576141,
+      "investimento": 94990.80170136782,
+      "controle": 67397.29475388041,
+      "ferramentas": 6212.301004779307
     },
     "sampleTitles": [
+      "GANHOU NA MEGA-SENA? NÃO VÁAO BANCO ANTES DE VER ISSO!",
       "CUIDADO COM O GOLPE DO PIX!!! 🚨💸 #shorts #dinheiro #educaçãofinanceira",
       "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
-      "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
-      "Como deixar seu filho rico",
-      "Como ficar RICO com a CRISE de 2027"
+      "Por quê o RICO só fica mais RICO?!",
+      "Como deixar seu filho rico"
     ]
   },
   "estudoDeCapitulos": {
     "fonte": "arquivo acumulado (.github/data/youtube-capitulos.json)",
-    "comCapitulos": 100,
+    "comCapitulos": 103,
     "mediaDeCapitulos": 11,
     "minDeCapitulos": 5,
     "maxDeCapitulos": 43,
     "duracaoMediaDoPrimeiroSeg": 80,
-    "mediaSegundosPorCapitulo": 152,
+    "mediaSegundosPorCapitulo": 153,
     "aberturas": [
       "Introdução",
       "Introdução",
@@ -65,14 +65,69 @@
   },
   "topVideos": [
     {
+      "videoId": "pUSw8ldzE-o",
+      "title": "GANHOU NA MEGA-SENA? NÃO VÁAO BANCO ANTES DE VER ISSO!",
+      "channel": "10 Conto Educação Financeira",
+      "publishedAt": "2026-12-25T21:08:17Z",
+      "views": 434986,
+      "likes": 12826,
+      "viewsPerDay": 77547.31874208729,
+      "likeRatio": 0.029486006446184473,
+      "duracaoSeg": 657,
+      "formato": "longo",
+      "idioma": "pt",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O que não fazer ao ganhar na Mega-Sena"
+        },
+        {
+          "seg": 58,
+          "titulo": "Passo 1: Silêncio total"
+        },
+        {
+          "seg": 90,
+          "titulo": "Passo 2: Como proteger e assinar o bilhete físico"
+        },
+        {
+          "seg": 143,
+          "titulo": "Passo 3: Recebimento via Pix e limites no aplicativo"
+        },
+        {
+          "seg": 282,
+          "titulo": "Passo 4: O que falar na agência e a regra dos 2 dias úteis"
+        },
+        {
+          "seg": 378,
+          "titulo": "Passo 5: O documento que prova que o dinheiro é seu"
+        },
+        {
+          "seg": 476,
+          "titulo": "Passo 6: Proteção, investimentos e propósito do dinheiro"
+        },
+        {
+          "seg": 593,
+          "titulo": "Resumo dos 6 passos"
+        }
+      ],
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": true,
+        "hasEmoji": false,
+        "wordCount": 10,
+        "charCount": 54
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "wbrG3IPcf8A",
       "title": "CUIDADO COM O GOLPE DO PIX!!! 🚨💸 #shorts #dinheiro #educaçãofinanceira",
       "channel": "Guilherme Agnello | Dividendista",
       "publishedAt": "2026-12-09T21:00:19Z",
-      "views": 1165120,
-      "likes": 37125,
-      "viewsPerDay": 56554.51862238388,
-      "likeRatio": 0.031863670694864045,
+      "views": 1171930,
+      "likes": 37258,
+      "viewsPerDay": 54218.7929232883,
+      "likeRatio": 0.03179200122874233,
       "duracaoSeg": 83,
       "formato": "short",
       "idioma": "pt",
@@ -91,32 +146,10 @@
       "title": "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
       "channel": "Fellipe Morais | Finanças e Investimentos",
       "publishedAt": "2026-12-13T19:45:05Z",
-      "views": 763304,
-      "likes": 45309,
-      "viewsPerDay": 45833.2135428518,
-      "likeRatio": 0.059359049605399686,
-      "duracaoSeg": 71,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": false,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 16,
-        "charCount": 99
-      },
-      "pillar": "controle"
-    },
-    {
-      "videoId": "_N10esIBaxk",
-      "title": "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
-      "channel": "Fellipe Morais | Finanças e Investimentos",
-      "publishedAt": "2026-12-13T19:45:05Z",
-      "views": 763304,
-      "likes": 45309,
-      "viewsPerDay": 45833.185830822724,
-      "likeRatio": 0.059359049605399686,
+      "views": 788066,
+      "likes": 46638,
+      "viewsPerDay": 44606.4771201492,
+      "likeRatio": 0.05918032246030155,
       "duracaoSeg": 71,
       "formato": "short",
       "idioma": "pt",
@@ -131,14 +164,36 @@
       "pillar": "mindset"
     },
     {
+      "videoId": "2gvAd_sEaNU",
+      "title": "Por quê o RICO só fica mais RICO?!",
+      "channel": "Faturópolis",
+      "publishedAt": "2026-12-12T20:59:06Z",
+      "views": 790859,
+      "likes": 19131,
+      "viewsPerDay": 42483.49831749127,
+      "likeRatio": 0.024190152732661573,
+      "duracaoSeg": 65,
+      "formato": "short",
+      "idioma": "pt",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": true,
+        "hasEmoji": false,
+        "wordCount": 8,
+        "charCount": 34
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "xP-DKoOjztw",
       "title": "Como deixar seu filho rico",
       "channel": "Dinheiro Falante",
       "publishedAt": "2026-11-11T01:14:10Z",
-      "views": 1934345,
-      "likes": 70831,
-      "viewsPerDay": 39136.63554909545,
-      "likeRatio": 0.03661756305105863,
+      "views": 1934421,
+      "likes": 70785,
+      "viewsPerDay": 38352.0377833281,
+      "likeRatio": 0.03659234468608436,
       "duracaoSeg": 48,
       "formato": "short",
       "idioma": "pt",
@@ -157,10 +212,10 @@
       "title": "Como ficar RICO com a CRISE de 2027",
       "channel": "Gêmeos Investem",
       "publishedAt": "2026-11-07T13:32:53Z",
-      "views": 1346614,
-      "likes": 27823,
-      "viewsPerDay": 25449.86295096035,
-      "likeRatio": 0.02066145161122638,
+      "views": 1351814,
+      "likes": 27914,
+      "viewsPerDay": 25068.15822790247,
+      "likeRatio": 0.020649290508901373,
       "duracaoSeg": 1214,
       "formato": "longo",
       "idioma": "pt",
@@ -175,36 +230,14 @@
       "pillar": "investimento"
     },
     {
-      "videoId": "-BqANFSJy7w",
-      "title": "Desafio financeiro para juntar R$ 12.000,00 em 2027✨ #dinheirodemais #dinheiro #comotermuitodinheiro",
-      "channel": "Larissa Quintanilha",
-      "publishedAt": "2026-12-21T01:34:11Z",
-      "views": 212960,
-      "likes": 7800,
-      "viewsPerDay": 22627.567892373405,
-      "likeRatio": 0.036626596543951916,
-      "duracaoSeg": 43,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 11,
-        "charCount": 100
-      },
-      "pillar": "mindset"
-    },
-    {
       "videoId": "AqvxCPsVCJs",
       "title": "Como ficar rico com a CRISE de 2027",
       "channel": "Raquel Mendes - Finanças",
       "publishedAt": "2026-11-02T21:30:00Z",
-      "views": 1159009,
-      "likes": 24956,
-      "viewsPerDay": 20128.288533472638,
-      "likeRatio": 0.021532188274638073,
+      "views": 1159562,
+      "likes": 24963,
+      "viewsPerDay": 19789.700499817747,
+      "likeRatio": 0.02152795624554789,
       "duracaoSeg": 807,
       "formato": "longo",
       "idioma": "pt",
@@ -244,14 +277,58 @@
       "pillar": "mindset"
     },
     {
+      "videoId": "kqBw4L5edzc",
+      "title": "3 fontes de renda que pagam todo mês. #educaçãofinanceira #renda #dinheiro",
+      "channel": "Mentalize Sucesso",
+      "publishedAt": "2026-12-29T18:58:13Z",
+      "views": 25431,
+      "likes": 2027,
+      "viewsPerDay": 14962.74038359228,
+      "likeRatio": 0.07970587078762141,
+      "duracaoSeg": 90,
+      "formato": "short",
+      "idioma": "pt",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": true,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 11,
+        "charCount": 74
+      },
+      "pillar": "mindset"
+    },
+    {
+      "videoId": "RBluPu8k1GI",
+      "title": "How to Wipe Out Hospital Bills Legally (IRS Section 501(r) Charity Care) | The Marcus Global",
+      "channel": "Marcus Global Business & Finance ",
+      "publishedAt": "2026-12-14T07:28:03Z",
+      "views": 250352,
+      "likes": 15412,
+      "viewsPerDay": 14573.23310518875,
+      "likeRatio": 0.06156132165910398,
+      "duracaoSeg": 79,
+      "formato": "short",
+      "idioma": "en",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": true,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 16,
+        "charCount": 92
+      },
+      "pillar": "controle"
+    },
+    {
       "videoId": "oniB9wdlI5A",
       "title": "MELHORES INVESTIMENTOS PRA 2027 | Renda fixa, ações, Fiis ou dólar?",
       "channel": "O Primo Rico",
       "publishedAt": "2026-11-25T22:14:42Z",
-      "views": 490738,
-      "likes": 17586,
-      "viewsPerDay": 14203.682697818607,
-      "likeRatio": 0.03583582278119893,
+      "views": 495562,
+      "likes": 17739,
+      "viewsPerDay": 13934.697618953373,
+      "likeRatio": 0.03579572283589137,
       "duracaoSeg": 2534,
       "formato": "longo",
       "idioma": "pt",
@@ -295,14 +372,57 @@
       "pillar": "investimento"
     },
     {
+      "videoId": "8PGUTKP8WuI",
+      "title": "Liberdade financeira não é difícil. Só te explicaram errado.",
+      "channel": "Eitonilda",
+      "publishedAt": "2026-12-02T21:00:23Z",
+      "views": 372941,
+      "likes": 12744,
+      "viewsPerDay": 13033.158031200546,
+      "likeRatio": 0.03417162500234622,
+      "duracaoSeg": 854,
+      "formato": "longo",
+      "idioma": "pt",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Liberdade financeira"
+        },
+        {
+          "seg": 66,
+          "titulo": "Os 3 pilares"
+        },
+        {
+          "seg": 260,
+          "titulo": "Erro 1"
+        },
+        {
+          "seg": 389,
+          "titulo": "Erro 2"
+        },
+        {
+          "seg": 493,
+          "titulo": "Erro 3"
+        }
+      ],
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 9,
+        "charCount": 60
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "zaGVYSB6d1M",
       "title": "COMO EU SAÍ DO CABELO VERMELHO PRO LOIRO E TERMINEI PINTANDO DE ROSA😱🩷 #cabelorosa #cabelonovo",
       "channel": "THAYNÁ PONTES",
       "publishedAt": "2026-11-16T14:42:30Z",
-      "views": 537386,
-      "likes": 40855,
-      "viewsPerDay": 12251.160193579663,
-      "likeRatio": 0.07602542678819321,
+      "views": 540235,
+      "likes": 40970,
+      "viewsPerDay": 12038.070658581144,
+      "likeRatio": 0.0758373670717373,
       "duracaoSeg": 105,
       "formato": "short",
       "idioma": "pt",
@@ -321,10 +441,10 @@
       "title": "Renda passiva real! Como fazer 50 todo dia sem trabalhar!",
       "channel": "Gêmeos Investem",
       "publishedAt": "2026-11-12T21:27:55Z",
-      "views": 560746,
-      "likes": 12665,
-      "viewsPerDay": 11784.700331318021,
-      "likeRatio": 0.02258598367175156,
+      "views": 566479,
+      "likes": 12738,
+      "viewsPerDay": 11656.988203241553,
+      "likeRatio": 0.022486270453097115,
       "duracaoSeg": 1197,
       "formato": "longo",
       "idioma": "pt",
@@ -364,10 +484,10 @@
       "title": "ASSISTA ESSE VÍDEO ANTES DO ANO ACABAR! | ORGANIZAÇÃO FINANCEIRA PARA 2027",
       "channel": "Nath Finanças",
       "publishedAt": "2026-12-10T22:00:01Z",
-      "views": 224106,
-      "likes": 7589,
-      "viewsPerDay": 11457.218292380252,
-      "likeRatio": 0.03386343962232158,
+      "views": 230317,
+      "likes": 7772,
+      "viewsPerDay": 11194.9143319801,
+      "likeRatio": 0.03374479521702697,
       "duracaoSeg": 1278,
       "formato": "longo",
       "idioma": "pt",
@@ -419,10 +539,10 @@
       "title": "ASSISTA ESSE VÍDEO ANTES DO ANO ACABAR! | ORGANIZAÇÃO FINANCEIRA PARA 2027",
       "channel": "Nath Finanças",
       "publishedAt": "2026-12-10T22:00:01Z",
-      "views": 224106,
-      "likes": 7589,
-      "viewsPerDay": 11457.212394306785,
-      "likeRatio": 0.03386343962232158,
+      "views": 230317,
+      "likes": 7772,
+      "viewsPerDay": 11194.907769480711,
+      "likeRatio": 0.03374479521702697,
       "duracaoSeg": 1278,
       "formato": "longo",
       "idioma": "pt",
@@ -470,24 +590,134 @@
       "pillar": "mindset"
     },
     {
-      "videoId": "IAHrx13zJNQ",
-      "title": "Investindo R$300 por mês na pratica!  #canalinveste #viverderenda #rendapassiva  #educaçãofinanceira",
-      "channel": "Linnyker Investe",
-      "publishedAt": "2026-12-26T16:49:18Z",
-      "views": 40218,
-      "likes": 1202,
-      "viewsPerDay": 10650.866484330307,
-      "likeRatio": 0.029887115222039882,
-      "duracaoSeg": 71,
-      "formato": "short",
+      "videoId": "TEKLGPZ4K4g",
+      "title": "Pai Rico, Pai Pobre: O Livro INTEIRO em 12 Minutos (e o Segredo Que o Autor Escondeu)",
+      "channel": "Dinheiro Desenhado",
+      "publishedAt": "2026-11-26T10:03:30Z",
+      "views": 384291,
+      "likes": 10789,
+      "viewsPerDay": 10957.52949173894,
+      "likeRatio": 0.0280750785212248,
+      "duracaoSeg": 759,
+      "formato": "longo",
       "idioma": "pt",
-      "capitulos": null,
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Dois pais, dois destinos"
+        },
+        {
+          "seg": 58,
+          "titulo": "Quem é o pai rico e quem é o pai pobre"
+        },
+        {
+          "seg": 106,
+          "titulo": "Lição 1: Os ricos não trabalham por dinheiro"
+        },
+        {
+          "seg": 240,
+          "titulo": "Lição 2: Ativos x Passivos e a corrida dos ratos"
+        },
+        {
+          "seg": 356,
+          "titulo": "Lição 3: Cuide do seu próprio negócio"
+        },
+        {
+          "seg": 439,
+          "titulo": "Lição 4: Os impostos e o poder das empresas"
+        },
+        {
+          "seg": 492,
+          "titulo": "Lição 5: Os ricos inventam dinheiro"
+        },
+        {
+          "seg": 556,
+          "titulo": "Lição 6: Trabalhe para aprender, não por dinheiro"
+        },
+        {
+          "seg": 618,
+          "titulo": "Os 5 obstáculos"
+        },
+        {
+          "seg": 659,
+          "titulo": "Como começar: 5 passos"
+        },
+        {
+          "seg": 696,
+          "titulo": "O segredo que o autor nunca revelou"
+        }
+      ],
       "titlePatterns": {
         "hasNumber": true,
         "hasQuestion": false,
         "hasEmoji": false,
-        "wordCount": 10,
-        "charCount": 100
+        "wordCount": 17,
+        "charCount": 85
+      },
+      "pillar": "mindset"
+    },
+    {
+      "videoId": "WgKwsRpTaPI",
+      "title": "O segredo não é trabalhar mais, é trabalhar com estratégia!🐺 #shorts #educaçãofinanceira",
+      "channel": "O Lobo Estrategista BR",
+      "publishedAt": "2026-11-29T15:45:56Z",
+      "views": 331277,
+      "likes": 17186,
+      "viewsPerDay": 10406.666639215957,
+      "likeRatio": 0.05187803560162643,
+      "duracaoSeg": 51,
+      "formato": "short",
+      "idioma": "pt",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 12,
+        "charCount": 89
+      },
+      "pillar": "mindset"
+    },
+    {
+      "videoId": "dr9F1o5wsgQ",
+      "title": "TESOURO IPCA +8% OU TESOURO PREFIXADO 15%? Não cometa esse erro!",
+      "channel": "FONTE DA FORTUNA - Alexandre Winkler",
+      "publishedAt": "2026-11-25T20:42:33Z",
+      "views": 367457,
+      "likes": 11550,
+      "viewsPerDay": 10313.954755823706,
+      "likeRatio": 0.03143224921555447,
+      "duracaoSeg": 1529,
+      "formato": "longo",
+      "idioma": "pt",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Introdução: Tesouro Prefixado ou IPCA+?"
+        },
+        {
+          "seg": 160,
+          "titulo": "Por que as taxas mudam? Marcação a mercado na prática"
+        },
+        {
+          "seg": 735,
+          "titulo": "Os riscos do Prefixado e do IPCA+"
+        },
+        {
+          "seg": 1008,
+          "titulo": "Quatro erros ao investir no Tesouro Direto"
+        },
+        {
+          "seg": 1196,
+          "titulo": "Quando escolher Prefixado, IPCA+ ou Selic?"
+        }
+      ],
+      "titlePatterns": {
+        "hasNumber": true,
+        "hasQuestion": true,
+        "hasEmoji": false,
+        "wordCount": 11,
+        "charCount": 64
       },
       "pillar": "mindset"
     },
@@ -496,10 +726,10 @@
       "title": "6 investimentos para 2027 e que podem render o DOBRO da poupança",
       "channel": "Me Poupe!",
       "publishedAt": "2026-11-30T15:00:38Z",
-      "views": 310621,
-      "likes": 9201,
-      "viewsPerDay": 10405.54463317296,
-      "likeRatio": 0.02962130699469772,
+      "views": 314494,
+      "likes": 9341,
+      "viewsPerDay": 10189.471498912972,
+      "likeRatio": 0.02970167952329774,
       "duracaoSeg": 661,
       "formato": "longo",
       "idioma": "pt",
@@ -547,15 +777,15 @@
       "pillar": "investimento"
     },
     {
-      "videoId": "sPZtErZmS-Q",
-      "title": "EIKE BATISTA Revela o Negócio de 90% de MARGEM que você pode COMEÇAR com R$ 10 MIL!",
-      "channel": "João Adolfo ",
-      "publishedAt": "2026-11-24T15:30:11Z",
-      "views": 330004,
-      "likes": 7453,
-      "viewsPerDay": 9210.021886328388,
-      "likeRatio": 0.022584574732427486,
-      "duracaoSeg": 53,
+      "videoId": "IAHrx13zJNQ",
+      "title": "Investindo R$300 por mês na pratica!  #canalinveste #viverderenda #rendapassiva  #educaçãofinanceira",
+      "channel": "Linnyker Investe",
+      "publishedAt": "2026-12-26T16:49:18Z",
+      "views": 44917,
+      "likes": 1339,
+      "viewsPerDay": 9378.913901167722,
+      "likeRatio": 0.029810539439410467,
+      "duracaoSeg": 71,
       "formato": "short",
       "idioma": "pt",
       "capitulos": null,
@@ -563,147 +793,8 @@
         "hasNumber": true,
         "hasQuestion": false,
         "hasEmoji": false,
-        "wordCount": 17,
-        "charCount": 83
-      },
-      "pillar": "investimento"
-    },
-    {
-      "videoId": "yg2XqzNXWzw",
-      "title": "Dica financeira para juntar seus primeiros R$ 16.000,00 em 2027👩🏼‍💻✨ #papelaria #dinheiro #diy #dica",
-      "channel": "Larissa Quintanilha",
-      "publishedAt": "2026-12-23T13:48:41Z",
-      "views": 53811,
-      "likes": 1694,
-      "viewsPerDay": 7797.04691470719,
-      "likeRatio": 0.031480552303432385,
-      "duracaoSeg": 46,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 14,
-        "charCount": 103
-      },
-      "pillar": "mindset"
-    },
-    {
-      "videoId": "0ucJAms1xBk",
-      "title": "5 RENDAS EXTRAS PARA COMEÇAR EM 2027 DE CASA E COM POUCO DINHEIRO!",
-      "channel": "Gêmeos Investem",
-      "publishedAt": "2026-12-17T21:16:37Z",
-      "views": 97007,
-      "likes": 2230,
-      "viewsPerDay": 7704.845123453769,
-      "likeRatio": 0.0229880317915202,
-      "duracaoSeg": 1167,
-      "formato": "longo",
-      "idioma": "pt",
-      "capitulos": [
-        {
-          "seg": 0,
-          "titulo": "Introdução"
-        },
-        {
-          "seg": 55,
-          "titulo": "Forma 1"
-        },
-        {
-          "seg": 354,
-          "titulo": "Forma 2"
-        },
-        {
-          "seg": 651,
-          "titulo": "Forma 3"
-        },
-        {
-          "seg": 809,
-          "titulo": "Forma 4"
-        },
-        {
-          "seg": 948,
-          "titulo": "Forma 5"
-        },
-        {
-          "seg": 1150,
-          "titulo": "Conclusão"
-        }
-      ],
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 13,
-        "charCount": 66
-      },
-      "pillar": "investimento"
-    },
-    {
-      "videoId": "TYkg7BFbYkw",
-      "title": "É assim que faz amortização no financiamento! #primopobre #educaçãofinanceira",
-      "channel": "Corts_financeiro",
-      "publishedAt": "2026-12-28T23:40:52Z",
-      "views": 9984,
-      "likes": 432,
-      "viewsPerDay": 6699.679116305346,
-      "likeRatio": 0.04326923076923077,
-      "duracaoSeg": 77,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": false,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 9,
-        "charCount": 77
-      },
-      "pillar": "mindset"
-    },
-    {
-      "videoId": "QxNWEh3e57o",
-      "title": "As 10 Maiores BURRADAS Financeiras Que a Classe Média Comete e um PÃO-DURO Inteligente JAMAIS",
-      "channel": "Tuco Investe",
-      "publishedAt": "2026-12-06T00:53:02Z",
-      "views": 143611,
-      "likes": 2929,
-      "viewsPerDay": 5876.038612767706,
-      "likeRatio": 0.020395373613441868,
-      "duracaoSeg": 2211,
-      "formato": "longo",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 15,
-        "charCount": 93
-      },
-      "pillar": "mindset"
-    },
-    {
-      "videoId": "J2ZVvujIN5w",
-      "title": "12 hábitos que fazem o seu salário render mais #shorts  #educaçãofinanceira #investimentocerto",
-      "channel": "Fiquei de Entender",
-      "publishedAt": "2026-12-27T18:32:20Z",
-      "views": 15306,
-      "likes": 900,
-      "viewsPerDay": 5659.498556112286,
-      "likeRatio": 0.05880047040376323,
-      "duracaoSeg": 145,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 12,
-        "charCount": 94
+        "wordCount": 10,
+        "charCount": 100
       },
       "pillar": "mindset"
     }
@@ -714,10 +805,10 @@
       "title": "CUIDADO COM O GOLPE DO PIX!!! 🚨💸 #shorts #dinheiro #educaçãofinanceira",
       "channel": "Guilherme Agnello | Dividendista",
       "publishedAt": "2026-12-09T21:00:19Z",
-      "views": 1165120,
-      "likes": 37125,
-      "viewsPerDay": 56554.51862238388,
-      "likeRatio": 0.031863670694864045,
+      "views": 1171930,
+      "likes": 37258,
+      "viewsPerDay": 54218.7929232883,
+      "likeRatio": 0.03179200122874233,
       "duracaoSeg": 83,
       "formato": "short",
       "idioma": "pt",
@@ -736,32 +827,10 @@
       "title": "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
       "channel": "Fellipe Morais | Finanças e Investimentos",
       "publishedAt": "2026-12-13T19:45:05Z",
-      "views": 763304,
-      "likes": 45309,
-      "viewsPerDay": 45833.2135428518,
-      "likeRatio": 0.059359049605399686,
-      "duracaoSeg": 71,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": false,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 16,
-        "charCount": 99
-      },
-      "pillar": "controle"
-    },
-    {
-      "videoId": "_N10esIBaxk",
-      "title": "Organização financeira prática com o Tio Patinhas. Ele sempre nos ensinou e isso segue muito atual.",
-      "channel": "Fellipe Morais | Finanças e Investimentos",
-      "publishedAt": "2026-12-13T19:45:05Z",
-      "views": 763304,
-      "likes": 45309,
-      "viewsPerDay": 45833.185830822724,
-      "likeRatio": 0.059359049605399686,
+      "views": 788066,
+      "likes": 46638,
+      "viewsPerDay": 44606.4771201492,
+      "likeRatio": 0.05918032246030155,
       "duracaoSeg": 71,
       "formato": "short",
       "idioma": "pt",
@@ -776,14 +845,36 @@
       "pillar": "mindset"
     },
     {
+      "videoId": "2gvAd_sEaNU",
+      "title": "Por quê o RICO só fica mais RICO?!",
+      "channel": "Faturópolis",
+      "publishedAt": "2026-12-12T20:59:06Z",
+      "views": 790859,
+      "likes": 19131,
+      "viewsPerDay": 42483.49831749127,
+      "likeRatio": 0.024190152732661573,
+      "duracaoSeg": 65,
+      "formato": "short",
+      "idioma": "pt",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": true,
+        "hasEmoji": false,
+        "wordCount": 8,
+        "charCount": 34
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "xP-DKoOjztw",
       "title": "Como deixar seu filho rico",
       "channel": "Dinheiro Falante",
       "publishedAt": "2026-11-11T01:14:10Z",
-      "views": 1934345,
-      "likes": 70831,
-      "viewsPerDay": 39136.63554909545,
-      "likeRatio": 0.03661756305105863,
+      "views": 1934421,
+      "likes": 70785,
+      "viewsPerDay": 38352.0377833281,
+      "likeRatio": 0.03659234468608436,
       "duracaoSeg": 48,
       "formato": "short",
       "idioma": "pt",
@@ -798,15 +889,15 @@
       "pillar": "mindset"
     },
     {
-      "videoId": "-BqANFSJy7w",
-      "title": "Desafio financeiro para juntar R$ 12.000,00 em 2027✨ #dinheirodemais #dinheiro #comotermuitodinheiro",
-      "channel": "Larissa Quintanilha",
-      "publishedAt": "2026-12-21T01:34:11Z",
-      "views": 212960,
-      "likes": 7800,
-      "viewsPerDay": 22627.567892373405,
-      "likeRatio": 0.036626596543951916,
-      "duracaoSeg": 43,
+      "videoId": "kqBw4L5edzc",
+      "title": "3 fontes de renda que pagam todo mês. #educaçãofinanceira #renda #dinheiro",
+      "channel": "Mentalize Sucesso",
+      "publishedAt": "2026-12-29T18:58:13Z",
+      "views": 25431,
+      "likes": 2027,
+      "viewsPerDay": 14962.74038359228,
+      "likeRatio": 0.07970587078762141,
+      "duracaoSeg": 90,
       "formato": "short",
       "idioma": "pt",
       "capitulos": null,
@@ -815,19 +906,41 @@
         "hasQuestion": false,
         "hasEmoji": false,
         "wordCount": 11,
-        "charCount": 100
+        "charCount": 74
       },
       "pillar": "mindset"
+    },
+    {
+      "videoId": "RBluPu8k1GI",
+      "title": "How to Wipe Out Hospital Bills Legally (IRS Section 501(r) Charity Care) | The Marcus Global",
+      "channel": "Marcus Global Business & Finance ",
+      "publishedAt": "2026-12-14T07:28:03Z",
+      "views": 250352,
+      "likes": 15412,
+      "viewsPerDay": 14573.23310518875,
+      "likeRatio": 0.06156132165910398,
+      "duracaoSeg": 79,
+      "formato": "short",
+      "idioma": "en",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": true,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 16,
+        "charCount": 92
+      },
+      "pillar": "controle"
     },
     {
       "videoId": "zaGVYSB6d1M",
       "title": "COMO EU SAÍ DO CABELO VERMELHO PRO LOIRO E TERMINEI PINTANDO DE ROSA😱🩷 #cabelorosa #cabelonovo",
       "channel": "THAYNÁ PONTES",
       "publishedAt": "2026-11-16T14:42:30Z",
-      "views": 537386,
-      "likes": 40855,
-      "viewsPerDay": 12251.160193579663,
-      "likeRatio": 0.07602542678819321,
+      "views": 540235,
+      "likes": 40970,
+      "viewsPerDay": 12038.070658581144,
+      "likeRatio": 0.0758373670717373,
       "duracaoSeg": 105,
       "formato": "short",
       "idioma": "pt",
@@ -842,14 +955,36 @@
       "pillar": "controle"
     },
     {
+      "videoId": "WgKwsRpTaPI",
+      "title": "O segredo não é trabalhar mais, é trabalhar com estratégia!🐺 #shorts #educaçãofinanceira",
+      "channel": "O Lobo Estrategista BR",
+      "publishedAt": "2026-11-29T15:45:56Z",
+      "views": 331277,
+      "likes": 17186,
+      "viewsPerDay": 10406.666639215957,
+      "likeRatio": 0.05187803560162643,
+      "duracaoSeg": 51,
+      "formato": "short",
+      "idioma": "pt",
+      "capitulos": null,
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 12,
+        "charCount": 89
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "IAHrx13zJNQ",
       "title": "Investindo R$300 por mês na pratica!  #canalinveste #viverderenda #rendapassiva  #educaçãofinanceira",
       "channel": "Linnyker Investe",
       "publishedAt": "2026-12-26T16:49:18Z",
-      "views": 40218,
-      "likes": 1202,
-      "viewsPerDay": 10650.866484330307,
-      "likeRatio": 0.029887115222039882,
+      "views": 44917,
+      "likes": 1339,
+      "viewsPerDay": 9378.913901167722,
+      "likeRatio": 0.029810539439410467,
       "duracaoSeg": 71,
       "formato": "short",
       "idioma": "pt",
@@ -864,82 +999,93 @@
       "pillar": "mindset"
     },
     {
-      "videoId": "sPZtErZmS-Q",
-      "title": "EIKE BATISTA Revela o Negócio de 90% de MARGEM que você pode COMEÇAR com R$ 10 MIL!",
-      "channel": "João Adolfo ",
-      "publishedAt": "2026-11-24T15:30:11Z",
-      "views": 330004,
-      "likes": 7453,
-      "viewsPerDay": 9210.021886328388,
-      "likeRatio": 0.022584574732427486,
-      "duracaoSeg": 53,
+      "videoId": "0Z9qneFyWcs",
+      "title": "DÁ PARA SE APOSENTAR COM R$ 1 MILHÃO INVESTIDO?",
+      "channel": "Economista Sincero",
+      "publishedAt": "2026-12-26T15:00:08Z",
+      "views": 44314,
+      "likes": 1824,
+      "viewsPerDay": 9108.815506873045,
+      "likeRatio": 0.04116080696845241,
+      "duracaoSeg": 57,
       "formato": "short",
       "idioma": "pt",
       "capitulos": null,
       "titlePatterns": {
         "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 17,
-        "charCount": 83
-      },
-      "pillar": "investimento"
-    },
-    {
-      "videoId": "yg2XqzNXWzw",
-      "title": "Dica financeira para juntar seus primeiros R$ 16.000,00 em 2027👩🏼‍💻✨ #papelaria #dinheiro #diy #dica",
-      "channel": "Larissa Quintanilha",
-      "publishedAt": "2026-12-23T13:48:41Z",
-      "views": 53811,
-      "likes": 1694,
-      "viewsPerDay": 7797.04691470719,
-      "likeRatio": 0.031480552303432385,
-      "duracaoSeg": 46,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 14,
-        "charCount": 103
-      },
-      "pillar": "mindset"
-    },
-    {
-      "videoId": "TYkg7BFbYkw",
-      "title": "É assim que faz amortização no financiamento! #primopobre #educaçãofinanceira",
-      "channel": "Corts_financeiro",
-      "publishedAt": "2026-12-28T23:40:52Z",
-      "views": 9984,
-      "likes": 432,
-      "viewsPerDay": 6699.679116305346,
-      "likeRatio": 0.04326923076923077,
-      "duracaoSeg": 77,
-      "formato": "short",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": false,
-        "hasQuestion": false,
+        "hasQuestion": true,
         "hasEmoji": false,
         "wordCount": 9,
-        "charCount": 77
+        "charCount": 47
       },
       "pillar": "mindset"
     }
   ],
   "topLongos": [
     {
+      "videoId": "pUSw8ldzE-o",
+      "title": "GANHOU NA MEGA-SENA? NÃO VÁAO BANCO ANTES DE VER ISSO!",
+      "channel": "10 Conto Educação Financeira",
+      "publishedAt": "2026-12-25T21:08:17Z",
+      "views": 434986,
+      "likes": 12826,
+      "viewsPerDay": 77547.31874208729,
+      "likeRatio": 0.029486006446184473,
+      "duracaoSeg": 657,
+      "formato": "longo",
+      "idioma": "pt",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "O que não fazer ao ganhar na Mega-Sena"
+        },
+        {
+          "seg": 58,
+          "titulo": "Passo 1: Silêncio total"
+        },
+        {
+          "seg": 90,
+          "titulo": "Passo 2: Como proteger e assinar o bilhete físico"
+        },
+        {
+          "seg": 143,
+          "titulo": "Passo 3: Recebimento via Pix e limites no aplicativo"
+        },
+        {
+          "seg": 282,
+          "titulo": "Passo 4: O que falar na agência e a regra dos 2 dias úteis"
+        },
+        {
+          "seg": 378,
+          "titulo": "Passo 5: O documento que prova que o dinheiro é seu"
+        },
+        {
+          "seg": 476,
+          "titulo": "Passo 6: Proteção, investimentos e propósito do dinheiro"
+        },
+        {
+          "seg": 593,
+          "titulo": "Resumo dos 6 passos"
+        }
+      ],
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": true,
+        "hasEmoji": false,
+        "wordCount": 10,
+        "charCount": 54
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "rBFMtFMgcHg",
       "title": "Como ficar RICO com a CRISE de 2027",
       "channel": "Gêmeos Investem",
       "publishedAt": "2026-11-07T13:32:53Z",
-      "views": 1346614,
-      "likes": 27823,
-      "viewsPerDay": 25449.86295096035,
-      "likeRatio": 0.02066145161122638,
+      "views": 1351814,
+      "likes": 27914,
+      "viewsPerDay": 25068.15822790247,
+      "likeRatio": 0.020649290508901373,
       "duracaoSeg": 1214,
       "formato": "longo",
       "idioma": "pt",
@@ -958,10 +1104,10 @@
       "title": "Como ficar rico com a CRISE de 2027",
       "channel": "Raquel Mendes - Finanças",
       "publishedAt": "2026-11-02T21:30:00Z",
-      "views": 1159009,
-      "likes": 24956,
-      "viewsPerDay": 20128.288533472638,
-      "likeRatio": 0.021532188274638073,
+      "views": 1159562,
+      "likes": 24963,
+      "viewsPerDay": 19789.700499817747,
+      "likeRatio": 0.02152795624554789,
       "duracaoSeg": 807,
       "formato": "longo",
       "idioma": "pt",
@@ -1005,10 +1151,10 @@
       "title": "MELHORES INVESTIMENTOS PRA 2027 | Renda fixa, ações, Fiis ou dólar?",
       "channel": "O Primo Rico",
       "publishedAt": "2026-11-25T22:14:42Z",
-      "views": 490738,
-      "likes": 17586,
-      "viewsPerDay": 14203.682697818607,
-      "likeRatio": 0.03583582278119893,
+      "views": 495562,
+      "likes": 17739,
+      "viewsPerDay": 13934.697618953373,
+      "likeRatio": 0.03579572283589137,
       "duracaoSeg": 2534,
       "formato": "longo",
       "idioma": "pt",
@@ -1052,14 +1198,57 @@
       "pillar": "investimento"
     },
     {
+      "videoId": "8PGUTKP8WuI",
+      "title": "Liberdade financeira não é difícil. Só te explicaram errado.",
+      "channel": "Eitonilda",
+      "publishedAt": "2026-12-02T21:00:23Z",
+      "views": 372941,
+      "likes": 12744,
+      "viewsPerDay": 13033.158031200546,
+      "likeRatio": 0.03417162500234622,
+      "duracaoSeg": 854,
+      "formato": "longo",
+      "idioma": "pt",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Liberdade financeira"
+        },
+        {
+          "seg": 66,
+          "titulo": "Os 3 pilares"
+        },
+        {
+          "seg": 260,
+          "titulo": "Erro 1"
+        },
+        {
+          "seg": 389,
+          "titulo": "Erro 2"
+        },
+        {
+          "seg": 493,
+          "titulo": "Erro 3"
+        }
+      ],
+      "titlePatterns": {
+        "hasNumber": false,
+        "hasQuestion": false,
+        "hasEmoji": false,
+        "wordCount": 9,
+        "charCount": 60
+      },
+      "pillar": "mindset"
+    },
+    {
       "videoId": "kt6PmR6VGgw",
       "title": "Renda passiva real! Como fazer 50 todo dia sem trabalhar!",
       "channel": "Gêmeos Investem",
       "publishedAt": "2026-11-12T21:27:55Z",
-      "views": 560746,
-      "likes": 12665,
-      "viewsPerDay": 11784.700331318021,
-      "likeRatio": 0.02258598367175156,
+      "views": 566479,
+      "likes": 12738,
+      "viewsPerDay": 11656.988203241553,
+      "likeRatio": 0.022486270453097115,
       "duracaoSeg": 1197,
       "formato": "longo",
       "idioma": "pt",
@@ -1099,10 +1288,10 @@
       "title": "ASSISTA ESSE VÍDEO ANTES DO ANO ACABAR! | ORGANIZAÇÃO FINANCEIRA PARA 2027",
       "channel": "Nath Finanças",
       "publishedAt": "2026-12-10T22:00:01Z",
-      "views": 224106,
-      "likes": 7589,
-      "viewsPerDay": 11457.218292380252,
-      "likeRatio": 0.03386343962232158,
+      "views": 230317,
+      "likes": 7772,
+      "viewsPerDay": 11194.9143319801,
+      "likeRatio": 0.03374479521702697,
       "duracaoSeg": 1278,
       "formato": "longo",
       "idioma": "pt",
@@ -1154,10 +1343,10 @@
       "title": "ASSISTA ESSE VÍDEO ANTES DO ANO ACABAR! | ORGANIZAÇÃO FINANCEIRA PARA 2027",
       "channel": "Nath Finanças",
       "publishedAt": "2026-12-10T22:00:01Z",
-      "views": 224106,
-      "likes": 7589,
-      "viewsPerDay": 11457.212394306785,
-      "likeRatio": 0.03386343962232158,
+      "views": 230317,
+      "likes": 7772,
+      "viewsPerDay": 11194.907769480711,
+      "likeRatio": 0.03374479521702697,
       "duracaoSeg": 1278,
       "formato": "longo",
       "idioma": "pt",
@@ -1205,152 +1394,112 @@
       "pillar": "mindset"
     },
     {
-      "videoId": "ujNA2aPkuqY",
-      "title": "6 investimentos para 2027 e que podem render o DOBRO da poupança",
-      "channel": "Me Poupe!",
-      "publishedAt": "2026-11-30T15:00:38Z",
-      "views": 310621,
-      "likes": 9201,
-      "viewsPerDay": 10405.54463317296,
-      "likeRatio": 0.02962130699469772,
-      "duracaoSeg": 661,
+      "videoId": "TEKLGPZ4K4g",
+      "title": "Pai Rico, Pai Pobre: O Livro INTEIRO em 12 Minutos (e o Segredo Que o Autor Escondeu)",
+      "channel": "Dinheiro Desenhado",
+      "publishedAt": "2026-11-26T10:03:30Z",
+      "views": 384291,
+      "likes": 10789,
+      "viewsPerDay": 10957.52949173894,
+      "likeRatio": 0.0280750785212248,
+      "duracaoSeg": 759,
       "formato": "longo",
       "idioma": "pt",
       "capitulos": [
         {
           "seg": 0,
-          "titulo": "Introdução"
+          "titulo": "Dois pais, dois destinos"
         },
         {
-          "seg": 124,
-          "titulo": "5º lugar: Tesouro Reserva"
+          "seg": 58,
+          "titulo": "Quem é o pai rico e quem é o pai pobre"
         },
         {
-          "seg": 172,
-          "titulo": "4º lugar: Caixinhas"
+          "seg": 106,
+          "titulo": "Lição 1: Os ricos não trabalham por dinheiro"
         },
         {
-          "seg": 263,
-          "titulo": "3º lugar: Tesouro IPCA+ 2032"
+          "seg": 240,
+          "titulo": "Lição 2: Ativos x Passivos e a corrida dos ratos"
         },
         {
-          "seg": 341,
-          "titulo": "2º lugar: CDB prefixado do Nubank"
+          "seg": 356,
+          "titulo": "Lição 3: Cuide do seu próprio negócio"
         },
         {
-          "seg": 417,
-          "titulo": "1º lugar: Tesouro Prefixado 2032"
+          "seg": 439,
+          "titulo": "Lição 4: Os impostos e o poder das empresas"
         },
         {
-          "seg": 461,
-          "titulo": "Quanto R$ 10 mil rendem em cada investimento?"
+          "seg": 492,
+          "titulo": "Lição 5: Os ricos inventam dinheiro"
         },
         {
-          "seg": 587,
-          "titulo": "Bônus: ações para 2027"
+          "seg": 556,
+          "titulo": "Lição 6: Trabalhe para aprender, não por dinheiro"
+        },
+        {
+          "seg": 618,
+          "titulo": "Os 5 obstáculos"
+        },
+        {
+          "seg": 659,
+          "titulo": "Como começar: 5 passos"
+        },
+        {
+          "seg": 696,
+          "titulo": "O segredo que o autor nunca revelou"
         }
       ],
       "titlePatterns": {
         "hasNumber": true,
         "hasQuestion": false,
         "hasEmoji": false,
-        "wordCount": 12,
-        "charCount": 64
-      },
-      "pillar": "investimento"
-    },
-    {
-      "videoId": "0ucJAms1xBk",
-      "title": "5 RENDAS EXTRAS PARA COMEÇAR EM 2027 DE CASA E COM POUCO DINHEIRO!",
-      "channel": "Gêmeos Investem",
-      "publishedAt": "2026-12-17T21:16:37Z",
-      "views": 97007,
-      "likes": 2230,
-      "viewsPerDay": 7704.845123453769,
-      "likeRatio": 0.0229880317915202,
-      "duracaoSeg": 1167,
-      "formato": "longo",
-      "idioma": "pt",
-      "capitulos": [
-        {
-          "seg": 0,
-          "titulo": "Introdução"
-        },
-        {
-          "seg": 55,
-          "titulo": "Forma 1"
-        },
-        {
-          "seg": 354,
-          "titulo": "Forma 2"
-        },
-        {
-          "seg": 651,
-          "titulo": "Forma 3"
-        },
-        {
-          "seg": 809,
-          "titulo": "Forma 4"
-        },
-        {
-          "seg": 948,
-          "titulo": "Forma 5"
-        },
-        {
-          "seg": 1150,
-          "titulo": "Conclusão"
-        }
-      ],
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 13,
-        "charCount": 66
-      },
-      "pillar": "investimento"
-    },
-    {
-      "videoId": "QxNWEh3e57o",
-      "title": "As 10 Maiores BURRADAS Financeiras Que a Classe Média Comete e um PÃO-DURO Inteligente JAMAIS",
-      "channel": "Tuco Investe",
-      "publishedAt": "2026-12-06T00:53:02Z",
-      "views": 143611,
-      "likes": 2929,
-      "viewsPerDay": 5876.038612767706,
-      "likeRatio": 0.020395373613441868,
-      "duracaoSeg": 2211,
-      "formato": "longo",
-      "idioma": "pt",
-      "capitulos": null,
-      "titlePatterns": {
-        "hasNumber": true,
-        "hasQuestion": false,
-        "hasEmoji": false,
-        "wordCount": 15,
-        "charCount": 93
+        "wordCount": 17,
+        "charCount": 85
       },
       "pillar": "mindset"
     },
     {
-      "videoId": "xeTli9uMl2c",
-      "title": "9 COISAS QUE PAREI DE COMPRAR PARA GANHAR MAIS DINHEIRO | Primo Pobre",
-      "channel": "Mentalidade que Transforma",
-      "publishedAt": "2026-11-02T22:29:12Z",
-      "views": 239431,
-      "likes": 10432,
-      "viewsPerDay": 4161.123482362878,
-      "likeRatio": 0.04356996378915011,
-      "duracaoSeg": 2189,
+      "videoId": "dr9F1o5wsgQ",
+      "title": "TESOURO IPCA +8% OU TESOURO PREFIXADO 15%? Não cometa esse erro!",
+      "channel": "FONTE DA FORTUNA - Alexandre Winkler",
+      "publishedAt": "2026-11-25T20:42:33Z",
+      "views": 367457,
+      "likes": 11550,
+      "viewsPerDay": 10313.954755823706,
+      "likeRatio": 0.03143224921555447,
+      "duracaoSeg": 1529,
       "formato": "longo",
       "idioma": "pt",
-      "capitulos": null,
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Introdução: Tesouro Prefixado ou IPCA+?"
+        },
+        {
+          "seg": 160,
+          "titulo": "Por que as taxas mudam? Marcação a mercado na prática"
+        },
+        {
+          "seg": 735,
+          "titulo": "Os riscos do Prefixado e do IPCA+"
+        },
+        {
+          "seg": 1008,
+          "titulo": "Quatro erros ao investir no Tesouro Direto"
+        },
+        {
+          "seg": 1196,
+          "titulo": "Quando escolher Prefixado, IPCA+ ou Selic?"
+        }
+      ],
       "titlePatterns": {
         "hasNumber": true,
-        "hasQuestion": false,
+        "hasQuestion": true,
         "hasEmoji": false,
-        "wordCount": 13,
-        "charCount": 69
+        "wordCount": 11,
+        "charCount": 64
       },
       "pillar": "mindset"
     }
