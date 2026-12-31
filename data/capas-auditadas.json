@@ -6984,6 +6984,26 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-29"
+    },
+    "sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta-2.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-31"
+    },
+    "sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta-4.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-31"
+    },
+    "sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta-6.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-31"
+    },
+    "sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2026-12-31"
     }
   },
   "corrigidas": {
@@ -7668,6 +7688,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1397,
-  "ultimaCorrida": "2026-12-30"
+  "totalAcervo": 1401,
+  "ultimaCorrida": "2026-12-31"
 }
