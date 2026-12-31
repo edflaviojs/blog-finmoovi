@@ -3,6 +3,7 @@ title: "Your Dream Car or Trip Keeps Stalling? Here’s What’s Missing"
 description: "Find out why your financial goals feel stuck and how FinMoovi helps you track progress offline, simply and effectively."
 tickerHeadline: "Goal stalled? Find out why"
 image: "/images/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta.webp"
+imageAlt: "Brown wallet, calculator, coins, and plant on a white marble surface."
 category: "ferramentas"
 locale: "en"
 tags: ["financial goals","goal tracking","FinMoovi","offline planning","expense control","financial progress","goals","progress","monitoring","objectives","personal finance"]

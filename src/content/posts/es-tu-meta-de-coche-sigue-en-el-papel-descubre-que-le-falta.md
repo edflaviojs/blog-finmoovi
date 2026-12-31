@@ -3,6 +3,7 @@ title: "¿Tu meta de coche sigue en el papel? Descubre qué le falta"
 description: "Aprende por qué tus metas se estancan y cómo FinMoovi te ayuda a seguir el progreso de forma práctica y offline."
 tickerHeadline: "Meta parada? Descubre el porqué"
 image: "/images/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta.webp"
+imageAlt: "Cartera de cuero marrón, calculadora y monedas sobre superficie de mármol blanco."
 category: "ferramentas"
 locale: "es"
 tags: ["metas financieras","seguimiento de metas","FinMoovi","planificación offline","control de gastos","progreso financiero","metas","progreso","seguimiento","objetivos","finmoovi","finanzas personales"]
