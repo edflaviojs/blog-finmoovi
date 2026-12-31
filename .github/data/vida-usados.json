@@ -1684,5 +1684,11 @@
     "gancho": "nao-vai-acreditar",
     "turno": "manha",
     "em": "2026-12-31T12:36:24.187Z"
+  },
+  {
+    "situacao": "parcela-atrasada",
+    "gancho": "nao-vai-acreditar",
+    "turno": "noite",
+    "em": "2026-12-31T12:38:59.452Z"
   }
 ]
