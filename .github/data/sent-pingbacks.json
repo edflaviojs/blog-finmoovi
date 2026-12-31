@@ -3904,5 +3904,23 @@
     "target": "https://www.investopedia.com/terms/b/budgeting.asp",
     "status": "no-endpoint",
     "sentAt": "2026-12-17T18:50:56.032Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-31T20:47:39.817Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-31T20:47:39.906Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2026-12-31T20:47:39.999Z"
   }
 ]
