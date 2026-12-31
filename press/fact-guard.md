@@ -1,7 +1,7 @@
 # 🛡️ Fact Firewall — relatorio anti-alucinacao
 
-**Gerado em:** 2026-12-30T12:32:27.057Z
-**Posts:** 654 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 30
+**Gerado em:** 2026-12-31T12:52:12.407Z
+**Posts:** 657 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 32
 
 
 ## ⚠️ Flags (atribuicao a fonte sem link — verificar/linkar ou cortar)
@@ -77,6 +77,9 @@
 **en-why-your-paycheck-vanishes-before-month-end-and-how-to-stop.md**
 - _According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected [debt](/en/glossario/en-debt)._
 
+**en-your-dream-car-or-trip-keeps-stalling-here-s-what-s-missing.md**
+- _These issues are so common that, according to the World Bank, more than 60 % of people who set financial goals fail to achieve them because they don’t track them systematically._
+
 **indice-finmoovi-custo-de-vida-junho-2026.md**
 - _Em junho de 2026, o custo de vida subiu 0,16 % segundo o IPCA geral divulgado pelo IBGE, indicando um aumento modesto nos preços ao consumidor naquele mês._
 
@@ -98,6 +101,9 @@
 
 **sera-que-estou-realmente-no-caminho-certo-para-alcancar.md**
 - _Segundo a OECD, mais de 60 % das metas financeiras pessoais são abandonadas nos primeiros três meses por falta de monitoramento constante._
+
+**sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta.md**
+- _Esses pontos são tão comuns que, segundo a *World Bank*, mais de 60 % das pessoas que estabelecem metas financeiras não as cumprem por falta de acompanhamento sistemático._
 
 **voce-tambem-fica-sem-saber-para-onde-foi-seu-dinheiro-no-fim.md**
 - _- **Instituto Brasileiro de Geografia e Estatística (IBGE)** revelou que 22 % das famílias têm dificuldade para pagar contas mensais, muitas vezes por falta de controle de despesas._
