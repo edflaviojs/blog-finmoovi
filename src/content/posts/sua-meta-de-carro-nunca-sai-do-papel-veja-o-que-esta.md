@@ -32,15 +32,15 @@ Esses pontos são tão comuns que, segundo a *World Bank*, mais de 60 % das pe
 
 ## Como o FinMoovi transforma a jornada da sua meta
 
-O FinMoovi foi pensado exatamente para fechar essas brechas. Ele permite que você crie uma meta, defina o prazo (por exemplo, “12 meses” ou “até o próximo aniversário”) e o valor desejado (pode ser “cerca de um aluguel” ou “o preço de um café por dia por 30 dias”). A partir daí, tudo acontece de forma automática:
+O FinMoovi foi pensado exatamente para fechar essas brechas. Ele permite que você crie uma meta, defina o prazo (por exemplo, “12 meses” ou “até o próximo aniversário”) e o valor desejado (pode ser “cerca de um [aluguel](/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026)” ou “o preço de um café por dia por 30 dias”). A partir daí, tudo acontece de forma automática:
 
 ![Como o FinMoovi transforma a jornada da sua meta](/images/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta-2.webp)
 
 
 
-1. **Captura inteligente** – Tire uma foto da nota fiscal ou registre a despesa por voz. O app reconhece a categoria (por exemplo, “combustível” ou “passagens aéreas”) e já a associa à sua meta.
+1. **[Captura inteligente](/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo)** – Tire uma foto da nota fiscal ou registre a [despesa](/glossario/despesa) por voz. O app reconhece a categoria (por exemplo, “combustível” ou “passagens aéreas”) e já a associa à sua meta.
 2. **Categorização automática** – Graças à IA, cada entrada é classificada sem que você precise mover nada manualmente.
-3. **Relatórios em poucos cliques** – Um painel mostra quanto já foi juntado, a velocidade média de poupança por mês e quanto ainda falta para alcançar o objetivo.
+3. **Relatórios em poucos cliques** – Um painel mostra quanto já foi juntado, a velocidade média de [poupança](/glossario/poupanca) por mês e quanto ainda falta para alcançar o objetivo.
 4. **Operação 100 % offline** – Seus dados ficam no seu telefone, sem precisar de conexão constante, garantindo privacidade total.
 
 ## Passo a passo prático (menos de 5 minutos)
@@ -50,7 +50,7 @@ O FinMoovi foi pensado exatamente para fechar essas brechas. Ele permite que voc
    - Defina o prazo (ex.: “18 meses”) e o valor (ex.: “cerca de um aluguel”).
 2. **Associe contas e cartões** – Selecione a conta onde costuma guardar dinheiro ou o cartão que usa para despesas do dia a dia.
 3. **Comece a registrar** – Ao pagar o combustível, tire a foto do recibo; ao receber o salário, use a captura por voz. O app já adiciona o valor à sua meta.
-4. **Cheque o painel** – Em menos de 10 segundos você vê o gráfico de progresso, a taxa de economia mensal e a projeção de quando a meta será atingida.
+4. **Cheque o painel** – Em menos de 10 segundos você vê o [gráfico](/glossario/grafico) de progresso, a taxa de [economia](/glossario/economia) mensal e a projeção de quando a meta será atingida.
 5. **Ajuste rápido** – Se o ritmo estiver lento, o FinMoovi sugere cortes automáticos (ex.: “reduza gasto com lanches em 2 cafés por semana”).
 
 ## Antes vs Depois: o que muda na prática
@@ -70,7 +70,7 @@ O FinMoovi foi pensado exatamente para fechar essas brechas. Ele permite que voc
 ## Dicas para acelerar o progresso da sua meta
 
 - **Reserve o “troco” de compras pequenas** – Em vez de gastar o troco do caixa, direcione esse valor direto para a meta no app (uma funcionalidade de “transferência rápida”).
-- **Aproveite a multimoeda** – Se você recebe parte da renda em outra moeda (ex.: dólares de freelas), o FinMoovi converte automaticamente e soma ao objetivo.
+- **Aproveite a multimoeda** – Se você recebe parte da renda em outra [moeda](/glossario/moeda) (ex.: dólares de freelas), o FinMoovi converte automaticamente e soma ao objetivo.
 - **Desafie-se nos 30 dias** – Defina um mini‑objetivo de economizar o equivalente a “um café por dia” por 30 dias e veja o efeito acumulado.
 
 ## Micro‑ação de 5 minutos agora
@@ -85,7 +85,7 @@ O FinMoovi foi pensado exatamente para fechar essas brechas. Ele permite que voc
 
 ## Perguntas frequentes
 ### Como o FinMoovi funciona sem conexão à internet?
-Ele armazena todos os dados localmente no seu dispositivo usando tecnologia PWA. A sincronização opcional só ocorre se você quiser fazer backup.
+Ele armazena todos os dados localmente no seu dispositivo usando [tecnologia PWA](/posts/app-financeiro-offline-por-que-importa-em-2026). A sincronização opcional só ocorre se você quiser fazer backup.
 
 ### É seguro guardar minhas informações financeiras offline?
 Sim. Como os dados nunca saem do seu telefone, eles ficam protegidos contra vazamentos de servidores externos. Você ainda pode usar a senha ou biometria do aparelho para bloquear o app.

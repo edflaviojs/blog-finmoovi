@@ -24,7 +24,7 @@ seo:
 ## Por qué la mayoría de las metas se quedan paralizadas
 
 - **Falta de registro automático** – Cuando todo se anota a mano, un recibo perdido o un pago en efectivo desaparece del registro y el saldo de la meta queda desactualizado.  
-- **Visión fragmentada** – Cada gasto aparece en un lugar distinto (app del banco, hoja de cálculo, notas del móvil). Reunir todo para saber cuánto queda suele llevar horas.  
+- **Visión fragmentada** – Cada [gasto](/es/glossario/es-gasto) aparece en un lugar distinto (app del banco, hoja de cálculo, notas del móvil). Reunir todo para saber cuánto queda suele llevar horas.  
 - **Objetivo vago** – “Quiero viajar” o “Quiero comprar un coche” sin plazo definido ni cifra exacta se vuelve un deseo lejano, no un plan medible.  
 - **Desmotivación** – Sin un indicador visual de progreso, la motivación se agota en la primera semana.  
 
@@ -32,13 +32,13 @@ Estos puntos son tan comunes que, según el *World Bank*, más del 60 % de las
 
 ## Cómo FinMoovi transforma el camino de tu meta
 
-FinMoovi está pensado precisamente para cerrar esas brechas. Te permite crear una meta, definir el plazo (por ejemplo, “12 meses” o “hasta el próximo cumpleaños”) y el valor deseado (puede ser “aproximadamente el alquiler de un mes” o “el precio de un café diario durante 30 días”). A partir de ahí, todo ocurre de forma automática:
+FinMoovi está pensado precisamente para cerrar esas brechas. Te permite crear una meta, definir el plazo (por ejemplo, “12 meses” o “hasta el próximo cumpleaños”) y el valor deseado (puede ser “aproximadamente el [alquiler](/es/posts/es-alquiler-vs-financiacion-que-conviene-mas-en-2026) de un mes” o “el precio de un café diario durante 30 días”). A partir de ahí, todo ocurre de forma automática:
 
 ![Cómo FinMoivi transforma la jornada de tu meta](/images/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta-2.webp)
 
-1. **Captura inteligente** – Toma una foto del ticket o registra el gasto por voz. La app reconoce la categoría (por ejemplo, “combustible” o “pasajes aéreos”) y la asocia a tu meta.  
+1. **[Captura inteligente](/es/posts/es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta)** – Toma una foto del ticket o registra el gasto por voz. La app reconoce la categoría (por ejemplo, “combustible” o “pasajes aéreos”) y la asocia a tu meta.  
 2. **Categorización automática** – Gracias a la IA, cada registro se clasifica sin que tengas que mover nada manualmente.  
-3. **Reportes en pocos clics** – Un panel muestra cuánto has juntado, la velocidad media de ahorro mensual y cuánto falta para alcanzar el objetivo.  
+3. **Reportes en pocos clics** – Un panel muestra cuánto has juntado, la velocidad media de [ahorro](/es/glossario/es-ahorro) mensual y cuánto falta para alcanzar el objetivo.  
 4. **Operación 100 % offline** – Tus datos permanecen en tu teléfono, sin necesidad de conexión constante, garantizando total privacidad.  
 
 ## Paso a paso práctico (menos de 5 minutos)
@@ -48,7 +48,7 @@ FinMoovi está pensado precisamente para cerrar esas brechas. Te permite crear u
    - Define el plazo (p. ej.: “18 meses”) y el valor (p. ej.: “aproximadamente el alquiler”).  
 2. **Asocia cuentas y tarjetas** – Selecciona la cuenta donde sueles guardar el dinero o la tarjeta que usas para los gastos diarios.  
 3. **Empieza a registrar** – Al pagar combustible, toma foto del recibo; al recibir el salario, usa la captura por voz. La app añade el importe a tu meta.  
-4. **Revisa el panel** – En menos de 10 segundos ves el gráfico de progreso, la tasa de ahorro mensual y la proyección de cuándo se alcanzará la meta.  
+4. **Revisa el panel** – En menos de 10 segundos ves el [gráfico](/es/glossario/es-grafico) de progreso, la tasa de ahorro mensual y la proyección de cuándo se alcanzará la meta.  
 5. **Ajuste rápido** – Si el ritmo es lento, FinMoovi sugiere recortes automáticos (p. ej.: “reduce el gasto en snacks en 2 cafés por semana”).  
 
 ## Antes vs. Después: lo que cambia en la práctica
@@ -65,9 +65,9 @@ FinMoovi está pensado precisamente para cerrar esas brechas. Te permite crear u
 
 ## Tips para acelerar el progreso de tu meta
 
-- **Reserva el “cambio” de compras pequeñas** – En lugar de gastar el cambio, destínalo directamente a la meta en la app (funcionalidad de “transferencia rápida”).  
+- **Reserva el “[cambio](/es/glossario/es-cambio)” de compras pequeñas** – En lugar de gastar el cambio, destínalo directamente a la meta en la app (funcionalidad de “transferencia rápida”).  
 - **Aprovecha la multimoneda** – Si recibes parte de tus ingresos en otra moneda (p. ej.: dólares por trabajos freelance), FinMoovi los convierte automáticamente y los suma al objetivo.  
-- **Desafíate en 30 días** – Define un mini‑objetivo de ahorrar el equivalente a “un café al día” durante 30 días y observa el efecto acumulado.  
+- **Desafíate en 30 días** – Define un mini‑objetivo de [ahorrar](/es/posts/es-ahorra-en-la-farmacia-sin-sacrificios-guia-practica-2026) el equivalente a “un café al día” durante 30 días y observa el efecto acumulado.  
 
 ## Micro‑acción de 5 minutos ahora
 
@@ -80,7 +80,7 @@ FinMoovi está pensado precisamente para cerrar esas brechas. Te permite crear u
 ## Preguntas frecuentes
 
 ### ¿Cómo funciona FinMoovi sin conexión a internet?  
-Almacena todos los datos localmente en tu dispositivo usando tecnología PWA. La sincronización opcional solo ocurre si decides hacer una copia de seguridad.  
+Almacena todos los datos localmente en tu dispositivo usando [tecnología PWA](/es/posts/es-aplicacion-financiera-offline-por-que-es-esencial-en-2026). La sincronización opcional solo ocurre si decides hacer una copia de seguridad.  
 
 ### ¿Es seguro guardar mi información financiera offline?  
 Sí. Como los datos nunca salen de tu teléfono, están protegidos contra filtraciones de servidores externos. Además, puedes bloquear la app con la contraseña o biometría del dispositivo.  
