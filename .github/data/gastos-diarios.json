@@ -1,19 +1,5 @@
 {
   "dias": {
-    "2026-09-30": {
-      "groq|texto": 26804,
-      "Cloudflare Workers AI|visao": 25,
-      "together|voz": 531,
-      "Cloudflare Workers AI|imagem": 12,
-      "kie/gpt-5-2|texto": 58967,
-      "Groq|visao": 11413,
-      "Together.ai|imagem": 2,
-      "nvidia|texto": 8147,
-      "Pollinations.ai|imagem": 1,
-      "kie/claude-sonnet-5|texto": 8814,
-      "cerebras|texto": 0,
-      "kie.ai|visao": 0
-    },
     "2026-10-01": {
       "groq|texto": 39137,
       "Cloudflare Workers AI|visao": 35,
@@ -986,49 +972,80 @@
       "cerebras|texto": 0,
       "kie.ai|visao": 0,
       "nvidia|texto": 0
+    },
+    "2026-12-31": {
+      "groq|texto": 35358,
+      "groq|voz": 578,
+      "Cloudflare Workers AI|visao": 10,
+      "claude|texto": 36906,
+      "Cloudflare Workers AI|imagem": 4,
+      "groq-20b|texto": 521,
+      "cerebras|texto": 0,
+      "kie.ai|visao": 0,
+      "nvidia|texto": 0
     }
   },
   "relatorio": {
-    "dia": "2026-12-30",
+    "dia": "2026-12-31",
     "horas": 24,
-    "geradoEm": "2026-12-30T12:44:51.986Z",
+    "geradoEm": "2026-12-31T12:59:33.776Z",
     "linhas": [
       {
         "fornecedor": "groq",
         "tipo": "texto",
-        "chamadas": 52,
+        "chamadas": 39,
         "recusas": 0,
-        "quanto": 23416,
+        "quanto": 35358,
         "unidade": "fichas",
         "custo": null,
-        "salto": 0.9253037077180147
+        "salto": 1.3810639793766113
       },
       {
         "fornecedor": "groq",
         "tipo": "voz",
-        "chamadas": 22,
+        "chamadas": 14,
         "recusas": 0,
-        "quanto": 741,
+        "quanto": 578,
         "unidade": "unidades",
         "custo": null,
-        "salto": 0.7625698324022346
+        "salto": 0.574145026252306
+      },
+      {
+        "fornecedor": "Cloudflare Workers AI",
+        "tipo": "visao",
+        "chamadas": 10,
+        "recusas": 0,
+        "quanto": 10,
+        "unidade": "unidades",
+        "custo": null,
+        "salto": null
       },
       {
         "fornecedor": "claude",
         "tipo": "texto",
-        "chamadas": 12,
+        "chamadas": 7,
         "recusas": 0,
-        "quanto": 58124,
+        "quanto": 36906,
         "unidade": "fichas",
         "custo": null,
-        "salto": 0.6092197211653498
+        "salto": 0.3886361584980594
       },
       {
-        "fornecedor": "Groq",
-        "tipo": "visao",
-        "chamadas": 3,
+        "fornecedor": "Cloudflare Workers AI",
+        "tipo": "imagem",
+        "chamadas": 4,
         "recusas": 0,
-        "quanto": 5737,
+        "quanto": 4,
+        "unidade": "unidades",
+        "custo": null,
+        "salto": null
+      },
+      {
+        "fornecedor": "groq-20b",
+        "tipo": "texto",
+        "chamadas": 1,
+        "recusas": 0,
+        "quanto": 521,
         "unidade": "fichas",
         "custo": null,
         "salto": null
@@ -1037,7 +1054,7 @@
         "fornecedor": "cerebras",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 12,
+        "recusas": 11,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1047,7 +1064,7 @@
         "fornecedor": "kie.ai",
         "tipo": "visao",
         "chamadas": 0,
-        "recusas": 4,
+        "recusas": 2,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1057,7 +1074,7 @@
         "fornecedor": "nvidia",
         "tipo": "texto",
         "chamadas": 0,
-        "recusas": 20,
+        "recusas": 21,
         "quanto": 0,
         "unidade": "unidades",
         "custo": null,
@@ -1068,8 +1085,9 @@
     "custoTotal": 0,
     "semPreco": [
       "groq",
+      "Cloudflare Workers AI",
       "claude",
-      "Groq",
+      "groq-20b",
       "cerebras",
       "kie.ai",
       "nvidia"
@@ -1081,5 +1099,5 @@
     },
     "saldoMotivo": null
   },
-  "atualizadoEm": "2026-12-30T12:44:51.986Z"
+  "atualizadoEm": "2026-12-31T12:59:33.776Z"
 }
