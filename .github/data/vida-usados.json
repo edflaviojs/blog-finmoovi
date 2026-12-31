@@ -1678,5 +1678,11 @@
     "gancho": "comeca-assim",
     "turno": "noite",
     "em": "2026-12-30T12:19:42.848Z"
+  },
+  {
+    "situacao": "seguro-venceu",
+    "gancho": "nao-vai-acreditar",
+    "turno": "manha",
+    "em": "2026-12-31T12:36:24.187Z"
   }
 ]
