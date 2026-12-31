@@ -1,0 +1,219 @@
+{
+  "slug": "kw-3-erros-ao-escolher-ativos-financeiros",
+  "term": "3 erros ao escolher ativos financeiros",
+  "category": "mindset",
+  "keyword": "escolher",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você tá *errando* ao escolher onde investir seu dinheiro?"
+  },
+  "music": {
+    "id": "leve",
+    "ficheiro": "music/bg-leve.mp3",
+    "titulo": "Guiton Sketch",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Guiton Sketch\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "leve"
+  },
+  "fioCondutor": "escada",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você tá errando ao escolher onde investir seu dinheiro? Quase todo mundo comete pelo menos um de três erros, e ninguém avisa.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "errando",
+          "visual": {
+            "type": "statement",
+            "text": "Você pode estar errando"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "Quase",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        },
+        {
+          "anchor": "três",
+          "visual": {
+            "type": "number",
+            "text": "3 erros"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Calma, ninguém ensinou. Os três erros são. Comprar ação cara porque todo mundo fala, deixar tudo parado na poupança e pôr tudo num lugar só.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "Calma",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém ensinou isso"
+          }
+        },
+        {
+          "anchor": "Comprar",
+          "visual": {
+            "type": "list",
+            "text": "1. Ação cara da moda"
+          }
+        },
+        {
+          "anchor": "deixar",
+          "visual": {
+            "type": "list",
+            "text": "2. Tudo parado na poupança"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "list",
+            "text": "3. Tudo num lugar só"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Eu juntei tudo que tinha investido e vi que era quase tudo num lugar só. Se ele cai, cai tudo junto.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "juntei",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "quase",
+          "visual": {
+            "type": "number",
+            "text": "quase 100% num só"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "tudo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "escada"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Joguei meus investimentos no FinMoovi e ele me mostrou uma linha gigante, a de um lugar só, ocupando quase a tela inteira.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "investimentos",
+          "visual": {
+            "type": "app",
+            "app": "dashboard",
+            "note": "Carteira com uma linha gigante de um só ativo"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "gigante",
+          "visual": {
+            "type": "statement",
+            "text": "Um lugar só domina"
+          }
+        },
+        {
+          "anchor": "tela",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver como tá o seu? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 4.6,
+      "shots": [
+        {
+          "anchor": "Quer",
+          "visual": {
+            "type": "statement",
+            "text": "Como tá o seu?"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "number",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Escolher onde investir sem olhar esses três erros é jogar o seu dinheiro no escuro. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "olhar",
+          "visual": {
+            "type": "statement",
+            "text": "Olhe os 3 erros"
+          }
+        },
+        {
+          "anchor": "escuro",
+          "visual": {
+            "type": "icon",
+            "icon": "fire"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja como está o seu, grátis por 7 dias",
+    "target": "app"
+  },
+  "totalDurationSec": 47.8
+}
