@@ -1690,5 +1690,11 @@
     "gancho": "nao-vai-acreditar",
     "turno": "noite",
     "em": "2026-12-31T12:38:59.452Z"
+  },
+  {
+    "situacao": "reforma-banheiro",
+    "gancho": "voces-viram",
+    "turno": "manha",
+    "em": "2027-01-01T13:02:59.833Z"
   }
 ]

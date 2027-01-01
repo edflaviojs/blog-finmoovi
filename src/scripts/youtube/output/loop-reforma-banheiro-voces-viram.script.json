@@ -1,0 +1,118 @@
+{
+  "slug": "loop-reforma-banheiro-voces-viram",
+  "formato": "loop16",
+  "term": "A reforma que sempre adia",
+  "category": "vida",
+  "keyword": "REFORMA",
+  "valor": "R$ 1.400",
+  "situacao": "reforma-banheiro",
+  "gancho": "voces-viram",
+  "ganchoFamilia": "vocês viram",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "ampulheta",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Gente, vocês viram que o azulejo do meu banheiro continua solto?",
+      "durationSec": 4.08,
+      "shots": [
+        {
+          "anchor": "vocês",
+          "visual": {
+            "type": "statement",
+            "text": "O azulejo continua solto"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "viram",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "O pedreiro falou mil e quatrocentos reais Fiquei quieto, fui adiando.",
+      "durationSec": 4.08,
+      "shots": [
+        {
+          "anchor": "pedreiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "falou",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 1.400 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Só que a umidade foi pegando a parede.",
+      "durationSec": 2.97,
+      "shots": [
+        {
+          "anchor": "umidade",
+          "visual": {
+            "type": "statement",
+            "text": "Fui adiando e piorou"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "pegando",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ampulheta"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Então olha o azulejo solto aqui no meu banheiro, ainda adiando.",
+      "durationSec": 4.08,
+      "shots": [
+        {
+          "anchor": "azulejo",
+          "visual": {
+            "type": "statement",
+            "text": "Ainda solto, ainda adiando"
+          }
+        },
+        {
+          "anchor": "solto",
+          "visual": {
+            "type": "statement",
+            "text": "O azulejo continua solto"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
