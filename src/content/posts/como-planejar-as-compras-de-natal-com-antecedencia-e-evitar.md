@@ -21,7 +21,8 @@ tags:
   - natal
   - compras
 author: FinMoovi
-publishedAt: 2026-09-18T00:00:00.000Z
+publishedAt: 2026-09-18
+updatedAt: 2027-01-01T00:00:00.000Z
 readingTime: 6
 featured: false
 translationKey: como-planejar-as-compras-de-natal-com-antecedencia-e-evitar

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["aluguel","financiamento","moradia","FinMoovi","fluxo de caixa","decisão financeira","comparativo","alugar ou financiar"]
 author: "FinMoovi"
 publishedAt: 2026-09-04
+updatedAt: 2027-01-01
 readingTime: 8
 featured: false
 translationKey: "aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026"

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["FinMoovi","controle de despesas","orçamento pessoal","apps financeiros","comparação de ferramentas","gestão de finanças","finmoovi vs minhas economias","app controle dinheiro","minhas economias ou finmoovi"]
 author: "FinMoovi"
 publishedAt: 2026-09-24
+updatedAt: 2027-01-01
 readingTime: 9
 featured: false
 translationKey: "finmoovi-vs-minhas-economias-qual-vale-mais"

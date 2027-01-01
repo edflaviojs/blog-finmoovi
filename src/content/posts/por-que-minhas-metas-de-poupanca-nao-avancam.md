@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["metas de poupança","relatórios inteligentes","FinMoovi","controle financeiro","motivação financeira","acompanhamento de gastos","metas","progresso","poupança","objetivos","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-09-09
+updatedAt: 2027-01-01
 readingTime: 5
 featured: false
 translationKey: "por-que-minhas-metas-de-poupanca-nao-avancam"

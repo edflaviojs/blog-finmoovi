@@ -13,6 +13,7 @@ tags:
   - "planejamento financeiro"
 author: "FinMoovi"
 publishedAt: 2026-09-15
+updatedAt: 2027-01-01
 readingTime: 6
 locale: "pt"
 translationKey: "domine-seus-gastos-guia-pratico-de-controle-financeiro-para"

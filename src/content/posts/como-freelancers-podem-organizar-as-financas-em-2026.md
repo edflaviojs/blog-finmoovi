@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["freelancer","finanças pessoais","controle de gastos","organização financeira","app financeiro","metas mensais","captura inteligente","how do freelancers organize finances"]
 author: "FinMoovi"
 publishedAt: 2026-09-14
+updatedAt: 2027-01-01
 readingTime: 4
 featured: false
 translationKey: "como-freelancers-podem-organizar-as-financas-em-2026"

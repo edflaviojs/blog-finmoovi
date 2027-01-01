@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["is credit card worth it 2026","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-13
+updatedAt: 2027-01-01
 readingTime: 4
 featured: true
 translationKey: "cartao-de-credito-em-2026-vale-a-pena"

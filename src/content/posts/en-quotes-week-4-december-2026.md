@@ -56,4 +56,4 @@ Em resumo, a Selic alta protege o poder de compra da [moeda](/en/glossario/en-mo
 
 ---
 **Ready to track your investments? [Try FinMoovi free for 7 days](https://finmoovi.com) — in 5 minutes you'll have a clear view of where your money is going.**
-
+<!-- SCHEMA_AUTO:{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1. Dólar e Euro: como se comportaram?","acceptedAnswer":{"@type":"Answer","text":"Nesta semana o dólar ficou cotado em R$ 5,65 e o euro em R$ 6,04. Não tivemos notícias de grandes oscilações de preço, mas o clima geral do mercado foi de cautela, já que o fim de ano costuma trazer menos fluxo de negociação e mais foco em balanços de fim de exercício. Os investidores mantiveram a…"}},{"@type":"Question","name":"4. O que observar na próxima semana?","acceptedAnswer":{"@type":"Answer","text":"- Movimento cambial: fique de olho nas notícias de comércio exterior e nas expectativas de férias de fim de ano, que costumam movimentar a demanda por dólares e euros. Qualquer mudança nas políticas de importação ou nas tarifas pode trazer volatilidade. - Decisões de política monetária externa…"}}]} -->

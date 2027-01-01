@@ -9,7 +9,7 @@ locale: "pt"
 tags: ["como economizar no plano de celular e internet","finanças pessoais","economia"]
 author: "FinMoovi"
 publishedAt: 2026-07-24
-updatedAt: "2026-09-15"
+updatedAt: 2027-01-01
 readingTime: 3
 featured: true
 translationKey: "como-economizar-no-plano-de-celular-e-internet-em-2026"

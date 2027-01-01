@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["economia de água","redução de conta","consumo consciente","finanças domésticas","app financeiro","de economizar água"]
 author: "FinMoovi"
 publishedAt: 2026-09-09
+updatedAt: 2027-01-01
 readingTime: 5
 featured: false
 translationKey: "como-cortar-gastos-com-agua-sem-esforco-em-2026"

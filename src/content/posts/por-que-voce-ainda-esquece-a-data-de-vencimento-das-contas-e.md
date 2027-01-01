@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["esquecer vencimento","alertas inteligentes","FinMoovi","pagamento pontual","controle de contas","lembrete por voz","captura OCR","alertas","contas a pagar","vencimento","organização","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-09-16
+updatedAt: 2027-01-01
 readingTime: 5
 featured: false
 translationKey: "por-que-voce-ainda-esquece-a-data-de-vencimento-das-contas-e"

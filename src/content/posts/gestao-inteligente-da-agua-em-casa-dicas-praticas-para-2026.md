@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["de como economizar água","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-04
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "gestao-inteligente-da-agua-em-casa-dicas-praticas-para-2026"

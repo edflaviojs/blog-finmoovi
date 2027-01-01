@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["planilha de controle","captura por voz","FinMoovi","automação de despesas","fluxo de caixa","finanças pessoais","atualização automática","substituir planilha","app financeiro","controle de gastos","categorização automática","finmoovi"]
 author: "FinMoovi"
 publishedAt: 2026-09-23
+updatedAt: 2027-01-01
 readingTime: 6
 featured: false
 translationKey: "por-que-minha-planilha-de-controle-nunca-acompanha-meus"

@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["FinMoovi","Mobills","comparação de apps financeiros","controle de despesas","planejamento financeiro","recursos de captura inteligente","segurança de dados","finmoovi vs mobills","melhor app controle gastos","mobills ou finmoovi"]
 author: "FinMoovi"
 publishedAt: 2026-09-10
+updatedAt: 2027-01-01
 readingTime: 7
 featured: false
 translationKey: "finmoovi-vs-mobills-qual-escolher-em-2026"

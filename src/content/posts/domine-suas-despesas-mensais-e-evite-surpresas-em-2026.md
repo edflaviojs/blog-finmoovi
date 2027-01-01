@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["gastos recurrentes","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-24
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "domine-suas-despesas-mensais-e-evite-surpresas-em-2026"

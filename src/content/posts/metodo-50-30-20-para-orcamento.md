@@ -19,7 +19,7 @@ tags:
   - método orçamento
 author: FinMoovi
 publishedAt: 2026-06-14
-updatedAt: 2026-10-01T00:00:00.000Z
+updatedAt: 2027-01-01T00:00:00.000Z
 readingTime: 3
 featured: false
 translationKey: metodo-50-30-20-para-orcamento

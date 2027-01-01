@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["o que é fatura","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-14
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "entenda-a-fatura-do-cartao-e-tome-o-controle-do-seu-dinheiro"

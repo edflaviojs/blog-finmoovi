@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["google finance alternative","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-27
+updatedAt: 2027-01-01
 readingTime: 6
 featured: true
 translationKey: "descubra-uma-alternativa-ao-google-finance-para-2026"

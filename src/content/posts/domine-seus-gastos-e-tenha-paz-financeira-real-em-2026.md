@@ -14,7 +14,8 @@ tags:
   - economia
   - dinheiro
 author: FinMoovi
-publishedAt: 2026-09-18T00:00:00.000Z
+publishedAt: 2026-09-18
+updatedAt: 2027-01-01T00:00:00.000Z
 readingTime: 5
 featured: true
 translationKey: domine-seus-gastos-e-tenha-paz-financeira-real-em-2026

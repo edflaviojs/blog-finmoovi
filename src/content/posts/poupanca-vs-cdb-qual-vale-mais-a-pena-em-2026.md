@@ -9,7 +9,7 @@ locale: "pt"
 tags: ["poupança","CDB","investimentos","finmoovi","comparação financeira","rendimento 2026","escolha de investimento","poupança vs cdb","onde guardar dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-08-21
-updatedAt: "2026-09-23"
+updatedAt: 2027-01-01
 readingTime: 7
 featured: false
 translationKey: "poupanca-vs-cdb-qual-vale-mais-a-pena-em-2026"

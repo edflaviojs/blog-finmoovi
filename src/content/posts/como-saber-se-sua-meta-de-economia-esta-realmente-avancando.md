@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["metas de economia","acompanhamento visual","FinMoovi","controle financeiro","smart capture","planejamento de metas","metas","progresso","acompanhamento","objetivo","finmoovi","finanças pessoais"]
 author: "FinMoovi"
 publishedAt: 2026-09-30
+updatedAt: 2027-01-01
 readingTime: 6
 featured: false
 translationKey: "como-saber-se-sua-meta-de-economia-esta-realmente-avancando"

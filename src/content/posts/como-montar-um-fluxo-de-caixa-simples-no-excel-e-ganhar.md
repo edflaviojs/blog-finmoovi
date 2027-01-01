@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["ejemplo de flujo de caja en excel","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-12
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "como-montar-um-fluxo-de-caixa-simples-no-excel-e-ganhar"

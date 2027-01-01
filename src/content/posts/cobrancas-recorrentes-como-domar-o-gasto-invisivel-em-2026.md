@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["recurring fee definition","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-20
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "cobrancas-recorrentes-como-domar-o-gasto-invisivel-em-2026"

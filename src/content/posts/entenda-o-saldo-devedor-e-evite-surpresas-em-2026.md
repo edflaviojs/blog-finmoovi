@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["define outstanding balance","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-10
+updatedAt: 2027-01-01
 readingTime: 6
 featured: true
 translationKey: "entenda-o-saldo-devedor-e-evite-surpresas-em-2026"

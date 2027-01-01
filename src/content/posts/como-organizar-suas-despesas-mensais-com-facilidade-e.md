@@ -9,7 +9,7 @@ locale: "pt"
 tags: ["planilha de gastos","controle de despesas","orçamento mensal","app financeiro","FinMoovi","automação de finanças","categorias de gasto","planilha de gastos mensal"]
 author: "FinMoovi"
 publishedAt: 2026-08-10
-updatedAt: "2026-09-30"
+updatedAt: 2027-01-01
 readingTime: 6
 featured: false
 translationKey: "como-organizar-suas-despesas-mensais-com-facilidade-e"

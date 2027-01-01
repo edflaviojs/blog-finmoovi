@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["planificación financiera","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-07
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "como-montar-um-plano-financeiro-que-realmente-funciona-em"

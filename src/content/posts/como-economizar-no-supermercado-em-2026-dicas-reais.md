@@ -9,7 +9,7 @@ locale: "pt"
 tags: ["como economizar dinheiro no supermercado","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-07-23
-updatedAt: "2026-09-15"
+updatedAt: 2027-01-01
 readingTime: 4
 featured: true
 translationKey: "como-economizar-no-supermercado-em-2026-dicas-reais"

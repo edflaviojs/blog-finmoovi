@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["installments","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-19
+updatedAt: 2027-01-01
 readingTime: 6
 featured: true
 translationKey: "parcelamento-inteligente-controle-seu-orcamento-em-2026"

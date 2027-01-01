@@ -17,7 +17,7 @@ tags:
   - finmoovi
 author: FinMoovi
 publishedAt: 2026-06-10
-updatedAt: 2026-10-01T00:00:00.000Z
+updatedAt: 2027-01-01T00:00:00.000Z
 readingTime: 4
 featured: false
 translationKey: voce-tambem-tem-dificuldade-em-organizar-suas-financas

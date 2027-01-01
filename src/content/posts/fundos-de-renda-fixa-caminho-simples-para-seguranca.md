@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["fundo fixo","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-09
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "fundos-de-renda-fixa-caminho-simples-para-seguranca"

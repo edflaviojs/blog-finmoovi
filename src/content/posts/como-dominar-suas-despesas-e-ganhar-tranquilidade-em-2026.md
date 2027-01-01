@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["control de gastos","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-11
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "como-dominar-suas-despesas-e-ganhar-tranquilidade-em-2026"

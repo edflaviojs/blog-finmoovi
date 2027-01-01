@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["economizar agua","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-15
+updatedAt: 2027-01-01
 readingTime: 5
 featured: true
 translationKey: "como-economizar-agua-e-ainda-poupar-no-dia-a-dia"

@@ -14,7 +14,7 @@ tags:
   - investimentos
 author: FinMoovi
 publishedAt: 2026-06-23
-updatedAt: 2026-10-01T00:00:00.000Z
+updatedAt: 2027-01-01T00:00:00.000Z
 locale: pt
 translationKey: revisao-de-orcamento
 featured: false

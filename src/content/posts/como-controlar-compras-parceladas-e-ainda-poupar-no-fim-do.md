@@ -9,6 +9,7 @@ locale: "pt"
 tags: ["parcelados","finanças pessoais","economia","dinheiro"]
 author: "FinMoovi"
 publishedAt: 2026-09-25
+updatedAt: 2027-01-01
 readingTime: 7
 featured: true
 translationKey: "como-controlar-compras-parceladas-e-ainda-poupar-no-fim-do"

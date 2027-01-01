@@ -15,7 +15,8 @@ tags:
   - metas financeiras
   - FinMoovi
 author: FinMoovi
-publishedAt: 2026-09-16T00:00:00.000Z
+publishedAt: 2026-09-16
+updatedAt: 2027-01-01T00:00:00.000Z
 readingTime: 7
 locale: pt
 translationKey: planner-financeiro-como-montar-e-usar
