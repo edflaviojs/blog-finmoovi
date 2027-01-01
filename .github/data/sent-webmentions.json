@@ -1912,5 +1912,65 @@
     "target": "https://www.investopedia.com/terms/b/budgeting.asp",
     "status": "no-endpoint",
     "sentAt": "2026-12-18T15:58:09.647Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.473Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.528Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.545Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.556Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-quotes-week-4-december-2026/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.567Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/en/posts/en-your-dream-car-or-trip-keeps-stalling-here-s-what-s-missing/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.579Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta/",
+    "target": "https://www.investopedia.com/budgeting-4427765",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.590Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.601Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/es/posts/es-tu-meta-de-coche-sigue-en-el-papel-descubre-que-le-falta/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.614Z"
+  },
+  {
+    "source": "https://blog.finmoovi.com/posts/sua-meta-de-carro-nunca-sai-do-papel-veja-o-que-esta/",
+    "target": "https://schema.org",
+    "status": "no-endpoint",
+    "sentAt": "2027-01-01T17:47:33.626Z"
   }
 ]
