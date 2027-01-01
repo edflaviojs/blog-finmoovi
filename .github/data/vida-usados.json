@@ -1696,5 +1696,11 @@
     "gancho": "voces-viram",
     "turno": "manha",
     "em": "2027-01-01T13:02:59.833Z"
+  },
+  {
+    "situacao": "fatura-maior",
+    "gancho": "nunca-faca",
+    "turno": "noite",
+    "em": "2027-01-01T13:06:44.987Z"
   }
 ]
