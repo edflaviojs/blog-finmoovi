@@ -1,354 +1,318 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-12-31",
   "counts": {
-    "content": 6,
+    "content": 3,
     "videos": 3,
     "pins": 0,
-    "failures": 0,
-    "runs": 41
+    "failures": 1,
+    "runs": 42
   },
-  "failures": [],
+  "failures": [
+    {
+      "name": "Multipost · Vigia das redes (diário)",
+      "htmlUrl": "https://github.com/edflaviojs/blog-finmoovi/actions/runs/52999740698",
+      "timeLisbon": "16:29"
+    }
+  ],
   "content": [
     {
-      "label": "Glossário",
-      "route": "glossario",
-      "locale": "en",
-      "slug": "en-sustainability",
-      "url": "https://blog.finmoovi.com/en/glossario/en-sustainability",
-      "title": "sustainability - Financial Glossary",
-      "description": "What sustainability is and how it shows up in your everyday money — explained simply, with a practical way to track it in FinMoovi.",
-      "category": "basico",
-      "publishedAt": "2026-11-19"
-    },
-    {
-      "label": "Glossário",
-      "route": "glossario",
-      "locale": "es",
-      "slug": "es-sustentabilidad",
-      "url": "https://blog.finmoovi.com/es/glossario/es-sustentabilidad",
-      "title": "sustentabilidad - Glosario Financiero",
-      "description": "Qué es sustentabilidad y cómo aparece en tu día a día — explicado de forma simple, con una manera práctica de seguirlo en FinMoovi.",
-      "category": "basico",
-      "publishedAt": "2026-11-19"
-    },
-    {
-      "label": "Glossário",
-      "route": "glossario",
-      "locale": "pt",
-      "slug": "sustentabilidade",
-      "url": "https://blog.finmoovi.com/glossario/sustentabilidade",
-      "title": "sustentabilidade - Glossário Financeiro",
-      "description": "O que é sustentabilidade e como isso aparece no seu dia a dia — explicado de forma simples, com um jeito prático de acompanhar no FinMoovi.",
-      "category": "basico",
-      "publishedAt": "2026-11-19"
-    },
-    {
       "label": "Posts",
       "route": "posts",
       "locale": "es",
-      "slug": "es-5-senales-de-que-necesitas-una-app-financiera",
-      "url": "https://blog.finmoovi.com/es/posts/es-5-senales-de-que-necesitas-una-app-financiera",
-      "title": "5 señales de que necesitas una app financiera",
-      "description": "Descubre los 5 indicios de que tu hoja de cálculo ya no basta y cómo una app como FinMoovi simplifica tus finanzas.",
+      "slug": "es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta",
+      "url": "https://blog.finmoovi.com/es/posts/es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta",
+      "title": "5 alternativas a FinMoovi en 2026: encuentra la app perfecta para tu bolsillo",
+      "description": "Descubre 5 apps financieras que compiten con FinMoovi en 2026 y elige la que mejor se adapta a tu vida.",
       "category": "ferramentas",
-      "publishedAt": "2026-11-19"
-    },
-    {
-      "label": "Posts",
-      "route": "posts",
-      "locale": "en",
-      "slug": "en-5-signs-you-need-a-finance-app",
-      "url": "https://blog.finmoovi.com/en/posts/en-5-signs-you-need-a-finance-app",
-      "title": "5 Signs You Need a Finance App",
-      "description": "Discover 5 clues that spreadsheets aren’t enough and how an app like FinMoovi can simplify your money management.",
-      "category": "ferramentas",
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-12-31"
     },
     {
       "label": "Posts",
       "route": "posts",
       "locale": "pt",
-      "slug": "5-sinais-de-que-voce-precisa-de-um-app-financeiro",
-      "url": "https://blog.finmoovi.com/posts/5-sinais-de-que-voce-precisa-de-um-app-financeiro",
-      "title": "5 Sinais de Que Você Precisa de um App Financeiro",
-      "description": "Descubra os 5 indícios de que sua planilha não basta e como um app como FinMoovi pode simplificar sua vida financeira.",
+      "slug": "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo",
+      "url": "https://blog.finmoovi.com/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo",
+      "title": "5 alternativas ao GuiaBolso em 2026: encontre o app certo para seu bolso",
+      "description": "Descubra 5 apps financeiros que competem com o GuiaBolso em 2026, incluindo o FinMoovi, e escolha o melhor para sua rotina.",
       "category": "ferramentas",
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "label": "Posts",
+      "route": "posts",
+      "locale": "en",
+      "slug": "en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance",
+      "url": "https://blog.finmoovi.com/en/posts/en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance",
+      "title": "5 Alternatives to GuiaBolso in 2026: Find the Right Finance App for Your Wallet",
+      "description": "Discover 5 finance apps that rival GuiaBolso in 2026, including FinMoovi, and pick the best fit for your daily money management.",
+      "category": "ferramentas",
+      "publishedAt": "2026-12-31"
     }
   ],
   "videos": [
     {
-      "slug": "loop-presente-de-natal-nunca-faca",
-      "videoId": "NX02-uwvWUM",
-      "uploadedAt": "2026-11-19T00:42:46.447Z",
-      "title": "NATAL: R$ 1.100 que viraram fumaça",
+      "slug": "loop-entrada-do-carro-depois-de-anos",
+      "videoId": "lRFfIpukAvk",
+      "uploadedAt": "2026-12-31T16:44:57.712Z",
+      "title": "CARRO: R$ 8.000 guardados para a entrada",
       "formato": "loop16",
-      "publishAt": "2026-11-19T21:40:00.000Z",
-      "timeLisbon": "00:42"
+      "publishAt": "2027-01-01T11:40:00.000Z",
+      "timeLisbon": "16:44"
     },
     {
-      "slug": "loop-vender-o-parado-nunca-faca",
-      "videoId": "mIuqY5EGJSc",
-      "uploadedAt": "2026-11-19T17:38:00.006Z",
-      "title": "VENDER: R$ 700 na garagem em um dia",
-      "formato": "loop16",
-      "publishAt": "2026-11-20T11:40:00.000Z",
-      "timeLisbon": "17:38"
-    },
-    {
-      "slug": "kw-quanto-voce-perde-com-a-torneira-aberta",
-      "videoId": "QBhJvBniEzc",
-      "uploadedAt": "2026-11-19T19:48:02.661Z",
-      "title": "TORNEIRA aberta custa R$ 360 por ano",
+      "slug": "kw-finmoovi-technologia",
+      "videoId": "oIqsWncKROA",
+      "uploadedAt": "2026-12-31T19:17:41.062Z",
+      "title": "FINMOOVI descubra onde R$95 somem todo mês",
       "formato": "short50",
-      "publishAt": "2026-11-20T15:00:00.000Z",
-      "timeLisbon": "19:48"
+      "publishAt": "2027-01-01T15:00:00.000Z",
+      "timeLisbon": "19:17"
+    },
+    {
+      "slug": "loop-emprestar-pra-parente-aconteceu-comigo",
+      "videoId": "nybnDa7oLFg",
+      "uploadedAt": "2026-12-31T23:52:53.312Z",
+      "title": "EMPRESTAR R$ 500 e perder a tranquilidade",
+      "formato": "loop16",
+      "publishAt": "2027-01-01T21:40:00.000Z",
+      "timeLisbon": "23:52"
     }
   ],
   "pins": [],
   "runsSummary": [
     {
-      "name": "YouTube · Publicar Shorts de 16s (9h e 19h BR)",
-      "count": 2,
-      "ok": 2,
-      "fail": 0,
-      "firstTimeLisbon": "00:42"
-    },
-    {
       "name": "Redes · Caixa de entrada dos comentários (3× por dia)",
       "count": 3,
       "ok": 3,
       "fail": 0,
-      "firstTimeLisbon": "01:01"
+      "firstTimeLisbon": "00:23"
     },
     {
       "name": "Vigia do ar (o site tem tudo o que o repo tem?)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "01:33"
+      "firstTimeLisbon": "00:42"
     },
     {
       "name": "YouTube · Publicar Short (horário nobre)",
       "count": 2,
       "ok": 2,
       "fail": 0,
-      "firstTimeLisbon": "01:35"
-    },
-    {
-      "name": "YouTube · Responder aos comentários (FINMOOVI)",
-      "count": 3,
-      "ok": 3,
-      "fail": 0,
-      "firstTimeLisbon": "03:42"
+      "firstTimeLisbon": "00:47"
     },
     {
       "name": "Capas · varrer (e refazer) as que têm letras ou estão borradas",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "03:46"
+      "firstTimeLisbon": "02:57"
     },
     {
       "name": "IndexNow (indexação instantânea Bing/Copilot)",
-      "count": 2,
-      "ok": 2,
+      "count": 3,
+      "ok": 3,
       "fail": 0,
-      "firstTimeLisbon": "05:14"
+      "firstTimeLisbon": "04:31"
+    },
+    {
+      "name": "YouTube · Responder aos comentários (FINMOOVI)",
+      "count": 3,
+      "ok": 3,
+      "fail": 0,
+      "firstTimeLisbon": "06:58"
     },
     {
       "name": "YouTube · Detetive de tendências (diário)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "12:19"
+      "firstTimeLisbon": "11:45"
     },
     {
       "name": "YouTube · Produzir Shorts de 16s em loop (2 por dia)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "13:40"
+      "firstTimeLisbon": "12:35"
     },
     {
       "name": "Sincronizar i18n (auto-corretor PT/EN/ES)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "14:02"
+      "firstTimeLisbon": "12:49"
     },
     {
       "name": "Fact Firewall (anti-alucinacao)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "14:05"
+      "firstTimeLisbon": "12:51"
     },
     {
       "name": "Consumo dos serviços pagos",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "14:19"
+      "firstTimeLisbon": "12:58"
     },
     {
       "name": "Digest Diario de Conteudo (7h Lisboa)",
       "count": 2,
       "ok": 2,
       "fail": 0,
-      "firstTimeLisbon": "14:40"
+      "firstTimeLisbon": "13:28"
     },
     {
       "name": "Gerar ALT descritivo das imagens (IA de visão)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "15:22"
+      "firstTimeLisbon": "13:59"
     },
     {
       "name": "YouTube · Renderizar Short (completo)",
       "count": 2,
       "ok": 2,
       "fail": 0,
-      "firstTimeLisbon": "15:54"
+      "firstTimeLisbon": "14:45"
     },
     {
       "name": "Glossário Financeiro",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "16:15"
+      "firstTimeLisbon": "15:01"
     },
     {
       "name": "Community Monitor",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "16:15"
+      "firstTimeLisbon": "15:02"
     },
     {
       "name": "GSC - Refresh de Conteudo (decay)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "16:23"
+      "firstTimeLisbon": "15:06"
     },
     {
       "name": "Sazonal Multimercado (timezone)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "16:52"
+      "firstTimeLisbon": "15:49"
     },
     {
       "name": "GSC - Monitor de Indexacao",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "16:52"
+      "firstTimeLisbon": "15:50"
     },
     {
       "name": "YouTube · Guarda do canal (diário)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "17:18"
+      "firstTimeLisbon": "16:18"
     },
     {
       "name": "Multipost · Vigia das redes (diário)",
       "count": 1,
-      "ok": 1,
-      "fail": 0,
-      "firstTimeLisbon": "17:25"
+      "ok": 0,
+      "fail": 1,
+      "firstTimeLisbon": "16:29"
     },
     {
       "name": "Fix i18n Content (Daily Batch)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "17:32"
+      "firstTimeLisbon": "16:38"
+    },
+    {
+      "name": "YouTube · Publicar Shorts de 16s (9h e 19h BR)",
+      "count": 2,
+      "ok": 2,
+      "fail": 0,
+      "firstTimeLisbon": "16:44"
     },
     {
       "name": "Gerar Dicas Financeiras",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "17:48"
+      "firstTimeLisbon": "16:52"
     },
     {
       "name": "Post BOFU (Ferramentas)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "18:43"
+      "firstTimeLisbon": "17:36"
     },
     {
       "name": "Glossário Diário Automático",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "19:12"
+      "firstTimeLisbon": "18:17"
     },
     {
       "name": "Multipost · Entregar os Shorts de 16s às 7 redes",
       "count": 2,
       "ok": 2,
       "fail": 0,
-      "firstTimeLisbon": "19:16"
+      "firstTimeLisbon": "18:19"
     },
     {
       "name": "Welcome Email Sequence",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "20:21"
+      "firstTimeLisbon": "19:42"
     },
     {
       "name": "Regenerar capas antigas do glossário (estilo 3D)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "20:54"
+      "firstTimeLisbon": "20:05"
     },
     {
       "name": "Syndicate Content & Send Pingbacks",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "21:58"
+      "firstTimeLisbon": "20:47"
     },
     {
       "name": "Multipost · Entregar o Short às 8 redes (a partir das 19h BR)",
       "count": 1,
       "ok": 1,
       "fail": 0,
-      "firstTimeLisbon": "22:40"
+      "firstTimeLisbon": "21:25"
     }
   ],
   "emails": [
     {
       "name": "Digest Diario de Conteudo (7h Lisboa)",
-      "timeLisbon": "14:40"
+      "timeLisbon": "13:28"
     },
     {
       "name": "Digest Diario de Conteudo (7h Lisboa)",
-      "timeLisbon": "16:01"
+      "timeLisbon": "14:52"
     },
     {
       "name": "Welcome Email Sequence",
-      "timeLisbon": "20:21"
+      "timeLisbon": "19:42"
     }
   ],
-  "pendencias": [
-    "Confirmar no painel do Railway qual repo alimenta app.finmoovi.com. Medido em 16/09/2026: o site responde 200, com os cabeçalhos x-railway-request-id e x-railway-edge: bcn1 — está mesmo no Railway —, e /api/status (o mesmo caminho de saúde que o railway.json deste repo declara) devolve {\"status\":\"ok\",\"version\":\"2.0.0\"}. Falta só o que nenhum teste de fora consegue ver: a que repo e ramo o projeto está ligado. Isso lê-se no painel, em 30 segundos.",
-    "Decidir qual conta é a PADRÃO desta máquina. O gh e o wrangler estão ambos em GOAPEXI; todo push para o FinMoovi exige gh auth switch --user edflaviojs e devolver a seguir. Se o FinMoovi é o trabalho principal daqui, vale inverter — mas parte o lado GOAPEXI. O wrangler continua por consertar: precisa de wrangler login com Finmoovi@gmail.com, que abre o navegador e tem de ser o Ed a correr.",
-    "Acompanhar a gaveta de idioma na 1ª semana (no ar desde 12/08/2026). Filtrar a tabela cta_clicks pelos variant que começam por lang-: quantos VIRAM contra quantos ACEITARAM, por idioma. Se quase ninguém aceitar, o problema é o texto ou o momento — não a ideia. Detalhe em docs/I18N-SYSTEM.md §12.",
-    "18/08/2026 — ESTUDO APIFY das transcrições (vídeo longo). Só a partir dessa data: o arquivo .github/data/youtube-capitulos.json precisa de ~2 semanas a acumular para haver 40-50 longos e se escolherem os MELHORES para transcrever. Passos: criar chave em console.apify.com/settings/integrations (permissões limitadas + validade 1 mês) → guardar como APIFY_TOKEN no cofre do GitHub (nunca no chat) → criar/configurar o actor de transcrições → 30-50 transcrições (~$0,25 do crédito grátis de $5/mês) → ler os primeiros 30s de cada. ⚠️ Estudo à mão, NUNCA dentro do robô diário. Detalhe completo: IMPLEMENTACAO20 §33.6",
-    "Google Cloud billing: criar perfil de pagamentos PORTUGAL (NIF + cartão PT) → destrava vozes TTS premium + trial $300",
-    "Escolher voz definitiva do canal (Antonio edge ↔ Piper faber alternando; premium depende do billing)",
-    "Pinterest: avaliar o 1º pin com descrição rica SEO (sexta 24/07 ~16h)",
-    "Upgrade Pinterest p/ cadência diária? Avaliar analytics ~07/08"
-  ],
+  "pendencias": [],
   "agenda": [
     {
       "name": "IndexNow (indexação instantânea Bing/Copilot)",
@@ -461,6 +425,12 @@
       ]
     },
     {
+      "name": "Year Refresh (anos defasados em títulos)",
+      "times": [
+        "07:15"
+      ]
+    },
+    {
       "name": "GSC - Monitor de Indexacao",
       "times": [
         "08:00"
@@ -495,6 +465,12 @@
       "times": [
         "08:40",
         "18:40"
+      ]
+    },
+    {
+      "name": "Auto Update Posts Antigos",
+      "times": [
+        "09:00"
       ]
     },
     {
