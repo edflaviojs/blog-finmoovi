@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2026-12-31T16:09:30.291Z
+Gerado em: 2027-01-01T16:29:31.862Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **708/1268** URLs indexadas
-- **559** não indexadas
-- **1** com erro na inspeção
-- **442** página(s) de conteúdo fora do índice há ≥7 dias
+- **708/1271** URLs indexadas
+- **563** não indexadas
+- **0** com erro na inspeção
+- **461** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,9 +16,9 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 556
-- Discovered - currently not indexed: 1
-- URL is unknown to Google: 2
+- Crawled - currently not indexed: 560
+- Discovered - currently not indexed: 2
+- URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
 
@@ -49,12 +49,14 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/como-garantir-financiamento-para-seus-projetos-sem-dor-de/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026/` — Crawled - currently not indexed (desde 2026-11-17)
+- `https://blog.finmoovi.com/posts/como-montar-seu-orcamento-familiar-usando-excel-e-apps/` — Crawled - currently not indexed (desde 2026-12-25)
 - `https://blog.finmoovi.com/posts/como-montar-sua-tabela-de-economia-2026-e-controlar-gastos/` — Crawled - currently not indexed (desde 2026-12-24)
 - `https://blog.finmoovi.com/posts/como-montar-um-orcamento-que-realmente-funciona-em-2026/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-organizar-seu-dinheiro-com-um-app-facil-de-usar/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-organizar-suas-despesas-mensais-com-facilidade-e/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/como-pequenas-acoes-podem-mudar-suas-financas-em-2026/` — Crawled - currently not indexed (desde 2026-11-09)
 - `https://blog.finmoovi.com/posts/como-reduzir-gastos-fixos-mensais-de-forma-eficaz/` — Crawled - currently not indexed (desde 2026-10-29)
+- `https://blog.finmoovi.com/posts/como-reduzir-o-peso-do-seu-financiamento-em-2026-com/` — Crawled - currently not indexed (desde 2026-12-25)
 - `https://blog.finmoovi.com/posts/como-transformar-a-bagunca-das-contas-em-controle-visual-em/` — Crawled - currently not indexed (desde 2026-11-08)
 - `https://blog.finmoovi.com/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em/` — Crawled - currently not indexed (desde 2026-11-15)
 - `https://blog.finmoovi.com/posts/como-transformar-o-caos-financeiro-em-controle-com-a-tecnica/` — Crawled - currently not indexed (desde 2026-12-20)
@@ -70,5 +72,3 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-maio-2026/` — Crawled - currently not indexed (desde 2026-10-27)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-5-junho-2026/` — Crawled - currently not indexed (desde 2026-12-22)
 - `https://blog.finmoovi.com/posts/dia-dos-pais-planeje-gastos-sem-apertar-o-orcamento/` — Crawled - currently not indexed (desde 2026-11-08)
-- `https://blog.finmoovi.com/posts/dicas-para-controlar-gastos-no-cartao-de-credito/` — Crawled - currently not indexed (desde 2026-12-21)
-- `https://blog.finmoovi.com/posts/diferenca-entre-investir-e-poupar/` — Crawled - currently not indexed (desde 2026-10-25)
