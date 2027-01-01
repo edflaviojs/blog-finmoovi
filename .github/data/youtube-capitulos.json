@@ -5757,8 +5757,98 @@
           "titulo": "O custo real de cada compra"
         }
       ]
+    },
+    {
+      "videoId": "Ep9eRGWABHM",
+      "title": "AULA OBRIGATÓRIA PARA INVESTIDORES INICIANTES! GANHE DINHEIRO COM SEGURANÇA EM 2027",
+      "channel": "Gêmeos Investem",
+      "duracaoSeg": 1483,
+      "idioma": "pt",
+      "viewsPerDay": 29967,
+      "vistoEm": "2027-01-01",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Introdução"
+        },
+        {
+          "seg": 20,
+          "titulo": "Você perde dinheiro ao guarda-lo"
+        },
+        {
+          "seg": 136,
+          "titulo": "A poupança é uma alternativa?"
+        },
+        {
+          "seg": 252,
+          "titulo": "Entendendo a Renda Fixa"
+        },
+        {
+          "seg": 812,
+          "titulo": "Entendendo a Renda Variável"
+        },
+        {
+          "seg": 1147,
+          "titulo": "Entendendo Investimentos no Exterior"
+        },
+        {
+          "seg": 1400,
+          "titulo": "Qual é o melhor investimento?"
+        }
+      ]
+    },
+    {
+      "videoId": "n-en0_22EY0",
+      "title": "AS PIORES DICAS DE FINANÇAS DO YOUTUBE,  EU VOU FALAR TUDO QUE GUARDEI NA GARGANTA",
+      "channel": "Ana Brez",
+      "duracaoSeg": 810,
+      "idioma": "pt",
+      "viewsPerDay": 1868,
+      "vistoEm": "2027-01-01",
+      "capitulos": [
+        {
+          "seg": 0,
+          "titulo": "Abertura — o que Ana tem guardado na garganta"
+        },
+        {
+          "seg": 46,
+          "titulo": "Por que não acompanha influencers de finanças"
+        },
+        {
+          "seg": 74,
+          "titulo": "O perfil real dos influencers financeiros — como chegaram até aqui"
+        },
+        {
+          "seg": 197,
+          "titulo": "Visão limitada: o que falta a quem nunca administrou carteira de clientes"
+        },
+        {
+          "seg": 231,
+          "titulo": "O maior erro: olhar só rendimento e ignorar o risco do emissor"
+        },
+        {
+          "seg": 249,
+          "titulo": "Primo Rico e banco digital — a recomendação mais perigosa do YouTube"
+        },
+        {
+          "seg": 382,
+          "titulo": "Depósito compulsório e Basileia — o que banco digital não tem"
+        },
+        {
+          "seg": 454,
+          "titulo": "A cliente que não conseguiu sacar do banco digital"
+        },
+        {
+          "seg": 627,
+          "titulo": "Debênture vs. CDB — por que mais rendimento significa mais risco"
+        },
+        {
+          "seg": 714,
+          "titulo": "Pagos para indicar: como funciona a publi disfarçada de conselho financeiro"
+        }
+      ]
     }
   ],
-  "atualizadoEm": "2026-12-31T11:45:41.206Z",
-  "total": 103
+  "atualizadoEm": "2027-01-01T11:59:25.209Z",
+  "total": 105
 }
