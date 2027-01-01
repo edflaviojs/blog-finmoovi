@@ -1,0 +1,207 @@
+{
+  "slug": "kw-como-cortar-r-200-na-sua-lista-de-supermercado",
+  "term": "Como cortar R$200 na sua lista de supermercado",
+  "category": "mindset",
+  "keyword": "supermercado",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você sabe quanto paga a mais no supermercado só por não olhar o carrinho?"
+  },
+  "music": {
+    "id": "serio",
+    "ficheiro": "music/bg-serio.mp3",
+    "titulo": "Inspired",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Inspired\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "serio"
+  },
+  "fioCondutor": "balanca",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você sabe quanto paga a mais no supermercado só por não olhar o carrinho? Eu descobri que eram duzentos reais por mês.",
+      "durationSec": 8.5,
+      "shots": [
+        {
+          "anchor": "quanto",
+          "visual": {
+            "type": "statement",
+            "text": "Quanto você paga a mais?"
+          }
+        },
+        {
+          "anchor": "carrinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200/mês"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Na correria a gente pega a marca de sempre, joga no carrinho e passa no caixa. Ninguém confere. Ninguém tem tempo.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "marca",
+          "visual": {
+            "type": "statement",
+            "text": "Marca de sempre"
+          }
+        },
+        {
+          "anchor": "caixa",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "confere",
+          "visual": {
+            "type": "statement",
+            "text": "Ninguém confere"
+          },
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Minha compra do mês dava oitocentos e cinquenta reais. Aí troquei a marca cara pela genérica, e o caixa mudou.",
+      "durationSec": 7.7,
+      "shots": [
+        {
+          "anchor": "oitocentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 850"
+          }
+        },
+        {
+          "anchor": "marca",
+          "visual": {
+            "type": "statement",
+            "text": "Cara → genérica"
+          },
+          "sfx": "click"
+        },
+        {
+          "anchor": "caixa",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          },
+          "sfx": "thud"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Troquei cinco itens por versões mais baratas, usei cupom e joguei tudo no FinMoovi. Ele somou seiscentos e cinquenta reais no lugar dos oitocentos e cinquenta.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "cinco",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Lista de compras com 5 itens trocados e cupom aplicado"
+          }
+        },
+        {
+          "anchor": "somou",
+          "visual": {
+            "type": "counter",
+            "from": 650,
+            "to": 850,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        },
+        {
+          "anchor": "lugar",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 200 a menos"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver quanto você economiza no seu carrinho? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "economiza",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          }
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Olhar o carrinho antes de fechar a compra deixa duzentos reais no seu bolso. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 8.1,
+      "shots": [
+        {
+          "anchor": "carrinho",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balanca"
+          }
+        },
+        {
+          "anchor": "duzentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 200 no bolso"
+          },
+          "sfx": "coin"
+        },
+        {
+          "anchor": "Dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "Sem controle, não é seu"
+          }
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja quanto você economiza no carrinho",
+    "target": "app"
+  },
+  "totalDurationSec": 47.8
+}
