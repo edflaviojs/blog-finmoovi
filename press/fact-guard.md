@@ -1,7 +1,7 @@
 # 🛡️ Fact Firewall — relatorio anti-alucinacao
 
-**Gerado em:** 2026-12-31T12:52:12.407Z
-**Posts:** 657 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 32
+**Gerado em:** 2027-01-01T13:24:08.512Z
+**Posts:** 660 · limpos: 0 · bloqueados p/ revisao: 0 · com flags: 32
 
 
 ## ⚠️ Flags (atribuicao a fonte sem link — verificar/linkar ou cortar)
@@ -78,7 +78,7 @@
 - _According to the *World Bank*, about 45 % of households worldwide report difficulty tracking monthly spending, which raises the risk of unexpected [debt](/en/glossario/en-debt)._
 
 **en-your-dream-car-or-trip-keeps-stalling-here-s-what-s-missing.md**
-- _These issues are so common that, according to the World Bank, more than 60 % of people who set financial goals fail to achieve them because they don’t track them systematically._
+- _These issues are so common that, according to the World Bank, more than 60 % of people who set [financial goals](/en/posts/en-am-i-really-on-track-to-hit-my-2026-financial-goal) fail to achieve them b_
 
 **indice-finmoovi-custo-de-vida-junho-2026.md**
 - _Em junho de 2026, o custo de vida subiu 0,16 % segundo o IPCA geral divulgado pelo IBGE, indicando um aumento modesto nos preços ao consumidor naquele mês._
