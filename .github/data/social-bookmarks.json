@@ -3558,5 +3558,25 @@
         "status": 200
       }
     }
+  },
+  {
+    "slug": "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo",
+    "title": "5 alternativas ao GuiaBolso em 2027: encontre o app certo para seu bolso",
+    "url": "https://blog.finmoovi.com/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo",
+    "submittedAt": "2027-01-01T21:31:04.575Z",
+    "platforms": {
+      "raindrop": {
+        "success": true,
+        "itemId": 1987457192
+      },
+      "flipboard": {
+        "success": true,
+        "status": 200
+      },
+      "mix": {
+        "success": true,
+        "status": 200
+      }
+    }
   }
 ]
