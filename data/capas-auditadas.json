@@ -7004,6 +7004,26 @@
       "reprovada": false,
       "motivo": null,
       "em": "2026-12-31"
+    },
+    "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo-2.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2027-01-01"
+    },
+    "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo-4.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2027-01-01"
+    },
+    "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo-6.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2027-01-01"
+    },
+    "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo.webp": {
+      "reprovada": false,
+      "motivo": null,
+      "em": "2027-01-01"
     }
   },
   "corrigidas": {
@@ -7688,6 +7708,6 @@
       "motivo": "tem texto escrito (\"$100\")"
     }
   },
-  "totalAcervo": 1401,
-  "ultimaCorrida": "2026-12-31"
+  "totalAcervo": 1405,
+  "ultimaCorrida": "2027-01-01"
 }
