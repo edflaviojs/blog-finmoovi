@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar la tabla Price para planificar tus cuotas en 2026"
+title: "Cómo usar la tabla Price para planificar tus cuotas en 2027"
 description: "Descubre, en lenguaje sencillo, cómo funciona la tabla Price y cómo FinMoovi te ayuda a simular cuotas sin complicaciones."
 tickerHeadline: "La fórmula que simplifica tus pagos"
 image: "/images/posts/como-usar-a-tabela-price-para-planejar-suas-parcelas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-tabela-price-para-planejar-suas-parcelas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar la tabla Price para planificar tus cuotas en 2026"
+  metaTitle: "Cómo usar la tabla Price para planificar tus cuotas en 2027"
   metaDescription: "Descubre, en lenguaje sencillo, cómo funciona la tabla Price y cómo FinMoovi te ayuda a simular cuotas sin complicaciones."
   keywords: ["calculadora tabla price","finanzas personales","economía","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo pagar el impuesto anual de circulación sin apretar el presupuesto en 2026"
+title: "Cómo pagar el impuesto anual de circulación sin apretar el presupuesto en 2027"
 description: "Descubre estrategias prácticas para liquidar el impuesto del coche sin sacrificar tu bolsillo y mantén tus finanzas bajo control."
 tickerHeadline: "El truco que salva tu salario"
 image: "/images/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo pagar el impuesto anual de circulación sin apretar el presupuesto en 2026"
+  metaTitle: "Cómo pagar el impuesto anual de circulación sin apretar el presupuesto en 2027"
   metaDescription: "Descubre estrategias prácticas para liquidar el impuesto del coche sin sacrificar tu bolsillo y mantén tus finanzas bajo control."
   keywords: ["impuesto anual de circulación","presupuesto","FinMoovi","planificación financiera","gastos anuales","control de gastos","impuesto parcelado","ahorro vehicular"]
 ---

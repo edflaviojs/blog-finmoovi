@@ -1,5 +1,5 @@
 ---
-title: "Tired of Losing Hours to Spreadsheets? How FinMoovi Simplifies Everything in 2026"
+title: "Tired of Losing Hours to Spreadsheets? How FinMoovi Simplifies Everything in 2027"
 description: "Discover how FinMoovi eliminates manual spreadsheet work with voice and OCR capture — all offline and secure."
 tickerHeadline: "The spreadsheet that disappears on its o"
 image: "/images/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "cansado-de-perder-horas-nas-planilhas-como-o-finmoovi"
 scope: "universal"
 seo:
-  metaTitle: "Tired of Losing Hours to Spreadsheets? How FinMoovi Simplifies Everything in 2026"
+  metaTitle: "Tired of Losing Hours to Spreadsheets? How FinMoovi Simplifies Everything in 2027"
   metaDescription: "Discover how FinMoovi eliminates manual spreadsheet work with voice and OCR capture — all offline and secure."
   keywords: ["FinMoovi","smart capture","expense tracking","financial spreadsheets","finance automation","AI reports","offline mode","replace spreadsheet","finance app","financial organization","personal finance"]
 ---

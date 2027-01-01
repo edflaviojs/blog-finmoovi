@@ -1,5 +1,5 @@
 ---
-title: "Debt‑Free Holiday Season: 7 Practical Steps to Enjoy the Festivities in 2026"
+title: "Debt‑Free Holiday Season: 7 Practical Steps to Enjoy the Festivities in 2027"
 description: "Learn how to plan a stress‑free holiday season with FinMoovi. Simple 5‑minute actions and total control over your spending."
 tickerHeadline: "The trick that saves your holidays"
 image: "/images/posts/natal-sem-dividas-7-passos-praticos-para-curtir-as-festas-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "natal-sem-dividas-7-passos-praticos-para-curtir-as-festas-em"
 scope: "universal"
 seo:
-  metaTitle: "Debt‑Free Holiday Season: 7 Practical Steps to Enjoy the Festivities in 2026"
+  metaTitle: "Debt‑Free Holiday Season: 7 Practical Steps to Enjoy the Festivities in 2027"
   metaDescription: "Learn how to plan a stress‑free holiday season with FinMoovi. Simple 5‑minute actions and total control over your spending."
   keywords: ["debt‑free holidays","financial planning","FinMoovi","year‑end shopping","expense control","holiday budget","practical tips","holidays","debts"]
 ---

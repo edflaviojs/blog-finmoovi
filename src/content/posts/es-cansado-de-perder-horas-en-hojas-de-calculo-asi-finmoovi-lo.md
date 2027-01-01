@@ -1,5 +1,5 @@
 ---
-title: "¿Cansado de perder horas en hojas de cálculo? Así FinMoovi lo simplifica en 2026"
+title: "¿Cansado de perder horas en hojas de cálculo? Así FinMoovi lo simplifica en 2027"
 description: "Descubre cómo FinMoovi elimina el trabajo manual de las hojas de cálculo con captura por voz y OCR, todo offline y seguro."
 tickerHeadline: "La hoja que se actualiza sola"
 image: "/images/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "cansado-de-perder-horas-nas-planilhas-como-o-finmoovi"
 scope: "universal"
 seo:
-  metaTitle: "¿Cansado de perder horas en hojas de cálculo? Así FinMoovi lo simplifica en 2026"
+  metaTitle: "¿Cansado de perder horas en hojas de cálculo? Así FinMoovi lo simplifica en 2027"
   metaDescription: "Descubre cómo FinMoovi elimina el trabajo manual de las hojas de cálculo con captura por voz y OCR, todo offline y seguro."
   keywords: ["FinMoovi","captura inteligente","control de gastos","hojas de cálculo financieras","automatización de finanzas","informes IA","modo offline","sustituir hoja de cálculo","app financiero","organización financiera","finanzas personales"]
 ---

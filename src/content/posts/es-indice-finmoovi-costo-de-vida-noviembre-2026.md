@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi del Costo de Vida — Noviembre/2026"
+title: "Índice FinMoovi del Costo de Vida — Noviembre/2027"
 description: "IPCA de noviembre/2026 por grupo de gasto: índice general en 0,36% en el mes y 4,82% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-novembro-2026.webp"
 imageAlt: "Tres personas sonríen en una oficina; un hombre sostiene un teléfono blanco y hay monedas sobre la mesa."
@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "indice-finmoovi-custo-de-vida-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Índice FinMoovi del Costo de Vida — Noviembre/2026"
+  metaTitle: "Índice FinMoovi del Costo de Vida — Noviembre/2027"
   metaDescription: "IPCA de noviembre/2026 por grupo de gasto: índice general en 0,36% en el mes y 4,82% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
   keywords: ["ipca noviembre 2026","índice de costo de vida","inflación por grupo de gasto","cotización dólar cierre"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Estrategias simples para reducir el consumo de agua en 2026"
+title: "Estrategias simples para reducir el consumo de agua en 2027"
 description: "Descubre trucos prácticos para bajar la factura de agua, ahorrar dinero y cuidar el planeta con FinMoovi."
 tickerHeadline: "El truco que baja la cuenta"
 image: "/images/posts/estrategias-simples-para-cortar-o-consumo-de-agua-em-2026.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Estrategias simples para reducir el consumo de agua en 2026"
+  metaTitle: "Estrategias simples para reducir el consumo de agua en 2027"
   metaDescription: "Descubre trucos prácticos para bajar la factura de agua, ahorrar dinero y cuidar el planeta con FinMoovi."
   keywords: ["agua","ahorro","consumo responsable","FinMoovi","factura de agua","consejos domésticos","reducción de gasto"]
 ---

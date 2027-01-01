@@ -1,5 +1,5 @@
 ---
-title: "¿Por qué sigues olvidando la fecha de vencimiento de tus facturas y pagas con retraso en 2026?"
+title: "¿Por qué sigues olvidando la fecha de vencimiento de tus facturas y pagas con retraso en 2027?"
 description: "Descubre cómo eliminar los retrasos de pago con alertas inteligentes de FinMoovi. Solución práctica en pocos minutos."
 tickerHeadline: "El truco que evita retrasos"
 image: "/images/posts/por-que-voce-ainda-esquece-a-data-de-vencimento-das-contas-e.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "por-que-voce-ainda-esquece-a-data-de-vencimento-das-contas-e"
 scope: "universal"
 seo:
-  metaTitle: "¿Por qué sigues olvidando la fecha de vencimiento de tus facturas y pagas con retraso en 2026?"
+  metaTitle: "¿Por qué sigues olvidando la fecha de vencimiento de tus facturas y pagas con retraso en 2027?"
   metaDescription: "Descubre cómo eliminar los retrasos de pago con alertas inteligentes de FinMoovi. Solución práctica en pocos minutos."
   keywords: ["olvidar vencimiento","alertas inteligentes","FinMoovi","pago puntual","control de cuentas","recordatorio por voz","captura OCR","alertas","cuentas por pagar","vencimiento","organización","finmoovi","finanzas personales"]
 ---

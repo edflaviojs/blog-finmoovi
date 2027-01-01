@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "cotacoes-semana-4-setembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotizaciones Semana 4 septiembre 2026: Dólar R$ 5.19"
+  metaTitle: "Cotizaciones Semana 4 septiembre 2027: Dólar R$ 5.19"
   metaDescription: "Resumen semanal: dólar a R$ 5.19, euro a R$ 5.91. Análisis y consejos para inversores."
   keywords: ["cotización dólar hoy", "cotización euro", "resumen mercado financiero", "selic"]
 ---

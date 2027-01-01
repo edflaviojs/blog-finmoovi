@@ -14,7 +14,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-4-maio-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 4 maio 2026: Dólar R$ 5.03"
+  metaTitle: "Cotações Semana 4 maio 2027: Dólar R$ 5.03"
   metaDescription: "Resumo semanal: dólar a R$ 5.03, euro a R$ 5.85. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

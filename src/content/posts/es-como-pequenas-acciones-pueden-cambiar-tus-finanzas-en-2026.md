@@ -1,5 +1,5 @@
 ---
-title: "Cómo pequeñas acciones pueden cambiar tus finanzas en 2026"
+title: "Cómo pequeñas acciones pueden cambiar tus finanzas en 2027"
 description: "Descubre ejemplos prácticos de acciones que simplifican tu control financiero, con consejos reales y la app FinMoovi para transformar tu presupuesto."
 tickerHeadline: "Acciones simples, resultados reales"
 image: "/images/posts/como-pequenas-acoes-podem-mudar-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-pequenas-acoes-podem-mudar-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo pequeñas acciones pueden cambiar tus finanzas en 2026"
+  metaTitle: "Cómo pequeñas acciones pueden cambiar tus finanzas en 2027"
   metaDescription: "Descubre ejemplos prácticos de acciones que simplifican tu control financiero, con consejos reales y la app FinMoovi para transformar tu presupuesto."
   keywords: ["acciones ejemplos","finanzas personales","economía","dinero"]
 ---

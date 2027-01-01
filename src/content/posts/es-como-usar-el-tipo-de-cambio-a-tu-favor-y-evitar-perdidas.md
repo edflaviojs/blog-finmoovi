@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar el tipo de cambio a tu favor y evitar pérdidas – guía 2026"
+title: "Cómo usar el tipo de cambio a tu favor y evitar pérdidas – guía 2027"
 description: "Descubre cómo el tipo de cambio impacta tu día a día y aprende a usar herramientas multimoneda para organizar tus finanzas sin complicaciones."
 tickerHeadline: "Tipo de cambio que no succiona bolsillo"
 image: "/images/posts/como-usar-o-cambio-a-seu-favor-e-evitar-perdas-guia-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-o-cambio-a-seu-favor-e-evitar-perdas-guia-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar el tipo de cambio a tu favor y evitar pérdidas – guía 2026"
+  metaTitle: "Cómo usar el tipo de cambio a tu favor y evitar pérdidas – guía 2027"
   metaDescription: "Descubre cómo el tipo de cambio impacta tu día a día y aprende a usar herramientas multimoneda para organizar tus finanzas sin complicaciones."
   keywords: ["cambio de divisas","finanzas personales","economía","dinero"]
 ---

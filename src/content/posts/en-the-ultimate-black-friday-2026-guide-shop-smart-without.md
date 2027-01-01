@@ -1,5 +1,5 @@
 ---
-title: "The Ultimate Black Friday 2026 Guide: Shop Smart Without Breaking Your Budget"
+title: "The Ultimate Black Friday 2027 Guide: Shop Smart Without Breaking Your Budget"
 description: "Step‑by‑step tips to enjoy Black Friday 2026 while keeping your finances healthy. Use FinMoovi to stay in control."
 tickerHeadline: "The trick that saves your wallet"
 image: "/images/posts/guia-definitivo-da-black-friday-2026-como-comprar-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "guia-definitivo-da-black-friday-2026-como-comprar-sem"
 scope: "universal"
 seo:
-  metaTitle: "The Ultimate Black Friday 2026 Guide: Shop Smart Without Breaking Your Budget"
+  metaTitle: "The Ultimate Black Friday 2027 Guide: Shop Smart Without Breaking Your Budget"
   metaDescription: "Step‑by‑step tips to enjoy Black Friday 2026 while keeping your finances healthy. Use FinMoovi to stay in control."
   keywords: ["Black Friday","spending control","FinMoovi","smart shopping","financial planning","impulse buying","deals","budget management"]
 ---

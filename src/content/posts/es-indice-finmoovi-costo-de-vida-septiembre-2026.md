@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi del Costo de Vida — Septiembre/2026"
+title: "Índice FinMoovi del Costo de Vida — Septiembre/2027"
 description: "IPCA de septiembre/2026 por grupo de gasto: índice general en 0,82% en el mes y 4,58% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-setembro-2026.webp"
 imageAlt: "Pareja sonriente con camisas azules mirando un teléfono blanco en un sofá."
@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "indice-finmoovi-custo-de-vida-setembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Índice FinMoovi del Costo de Vida — Septiembre/2026"
+  metaTitle: "Índice FinMoovi del Costo de Vida — Septiembre/2027"
   metaDescription: "IPCA de septiembre/2026 por grupo de gasto: índice general en 0,82% en el mes y 4,58% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
   keywords: ["ipca septiembre 2026","índice de costo de vida","inflación por grupo de gasto","cotización dólar cierre"]
 ---

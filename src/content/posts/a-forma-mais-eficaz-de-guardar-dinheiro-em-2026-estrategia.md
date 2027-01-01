@@ -1,6 +1,6 @@
 ---
 title: "Como guardar dinheiro: 4 passos para juntar todo mês"
-description: "Descubra a estratégia mais eficaz para guardar dinheiro em 2026, com automação, metas visuais e um passo a passo de 5 minutos usando o app FinMoovi."
+description: "Descubra a estratégia mais eficaz para guardar dinheiro em 2027, com automação, metas visuais e um passo a passo de 5 minutos usando o app FinMoovi."
 tickerHeadline: "O truque que transforma poupança em hábi"
 image: "/images/posts/a-forma-mais-eficaz-de-guardar-dinheiro-em-2026-estrategia.webp"
 imageAlt: "Notebook aberto com tela colorida, xícara de café e livros em mesa de madeira."
@@ -23,7 +23,7 @@ draft: false
 translate: true
 seo:
   metaTitle: "Como guardar dinheiro: 4 passos para juntar todo mês"
-  metaDescription: "Descubra a estratégia mais eficaz para guardar dinheiro em 2026, com automação, metas visuais e um passo a passo de 5 minutos usando o app FinMoovi."
+  metaDescription: "Descubra a estratégia mais eficaz para guardar dinheiro em 2027, com automação, metas visuais e um passo a passo de 5 minutos usando o app FinMoovi."
   keywords: ["guardar dinheiro","economia pessoal","metas financeiras","automação de poupança","controle de gastos","FinMoovi","planejamento financeiro"]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Financial Plan That Actually Works in 2026"
+title: "How to Build a Financial Plan That Actually Works in 2027"
 description: "Step‑by‑step guide to creating a simple financial plan with FinMoovi, turning anxiety into peace of mind and hitting your goals."
 tickerHeadline: "The Plan That Changes Your Financial Lif"
 image: "/images/posts/como-montar-um-plano-financeiro-que-realmente-funciona-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-montar-um-plano-financeiro-que-realmente-funciona-em"
 scope: "universal"
 seo:
-  metaTitle: "How to Build a Financial Plan That Actually Works in 2026"
+  metaTitle: "How to Build a Financial Plan That Actually Works in 2027"
   metaDescription: "Step‑by‑step guide to creating a simple financial plan with FinMoovi, turning anxiety into peace of mind and hitting your goals."
   keywords: ["financial planning","personal finance","economy","money"]
 ---

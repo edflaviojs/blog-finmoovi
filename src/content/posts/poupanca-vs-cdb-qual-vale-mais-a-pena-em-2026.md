@@ -1,6 +1,6 @@
 ---
-title: "CDB 120% CDI x Poupança: veja qual rende mais em 2026"
-description: "Compare o rendimento do CDB 120% CDI com a poupança, veja cálculo passo a passo e descubra qual opção protege melhor seu dinheiro em 2026. Leia e aplique."
+title: "CDB 120% CDI x Poupança: veja qual rende mais em 2027"
+description: "Compare o rendimento do CDB 120% CDI com a poupança, veja cálculo passo a passo e descubra qual opção protege melhor seu dinheiro em 2027. Leia e aplique."
 tickerHeadline: "Qual rende mais: poupança ou CDB?"
 image: "/images/posts/poupanca-vs-cdb-qual-vale-mais-a-pena-em-2026.webp"
 imageAlt: "Moedas, calculadora e caderno marrom sobre superfície branca com ramos verdes."
@@ -15,8 +15,8 @@ featured: false
 translationKey: "poupanca-vs-cdb-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "CDB 120% CDI x Poupança: veja qual rende mais em 2026"
-  metaDescription: "Compare o rendimento do CDB 120% CDI com a poupança, veja cálculo passo a passo e descubra qual opção protege melhor seu dinheiro em 2026. Leia e aplique."
+  metaTitle: "CDB 120% CDI x Poupança: veja qual rende mais em 2027"
+  metaDescription: "Compare o rendimento do CDB 120% CDI com a poupança, veja cálculo passo a passo e descubra qual opção protege melhor seu dinheiro em 2027. Leia e aplique."
   keywords: ["poupança","CDB","investimentos","finmoovi","comparação financeira","rendimento 2026","escolha de investimento","poupança vs cdb","onde guardar dinheiro"]
 ---
 

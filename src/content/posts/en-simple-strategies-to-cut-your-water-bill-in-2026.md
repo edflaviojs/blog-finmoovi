@@ -1,5 +1,5 @@
 ---
-title: "Simple Strategies to Cut Your Water Bill in 2026"
+title: "Simple Strategies to Cut Your Water Bill in 2027"
 description: "Learn easy, low‑cost ways to lower your water bill and help the planet. Start saving today with practical tips and the FinMoovi app."
 tickerHeadline: "The trick that lowers your bill"
 image: "/images/posts/estrategias-simples-para-cortar-o-consumo-de-agua-em-2026.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Simple Strategies to Cut Your Water Bill in 2026"
+  metaTitle: "Simple Strategies to Cut Your Water Bill in 2027"
   metaDescription: "Learn easy, low‑cost ways to lower your water bill and help the planet. Start saving today with practical tips and the FinMoovi app."
   keywords: ["water saving","water bill","household water use","water conservation tips","FinMoovi","smart expense tracking","2026"]
 ---

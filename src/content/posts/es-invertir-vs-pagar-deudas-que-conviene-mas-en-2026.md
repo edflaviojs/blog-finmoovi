@@ -1,5 +1,5 @@
 ---
-title: "Invertir vs pagar deudas: ¿qué conviene más en 2026?"
+title: "Invertir vs pagar deudas: ¿qué conviene más en 2027?"
 description: "Descubre cuándo es más rentable invertir o liquidar deudas, con ejemplos reales y consejos prácticos usando FinMoovi."
 tickerHeadline: "La elección que salva tu bolsillo"
 image: "/images/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Invertir vs pagar deudas: ¿qué conviene más en 2026?"
+  metaTitle: "Invertir vs pagar deudas: ¿qué conviene más en 2027?"
   metaDescription: "Descubre cuándo es más rentable invertir o liquidar deudas, con ejemplos reales y consejos prácticos usando FinMoovi."
   keywords: ["invertir","pagar deudas","finanzas personales","planificación financiera","FinMoovi","intereses compuestos","deuda buena","invertir o pagar deuda"]
 ---

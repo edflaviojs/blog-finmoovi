@@ -1,5 +1,5 @@
 ---
-title: "Entenda a fatura do cartão e tome o controle do seu dinheiro em 2026"
+title: "Entenda a fatura do cartão e tome o controle do seu dinheiro em 2027"
 description: "Descubra, de forma prática, o que é a fatura do cartão, como ela funciona e como usar o FinMoovi para organizar suas despesas em poucos minutos."
 tickerHeadline: "A fatura que pode mudar seu bolso"
 image: "/images/posts/entenda-a-fatura-do-cartao-e-tome-o-controle-do-seu-dinheiro.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "entenda-a-fatura-do-cartao-e-tome-o-controle-do-seu-dinheiro"
 scope: "universal"
 seo:
-  metaTitle: "Entenda a fatura do cartão e tome o controle do seu dinheiro em 2026"
+  metaTitle: "Entenda a fatura do cartão e tome o controle do seu dinheiro em 2027"
   metaDescription: "Descubra, de forma prática, o que é a fatura do cartão, como ela funciona e como usar o FinMoovi para organizar suas despesas em poucos minutos."
   keywords: ["o que é fatura","finanças pessoais","economia","dinheiro"]
 ---

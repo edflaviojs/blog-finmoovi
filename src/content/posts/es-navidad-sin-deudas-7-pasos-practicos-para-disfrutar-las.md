@@ -1,5 +1,5 @@
 ---
-title: "Navidad sin deudas: 7 pasos prácticos para disfrutar las fiestas en 2026"
+title: "Navidad sin deudas: 7 pasos prácticos para disfrutar las fiestas en 2027"
 description: "Aprende a planificar una Navidad sin apuros financieros con FinMoovi. Tips rápidos, acción en 5 min y control total de gastos."
 tickerHeadline: "El truco que salva tu Navidad"
 image: "/images/posts/natal-sem-dividas-7-passos-praticos-para-curtir-as-festas-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "natal-sem-dividas-7-passos-praticos-para-curtir-as-festas-em"
 scope: "universal"
 seo:
-  metaTitle: "Navidad sin deudas: 7 pasos prácticos para disfrutar las fiestas en 2026"
+  metaTitle: "Navidad sin deudas: 7 pasos prácticos para disfrutar las fiestas en 2027"
   metaDescription: "Aprende a planificar una Navidad sin apuros financieros con FinMoovi. Tips rápidos, acción en 5 min y control total de gastos."
   keywords: ["Navidad sin deudas","planificación financiera","FinMoovi","compras de fin de año","control de gastos","presupuesto navideño","consejos prácticos","Navidad","deudas"]
 ---

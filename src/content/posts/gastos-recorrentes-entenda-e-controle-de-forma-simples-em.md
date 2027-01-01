@@ -1,5 +1,5 @@
 ---
-title: "Gastos recorrentes: entenda e controle de forma simples em 2026"
+title: "Gastos recorrentes: entenda e controle de forma simples em 2027"
 description: "Descubra o que são gastos recorrentes, como identificá‑los e usar o FinMoovi para eliminar surpresas no bolso."
 tickerHeadline: "O gasto que você nem vê"
 image: "/images/posts/gastos-recorrentes-entenda-e-controle-de-forma-simples-em.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "gastos-recorrentes-entenda-e-controle-de-forma-simples-em"
 scope: "universal"
 seo:
-  metaTitle: "Gastos recorrentes: entenda e controle de forma simples em 2026"
+  metaTitle: "Gastos recorrentes: entenda e controle de forma simples em 2027"
   metaDescription: "Descubra o que são gastos recorrentes, como identificá‑los e usar o FinMoovi para eliminar surpresas no bolso."
   keywords: ["gastos recurrentes definicion","finanças pessoais","economia","dinheiro"]
 ---

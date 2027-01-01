@@ -1,5 +1,5 @@
 ---
-title: "How to Turn Your Mortgage Into Financial Peace in 2026"
+title: "How to Turn Your Mortgage Into Financial Peace in 2027"
 description: "Learn simple steps to organize your home loan, avoid surprises, and use FinMoovi for total control of your expenses."
 tickerHeadline: "The trick that simplifies your mortgage"
 image: "/images/posts/como-transformar-o-financiamento-da-casa-em-tranquilidade.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-transformar-o-financiamento-da-casa-em-tranquilidade"
 scope: "universal"
 seo:
-  metaTitle: "How to Turn Your Mortgage Into Financial Peace in 2026"
+  metaTitle: "How to Turn Your Mortgage Into Financial Peace in 2027"
   metaDescription: "Learn simple steps to organize your home loan, avoid surprises, and use FinMoovi for total control of your expenses."
   keywords: ["mortgage","personal finance","budgeting","home loan","financial peace","FinMoovi"]
 ---

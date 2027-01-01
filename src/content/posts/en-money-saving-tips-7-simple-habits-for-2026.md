@@ -1,5 +1,5 @@
 ---
-title: "Money‑Saving Tips: 7 Simple Habits for 2026"
+title: "Money‑Saving Tips: 7 Simple Habits for 2027"
 description: "Discover 7 practical habits to cut daily expenses, build an emergency fund and make the most of cashback. Perfect for incomes $2,000‑$5,000."
 tickerHeadline: "The trick that saves your paycheck"
 image: "/images/posts/poupar-dinheiro-dicas-7-habitos-simples-para-2026.webp"
@@ -13,7 +13,7 @@ readingTime: 4
 featured: false
 translationKey: "poupar-dinheiro-dicas-7-habitos-simples-para-2026"
 seo:
-  metaTitle: "Money‑Saving Tips: 7 Simple Habits for 2026"
+  metaTitle: "Money‑Saving Tips: 7 Simple Habits for 2027"
   metaDescription: "Discover 7 practical habits to cut daily expenses, build an emergency fund and make the most of cashback. Perfect for incomes $2,000‑$5,000."
   keywords: ["money‑saving tips","personal finance","savings","money"]
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Savings vs CD: Which Is Worth It in 2026?"
-description: "Find out whether a savings account or a CD gives better returns in 2026 and how FinMoovi can help you decide."
+title: "Savings vs CD: Which Is Worth It in 2027?"
+description: "Find out whether a savings account or a CD gives better returns in 2027 and how FinMoovi can help you decide."
 tickerHeadline: "Which yields more: savings or CD?"
 image: "/images/posts/poupanca-vs-cdb-qual-vale-mais-a-pena-em-2026.webp"
 imageAlt: "Brown wallet, silver calculator, scattered coins, and green branches on white marble."
@@ -15,8 +15,8 @@ featured: false
 translationKey: "poupanca-vs-cdb-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Savings vs CD: Which Is Worth It in 2026?"
-  metaDescription: "Find out whether a savings account or a CD gives better returns in 2026 and how FinMoovi can help you decide."
+  metaTitle: "Savings vs CD: Which Is Worth It in 2027?"
+  metaDescription: "Find out whether a savings account or a CD gives better returns in 2027 and how FinMoovi can help you decide."
   keywords: ["savings","CD","investments","FinMoovi","financial comparison","2026 returns","investment choice","savings vs CD","where to keep money"]
 ---
 

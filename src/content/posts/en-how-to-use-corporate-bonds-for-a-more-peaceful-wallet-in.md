@@ -1,5 +1,5 @@
 ---
-title: "How to Use Corporate Bonds for a More Peaceful Wallet in 2026"
+title: "How to Use Corporate Bonds for a More Peaceful Wallet in 2027"
 description: "Learn in plain language how corporate bonds can strengthen your financial plan and see FinMoovi in action."
 tickerHeadline: "The investment that can change your day"
 image: "/images/posts/como-usar-debentures-para-dar-mais-tranquilidade-ao-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-debentures-para-dar-mais-tranquilidade-ao-seu"
 scope: "universal"
 seo:
-  metaTitle: "How to Use Corporate Bonds for a More Peaceful Wallet in 2026"
+  metaTitle: "How to Use Corporate Bonds for a More Peaceful Wallet in 2027"
   metaDescription: "Learn in plain language how corporate bonds can strengthen your financial plan and see FinMoovi in action."
   keywords: ["corporate bonds","personal finance","economy","money"]
 ---

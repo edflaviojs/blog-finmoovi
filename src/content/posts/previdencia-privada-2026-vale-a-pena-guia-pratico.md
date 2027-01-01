@@ -1,5 +1,5 @@
 ---
-title: 'Previdência privada 2026: vale a pena? Guia prático'
+title: 'Previdência privada 2027: vale a pena? Guia prático'
 description: >-
   Descubra se a previdência privada ainda rende em 2026, compare com outras
   opções e veja riscos, custos e simulações para decidir e escolher o melhor
@@ -28,7 +28,7 @@ featured: false
 translationKey: previdencia-privada-2026-vale-a-pena-guia-pratico
 scope: br-only
 seo:
-  metaTitle: 'Previdência privada 2026: vale a pena? Guia prático'
+  metaTitle: 'Previdência privada 2027: vale a pena? Guia prático'
   metaDescription: >-
     Descubra se a previdência privada ainda rende em 2026, compare com outras
     opções e veja riscos, custos e simulações para decidir e escolher o melhor

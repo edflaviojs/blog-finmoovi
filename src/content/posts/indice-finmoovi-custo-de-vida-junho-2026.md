@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi do Custo de Vida — Junho/2026"
+title: "Índice FinMoovi do Custo de Vida — Junho/2027"
 description: "IPCA de junho/2026 por grupo de despesa: índice geral em 0,16% no mês e 4,64% em 12 meses. Câmbio de fechamento e dicas para proteger o bolso."
 image: "/images/posts/indice-finmoovi-custo-de-vida-junho-2026.webp"
 imageAlt: "Notebooks e xícaras em mesa de madeira, com luz solar e plantas."
@@ -13,7 +13,7 @@ featured: false
 locale: "pt"
 translationKey: "indice-finmoovi-custo-de-vida-junho-2026"
 seo:
-  metaTitle: "Índice FinMoovi do Custo de Vida — Junho/2026"
+  metaTitle: "Índice FinMoovi do Custo de Vida — Junho/2027"
   metaDescription: "IPCA de junho/2026 por grupo de despesa: índice geral em 0,16% no mês e 4,64% em 12 meses. Câmbio de fechamento e dicas para proteger o bolso."
   keywords: ["ipca junho 2026","índice de custo de vida","inflação por grupo de despesa","cotação dólar fechamento"]
 ---

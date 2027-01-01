@@ -1,5 +1,5 @@
 ---
-title: "Gastos recurrentes: cómo identificarlos y controlarlos fácilmente en 2026"
+title: "Gastos recurrentes: cómo identificarlos y controlarlos fácilmente en 2027"
 description: "Descubre qué son los gastos recurrentes, cómo detectarlos y usar FinMoovi para evitar sorpresas en tu bolsillo."
 tickerHeadline: "El gasto que no ves"
 image: "/images/posts/gastos-recorrentes-entenda-e-controle-de-forma-simples-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "gastos-recorrentes-entenda-e-controle-de-forma-simples-em"
 scope: "universal"
 seo:
-  metaTitle: "Gastos recurrentes: cómo identificarlos y controlarlos fácilmente en 2026"
+  metaTitle: "Gastos recurrentes: cómo identificarlos y controlarlos fácilmente en 2027"
   metaDescription: "Descubre qué son los gastos recurrentes, cómo detectarlos y usar FinMoovi para evitar sorpresas en tu bolsillo."
   keywords: ["gastos recurrentes","finanzas personales","ahorro","control de gastos","FinMoovi"]
 ---

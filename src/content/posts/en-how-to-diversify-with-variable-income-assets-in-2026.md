@@ -1,5 +1,5 @@
 ---
-title: "How to Diversify with Variable‑Income Assets in 2026"
+title: "How to Diversify with Variable‑Income Assets in 2027"
 description: "Learn how variable‑income investments work, their benefits and risks, and see how FinMoovi can organize your portfolio in minutes."
 tickerHeadline: "Variable income made simple"
 image: "/images/posts/como-diversificar-com-ativos-de-renda-variavel-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-diversificar-com-ativos-de-renda-variavel-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Diversify with Variable‑Income Assets in 2026"
+  metaTitle: "How to Diversify with Variable‑Income Assets in 2027"
   metaDescription: "Learn how variable‑income investments work, their benefits and risks, and see how FinMoovi can organize your portfolio in minutes."
   keywords: ["variable income","investments","diversification","cash flow","FinMoovi","risks","strategies","stocks","ETFs"]
 ---

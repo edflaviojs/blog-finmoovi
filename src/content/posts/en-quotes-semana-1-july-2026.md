@@ -12,7 +12,7 @@ featured: false
 locale: "en"
 translationKey: "cotacoes-semana-1-julho-2026"
 seo:
-  metaTitle: "Quotes Semana 1 july 2026: Dólar R$ 5.18"
+  metaTitle: "Quotes Semana 1 july 2027: Dólar R$ 5.18"
   metaDescription: "Weekly summary: dólar a R$ 5.18, euro a R$ 5.92. Analysis e tips para investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

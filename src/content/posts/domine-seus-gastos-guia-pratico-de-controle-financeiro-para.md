@@ -1,5 +1,5 @@
 ---
-title: "Domine seus gastos: guia prático de controle financeiro para 2026"
+title: "Domine seus gastos: guia prático de controle financeiro para 2027"
 description: "Aprenda a controlar seus gastos de forma simples, usando técnicas reais e o app FinMoovi para transformar despesas em tranquilidade."
 tickerHeadline: "O truque que freia gastos"
 image: "/images/posts/domine-seus-gastos-guia-pratico-de-controle-financeiro-para.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Domine seus gastos: guia prático de controle financeiro para 2026"
+  metaTitle: "Domine seus gastos: guia prático de controle financeiro para 2027"
   metaDescription: "Aprenda a controlar seus gastos de forma simples, usando técnicas reais e o app FinMoovi para transformar despesas em tranquilidade."
   keywords: ["controle de gastos","finanças pessoais","orçamento visual","captura inteligente","planejamento financeiro","consumo consciente","FinMoovi"]
 ---

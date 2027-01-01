@@ -1,5 +1,5 @@
 ---
-title: "How to Use the SAC Table to Pay Loans Stress‑Free in 2026"
+title: "How to Use the SAC Table to Pay Loans Stress‑Free in 2027"
 description: "Learn how the SAC amortization table works, simulate payments, and use FinMoovi to keep your loan installments organized and easy."
 tickerHeadline: "The formula that simplifies your install"
 image: "/images/posts/como-usar-a-tabela-sac-para-pagar-emprestimos-sem-dor-de.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-tabela-sac-para-pagar-emprestimos-sem-dor-de"
 scope: "universal"
 seo:
-  metaTitle: "How to Use the SAC Table to Pay Loans Stress‑Free in 2026"
+  metaTitle: "How to Use the SAC Table to Pay Loans Stress‑Free in 2027"
   metaDescription: "Learn how the SAC amortization table works, simulate payments, and use FinMoovi to keep your loan installments organized and easy."
   keywords: ["SAC table","installment calculation","amortization","loan","FinMoovi","financial planning","SAC calculator"]
 ---

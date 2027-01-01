@@ -19,7 +19,7 @@ featured: false
 locale: en
 translationKey: cotacoes-semana-3-julho-2026
 seo:
-  metaTitle: 'Quotes Semana 3 july 2026: Dólar R$ 5.11'
+  metaTitle: 'Quotes Semana 3 july 2027: Dólar R$ 5.11'
   metaDescription: >-
     Weekly summary: dólar a R$ 5.11, euro a R$ 5.84. Analysis e tips para
     investors.

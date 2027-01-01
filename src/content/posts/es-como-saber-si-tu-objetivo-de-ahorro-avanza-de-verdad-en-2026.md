@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo saber si tu objetivo de ahorro avanza de verdad en 2026?"
+title: "¿Cómo saber si tu objetivo de ahorro avanza de verdad en 2027?"
 description: "Descubre cómo seguir visualmente tus metas de ahorro y evitar sentir que no avanzas, con la ayuda de FinMoovi."
 tickerHeadline: "El objetivo que desaparece del bolsillo"
 image: "/images/posts/como-saber-se-sua-meta-de-economia-esta-realmente-avancando.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-saber-se-sua-meta-de-economia-esta-realmente-avancando"
 scope: "universal"
 seo:
-  metaTitle: "¿Cómo saber si tu objetivo de ahorro avanza de verdad en 2026?"
+  metaTitle: "¿Cómo saber si tu objetivo de ahorro avanza de verdad en 2027?"
   metaDescription: "Descubre cómo seguir visualmente tus metas de ahorro y evitar sentir que no avanzas, con la ayuda de FinMoovi."
   keywords: ["metas de ahorro","seguimiento visual","FinMoovi","control financiero","smart capture","planificación de metas","progreso","objetivo","finanzas personales"]
 ---

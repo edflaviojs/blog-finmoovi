@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Free, Effective Budget in 2026"
+title: "How to Build a Free, Effective Budget in 2027"
 description: "Learn to create a free budget with digital tools and FinMoovi’s smart receipt capture. Step‑by‑step guide to get your money under control."
 tickerHeadline: "The trick that simplifies your money"
 image: "/images/posts/como-montar-um-orcamento-gratuito-e-eficaz-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-montar-um-orcamento-gratuito-e-eficaz-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Build a Free, Effective Budget in 2026"
+  metaTitle: "How to Build a Free, Effective Budget in 2027"
   metaDescription: "Learn to create a free budget with digital tools and FinMoovi’s smart receipt capture. Step‑by‑step guide to get your money under control."
   keywords: ["free budget","personal finance","budgeting","money"]
 ---

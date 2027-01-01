@@ -1,5 +1,5 @@
 ---
-title: "How to Grow Your Money Effortlessly in 2026"
+title: "How to Grow Your Money Effortlessly in 2027"
 description: "Learn practical ways to harness compound interest with the FinMoovi app in just minutes."
 tickerHeadline: "The trick that makes your balance soar"
 image: "/images/posts/como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Grow Your Money Effortlessly in 2026"
+  metaTitle: "How to Grow Your Money Effortlessly in 2027"
   metaDescription: "Learn practical ways to harness compound interest with the FinMoovi app in just minutes."
   keywords: ["compound interest calculator","personal finance","savings","money growth","FinMoovi"]
 ---

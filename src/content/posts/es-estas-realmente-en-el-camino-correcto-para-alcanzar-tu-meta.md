@@ -1,5 +1,5 @@
 ---
-title: "¿Estás realmente en el camino correcto para alcanzar tu meta financiera en 2026?"
+title: "¿Estás realmente en el camino correcto para alcanzar tu meta financiera en 2027?"
 description: "Descubre cómo seguir el progreso de tus metas con los informes inteligentes de FinMoovi y mantén la tranquilidad financiera."
 tickerHeadline: "La verdad sobre tu progreso financiero"
 image: "/images/posts/sera-que-estou-realmente-no-caminho-certo-para-alcancar.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "sera-que-estou-realmente-no-caminho-certo-para-alcancar"
 scope: "universal"
 seo:
-  metaTitle: "¿Estás realmente en el camino correcto para alcanzar tu meta financiera en 2026?"
+  metaTitle: "¿Estás realmente en el camino correcto para alcanzar tu meta financiera en 2027?"
   metaDescription: "Descubre cómo seguir el progreso de tus metas con los informes inteligentes de FinMoovi y mantén la tranquilidad financiera."
   keywords: ["metas financieras","seguimiento de metas","informes inteligentes","FinMoovi","control de gastos","planificación offline","metas","progreso","viaje","finanzas personales"]
 ---

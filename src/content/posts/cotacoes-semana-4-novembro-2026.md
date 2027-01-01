@@ -13,7 +13,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-4-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 4 novembro 2026: Dólar R$ 5.95"
+  metaTitle: "Cotações Semana 4 novembro 2027: Dólar R$ 5.95"
   metaDescription: "Resumo semanal: dólar a R$ 5.95, euro a R$ 6.53. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

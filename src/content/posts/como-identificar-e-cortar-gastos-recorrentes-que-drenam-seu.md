@@ -1,5 +1,5 @@
 ---
-title: "Como identificar e cortar gastos recorrentes que drenam seu orçamento em 2026"
+title: "Como identificar e cortar gastos recorrentes que drenam seu orçamento em 2027"
 description: "Descubra como mapear despesas automáticas, evitar surpresas e usar o FinMoovi para ganhar controle financeiro em poucos minutos."
 tickerHeadline: "O gasto que suga seu salário"
 image: "/images/posts/como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu"
 scope: "universal"
 seo:
-  metaTitle: "Como identificar e cortar gastos recorrentes que drenam seu orçamento em 2026"
+  metaTitle: "Como identificar e cortar gastos recorrentes que drenam seu orçamento em 2027"
   metaDescription: "Descubra como mapear despesas automáticas, evitar surpresas e usar o FinMoovi para ganhar controle financeiro em poucos minutos."
   keywords: ["gastos recorrentes","despesas automáticas","controle de contas","FinMoovi","orçamento pessoal","economia doméstica","alertas financeiros","gasto recurrente"]
 ---

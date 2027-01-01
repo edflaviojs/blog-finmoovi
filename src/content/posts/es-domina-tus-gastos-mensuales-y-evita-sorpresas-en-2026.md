@@ -1,6 +1,6 @@
 ---
-title: "Domina tus gastos mensuales y evita sorpresas en 2026"
-description: "Descubre cómo identificar y controlar gastos recurrentes, usar FinMoovi y lograr tranquilidad financiera en 2026 sin complicaciones."
+title: "Domina tus gastos mensuales y evita sorpresas en 2027"
+description: "Descubre cómo identificar y controlar gastos recurrentes, usar FinMoovi y lograr tranquilidad financiera en 2027 sin complicaciones."
 tickerHeadline: "El detalle que agota tu bolsillo"
 image: "/images/posts/domine-suas-despesas-mensais-e-evite-surpresas-em-2026.webp"
 imageAlt: "Tres personas sonríen revisando documentos financieros junto a una laptop en una mesa."
@@ -14,8 +14,8 @@ featured: false
 translationKey: "domine-suas-despesas-mensais-e-evite-surpresas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Domina tus gastos mensuales y evita sorpresas en 2026"
-  metaDescription: "Descubre cómo identificar y controlar gastos recurrentes, usar FinMoovi y lograr tranquilidad financiera en 2026 sin complicaciones."
+  metaTitle: "Domina tus gastos mensuales y evita sorpresas en 2027"
+  metaDescription: "Descubre cómo identificar y controlar gastos recurrentes, usar FinMoovi y lograr tranquilidad financiera en 2027 sin complicaciones."
   keywords: ["gastos recurrentes","finanzas personales","economía","dinero"]
 ---
 

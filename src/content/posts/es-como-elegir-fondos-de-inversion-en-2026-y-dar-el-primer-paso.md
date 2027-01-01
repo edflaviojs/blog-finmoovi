@@ -1,5 +1,5 @@
 ---
-title: "Cómo elegir fondos de inversión en 2026 y dar el primer paso"
+title: "Cómo elegir fondos de inversión en 2027 y dar el primer paso"
 description: "Aprende a seleccionar fondos, definir tu objetivo y usar FinMoovi para seguirlos. Guía práctica y sin complicaciones."
 tickerHeadline: "El camino rápido para invertir en fondos"
 image: "/images/posts/como-escolher-fundos-de-investimento-em-2026-e-dar-o-primeir.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Cómo elegir fondos de inversión en 2026 y dar el primer paso"
+  metaTitle: "Cómo elegir fondos de inversión en 2027 y dar el primer paso"
   metaDescription: "Aprende a seleccionar fondos, definir tu objetivo y usar FinMoovi para seguirlos. Guía práctica y sin complicaciones."
   keywords: ["fondos de inversión","cómo invertir","finmoovi","diversificación","gestión profesional","ETFs","fondos de renta fija"]
 ---

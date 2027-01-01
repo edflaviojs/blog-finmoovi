@@ -1,5 +1,5 @@
 ---
-title: "How to Stop Outstanding Balances from Sabotaging Your Budget in 2026"
+title: "How to Stop Outstanding Balances from Sabotaging Your Budget in 2027"
 description: "Learn simple steps to spot and control outstanding balances that drain your money, and use FinMoovi to turn debt into peace of mind."
 tickerHeadline: "The balance that drains your paycheck"
 image: "/images/posts/como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em"
 scope: "universal"
 seo:
-  metaTitle: "How to Stop Outstanding Balances from Sabotaging Your Budget in 2026"
+  metaTitle: "How to Stop Outstanding Balances from Sabotaging Your Budget in 2027"
   metaDescription: "Learn simple steps to spot and control outstanding balances that drain your money, and use FinMoovi to turn debt into peace of mind."
   keywords: ["outstanding balance","personal finance","budgeting","money management"]
 ---

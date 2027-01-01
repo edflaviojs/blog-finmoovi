@@ -12,7 +12,7 @@ featured: false
 locale: "es"
 translationKey: "cotacoes-semana-1-junho-2026"
 seo:
-  metaTitle: "Cotizaciones Semana 1 junio 2026: Dólar R$ 5.03"
+  metaTitle: "Cotizaciones Semana 1 junio 2027: Dólar R$ 5.03"
   metaDescription: "Resumen semanal: dólar a R$ 5.03, euro a R$ 5.84. Análisis e consejos para inversores."
   keywords: ["cotización dólar hoy", "cotización euro", "resumen mercado financiero", "selic"]
 ---

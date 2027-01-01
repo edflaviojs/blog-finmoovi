@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi del Costo de Vida — Agosto/2026"
+title: "Índice FinMoovi del Costo de Vida — Agosto/2027"
 description: "Índice de precios al consumidor de agosto/2026 por grupo de gasto: índice general en -0,32% en el mes y 4,22% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-agosto-2026.webp"
 imageAlt: "Dos tazas de café sobre escritorio de madera con portátil y monitor encendidos."
@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "indice-finmoovi-custo-de-vida-agosto-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Índice FinMoovi del Costo de Vida — Agosto/2026"
+  metaTitle: "Índice FinMoovi del Costo de Vida — Agosto/2027"
   metaDescription: "IPCA de agosto/2026 por grupo de gasto: índice general en -0,32% en el mes y 4,22% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
   keywords: ["ipca agosto 2026","índice de costo de vida","inflación por grupo de gasto","cotización dólar cierre"]
 ---

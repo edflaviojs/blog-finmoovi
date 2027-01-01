@@ -1,5 +1,5 @@
 ---
-title: "Inversiones para el segundo semestre: estrategias prácticas para 2026"
+title: "Inversiones para el segundo semestre: estrategias prácticas para 2027"
 description: "Descubre estrategias prácticas para invertir en el segundo semestre de 2026, con ejemplos reales y pasos sencillos para armar una cartera segura y con potencial de crecimiento."
 tickerHeadline: "Tu plan de inversión para la recta final"
 image: "/images/posts/investimentos-para-o-segundo-semestre-estrategias-praticas-p.webp"
@@ -20,7 +20,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Inversiones para el segundo semestre: estrategias prácticas para 2026"
+  metaTitle: "Inversiones para el segundo semestre: estrategias prácticas para 2027"
   metaDescription: "Descubre estrategias prácticas para invertir en el segundo semestre de 2026, con ejemplos reales y pasos sencillos para armar una cartera segura y con potencial de crecimiento."
   keywords: ["inversiones","segundo semestre","estrategias prácticas","2024","cartera","seguridad","crecimiento"]
 ---

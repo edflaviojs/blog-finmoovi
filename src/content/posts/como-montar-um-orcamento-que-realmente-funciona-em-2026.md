@@ -1,5 +1,5 @@
 ---
-title: "Como montar um orçamento que realmente funciona em 2026"
+title: "Como montar um orçamento que realmente funciona em 2027"
 description: "Descubra, em poucos minutos, como organizar seu dinheiro todo mês e ganhar tranquilidade financeira usando o FinMoovi."
 tickerHeadline: "O truque que salva seu salário"
 image: "/images/posts/como-montar-um-orcamento-que-realmente-funciona-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-montar-um-orcamento-que-realmente-funciona-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como montar um orçamento que realmente funciona em 2026"
+  metaTitle: "Como montar um orçamento que realmente funciona em 2027"
   metaDescription: "Descubra, em poucos minutos, como organizar seu dinheiro todo mês e ganhar tranquilidade financeira usando o FinMoovi."
   keywords: ["orçamento pessoal mensal","finanças pessoais","economia","dinheiro"]
 ---

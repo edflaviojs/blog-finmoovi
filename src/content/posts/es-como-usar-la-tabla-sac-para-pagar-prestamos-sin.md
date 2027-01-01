@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar la tabla SAC para pagar préstamos sin complicaciones en 2026"
+title: "Cómo usar la tabla SAC para pagar préstamos sin complicaciones en 2027"
 description: "Descubre cómo funciona la tabla SAC, simula pagos y usa FinMoovi para organizar tus cuotas de forma práctica y tranquila."
 tickerHeadline: "La fórmula que simplifica tus cuotas"
 image: "/images/posts/como-usar-a-tabela-sac-para-pagar-emprestimos-sem-dor-de.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-tabela-sac-para-pagar-emprestimos-sem-dor-de"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar la tabla SAC para pagar préstamos sin complicaciones en 2026"
+  metaTitle: "Cómo usar la tabla SAC para pagar préstamos sin complicaciones en 2027"
   metaDescription: "Descubre cómo funciona la tabla SAC, simula pagos y usa FinMoovi para organizar tus cuotas de forma práctica y tranquila."
   keywords: ["tabla SAC","cálculo de cuotas","amortización","préstamo","FinMoovi","planificación financiera","calculadora tabla SAC"]
 ---

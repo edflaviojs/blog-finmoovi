@@ -1,5 +1,5 @@
 ---
-title: "Como lidar com a volatilidade nas finanças pessoais em 2026"
+title: "Como lidar com a volatilidade nas finanças pessoais em 2027"
 description: "Descubra, em linguagem simples, como a volatilidade afeta seu bolso e aprenda estratégias práticas usando o FinMoovi para ganhar controle."
 tickerHeadline: "Quando o dinheiro balança"
 image: "/images/posts/como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como lidar com a volatilidade nas finanças pessoais em 2026"
+  metaTitle: "Como lidar com a volatilidade nas finanças pessoais em 2027"
   metaDescription: "Descubra, em linguagem simples, como a volatilidade afeta seu bolso e aprenda estratégias práticas usando o FinMoovi para ganhar controle."
   keywords: ["volatility","finanças pessoais","economia","dinheiro"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "FinMoovi Cost of Living Index — June/2026"
+title: "FinMoovi Cost of Living Index — June/2027"
 description: "Consumer price index for June/2026 by expense group: overall index at 0.16% in the month and 4.64% over 12 months. Month-close exchange rates and tips to protect your budget."
 image: "/images/posts/indice-finmoovi-custo-de-vida-junho-2026.webp"
 imageAlt: "Silver laptop on wooden desk with two mugs and plants."
@@ -12,7 +12,7 @@ featured: false
 locale: "en"
 translationKey: "indice-finmoovi-custo-de-vida-junho-2026"
 seo:
-  metaTitle: "FinMoovi Cost of Living Index — June/2026"
+  metaTitle: "FinMoovi Cost of Living Index — June/2027"
   metaDescription: "IPCA for June/2026 by expense group: overall index at 0.16% in the month and 4.64% over 12 months. Month-close exchange rates and tips to protect your budget."
   keywords: ["ipca june 2026","cost of living index brazil","inflation by expense group","dollar closing rate"]
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Certificados de depósito vs bonos del gobierno: ¿Cuál rinde más en 2026"
-description: "Descubre cuál opción de inversión es más rentable entre certificados de depósito y bonos del gobierno en 2026, considerando riesgos y beneficios."
+title: "Certificados de depósito vs bonos del gobierno: ¿Cuál rinde más en 2027"
+description: "Descubre cuál opción de inversión es más rentable entre certificados de depósito y bonos del gobierno en 2027, considerando riesgos y beneficios."
 image: "/images/posts/cdb-vs-tesouro-selic-qual-rende-mais-em-2026.webp"
 imageAlt: "Dos formas amarillas curvas en un fondo azul oscuro con un punto amarillo."
 category: "investimentos"
@@ -13,8 +13,8 @@ readingTime: 4
 featured: false
 translationKey: "cdb-vs-tesouro-selic-qual-rende-mais-em-2026"
 seo:
-  metaTitle: "CDB vs Tesouro Selic: ¿Cuál Rinde Más en 2026"
-  metaDescription: "Descubre cuál opción de inversión es más rentable entre CDB y Tesouro Selic en 2026, considerando riesgos y beneficios."
+  metaTitle: "CDB vs Tesouro Selic: ¿Cuál Rinde Más en 2027"
+  metaDescription: "Descubre cuál opción de inversión es más rentable entre CDB y Tesouro Selic en 2027, considerando riesgos y beneficios."
   keywords: ["CDB","Tesouro Selic","inversiones","renta fija","riesgos","beneficios","cdb vs tesouro selic","¿cuál rinde más","renta fija comparación"]
 ---
 

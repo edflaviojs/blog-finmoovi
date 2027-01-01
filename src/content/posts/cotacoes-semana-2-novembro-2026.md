@@ -13,7 +13,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-2-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 2 novembro 2026: Dólar R$ 5.50"
+  metaTitle: "Cotações Semana 2 novembro 2027: Dólar R$ 5.50"
   metaDescription: "Resumo semanal: dólar a R$ 5.50, euro a R$ 6.14. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

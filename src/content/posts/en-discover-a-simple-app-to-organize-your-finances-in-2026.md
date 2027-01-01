@@ -1,5 +1,5 @@
 ---
-title: "Discover a Simple App to Organize Your Finances in 2026"
+title: "Discover a Simple App to Organize Your Finances in 2027"
 description: "Find a practical alternative that simplifies expense tracking, offers automatic reports, and works offline."
 tickerHeadline: "The missing tool in your pocket"
 image: "/images/posts/descubra-um-app-simples-para-organizar-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "descubra-um-app-simples-para-organizar-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Discover a Simple App to Organize Your Finances in 2026"
+  metaTitle: "Discover a Simple App to Organize Your Finances in 2027"
   metaDescription: "Find a practical alternative that simplifies expense tracking, offers automatic reports, and works offline."
   keywords: ["alternative to finance apps","personal finance app","expense tracking","monthly budgeting","personal finance","finance app alternative"]
 ---

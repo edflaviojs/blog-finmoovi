@@ -1,5 +1,5 @@
 ---
-title: "Como usar um simulador de empréstimo para planejar seu futuro financeiro em 2026"
+title: "Como usar um simulador de empréstimo para planejar seu futuro financeiro em 2027"
 description: "Descubra, em linguagem simples, como um simulador SAC/PRICE pode ajudar a organizar suas finanças e evitar surpresas no pagamento de empréstimos."
 tickerHeadline: "A planilha que fala a sua língua"
 image: "/images/posts/como-usar-um-simulador-de-emprestimo-para-planejar-seu.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "como-usar-um-simulador-de-emprestimo-para-planejar-seu"
 scope: "universal"
 seo:
-  metaTitle: "Como usar um simulador de empréstimo para planejar seu futuro financeiro em 2026"
+  metaTitle: "Como usar um simulador de empréstimo para planejar seu futuro financeiro em 2027"
   metaDescription: "Descubra, em linguagem simples, como um simulador SAC/PRICE pode ajudar a organizar suas finanças e evitar surpresas no pagamento de empréstimos."
   keywords: ["simulador sac price","finanças pessoais","economia","dinheiro"]
 ---

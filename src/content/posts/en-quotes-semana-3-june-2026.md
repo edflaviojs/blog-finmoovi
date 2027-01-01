@@ -19,7 +19,7 @@ featured: false
 locale: en
 translationKey: cotacoes-semana-3-junho-2026
 seo:
-  metaTitle: 'Quotes Semana 3 june 2026: Dólar R$ 5.08'
+  metaTitle: 'Quotes Semana 3 june 2027: Dólar R$ 5.08'
   metaDescription: >-
     Weekly summary: dólar a R$ 5.08, euro a R$ 5.88. Analysis e tips para
     investors.

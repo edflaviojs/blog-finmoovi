@@ -1,5 +1,5 @@
 ---
-title: "Invest or Pay Off Debt: Which Is Better in 2026?"
+title: "Invest or Pay Off Debt: Which Is Better in 2027?"
 description: "Discover when it’s smarter to invest or pay off debt, with a practical comparison, real‑life examples, and tips using FinMoovi. (154 chars)"
 tickerHeadline: "The choice that saves your wallet"
 image: "/images/posts/investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "investir-vs-quitar-dividas-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Invest or Pay Off Debt: Which Is Better in 2026?"
+  metaTitle: "Invest or Pay Off Debt: Which Is Better in 2027?"
   metaDescription: "Discover when it’s smarter to invest or pay off debt, with a practical comparison, real‑life examples, and tips using FinMoovi. (154 chars)"
   keywords: ["invest","pay off debt","personal finance","financial planning","FinMoovi","compound interest","good debt","invest or pay debt"]
 ---

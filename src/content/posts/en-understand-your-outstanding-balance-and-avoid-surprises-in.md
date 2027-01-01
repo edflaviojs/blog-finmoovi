@@ -1,5 +1,5 @@
 ---
-title: "Understand Your Outstanding Balance and Avoid Surprises in 2026"
+title: "Understand Your Outstanding Balance and Avoid Surprises in 2027"
 description: "Learn what an outstanding balance really means, how it impacts your wallet, and step‑by‑step use FinMoovi to keep it under control."
 tickerHeadline: "The detail that steals your sleep"
 image: "/images/posts/entenda-o-saldo-devedor-e-evite-surpresas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "entenda-o-saldo-devedor-e-evite-surpresas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Understand Your Outstanding Balance and Avoid Surprises in 2026"
+  metaTitle: "Understand Your Outstanding Balance and Avoid Surprises in 2027"
   metaDescription: "Learn what an outstanding balance really means, how it impacts your wallet, and step‑by‑step use FinMoovi to keep it under control."
   keywords: ["outstanding balance","personal finance","economy","money"]
 ---

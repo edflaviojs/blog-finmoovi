@@ -1,6 +1,6 @@
 ---
 title: "Economize no plano de celular e internet"
-description: "Aprenda dicas práticas para reduzir suas contas de celular e internet em 2026, veja como otimizar seu plano e começar a economizar agora mesmo"
+description: "Aprenda dicas práticas para reduzir suas contas de celular e internet em 2027, veja como otimizar seu plano e começar a economizar agora mesmo"
 tickerHeadline: "Corte gastos no celular agora"
 image: "/images/posts/como-economizar-no-plano-de-celular-e-internet-em-2026.webp"
 imageAlt: "Moedas, caderno marrom e calculadora sobre fundo branco, com plantas verdes ao redor."
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-economizar-no-plano-de-celular-e-internet-em-2026"
 seo:
   metaTitle: "Economize no plano de celular e internet"
-  metaDescription: "Aprenda dicas práticas para reduzir suas contas de celular e internet em 2026, veja como otimizar seu plano e começar a economizar agora mesmo"
+  metaDescription: "Aprenda dicas práticas para reduzir suas contas de celular e internet em 2027, veja como otimizar seu plano e começar a economizar agora mesmo"
   keywords: ["como economizar no plano de celular e internet","finanças pessoais","economia"]
 ---
 

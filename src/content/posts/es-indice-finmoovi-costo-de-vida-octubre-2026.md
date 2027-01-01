@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi del Costo de Vida — Octubre/2026"
+title: "Índice FinMoovi del Costo de Vida — Octubre/2027"
 description: "IPCA de octubre/2026 por grupo de gasto: índice general en 0,14% en el mes y 4,63% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-outubro-2026.webp"
 imageAlt: "Pareja sonriente en sofá beige revisando documentos, con plantas verdes al fondo."
@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "indice-finmoovi-custo-de-vida-outubro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Índice FinMoovi del Costo de Vida — Octubre/2026"
+  metaTitle: "Índice FinMoovi del Costo de Vida — Octubre/2027"
   metaDescription: "IPCA de octubre/2026 por grupo de gasto: índice general en 0,14% en el mes y 4,63% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
   keywords: ["ipca octubre 2026","índice de costo de vida","inflación por grupo de gasto","cotización dólar cierre"]
 ---

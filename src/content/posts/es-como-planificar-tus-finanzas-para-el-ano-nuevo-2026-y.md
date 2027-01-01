@@ -1,6 +1,6 @@
 ---
 title: "Cómo planificar tus finanzas para el año nuevo 2026 y establecer metas realistas"
-description: "Aprende en pocos pasos a organizar tu dinero para 2026, definir metas alcanzables y usar FinMoovi para crear el hábito del buen planning."
+description: "Aprende en pocos pasos a organizar tu dinero para 2027, definir metas alcanzables y usar FinMoovi para crear el hábito del buen planning."
 tickerHeadline: "Meta financiera que cabe en tu bolsillo"
 image: "/images/posts/como-planejar-as-financas-para-o-ano-novo-2026-e-definir.webp"
 imageAlt: "Escritorio de madera con laptop, monitor, taza de café, ratón y planta verde al fondo."
@@ -15,7 +15,7 @@ translationKey: "como-planejar-as-financas-para-o-ano-novo-2026-e-definir"
 scope: "universal"
 seo:
   metaTitle: "Cómo planificar tus finanzas para el año nuevo 2026 y establecer metas realistas"
-  metaDescription: "Aprende en pocos pasos a organizar tu dinero para 2026, definir metas alcanzables y usar FinMoovi para crear el hábito del buen planning."
+  metaDescription: "Aprende en pocos pasos a organizar tu dinero para 2027, definir metas alcanzables y usar FinMoovi para crear el hábito del buen planning."
   keywords: ["planificación financiera","metas financieras","año nuevo finanzas"]
 ---
 

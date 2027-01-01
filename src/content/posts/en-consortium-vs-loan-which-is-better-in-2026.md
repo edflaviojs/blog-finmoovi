@@ -1,6 +1,6 @@
 ---
-title: "Consortium vs Loan: Which Is Better in 2026?"
-description: "Learn the differences between a consortium and a loan and find out which option fits your budget and plans for 2026."
+title: "Consortium vs Loan: Which Is Better in 2027?"
+description: "Learn the differences between a consortium and a loan and find out which option fits your budget and plans for 2027."
 tickerHeadline: "The Choice That Changes Your Future"
 image: "/images/posts/consorcio-vs-financiamento-qual-vale-mais-a-pena-em-2026.webp"
 imageAlt: "Couple reviewing financial documents and calculator at white table near window"
@@ -14,8 +14,8 @@ featured: false
 translationKey: "consorcio-vs-financiamento-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Consortium vs Loan: Which Is Better in 2026?"
-  metaDescription: "Learn the differences between a consortium and a loan and find out which option fits your budget and plans for 2026."
+  metaTitle: "Consortium vs Loan: Which Is Better in 2027?"
+  metaDescription: "Learn the differences between a consortium and a loan and find out which option fits your budget and plans for 2027."
   keywords: ["consortium","loan","financial planning","FinMoovi","credit comparison","planned purchase","consortium vs loan"]
 ---
 

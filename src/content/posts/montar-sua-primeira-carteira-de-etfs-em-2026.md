@@ -1,5 +1,5 @@
 ---
-title: "Montar sua primeira carteira de ETFs em 2026"
+title: "Montar sua primeira carteira de ETFs em 2027"
 description: "Descubra como começar a investir em ETFs de forma simples, usando o FinMoovi para acompanhar seus resultados e construir uma carteira diversificada."
 tickerHeadline: "Comece a investir em ETFs hoje"
 image: "/images/posts/montar-sua-primeira-carteira-de-etfs-em-2026.webp"
@@ -22,7 +22,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Montar sua primeira carteira de ETFs em 2026"
+  metaTitle: "Montar sua primeira carteira de ETFs em 2027"
   metaDescription: "Descubra como começar a investir em ETFs de forma simples, usando o FinMoovi para acompanhar seus resultados e construir uma carteira diversificada."
   keywords: ["ETFs","investir em ETFs","carteira diversificada","investimento passivo","finanças pessoais","FinMoovi"]
 ---

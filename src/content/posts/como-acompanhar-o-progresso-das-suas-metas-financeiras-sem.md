@@ -1,5 +1,5 @@
 ---
-title: "Como acompanhar o progresso das suas metas financeiras sem planilha em 2026?"
+title: "Como acompanhar o progresso das suas metas financeiras sem planilha em 2027?"
 description: "Descubra como o FinMoovi, com Metas Inteligentes, mostra em tempo real se você está perto da viagem, carro ou reserva de emergência."
 tickerHeadline: "Sua meta está no caminho certo?"
 image: "/images/posts/como-acompanhar-o-progresso-das-suas-metas-financeiras-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-acompanhar-o-progresso-das-suas-metas-financeiras-sem"
 scope: "universal"
 seo:
-  metaTitle: "Como acompanhar o progresso das suas metas financeiras sem planilha em 2026?"
+  metaTitle: "Como acompanhar o progresso das suas metas financeiras sem planilha em 2027?"
   metaDescription: "Descubra como o FinMoovi, com Metas Inteligentes, mostra em tempo real se você está perto da viagem, carro ou reserva de emergência."
   keywords: ["metas financeiras","acompanhamento de metas","FinMoovi","controle de gastos","planejamento financeiro","captura por voz","gráficos de progresso","metas","progresso","objetivos financeiros","acompanhamento","finmoovi","finanças pessoais"]
 ---

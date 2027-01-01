@@ -1,6 +1,6 @@
 ---
-title: "Fixed Income vs Variable Income: Which Is Worth It in 2026?"
-description: "Discover the differences between fixed and variable income, pros, cons and how to choose the best option for your financial profile in 2026."
+title: "Fixed Income vs Variable Income: Which Is Worth It in 2027?"
+description: "Discover the differences between fixed and variable income, pros, cons and how to choose the best option for your financial profile in 2027."
 tickerHeadline: "Which investment yields more?"
 image: "/images/posts/renda-fixa-vs-renda-variavel-qual-vale-mais-a-pena-em-2026.webp"
 imageAlt: "Brown leather journal, calculators, coins, and green plant on white marble surface."
@@ -13,8 +13,8 @@ readingTime: 8
 featured: false
 translationKey: "renda-fixa-vs-renda-variavel-qual-vale-mais-a-pena-em-2026"
 seo:
-  metaTitle: "Fixed Income vs Variable Income: Which Is Worth It in 2026?"
-  metaDescription: "Discover the differences between fixed and variable income, pros, cons and how to choose the best option for your financial profile in 2026."
+  metaTitle: "Fixed Income vs Variable Income: Which Is Worth It in 2027?"
+  metaDescription: "Discover the differences between fixed and variable income, pros, cons and how to choose the best option for your financial profile in 2027."
   keywords: ["fixed income","variable income","investment 2026","investor profile","finmoovi","fixed vs variable income"]
 ---
 

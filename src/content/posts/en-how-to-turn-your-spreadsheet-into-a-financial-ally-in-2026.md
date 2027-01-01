@@ -1,5 +1,5 @@
 ---
-title: "How to Turn Your Spreadsheet into a Financial Ally in 2026"
+title: "How to Turn Your Spreadsheet into a Financial Ally in 2027"
 description: "Learn to use Excel for simple, visual monthly expense tracking and see how FinMoovi’s smart receipt capture speeds up the process."
 tickerHeadline: "The spreadsheet that really works"
 image: "/images/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-transformar-a-planilha-em-aliada-das-suas-financas-em"
 scope: "universal"
 seo:
-  metaTitle: "How to Turn Your Spreadsheet into a Financial Ally in 2026"
+  metaTitle: "How to Turn Your Spreadsheet into a Financial Ally in 2027"
   metaDescription: "Learn to use Excel for simple, visual monthly expense tracking and see how FinMoovi’s smart receipt capture speeds up the process."
   keywords: ["excel for monthly expenses","personal finance","budgeting","money"]
 ---

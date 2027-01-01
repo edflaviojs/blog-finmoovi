@@ -1,5 +1,5 @@
 ---
-title: "How to Know If Your Savings Goal Is Actually Moving Forward in 2026?"
+title: "How to Know If Your Savings Goal Is Actually Moving Forward in 2027?"
 description: "Learn how to track your savings goals visually with FinMoovi and stop feeling stuck."
 tickerHeadline: "The goal that disappears from your walle"
 image: "/images/posts/como-saber-se-sua-meta-de-economia-esta-realmente-avancando.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-saber-se-sua-meta-de-economia-esta-realmente-avancando"
 scope: "universal"
 seo:
-  metaTitle: "How to Know If Your Savings Goal Is Actually Moving Forward in 2026?"
+  metaTitle: "How to Know If Your Savings Goal Is Actually Moving Forward in 2027?"
   metaDescription: "Learn how to track your savings goals visually with FinMoovi and stop feeling stuck."
   keywords: ["savings goals","visual tracking","FinMoovi","personal finance","Smart Capture","goal planning","progress","monitoring","objective","finmoovi","personal finance tips"]
 ---

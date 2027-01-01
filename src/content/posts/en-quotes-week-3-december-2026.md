@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "cotacoes-semana-3-dezembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Quotes Week 3 december 2026: Dollar R$ 5.68"
+  metaTitle: "Quotes Week 3 december 2027: Dollar R$ 5.68"
   metaDescription: "Weekly summary: dollar at R$ 5.68, euro at R$ 6.06. Analysis and tips for investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

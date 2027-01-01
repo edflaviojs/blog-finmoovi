@@ -1,5 +1,5 @@
 ---
-title: "¿Olvidaste pagar una factura y te quedaste sin dinero? Cómo cambiarlo en 2026"
+title: "¿Olvidaste pagar una factura y te quedaste sin dinero? Cómo cambiarlo en 2027"
 description: "Descubre cómo las Alertas Inteligentes de FinMoovi evitan facturas atrasadas, intereses y multas con notificaciones offline y captura por voz."
 tickerHeadline: "La factura que no te atrapa"
 image: "/images/posts/ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso"
 scope: "universal"
 seo:
-  metaTitle: "¿Olvidaste pagar una factura y te quedaste sin dinero? Cómo cambiarlo en 2026"
+  metaTitle: "¿Olvidaste pagar una factura y te quedaste sin dinero? Cómo cambiarlo en 2027"
   metaDescription: "Descubre cómo las Alertas Inteligentes de FinMoovi evitan facturas atrasadas, intereses y multas con notificaciones offline y captura por voz."
   keywords: ["olvidar pago","alertas inteligentes","control de facturas","FinMoovi","gestión financiera","notificaciones offline","captura por voz","alertas","cuentas por pagar","vencimiento","facturas","finmoovi","finanzas personales"]
 ---

@@ -1,6 +1,6 @@
 ---
-title: "5 Alternatives to GuiaBolso in 2026: Find the Right Finance App for Your Wallet"
-description: "Discover 5 finance apps that rival GuiaBolso in 2026, including FinMoovi, and pick the best fit for your daily money management."
+title: "5 Alternatives to GuiaBolso in 2027: Find the Right Finance App for Your Wallet"
+description: "Discover 5 finance apps that rival GuiaBolso in 2027, including FinMoovi, and pick the best fit for your daily money management."
 tickerHeadline: "The app you’re missing"
 image: "/images/posts/5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo.webp"
 imageAlt: "Laptop and monitor with colorful abstract wallpapers, two gray coffee mugs on desk."
@@ -14,8 +14,8 @@ featured: false
 translationKey: "5-alternativas-ao-guiabolso-em-2026-encontre-o-app-certo"
 scope: "universal"
 seo:
-  metaTitle: "5 Alternatives to GuiaBolso in 2026: Find the Right Finance App for Your Wallet"
-  metaDescription: "Discover 5 finance apps that rival GuiaBolso in 2026, including FinMoovi, and pick the best fit for your daily money management."
+  metaTitle: "5 Alternatives to GuiaBolso in 2027: Find the Right Finance App for Your Wallet"
+  metaDescription: "Discover 5 finance apps that rival GuiaBolso in 2027, including FinMoovi, and pick the best fit for your daily money management."
   keywords: ["alternatives to GuiaBolso","finance apps 2026","FinMoovi review","expense tracking","personal finance management","multi‑currency apps","smart capture","budgeting app","GuiaBolso alternative","budgeting tool","replace GuiaBolso"]
 ---
 

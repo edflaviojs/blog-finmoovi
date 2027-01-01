@@ -1,5 +1,5 @@
 ---
-title: "Como iniciar investimentos em ações de forma prática em 2026"
+title: "Como iniciar investimentos em ações de forma prática em 2027"
 description: "Descubra, em linguagem simples, como transformar seu dinheiro em ações, usando exemplos do dia a dia e o app FinMoovi para dar o primeiro passo em poucos minutos."
 tickerHeadline: "A primeira ação sem complicação"
 image: "/images/posts/como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como iniciar investimentos em ações de forma prática em 2026"
+  metaTitle: "Como iniciar investimentos em ações de forma prática em 2027"
   metaDescription: "Descubra, em linguagem simples, como transformar seu dinheiro em ações, usando exemplos do dia a dia e o app FinMoovi para dar o primeiro passo em poucos minutos."
   keywords: ["acciónes","finanças pessoais","economia","dinheiro"]
 ---

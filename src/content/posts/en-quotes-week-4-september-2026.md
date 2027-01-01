@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "cotacoes-semana-4-setembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Quotes Week 4 september 2026: Dollar R$ 5.19"
+  metaTitle: "Quotes Week 4 september 2027: Dollar R$ 5.19"
   metaDescription: "Weekly summary: dollar at R$ 5.19, euro at R$ 5.91. Analysis and tips for investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

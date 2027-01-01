@@ -1,5 +1,5 @@
 ---
-title: "Cómo dominar tus gastos y lograr tranquilidad en 2026"
+title: "Cómo dominar tus gastos y lograr tranquilidad en 2027"
 description: "Descubre estrategias prácticas para controlar gastos, transformar anotaciones en ideas y usar FinMoovi para lograr paz financiera."
 tickerHeadline: "La fuga de dinero que nadie ve"
 image: "/images/posts/como-dominar-suas-despesas-e-ganhar-tranquilidade-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-dominar-suas-despesas-e-ganhar-tranquilidade-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo dominar tus gastos y lograr tranquilidad en 2026"
+  metaTitle: "Cómo dominar tus gastos y lograr tranquilidad en 2027"
   metaDescription: "Descubre estrategias prácticas para controlar gastos, transformar anotaciones en ideas y usar FinMoovi para lograr paz financiera."
   keywords: ["control de gastos","finanzas personales","economía","dinero"]
 ---

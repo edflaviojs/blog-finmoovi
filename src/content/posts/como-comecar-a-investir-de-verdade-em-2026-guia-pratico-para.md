@@ -1,5 +1,5 @@
 ---
-title: "Como começar a investir de verdade em 2026: guia prático para quem quer ver o dinheiro render"
+title: "Como começar a investir de verdade em 2027: guia prático para quem quer ver o dinheiro render"
 description: "Descubra, em linguagem simples, como dar os primeiros passos nos investimentos, organizar seu dinheiro e usar o FinMoovi para transformar a jornada financeira."
 tickerHeadline: "O passo que falta para seu dinheiro cres"
 image: "/images/posts/como-comecar-a-investir-de-verdade-em-2026-guia-pratico-para.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "como-comecar-a-investir-de-verdade-em-2026-guia-pratico-para"
 scope: "universal"
 seo:
-  metaTitle: "Como começar a investir de verdade em 2026: guia prático para quem quer ver o dinheiro render"
+  metaTitle: "Como começar a investir de verdade em 2027: guia prático para quem quer ver o dinheiro render"
   metaDescription: "Descubra, em linguagem simples, como dar os primeiros passos nos investimentos, organizar seu dinheiro e usar o FinMoovi para transformar a jornada financeira."
   keywords: ["tudo sobre investimentos","finanças pessoais","economia","dinheiro"]
 ---

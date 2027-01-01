@@ -1,5 +1,5 @@
 ---
-title: "Domina tus gastos: guía práctica de control financiero para 2026"
+title: "Domina tus gastos: guía práctica de control financiero para 2027"
 description: "Aprende a registrar, categorizar y ajustar tus gastos con FinMoovi. En 30 días tendrás visión y tranquilidad financiera."
 tickerHeadline: "El truco que frena los gastos"
 image: "/images/posts/domine-seus-gastos-guia-pratico-de-controle-financeiro-para.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Domina tus gastos: guía práctica de control financiero para 2026"
+  metaTitle: "Domina tus gastos: guía práctica de control financiero para 2027"
   metaDescription: "Aprende a registrar, categorizar y ajustar tus gastos con FinMoovi. En 30 días tendrás visión y tranquilidad financiera."
   keywords: ["control de gastos","finanzas personales","presupuesto","ahorro","FinMoovi","gestión de dinero","metas financieras"]
 ---

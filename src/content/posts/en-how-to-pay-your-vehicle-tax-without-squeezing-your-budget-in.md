@@ -1,5 +1,5 @@
 ---
-title: "How to Pay Your Vehicle Tax Without Squeezing Your Budget in 2026"
+title: "How to Pay Your Vehicle Tax Without Squeezing Your Budget in 2027"
 description: "Practical tips to cover vehicle tax without hurting your wallet and keep your finances on track."
 tickerHeadline: "The trick that saves your paycheck"
 image: "/images/posts/como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-pagar-o-ipva-sem-apertar-o-orcamento-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Pay Your Vehicle Tax Without Squeezing Your Budget in 2026"
+  metaTitle: "How to Pay Your Vehicle Tax Without Squeezing Your Budget in 2027"
   metaDescription: "Practical tips to cover vehicle tax without hurting your wallet and keep your finances on track."
   keywords: ["vehicle tax","budget","FinMoovi","financial planning","annual expenses","expense control","tax installment"]
 ---

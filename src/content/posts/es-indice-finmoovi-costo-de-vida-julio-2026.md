@@ -1,5 +1,5 @@
 ---
-title: "Índice FinMoovi del Costo de Vida — Julio/2026"
+title: "Índice FinMoovi del Costo de Vida — Julio/2027"
 description: "Índice de precios al consumidor de julio/2026 por grupo de gasto: índice general en 0,07% en el mes y 4,44% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
 image: "/images/posts/indice-finmoovi-custo-de-vida-julho-2026.webp"
 imageAlt: "Calculadora, monedas, cuaderno marrón, pluma y eucalipto sobre fondo blanco."
@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "indice-finmoovi-custo-de-vida-julho-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Índice FinMoovi del Costo de Vida — Julio/2026"
+  metaTitle: "Índice FinMoovi del Costo de Vida — Julio/2027"
   metaDescription: "IPCA de julio/2026 por grupo de gasto: índice general en 0,07% en el mes y 4,44% en 12 meses. Cambio de cierre y consejos para proteger tu bolsillo."
   keywords: ["ipca julio 2026","índice de costo de vida","inflación por grupo de gasto","cotización dólar cierre"]
 ---

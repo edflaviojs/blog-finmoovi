@@ -19,7 +19,7 @@ featured: false
 locale: es
 translationKey: cotacoes-semana-4-maio-2026
 seo:
-  metaTitle: 'Cotizaciones Semana 4 mayo 2026: Dólar R$ 5.03'
+  metaTitle: 'Cotizaciones Semana 4 mayo 2027: Dólar R$ 5.03'
   metaDescription: >-
     Resumen semanal: dólar a R$ 5.03, euro a R$ 5.85. Análisis y consejos para
     inversores.

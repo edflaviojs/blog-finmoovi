@@ -1,5 +1,5 @@
 ---
-title: "Cómo ahorrar en el supermercado en 2026 – Consejos reales"
+title: "Cómo ahorrar en el supermercado en 2027 – Consejos reales"
 description: "Aprende a reducir gastos en el supermercado con estrategias simples, ejemplos reales de compras de €36 a €90 y consejos prácticos que caben en tu bolsillo."
 tickerHeadline: "El truco que reduce tu cuenta"
 image: "/images/posts/como-economizar-no-supermercado-em-2026-dicas-reais.webp"
@@ -13,7 +13,7 @@ readingTime: 4
 featured: false
 translationKey: "como-economizar-no-supermercado-em-2026-dicas-reais"
 seo:
-  metaTitle: "Cómo ahorrar en el supermercado en 2026 – Consejos reales"
+  metaTitle: "Cómo ahorrar en el supermercado en 2027 – Consejos reales"
   metaDescription: "Aprende a reducir gastos en el supermercado con estrategias simples, ejemplos reales de compras de R$200 a R$500 y consejos prácticos que caben en tu bolsillo."
   keywords: ["cómo ahorrar dinero en el supermercado","finanzas personales","ahorro","dinero"]
 ---

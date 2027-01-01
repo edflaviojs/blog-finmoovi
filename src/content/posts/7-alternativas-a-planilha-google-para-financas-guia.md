@@ -1,5 +1,5 @@
 ---
-title: "7 Alternativas à Planilha Google para Finanças – Guia Atualizado 2026"
+title: "7 Alternativas à Planilha Google para Finanças – Guia Atualizado 2027"
 description: "Descubra 5 apps reais (incluindo FinMoovi) que substituem a planilha Google. Comparativo, prós, contras e recomendação por perfil."
 tickerHeadline: "A planilha que já não serve"
 image: "/images/posts/7-alternativas-a-planilha-google-para-financas-guia-atualiza.webp"
@@ -14,7 +14,7 @@ readingTime: 7
 featured: false
 translationKey: "7-alternativas-a-planilha-google-para-financas-guia"
 seo:
-  metaTitle: "7 Alternativas à Planilha Google para Finanças – Guia Atualizado 2026"
+  metaTitle: "7 Alternativas à Planilha Google para Finanças – Guia Atualizado 2027"
   metaDescription: "Descubra 5 apps reais (incluindo FinMoovi) que substituem a planilha Google. Comparativo, prós, contras e recomendação por perfil."
   keywords: ["alternativas planilha google","apps finanças 2026","FinMoovi review","controle de gastos","app financeiro offline","alternativa planilha google","controle gastos sem planilha","app financeiro vs planilha"]
 ---

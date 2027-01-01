@@ -1,5 +1,5 @@
 ---
-title: "Como evitar perder o prazo das contas e acabar no aperto? 2026"
+title: "Como evitar perder o prazo das contas e acabar no aperto? 2027"
 description: "Descubra como alertas inteligentes e lembretes por voz do FinMoovi garantem que nenhuma conta fique esquecida. Solução prática em 5 minutos."
 tickerHeadline: "Chega de boletos esquecidos!"
 image: "/images/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto-202.webp"
@@ -15,7 +15,7 @@ featured: false
 translationKey: "como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto"
 scope: "universal"
 seo:
-  metaTitle: "Como evitar perder o prazo das contas e acabar no aperto? 2026"
+  metaTitle: "Como evitar perder o prazo das contas e acabar no aperto? 2027"
   metaDescription: "Descubra como alertas inteligentes e lembretes por voz do FinMoovi garantem que nenhuma conta fique esquecida. Solução prática em 5 minutos."
   keywords: ["alertas de pagamento","lembrete de contas","FinMoovi","notificações push","Smart Capture","gestão de despesas","controle financeiro","alertas","contas a pagar","lembrança","financeiro","finmoovi","finanças pessoais"]
 ---

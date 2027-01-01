@@ -13,7 +13,7 @@ featured: true
 locale: "pt"
 translationKey: "como-criar-orcamento-pessoal"
 seo:
-  metaTitle: "Como Criar Orçamento Pessoal em 5 Passos [Guia 2026]"
+  metaTitle: "Como Criar Orçamento Pessoal em 5 Passos [Guia 2027]"
   metaDescription: "Aprenda a criar um orçamento pessoal eficiente em 5 passos simples. Método prático para controlar gastos e economizar dinheiro."
   keywords: ["orçamento pessoal", "como fazer orçamento", "controle financeiro", "planilha de gastos"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Como controlar seu fluxo de caixa pessoal em 2026"
+title: "Como controlar seu fluxo de caixa pessoal em 2027"
 description: "Descubra, em linguagem simples, como usar o FinMoovi para organizar entradas e saídas, evitando surpresas e ganhando tranquilidade financeira."
 tickerHeadline: "O detalhe que vira o saldo negativo"
 image: "/images/posts/como-controlar-seu-fluxo-de-caixa-pessoal-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-controlar-seu-fluxo-de-caixa-pessoal-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como controlar seu fluxo de caixa pessoal em 2026"
+  metaTitle: "Como controlar seu fluxo de caixa pessoal em 2027"
   metaDescription: "Descubra, em linguagem simples, como usar o FinMoovi para organizar entradas e saídas, evitando surpresas e ganhando tranquilidade financeira."
   keywords: ["flujo de caja","finanças pessoais","economia","dinheiro"]
 ---

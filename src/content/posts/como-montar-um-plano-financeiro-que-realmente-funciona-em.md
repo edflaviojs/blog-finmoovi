@@ -1,5 +1,5 @@
 ---
-title: "Como montar um plano financeiro que realmente funciona em 2026"
+title: "Como montar um plano financeiro que realmente funciona em 2027"
 description: "Descubra, passo a passo, como criar um plano financeiro simples, usando o FinMoovi, para transformar ansiedade em tranquilidade e alcançar suas metas."
 tickerHeadline: "O plano que muda sua vida financeira"
 image: "/images/posts/como-montar-um-plano-financeiro-que-realmente-funciona-em.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "como-montar-um-plano-financeiro-que-realmente-funciona-em"
 scope: "universal"
 seo:
-  metaTitle: "Como montar um plano financeiro que realmente funciona em 2026"
+  metaTitle: "Como montar um plano financeiro que realmente funciona em 2027"
   metaDescription: "Descubra, passo a passo, como criar um plano financeiro simples, usando o FinMoovi, para transformar ansiedade em tranquilidade e alcançar suas metas."
   keywords: ["planificación financiera","finanças pessoais","economia","dinheiro"]
 ---

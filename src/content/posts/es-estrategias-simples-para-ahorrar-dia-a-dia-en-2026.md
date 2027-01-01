@@ -1,5 +1,5 @@
 ---
-title: "Estrategias simples para ahorrar día a día en 2026"
+title: "Estrategias simples para ahorrar día a día en 2027"
 description: "Descubre cómo pequeños hábitos cotidianos pueden generar grandes ahorros con consejos prácticos y la ayuda de FinMoovi."
 tickerHeadline: "El truco que multiplica tu ahorro"
 image: "/images/posts/estrategias-simples-para-economizar-no-dia-a-dia-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "estrategias-simples-para-economizar-no-dia-a-dia-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Estrategias simples para ahorrar día a día en 2026"
+  metaTitle: "Estrategias simples para ahorrar día a día en 2027"
   metaDescription: "Descubre cómo pequeños hábitos cotidianos pueden generar grandes ahorros con consejos prácticos y la ayuda de FinMoovi."
   keywords: ["cómo ahorrar dinero","finanzas personales","ahorro","dinero"]
 ---

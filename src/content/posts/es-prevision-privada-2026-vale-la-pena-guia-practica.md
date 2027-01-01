@@ -1,5 +1,5 @@
 ---
-title: 'Previsión privada 2026: ¿vale la pena? Guía práctica'
+title: 'Previsión privada 2027: ¿vale la pena? Guía práctica'
 description: >-
   Descubre si la previsión privada sigue rindiendo en 2026, compárala con otras
   opciones y conoce riesgos, costos y simulaciones para decidir y elegir el
@@ -26,7 +26,7 @@ readingTime: 6
 featured: false
 translationKey: previdencia-privada-2026-vale-a-pena-guia-pratico
 seo:
-  metaTitle: 'Previsión privada 2026: ¿vale la pena? Guía práctica'
+  metaTitle: 'Previsión privada 2027: ¿vale la pena? Guía práctica'
   metaDescription: >-
     Descubre si la previsión privada sigue rindiendo en 2026, compárala con
     otras opciones y conoce riesgos, costos y simulaciones para decidir y elegir

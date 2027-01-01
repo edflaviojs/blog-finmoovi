@@ -1,5 +1,5 @@
 ---
-title: "Cómo mantener tu hoja de gastos siempre actualizada sin esfuerzo en 2026"
+title: "Cómo mantener tu hoja de gastos siempre actualizada sin esfuerzo en 2027"
 description: "Descubre cómo la captura automática de FinMoovi mantiene tu hoja de gastos al día, sin perder tiempo."
 tickerHeadline: "¿Hoja siempre al día?"
 image: "/images/posts/como-manter-sua-planilha-de-gastos-sempre-atualizada-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-manter-sua-planilha-de-gastos-sempre-atualizada-sem"
 scope: "universal"
 seo:
-  metaTitle: "Cómo mantener tu hoja de gastos siempre actualizada sin esfuerzo en 2026"
+  metaTitle: "Cómo mantener tu hoja de gastos siempre actualizada sin esfuerzo en 2027"
   metaDescription: "Descubre cómo la captura automática de FinMoovi mantiene tu hoja de gastos al día, sin perder tiempo."
   keywords: ["control de gastos","captura automática","FinMoovi","actualización de hoja","finanzas personales","IA financiera","gestión de gastos","sustituir hoja","app financiero","automatizar finanzas","finmoovi"]
 ---

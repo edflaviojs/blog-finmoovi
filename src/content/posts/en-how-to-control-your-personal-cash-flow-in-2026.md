@@ -1,5 +1,5 @@
 ---
-title: "How to Control Your Personal Cash Flow in 2026"
+title: "How to Control Your Personal Cash Flow in 2027"
 description: "Learn in simple terms how to use FinMoovi to track income and expenses, avoid surprises, and gain financial peace of mind."
 tickerHeadline: "The detail that flips a negative balance"
 image: "/images/posts/como-controlar-seu-fluxo-de-caixa-pessoal-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-controlar-seu-fluxo-de-caixa-pessoal-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Control Your Personal Cash Flow in 2026"
+  metaTitle: "How to Control Your Personal Cash Flow in 2027"
   metaDescription: "Learn in simple terms how to use FinMoovi to track income and expenses, avoid surprises, and gain financial peace of mind."
   keywords: ["cash flow","personal finance","economy","money"]
 ---

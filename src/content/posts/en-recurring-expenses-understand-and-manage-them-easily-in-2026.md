@@ -1,5 +1,5 @@
 ---
-title: "Recurring Expenses: Understand and Manage Them Easily in 2026"
+title: "Recurring Expenses: Understand and Manage Them Easily in 2027"
 description: "Learn what recurring expenses are, how to spot them, and use FinMoovi to stop surprise charges draining your wallet."
 tickerHeadline: "The expense you don’t see"
 image: "/images/posts/gastos-recorrentes-entenda-e-controle-de-forma-simples-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "gastos-recorrentes-entenda-e-controle-de-forma-simples-em"
 scope: "universal"
 seo:
-  metaTitle: "Recurring Expenses: Understand and Manage Them Easily in 2026"
+  metaTitle: "Recurring Expenses: Understand and Manage Them Easily in 2027"
   metaDescription: "Learn what recurring expenses are, how to spot them, and use FinMoovi to stop surprise charges draining your wallet."
   keywords: ["recurring expenses","personal finance","budgeting","money management"]
 ---

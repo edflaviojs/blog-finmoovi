@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar la fórmula PRICE para fraccionar compras sin sorpresas en 2026"
+title: "Cómo usar la fórmula PRICE para fraccionar compras sin sorpresas en 2027"
 description: "Aprende paso a paso a calcular cuotas con la fórmula PRICE y evita deudas usando FinMoovi en pocos minutos."
 tickerHeadline: "La fórmula que protege tu bolsillo"
 image: "/images/posts/como-usar-a-formula-price-para-parcelar-compras-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-formula-price-para-parcelar-compras-sem"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar la fórmula PRICE para fraccionar compras sin sorpresas en 2026"
+  metaTitle: "Cómo usar la fórmula PRICE para fraccionar compras sin sorpresas en 2027"
   metaDescription: "Aprende paso a paso a calcular cuotas con la fórmula PRICE y evita deudas usando FinMoovi en pocos minutos."
   keywords: ["calculadora price","fraccionamiento","fórmula price","control de cuotas","FinMoovi","planificación financiera","calculadora de cuotas price"]
 ---

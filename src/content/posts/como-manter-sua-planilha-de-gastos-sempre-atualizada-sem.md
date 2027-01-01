@@ -1,5 +1,5 @@
 ---
-title: "Como manter sua planilha de gastos sempre atualizada sem esforço em 2026?"
+title: "Como manter sua planilha de gastos sempre atualizada sem esforço em 2027?"
 description: "Descubra como a captura automática do FinMoovi mantém sua planilha de despesas sempre em dia, sem perder tempo."
 tickerHeadline: "Planilha sempre em dia?"
 image: "/images/posts/como-manter-sua-planilha-de-gastos-sempre-atualizada-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-manter-sua-planilha-de-gastos-sempre-atualizada-sem"
 scope: "universal"
 seo:
-  metaTitle: "Como manter sua planilha de gastos sempre atualizada sem esforço em 2026?"
+  metaTitle: "Como manter sua planilha de gastos sempre atualizada sem esforço em 2027?"
   metaDescription: "Descubra como a captura automática do FinMoovi mantém sua planilha de despesas sempre em dia, sem perder tempo."
   keywords: ["controle de gastos","captura automática","FinMoovi","atualização de planilha","finanças pessoais","IA financeira","gestão de despesas","substituir planilha","app financeiro","automatizar finanças","finmoovi"]
 ---

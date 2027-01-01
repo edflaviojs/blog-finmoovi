@@ -1,5 +1,5 @@
 ---
-title: "Smart Water Management at Home: Practical Tips for 2026"
+title: "Smart Water Management at Home: Practical Tips for 2027"
 description: "Learn simple ways to cut water waste at home, track usage with FinMoovi, and turn your water bill into real savings."
 tickerHeadline: "The water draining your wallet"
 image: "/images/posts/gestao-inteligente-da-agua-em-casa-dicas-praticas-para-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "gestao-inteligente-da-agua-em-casa-dicas-praticas-para-2026"
 scope: "universal"
 seo:
-  metaTitle: "Smart Water Management at Home: Practical Tips for 2026"
+  metaTitle: "Smart Water Management at Home: Practical Tips for 2027"
   metaDescription: "Learn simple ways to cut water waste at home, track usage with FinMoovi, and turn your water bill into real savings."
   keywords: ["how to save water","personal finance","savings","budgeting"]
 ---

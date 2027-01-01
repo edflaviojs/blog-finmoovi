@@ -13,7 +13,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-2-outubro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 2 outubro 2026: Dólar R$ 5.00"
+  metaTitle: "Cotações Semana 2 outubro 2027: Dólar R$ 5.00"
   metaDescription: "Resumo semanal: dólar a R$ 5.00, euro a R$ 5.60. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

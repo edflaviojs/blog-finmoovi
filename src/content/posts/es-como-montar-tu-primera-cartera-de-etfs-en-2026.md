@@ -1,6 +1,6 @@
 ---
-title: "Cómo montar tu primera cartera de ETFs en 2026"
-description: "Aprende paso a paso a crear una cartera diversificada de ETFs en 2026 con FinMoovi. Guía práctica y sin complicaciones."
+title: "Cómo montar tu primera cartera de ETFs en 2027"
+description: "Aprende paso a paso a crear una cartera diversificada de ETFs en 2027 con FinMoovi. Guía práctica y sin complicaciones."
 tickerHeadline: "Empieza a invertir en ETFs hoy"
 image: "/images/posts/montar-sua-primeira-carteira-de-etfs-em-2026.webp"
 imageAlt: "Formas onduladas abstractas en azul oscuro y amarillo con sombras suaves sobre fondo blanco."
@@ -21,8 +21,8 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Cómo montar tu primera cartera de ETFs en 2026"
-  metaDescription: "Aprende paso a paso a crear una cartera diversificada de ETFs en 2026 con FinMoovi. Guía práctica y sin complicaciones."
+  metaTitle: "Cómo montar tu primera cartera de ETFs en 2027"
+  metaDescription: "Aprende paso a paso a crear una cartera diversificada de ETFs en 2027 con FinMoovi. Guía práctica y sin complicaciones."
   keywords: ["ETFs","cartera de inversión","inversión para principiantes","diversificación","FinMoovi","inversión automática","rebalanceo"]
 ---
 

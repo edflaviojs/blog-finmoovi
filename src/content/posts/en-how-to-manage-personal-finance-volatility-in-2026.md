@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Personal Finance Volatility in 2026"
+title: "How to Manage Personal Finance Volatility in 2027"
 description: "Learn in plain language how spending volatility impacts your wallet and get practical tips with FinMoovi to take control."
 tickerHeadline: "When Money Swings"
 image: "/images/posts/como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Manage Personal Finance Volatility in 2026"
+  metaTitle: "How to Manage Personal Finance Volatility in 2027"
   metaDescription: "Learn in plain language how spending volatility impacts your wallet and get practical tips with FinMoovi to take control."
   keywords: ["volatility","personal finance","economy","money"]
 ---

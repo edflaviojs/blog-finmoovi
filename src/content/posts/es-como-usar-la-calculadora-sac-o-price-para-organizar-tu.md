@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar la calculadora SAC o PRICE para organizar tu préstamo en 2026"
+title: "Cómo usar la calculadora SAC o PRICE para organizar tu préstamo en 2027"
 description: "Descubre con ejemplos cotidianos cómo la calculadora SAC y PRICE transforma la gestión de deudas y usa FinMoovi en 5 minutos."
 tickerHeadline: "La fórmula que alivia tus cuotas"
 image: "/images/posts/como-usar-a-calculadora-sac-ou-price-para-organizar-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-calculadora-sac-ou-price-para-organizar-seu"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar la calculadora SAC o PRICE para organizar tu préstamo en 2026"
+  metaTitle: "Cómo usar la calculadora SAC o PRICE para organizar tu préstamo en 2027"
   metaDescription: "Descubre con ejemplos cotidianos cómo la calculadora SAC y PRICE transforma la gestión de deudas y usa FinMoovi en 5 minutos."
   keywords: ["calculadora sac price","finanzas personales","economía","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Your Spending: A Practical Guide to Financial Control for 2026"
+title: "Master Your Spending: A Practical Guide to Financial Control for 2027"
 description: "Learn how to track, categorize, and curb expenses with simple daily steps and the FinMoovi app—boost savings in just 30 days."
 tickerHeadline: "The trick that slows spending"
 image: "/images/posts/domine-seus-gastos-guia-pratico-de-controle-financeiro-para.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Master Your Spending: A Practical Guide to Financial Control for 2026"
+  metaTitle: "Master Your Spending: A Practical Guide to Financial Control for 2027"
   metaDescription: "Learn how to track, categorize, and curb expenses with simple daily steps and the FinMoovi app—boost savings in just 30 days."
   keywords: ["budgeting","expense tracking","personal finance","money management","savings","FinMoovi","budgeting app"]
 ---

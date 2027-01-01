@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "cotacoes-semana-2-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Quotes Week 2 november 2026: Dollar R$ 5.50"
+  metaTitle: "Quotes Week 2 november 2027: Dollar R$ 5.50"
   metaDescription: "Weekly summary: dollar at R$ 5.50, euro at R$ 6.14. Analysis and tips for investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

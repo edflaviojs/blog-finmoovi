@@ -1,5 +1,5 @@
 ---
-title: "Understand PRICE Amortization and Optimize Your Finances in 2026"
+title: "Understand PRICE Amortization and Optimize Your Finances in 2027"
 description: "Learn how PRICE amortization can simplify loan payments and use FinMoovi to track them in minutes."
 tickerHeadline: "The trick that cuts your debt"
 image: "/images/posts/entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Understand PRICE Amortization and Optimize Your Finances in 2026"
+  metaTitle: "Understand PRICE Amortization and Optimize Your Finances in 2027"
   metaDescription: "Learn how PRICE amortization can simplify loan payments and use FinMoovi to track them in minutes."
   keywords: ["PRICE amortization","personal finance","budgeting","loan repayment"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Start Investing in Stocks the Easy Way in 2026"
+title: "How to Start Investing in Stocks the Easy Way in 2027"
 description: "Learn in plain language how to turn your spare cash into stocks using everyday examples and the FinMoovi app in just a few minutes."
 tickerHeadline: "Your first stock, no hassle"
 image: "/images/posts/como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-iniciar-investimentos-em-acoes-de-forma-pratica-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Start Investing in Stocks the Easy Way in 2026"
+  metaTitle: "How to Start Investing in Stocks the Easy Way in 2027"
   metaDescription: "Learn in plain language how to turn your spare cash into stocks using everyday examples and the FinMoovi app in just a few minutes."
   keywords: ["stocks","personal finance","economy","money"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Tranquilidade financeira com um app em 2026 para seu dia a dia"
+title: "Tranquilidade financeira com um app em 2027 para seu dia a dia"
 description: "Aprenda como um app de finanças pessoais pode organizar seus gastos, evitar compras por impulso e trazer paz mental em poucos minutos diários."
 tickerHeadline: "O segredo para controlar seu dinheiro"
 image: "/images/posts/tranquilidade-financeira-com-um-app-em-2026-para-seu-dia-a.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "tranquilidade-financeira-com-um-app-em-2026-para-seu-dia-a"
 scope: "universal"
 seo:
-  metaTitle: "Tranquilidade financeira com um app em 2026 para seu dia a dia"
+  metaTitle: "Tranquilidade financeira com um app em 2027 para seu dia a dia"
   metaDescription: "Aprenda como um app de finanças pessoais pode organizar seus gastos, evitar compras por impulso e trazer paz mental em poucos minutos diários."
   keywords: ["app finanças pessoais","finanças pessoais","economia","dinheiro"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo domar los gastos y ganar tranquilidad en 2026"
+title: "Cómo domar los gastos y ganar tranquilidad en 2027"
 description: "Descubre estrategias simples para controlar tus gastos, usar FinMoovi y hacer tu día a día financiero más ligero y organizado."
 tickerHeadline: "El detalle que hace rendir tu dinero"
 image: "/images/posts/como-domar-os-gastos-e-ganhar-tranquilidade-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-domar-os-gastos-e-ganhar-tranquilidade-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo domar los gastos y ganar tranquilidad en 2026"
+  metaTitle: "Cómo domar los gastos y ganar tranquilidad en 2027"
   metaDescription: "Descubre estrategias simples para controlar tus gastos, usar FinMoovi y hacer tu día a día financiero más ligero y organizado."
   keywords: ["controlar gastos personales","finanzas personales","economía","dinero"]
 ---

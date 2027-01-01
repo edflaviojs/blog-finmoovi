@@ -1,5 +1,5 @@
 ---
-title: "7 Alternativas a la Hoja de Cálculo de Google para Finanzas – Guía Actualizada 2026"
+title: "7 Alternativas a la Hoja de Cálculo de Google para Finanzas – Guía Actualizada 2027"
 description: "Descubre 5 apps reales (incluyendo FinMoovi) que sustituyen la hoja de cálculo de Google. Comparativa, pros, contras y recomendación por perfil."
 tickerHeadline: "La hoja que ya no sirve"
 image: "/images/posts/7-alternativas-a-planilha-google-para-financas-guia-atualiza.webp"
@@ -13,7 +13,7 @@ readingTime: 6
 featured: false
 translationKey: "7-alternativas-a-planilha-google-para-financas-guia"
 seo:
-  metaTitle: "7 Alternativas a la Hoja de Cálculo de Google para Finanzas – Guía Actualizada 2026"
+  metaTitle: "7 Alternativas a la Hoja de Cálculo de Google para Finanzas – Guía Actualizada 2027"
   metaDescription: "Descubre 5 apps reales (incluyendo FinMoovi) que sustituyen la hoja de cálculo de Google. Comparativa, pros, contras y recomendación por perfil."
   keywords: ["alternativas hoja de cálculo google","apps finanzas 2026","FinMoovi review","control de gastos","app financiero offline","alternativa hoja de cálculo google","control gastos sin hoja de cálculo","app financiero vs hoja de cálculo"]
 ---

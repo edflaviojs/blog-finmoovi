@@ -1,5 +1,5 @@
 ---
-title: "How to Save at the Grocery Store in 2026 – Real Tips"
+title: "How to Save at the Grocery Store in 2027 – Real Tips"
 description: "Learn practical tips to cut grocery costs by up to 10% with simple planning and smart buying habits."
 tickerHeadline: "The trick that lowers your grocery bill"
 image: "/images/posts/como-economizar-no-supermercado-em-2026-dicas-reais.webp"
@@ -13,7 +13,7 @@ readingTime: 4
 featured: false
 translationKey: "como-economizar-no-supermercado-em-2026-dicas-reais"
 seo:
-  metaTitle: "How to Save at the Grocery Store in 2026 – Real Tips"
+  metaTitle: "How to Save at the Grocery Store in 2027 – Real Tips"
   metaDescription: "Learn how to cut grocery expenses with simple strategies, real examples of purchases from R$200 to R$500, and practical tips that fit your budget."
   keywords: ["how to save money at the grocery store","personal finance","savings","money"]
 ---

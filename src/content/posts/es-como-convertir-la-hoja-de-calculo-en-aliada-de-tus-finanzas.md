@@ -1,5 +1,5 @@
 ---
-title: "Cómo convertir la hoja de cálculo en aliada de tus finanzas en 2026"
+title: "Cómo convertir la hoja de cálculo en aliada de tus finanzas en 2027"
 description: "Descubre cómo usar Excel para controlar gastos mensuales de forma simple, visual y sin complicaciones, y conoce cómo la captura inteligente de FinMoovi acelera el proceso."
 tickerHeadline: "La hoja de cálculo que realmente funcion"
 image: "/images/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-transformar-a-planilha-em-aliada-das-suas-financas-em"
 scope: "universal"
 seo:
-  metaTitle: "Cómo convertir la hoja de cálculo en aliada de tus finanzas en 2026"
+  metaTitle: "Cómo convertir la hoja de cálculo en aliada de tus finanzas en 2027"
   metaDescription: "Descubre cómo usar Excel para controlar gastos mensuales de forma simple, visual y sin complicaciones, y conoce cómo la captura inteligente de FinMoovi acelera el proceso."
   keywords: ["excel para gastos mensuales","finanzas personales","economía","dinero"]
 ---

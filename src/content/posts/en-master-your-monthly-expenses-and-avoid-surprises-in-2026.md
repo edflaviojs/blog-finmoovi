@@ -1,6 +1,6 @@
 ---
-title: "Master Your Monthly Expenses and Avoid Surprises in 2026"
-description: "Learn how to spot and control recurring costs, use FinMoovi, and secure financial peace in 2026—no hassle."
+title: "Master Your Monthly Expenses and Avoid Surprises in 2027"
+description: "Learn how to spot and control recurring costs, use FinMoovi, and secure financial peace in 2027—no hassle."
 tickerHeadline: "The hidden cost draining your wallet"
 image: "/images/posts/domine-suas-despesas-mensais-e-evite-surpresas-em-2026.webp"
 imageAlt: "Three smiling adults reviewing financial documents and a laptop at a table."
@@ -14,8 +14,8 @@ featured: false
 translationKey: "domine-suas-despesas-mensais-e-evite-surpresas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Master Your Monthly Expenses and Avoid Surprises in 2026"
-  metaDescription: "Learn how to spot and control recurring costs, use FinMoovi, and secure financial peace in 2026—no hassle."
+  metaTitle: "Master Your Monthly Expenses and Avoid Surprises in 2027"
+  metaDescription: "Learn how to spot and control recurring costs, use FinMoovi, and secure financial peace in 2027—no hassle."
   keywords: ["recurring expenses","personal finance","budgeting","money management"]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Como saber se sua meta de economia está realmente avançando em 2026?"
+title: "Como saber se sua meta de economia está realmente avançando em 2027?"
 description: "Descubra como acompanhar visualmente suas metas de poupança e evitar a sensação de estar parado, usando o app FinMoovi."
 tickerHeadline: "A meta que some no bolso"
 image: "/images/posts/como-saber-se-sua-meta-de-economia-esta-realmente-avancando.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-saber-se-sua-meta-de-economia-esta-realmente-avancando"
 scope: "universal"
 seo:
-  metaTitle: "Como saber se sua meta de economia está realmente avançando em 2026?"
+  metaTitle: "Como saber se sua meta de economia está realmente avançando em 2027?"
   metaDescription: "Descubra como acompanhar visualmente suas metas de poupança e evitar a sensação de estar parado, usando o app FinMoovi."
   keywords: ["metas de economia","acompanhamento visual","FinMoovi","controle financeiro","smart capture","planejamento de metas","metas","progresso","acompanhamento","objetivo","finmoovi","finanças pessoais"]
 ---

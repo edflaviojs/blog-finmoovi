@@ -1,5 +1,5 @@
 ---
-title: "Forgot to Pay a Bill? How to Fix It in 2026"
+title: "Forgot to Pay a Bill? How to Fix It in 2027"
 description: "Discover how FinMoovi’s Smart Alerts stop missed payments, fees, and stress with offline reminders and voice capture."
 tickerHeadline: "Bills that don’t catch you"
 image: "/images/posts/ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso"
 scope: "universal"
 seo:
-  metaTitle: "Forgot to Pay a Bill? How to Fix It in 2026"
+  metaTitle: "Forgot to Pay a Bill? How to Fix It in 2027"
   metaDescription: "Discover how FinMoovi’s Smart Alerts stop missed payments, fees, and stress with offline reminders and voice capture."
   keywords: ["missed payment","smart alerts","bill management","FinMoovi","personal finance","offline notifications","voice capture","reminders","due dates","invoices","finmoovi","personal finance"]
 ---

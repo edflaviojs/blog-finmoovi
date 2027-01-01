@@ -1,5 +1,5 @@
 ---
-title: "Ahorrar dinero: 7 hábitos simples para 2026"
+title: "Ahorrar dinero: 7 hábitos simples para 2027"
 description: "Descubre 7 hábitos prácticos para ahorrar, crear fondo de emergencia y usar cashback. Ideal para ingresos entre €1,500 y €4,000."
 tickerHeadline: "El truco que protege tu salario"
 image: "/images/posts/poupar-dinheiro-dicas-7-habitos-simples-para-2026.webp"
@@ -13,7 +13,7 @@ readingTime: 7
 featured: false
 translationKey: "poupar-dinheiro-dicas-7-habitos-simples-para-2026"
 seo:
-  metaTitle: "Ahorrar dinero: 7 hábitos simples para 2026"
+  metaTitle: "Ahorrar dinero: 7 hábitos simples para 2027"
   metaDescription: "Descubre 7 hábitos prácticos para ahorrar, crear fondo de emergencia y usar cashback. Ideal para ingresos entre €1,500 y €4,000."
   keywords: ["ahorrar dinero consejos","finanzas personales","ahorro","dinero"]
 ---

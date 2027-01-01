@@ -1,5 +1,5 @@
 ---
-title: "How to Plan Your Finances for 2026 in 5 Simple Steps"
+title: "How to Plan Your Finances for 2027 in 5 Simple Steps"
 description: "Learn to organize your money for next year with FinMoovi and enjoy financial peace of mind."
 tickerHeadline: "A plan that saves your next year"
 image: "/images/posts/como-planejar-suas-financas-para-2026-em-5-passos-simples.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-planejar-suas-financas-para-2026-em-5-passos-simples"
 scope: "universal"
 seo:
-  metaTitle: "How to Plan Your Finances for 2026 in 5 Simple Steps"
+  metaTitle: "How to Plan Your Finances for 2027 in 5 Simple Steps"
   metaDescription: "Learn to organize your money for next year with FinMoovi and enjoy financial peace of mind."
   keywords: ["financial planning 2026","expense tracking","financial goals","FinMoovi","expense control","personal budget","budgeting","new year"]
 ---

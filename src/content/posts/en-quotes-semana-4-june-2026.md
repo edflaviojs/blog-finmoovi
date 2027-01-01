@@ -12,7 +12,7 @@ featured: false
 locale: "en"
 translationKey: "cotacoes-semana-4-junho-2026"
 seo:
-  metaTitle: "Quotes Semana 4 june 2026: Dólar R$ 5.16"
+  metaTitle: "Quotes Semana 4 june 2027: Dólar R$ 5.16"
   metaDescription: "Weekly summary: dólar a R$ 5.16, euro a R$ 5.91. Analysis e tips para investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

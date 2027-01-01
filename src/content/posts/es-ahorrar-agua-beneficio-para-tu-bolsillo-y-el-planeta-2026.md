@@ -1,5 +1,5 @@
 ---
-title: "Ahorrar agua: beneficio para tu bolsillo y el planeta 2026"
+title: "Ahorrar agua: beneficio para tu bolsillo y el planeta 2027"
 description: "Descubre cómo reducir el consumo de agua alivia tus facturas y protege el medio ambiente, con consejos prácticos y la ayuda de FinMoovi."
 tickerHeadline: "El agua que desperdicias cuesta caro"
 image: "/images/posts/economizar-agua-beneficio-para-seu-bolso-e-o-planeta-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "economizar-agua-beneficio-para-seu-bolso-e-o-planeta-2026"
 scope: "universal"
 seo:
-  metaTitle: "Ahorrar agua: beneficio para tu bolsillo y el planeta 2026"
+  metaTitle: "Ahorrar agua: beneficio para tu bolsillo y el planeta 2027"
   metaDescription: "Descubre cómo reducir el consumo de agua alivia tus facturas y protege el medio ambiente, con consejos prácticos y la ayuda de FinMoovi."
   keywords: ["por qué es importante ahorrar agua","finanzas personales","economía","dinero"]
 ---

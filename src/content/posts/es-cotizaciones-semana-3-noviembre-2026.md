@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "cotacoes-semana-3-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotizaciones Semana 3 noviembre 2026: Dólar R$ 5.66"
+  metaTitle: "Cotizaciones Semana 3 noviembre 2027: Dólar R$ 5.66"
   metaDescription: "Resumen semanal: dólar a R$ 5.66, euro a R$ 6.25. Análisis y consejos para inversores."
   keywords: ["cotización dólar hoy", "cotización euro", "resumen mercado financiero", "selic"]
 ---

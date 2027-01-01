@@ -1,5 +1,5 @@
 ---
-title: "How Small Actions Can Transform Your Finances in 2026"
+title: "How Small Actions Can Transform Your Finances in 2027"
 description: "Practical tips to simplify money management, with real‑world examples and the FinMoovi app to take control of your budget."
 tickerHeadline: "Simple actions, real results"
 image: "/images/posts/como-pequenas-acoes-podem-mudar-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-pequenas-acoes-podem-mudar-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How Small Actions Can Transform Your Finances in 2026"
+  metaTitle: "How Small Actions Can Transform Your Finances in 2027"
   metaDescription: "Practical tips to simplify money management, with real‑world examples and the FinMoovi app to take control of your budget."
   keywords: ["personal finance","budgeting","money management","financial habits","expense tracking"]
 ---

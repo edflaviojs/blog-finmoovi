@@ -14,7 +14,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-1-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 1 novembro 2026: Dólar R$ 5.44"
+  metaTitle: "Cotações Semana 1 novembro 2027: Dólar R$ 5.44"
   metaDescription: "Resumo semanal: dólar a R$ 5.44, euro a R$ 6.07. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Tarjeta de crédito vs Tarjeta de débito: ¿Cuál vale más la pena en 2026?"
+title: "Tarjeta de crédito vs Tarjeta de débito: ¿Cuál vale más la pena en 2027?"
 description: "Elige entre tarjeta de crédito y débito con conocimiento de causa."
 image: "/images/posts/cartao-de-credito-vs-cartao-de-debito-qual-vale-mais-a-pena-.webp"
 imageAlt: "Doble curva de colores azul y amarillo sobre fondo beige."
@@ -12,7 +12,7 @@ readingTime: 5
 featured: false
 translationKey: "cartao-de-credito-vs-cartao-de-debito-qual-vale-mais-a-pena"
 seo:
-  metaTitle: "Tarjeta de crédito vs Tarjeta de débito: ¿Cuál vale más la pena en 2026?"
+  metaTitle: "Tarjeta de crédito vs Tarjeta de débito: ¿Cuál vale más la pena en 2027?"
   metaDescription: "Elige entre tarjeta de crédito y débito con conocimiento de causa."
   keywords: ["tarjeta de crédito","tarjeta de débito","finanzas personales","gestión financiera","crédito","débito","crédito vs débito","ventajas tarjeta crédito","cuando usar débito"]
 ---

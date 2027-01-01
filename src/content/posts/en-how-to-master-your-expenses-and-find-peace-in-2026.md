@@ -1,5 +1,5 @@
 ---
-title: "How to Master Your Expenses and Find Peace in 2026"
+title: "How to Master Your Expenses and Find Peace in 2027"
 description: "Discover practical ways to control spending, turn receipts into insights, and use FinMoovi for financial peace."
 tickerHeadline: "The Money Leak Nobody Sees"
 image: "/images/posts/como-dominar-suas-despesas-e-ganhar-tranquilidade-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-dominar-suas-despesas-e-ganhar-tranquilidade-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Master Your Expenses and Find Peace in 2026"
+  metaTitle: "How to Master Your Expenses and Find Peace in 2027"
   metaDescription: "Discover practical ways to control spending, turn receipts into insights, and use FinMoovi for financial peace."
   keywords: ["spending control","personal finance","economy","money"]
 ---

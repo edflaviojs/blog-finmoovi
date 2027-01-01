@@ -1,5 +1,5 @@
 ---
-title: "Cómo elegir la app ideal para tus finanzas en 2026"
+title: "Cómo elegir la app ideal para tus finanzas en 2027"
 description: "Descubre, en lenguaje sencillo, cómo identificar la mejor aplicación de control financiero para tu día a día y empieza a organizar tu dinero en pocos minutos."
 tickerHeadline: "La elección que transforma tus gastos"
 image: "/images/posts/como-escolher-o-app-ideal-para-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-escolher-o-app-ideal-para-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo elegir la app ideal para tus finanzas en 2026"
+  metaTitle: "Cómo elegir la app ideal para tus finanzas en 2027"
   metaDescription: "Descubre, en lenguaje sencillo, cómo identificar la mejor aplicación de control financiero para tu día a día y empieza a organizar tu dinero en pocos minutos."
   keywords: ["mejor aplicación para control financiero","finanzas personales","economía","dinero"]
 ---

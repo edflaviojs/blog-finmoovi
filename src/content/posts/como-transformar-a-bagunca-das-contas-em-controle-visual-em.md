@@ -1,5 +1,5 @@
 ---
-title: Como transformar a bagunça das contas em controle visual em 2026
+title: Como transformar a bagunça das contas em controle visual em 2027
 description: >-
   Descubra um método prático para organizar finanças pessoais usando
   visualização e automação, sem números confusos. Comece agora e veja a
@@ -23,7 +23,7 @@ featured: true
 translationKey: como-transformar-a-bagunca-das-contas-em-controle-visual-em
 scope: universal
 seo:
-  metaTitle: Como transformar a bagunça das contas em controle visual em 2026
+  metaTitle: Como transformar a bagunça das contas em controle visual em 2027
   metaDescription: >-
     Descubra um método prático para organizar finanças pessoais usando
     visualização e automação, sem números confusos. Comece agora e veja a

@@ -1,5 +1,5 @@
 ---
-title: "Entenda o saldo devedor e evite surpresas em 2026"
+title: "Entenda o saldo devedor e evite surpresas em 2027"
 description: "Descubra o que realmente significa “saldo devedor”, como ele afeta seu bolso e veja, passo a passo, como usar o FinMoovi para manter tudo sob controle."
 tickerHeadline: "O detalhe que tira seu sono"
 image: "/images/posts/entenda-o-saldo-devedor-e-evite-surpresas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "entenda-o-saldo-devedor-e-evite-surpresas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Entenda o saldo devedor e evite surpresas em 2026"
+  metaTitle: "Entenda o saldo devedor e evite surpresas em 2027"
   metaDescription: "Descubra o que realmente significa “saldo devedor”, como ele afeta seu bolso e veja, passo a passo, como usar o FinMoovi para manter tudo sob controle."
   keywords: ["define outstanding balance","finanças pessoais","economia","dinheiro"]
 ---

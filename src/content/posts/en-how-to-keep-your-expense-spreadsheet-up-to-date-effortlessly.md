@@ -1,5 +1,5 @@
 ---
-title: "How to Keep Your Expense Spreadsheet Up‑to‑Date Effortlessly in 2026"
+title: "How to Keep Your Expense Spreadsheet Up‑to‑Date Effortlessly in 2027"
 description: "Learn how FinMoovi’s automatic capture keeps your spending sheet current without wasting time."
 tickerHeadline: "Spreadsheet always up‑to‑date?"
 image: "/images/posts/como-manter-sua-planilha-de-gastos-sempre-atualizada-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-manter-sua-planilha-de-gastos-sempre-atualizada-sem"
 scope: "universal"
 seo:
-  metaTitle: "How to Keep Your Expense Spreadsheet Up‑to‑Date Effortlessly in 2026"
+  metaTitle: "How to Keep Your Expense Spreadsheet Up‑to‑Date Effortlessly in 2027"
   metaDescription: "Learn how FinMoovi’s automatic capture keeps your spending sheet current without wasting time."
   keywords: ["expense tracking","automatic capture","FinMoovi","spreadsheet update","personal finance","financial AI","expense management","replace spreadsheet","finance app","automate finances","finmoovi"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Save on Pharmacy Purchases Without Sacrifice: Practical Guide 2026"
+title: "Save on Pharmacy Purchases Without Sacrifice: Practical Guide 2027"
 description: "Discover simple ways to spend less at pharmacies, stay healthy, and use FinMoovi to track everything in minutes."
 tickerHeadline: "The tactic that cuts pharmacy spending"
 image: "/images/posts/economize-nas-farmacias-sem-sacrificio-guia-pratico-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "economize-nas-farmacias-sem-sacrificio-guia-pratico-2026"
 scope: "universal"
 seo:
-  metaTitle: "Save on Pharmacy Purchases Without Sacrifice: Practical Guide 2026"
+  metaTitle: "Save on Pharmacy Purchases Without Sacrifice: Practical Guide 2027"
   metaDescription: "Discover simple ways to spend less at pharmacies, stay healthy, and use FinMoovi to track everything in minutes."
   keywords: ["pharmacy savings","personal finance","budgeting","money"]
 ---

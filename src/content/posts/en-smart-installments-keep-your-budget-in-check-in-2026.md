@@ -1,5 +1,5 @@
 ---
-title: "Smart Installments: Keep Your Budget in Check in 2026"
+title: "Smart Installments: Keep Your Budget in Check in 2027"
 description: "Learn how to turn installment purchases into budget allies with practical tips and the FinMoovi app—organize everything in minutes."
 tickerHeadline: "Installments that don’t weigh you down"
 image: "/images/posts/parcelamento-inteligente-controle-seu-orcamento-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "parcelamento-inteligente-controle-seu-orcamento-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Smart Installments: Keep Your Budget in Check in 2026"
+  metaTitle: "Smart Installments: Keep Your Budget in Check in 2027"
   metaDescription: "Learn how to turn installment purchases into budget allies with practical tips and the FinMoovi app—organize everything in minutes."
   keywords: ["installments","personal finance","economy","money"]
 ---

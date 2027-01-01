@@ -1,5 +1,5 @@
 ---
-title: "Descubre una alternativa a Google Finance para 2026"
+title: "Descubre una alternativa a Google Finance para 2027"
 description: "Encuentra una herramienta práctica y visual para seguir inversiones y gastos, sustituyendo a Google Finance con funciones que facilitan tu día a día."
 tickerHeadline: "La solución que falta a Google Finance"
 image: "/images/posts/descubra-uma-alternativa-ao-google-finance-para-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "descubra-uma-alternativa-ao-google-finance-para-2026"
 scope: "universal"
 seo:
-  metaTitle: "Descubre una alternativa a Google Finance para 2026"
+  metaTitle: "Descubre una alternativa a Google Finance para 2027"
   metaDescription: "Encuentra una herramienta práctica y visual para seguir inversiones y gastos, sustituyendo a Google Finance con funciones que facilitan tu día a día."
   keywords: ["alternativa a google finance","finanzas personales","economía","dinero"]
 ---

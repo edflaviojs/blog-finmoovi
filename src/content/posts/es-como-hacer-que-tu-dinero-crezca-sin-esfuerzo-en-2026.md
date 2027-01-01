@@ -1,5 +1,5 @@
 ---
-title: "Cómo hacer que tu dinero crezca sin esfuerzo en 2026"
+title: "Cómo hacer que tu dinero crezca sin esfuerzo en 2027"
 description: "Descubre, paso a paso, cómo usar los intereses compuestos y la app FinMoovi para potenciar tus finanzas en minutos."
 tickerHeadline: "El truco que dispara tu saldo"
 image: "/images/posts/como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo hacer que tu dinero crezca sin esfuerzo en 2026"
+  metaTitle: "Cómo hacer que tu dinero crezca sin esfuerzo en 2027"
   metaDescription: "Descubre, paso a paso, cómo usar los intereses compuestos y la app FinMoovi para potenciar tus finanzas en minutos."
   keywords: ["calcular interés compuesto","finanzas personales","economía","dinero"]
 ---

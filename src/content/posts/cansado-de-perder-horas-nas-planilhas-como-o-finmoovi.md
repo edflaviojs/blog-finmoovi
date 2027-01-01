@@ -1,5 +1,5 @@
 ---
-title: "Cansado de perder horas nas planilhas? Como o FinMoovi simplifica tudo em 2026"
+title: "Cansado de perder horas nas planilhas? Como o FinMoovi simplifica tudo em 2027"
 description: "Descubra como o FinMoovi elimina o trabalho manual das planilhas com captura por voz e OCR, tudo offline e seguro."
 tickerHeadline: "A planilha que some sozinha"
 image: "/images/posts/cansado-de-perder-horas-nas-planilhas-como-o-finmoovi.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "cansado-de-perder-horas-nas-planilhas-como-o-finmoovi"
 scope: "universal"
 seo:
-  metaTitle: "Cansado de perder horas nas planilhas? Como o FinMoovi simplifica tudo em 2026"
+  metaTitle: "Cansado de perder horas nas planilhas? Como o FinMoovi simplifica tudo em 2027"
   metaDescription: "Descubra como o FinMoovi elimina o trabalho manual das planilhas com captura por voz e OCR, tudo offline e seguro."
   keywords: ["FinMoovi","captura inteligente","controle de gastos","planilhas financeiras","automação de finanças","relatórios IA","modo offline","substituir planilha","app financeiro","organização financeira","finmoovi","finanças pessoais"]
 ---

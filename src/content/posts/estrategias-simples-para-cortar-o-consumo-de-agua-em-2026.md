@@ -1,5 +1,5 @@
 ---
-title: "Estratégias simples para cortar o consumo de água em 2026"
+title: "Estratégias simples para cortar o consumo de água em 2027"
 description: "Descubra truques práticos para economizar água em casa, reduzir a conta e ainda contribuir com o planeta. Dicas rápidas e um mini‑desafio de 5 minutos com o app FinMoovi."
 tickerHeadline: "O truque que faz a conta baixar"
 image: "/images/posts/estrategias-simples-para-cortar-o-consumo-de-agua-em-2026.webp"
@@ -22,7 +22,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Estratégias simples para cortar o consumo de água em 2026"
+  metaTitle: "Estratégias simples para cortar o consumo de água em 2027"
   metaDescription: "Descubra truques práticos para economizar água em casa, reduzir a conta e ainda contribuir com o planeta. Dicas rápidas e um mini‑desafio de 5 minutos com o app FinMoovi."
   keywords: ["economia de água","consumo consciente","dicas domésticas","redução de contas","sustentabilidade","finmoovi app","captura inteligente"]
 ---

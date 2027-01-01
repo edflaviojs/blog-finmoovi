@@ -1,5 +1,5 @@
 ---
-title: 'Private pension 2026: is it worth it? Practical guide'
+title: 'Private pension 2027: is it worth it? Practical guide'
 description: >-
   Find out if private pension still yields in 2026, compare with other options
   and see risks, costs and simulations to decide and choose the best path for
@@ -26,7 +26,7 @@ readingTime: 6
 featured: false
 translationKey: previdencia-privada-2026-vale-a-pena-guia-pratico
 seo:
-  metaTitle: 'Private pension 2026: is it worth it? Practical guide'
+  metaTitle: 'Private pension 2027: is it worth it? Practical guide'
   metaDescription: >-
     Find out if private pension still yields in 2026, compare with other options
     and see risks, costs and simulations to decide and choose the best path for

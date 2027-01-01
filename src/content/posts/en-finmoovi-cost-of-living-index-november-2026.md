@@ -1,5 +1,5 @@
 ---
-title: "FinMoovi Cost of Living Index — November/2026"
+title: "FinMoovi Cost of Living Index — November/2027"
 description: "IPCA for November/2026 by expense group: overall index at 0.36% in the month and 4.82% over 12 months. Month-close exchange rates and tips to protect your budget."
 image: "/images/posts/indice-finmoovi-custo-de-vida-novembro-2026.webp"
 imageAlt: "Three smiling adults sit at a table, one holding a white smartphone."
@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "indice-finmoovi-custo-de-vida-novembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "FinMoovi Cost of Living Index — November/2026"
+  metaTitle: "FinMoovi Cost of Living Index — November/2027"
   metaDescription: "IPCA for November/2026 by expense group: overall index at 0.36% in the month and 4.82% over 12 months. Month-close exchange rates and tips to protect your budget."
   keywords: ["ipca november 2026","cost of living index brazil","inflation by expense group","dollar closing rate"]
 ---

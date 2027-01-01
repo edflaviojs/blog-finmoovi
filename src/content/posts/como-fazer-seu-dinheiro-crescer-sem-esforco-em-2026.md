@@ -1,5 +1,5 @@
 ---
-title: "Como fazer seu dinheiro crescer sem esforço em 2026"
+title: "Como fazer seu dinheiro crescer sem esforço em 2027"
 description: "Descubra, na prática, como usar juros compostos para potencializar suas finanças e aplicar a ferramenta FinMoovi em poucos minutos."
 tickerHeadline: "O truque que faz seu saldo disparar"
 image: "/images/posts/como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "como-fazer-seu-dinheiro-crescer-sem-esforco-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como fazer seu dinheiro crescer sem esforço em 2026"
+  metaTitle: "Como fazer seu dinheiro crescer sem esforço em 2027"
   metaDescription: "Descubra, na prática, como usar juros compostos para potencializar suas finanças e aplicar a ferramenta FinMoovi em poucos minutos."
   keywords: ["calcular juro composto","finanças pessoais","economia","dinheiro"]
 ---

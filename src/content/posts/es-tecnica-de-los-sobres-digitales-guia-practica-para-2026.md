@@ -1,5 +1,5 @@
 ---
-title: 'Técnica de los Sobres Digitales: Guía Práctica para 2026'
+title: 'Técnica de los Sobres Digitales: Guía Práctica para 2027'
 description: >-
   Aprende a usar la técnica de los sobres digitales para controlar gastos,
   montar presupuesto y ahorrar, incluso con un salario de €360 a €1,440. Paso a
@@ -23,7 +23,7 @@ readingTime: 4
 featured: false
 translationKey: tecnica-dos-envelopes-digitais-guia-pratico-para-2024
 seo:
-  metaTitle: 'Técnica de los Sobres Digitales: Guía Práctica para 2026'
+  metaTitle: 'Técnica de los Sobres Digitales: Guía Práctica para 2027'
   metaDescription: >-
     Aprende a usar la técnica de los sobres digitales para controlar gastos,
     montar presupuesto y ahorrar, incluso con un salario de R$2.000 a R$8.000.

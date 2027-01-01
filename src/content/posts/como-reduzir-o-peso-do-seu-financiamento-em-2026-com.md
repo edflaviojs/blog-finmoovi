@@ -1,5 +1,5 @@
 ---
-title: "Como reduzir o peso do seu financiamento em 2026 com amortização inteligente"
+title: "Como reduzir o peso do seu financiamento em 2027 com amortização inteligente"
 description: "Descubra o que é amortização de financiamento, como ela afeta seus juros e como usar o FinMoovi para aplicar a estratégia em poucos minutos."
 tickerHeadline: "O truque que alivia sua dívida"
 image: "/images/posts/como-reduzir-o-peso-do-seu-financiamento-em-2026-com-amortiz.webp"
@@ -22,7 +22,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Como reduzir o peso do seu financiamento em 2026 com amortização inteligente"
+  metaTitle: "Como reduzir o peso do seu financiamento em 2027 com amortização inteligente"
   metaDescription: "Descubra o que é amortização de financiamento, como ela afeta seus juros e como usar o FinMoovi para aplicar a estratégia em poucos minutos."
   keywords: ["amortização","financiamento","juros","planejamento financeiro","FinMoivi","fluxo de caixa","redução de dívida"]
 ---

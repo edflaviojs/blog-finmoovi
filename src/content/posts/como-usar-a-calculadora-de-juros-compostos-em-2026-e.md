@@ -1,5 +1,5 @@
 ---
-title: "Como usar a calculadora de juros compostos em 2026 e acelerar sua poupança"
+title: "Como usar a calculadora de juros compostos em 2027 e acelerar sua poupança"
 description: "Descubra, em linguagem simples, como a calculadora de juros compostos pode transformar seu planejamento financeiro e veja um passo a passo prático com o FinMoovi."
 tickerHeadline: "A fórmula que faz seu dinheiro trabalhar"
 image: "/images/posts/como-usar-a-calculadora-de-juros-compostos-em-2026-e-acelera.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-usar-a-calculadora-de-juros-compostos-em-2026-e"
 scope: "universal"
 seo:
-  metaTitle: "Como usar a calculadora de juros compostos em 2026 e acelerar sua poupança"
+  metaTitle: "Como usar a calculadora de juros compostos em 2027 e acelerar sua poupança"
   metaDescription: "Descubra, em linguagem simples, como a calculadora de juros compostos pode transformar seu planejamento financeiro e veja um passo a passo prático com o FinMoovi."
   keywords: ["calculadora juros compostos","finanças pessoais","economia","dinheiro"]
 ---

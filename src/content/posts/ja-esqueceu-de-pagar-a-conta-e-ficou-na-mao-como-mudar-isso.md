@@ -1,5 +1,5 @@
 ---
-title: "Já esqueceu de pagar a conta e ficou na mão? Como mudar isso em 2026"
+title: "Já esqueceu de pagar a conta e ficou na mão? Como mudar isso em 2027"
 description: "Descubra como os Alertas Inteligentes do FinMoovi evitam faturas atrasadas, juros e multas com notificações offline e captura por voz."
 tickerHeadline: "A conta que não te pega"
 image: "/images/posts/ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso.webp"
@@ -15,7 +15,7 @@ featured: false
 translationKey: "ja-esqueceu-de-pagar-a-conta-e-ficou-na-mao-como-mudar-isso"
 scope: "universal"
 seo:
-  metaTitle: "Já esqueceu de pagar a conta e ficou na mão? Como mudar isso em 2026"
+  metaTitle: "Já esqueceu de pagar a conta e ficou na mão? Como mudar isso em 2027"
   metaDescription: "Descubra como os Alertas Inteligentes do FinMoovi evitam faturas atrasadas, juros e multas com notificações offline e captura por voz."
   keywords: ["esquecer pagamento","alertas inteligentes","controle de faturas","FinMoovi","gestão financeira","notificações offline","captura por voz","alertas","contas a pagar","vencimento","faturas","finmoovi","finanças pessoais"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Regreso a clases: ahorra y planifica los gastos escolares 2026"
+title: "Regreso a clases: ahorra y planifica los gastos escolares 2027"
 description: "Descubre trucos prácticos para reducir costos y organizar el presupuesto del regreso a clases con FinMoovi. ¡Controla tus gastos sin complicaciones!"
 tickerHeadline: "El truco que salva el bolsillo"
 image: "/images/posts/volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026"
 scope: "universal"
 seo:
-  metaTitle: "Regreso a clases: ahorra y planifica los gastos escolares 2026"
+  metaTitle: "Regreso a clases: ahorra y planifica los gastos escolares 2027"
   metaDescription: "Descubre trucos prácticos para reducir costos y organizar el presupuesto del regreso a clases con FinMoovi. ¡Controla tus gastos sin complicaciones!"
   keywords: ["regreso a clases","material escolar barato","presupuesto back to school"]
 ---

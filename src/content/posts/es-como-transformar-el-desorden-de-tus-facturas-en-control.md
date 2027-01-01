@@ -1,5 +1,5 @@
 ---
-title: Cómo transformar el desorden de tus facturas en control visual en 2026
+title: Cómo transformar el desorden de tus facturas en control visual en 2027
 description: >-
   Descubre un método práctico para organizar tus finanzas personales con
   visualización y automatización, sin números confusos. Empieza ahora y nota la
@@ -22,7 +22,7 @@ featured: false
 translationKey: como-transformar-a-bagunca-das-contas-em-controle-visual-em
 scope: universal
 seo:
-  metaTitle: Cómo transformar el desorden de tus facturas en control visual en 2026
+  metaTitle: Cómo transformar el desorden de tus facturas en control visual en 2027
   metaDescription: >-
     Descubre un método práctico para organizar tus finanzas personales con
     visualización y automatización, sin números confusos. Empieza ahora y nota

@@ -1,5 +1,5 @@
 ---
-title: "Por que trocar a planilha por um app em 2026: vantagens reais e quando mudar"
+title: "Por que trocar a planilha por um app em 2027: vantagens reais e quando mudar"
 description: "Descubra quando deixar a planilha de lado e adotar um app de finanças. Checklist, dados e o FinMoovi em foco."
 tickerHeadline: "A planilha que te abandona"
 image: "/images/posts/por-que-trocar-a-planilha-por-um-app-em-2026-vantagens-reais.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "por-que-trocar-a-planilha-por-um-app-em-2026-vantagens-reais"
 scope: "universal"
 seo:
-  metaTitle: "Por que trocar a planilha por um app em 2026: vantagens reais e quando mudar"
+  metaTitle: "Por que trocar a planilha por um app em 2027: vantagens reais e quando mudar"
   metaDescription: "Descubra quando deixar a planilha de lado e adotar um app de finanças. Checklist, dados e o FinMoovi em foco."
   keywords: ["planilha financeira","app de finanças 2026","FinMoovi","automação de gastos","controle de despesas","checklist planilha vs app","substituir planilha","app melhor que excel","trocar planilha app"]
 ---

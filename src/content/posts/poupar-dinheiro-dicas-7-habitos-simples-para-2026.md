@@ -1,5 +1,5 @@
 ---
-title: "Poupar dinheiro dicas: 7 hábitos simples para 2026"
+title: "Poupar dinheiro dicas: 7 hábitos simples para 2027"
 description: "Descubra 7 hábitos práticos para economizar no dia a dia, montar reserva de emergência e usar cashback. Ideal para quem ganha de R$3 mil a R$8 mil."
 tickerHeadline: "O truque que salva seu salário"
 image: "/images/posts/poupar-dinheiro-dicas-7-habitos-simples-para-2026.webp"
@@ -14,7 +14,7 @@ readingTime: 4
 featured: true
 translationKey: "poupar-dinheiro-dicas-7-habitos-simples-para-2026"
 seo:
-  metaTitle: "Poupar dinheiro dicas: 7 hábitos simples para 2026"
+  metaTitle: "Poupar dinheiro dicas: 7 hábitos simples para 2027"
   metaDescription: "Descubra 7 hábitos práticos para economizar no dia a dia, montar reserva de emergência e usar cashback. Ideal para quem ganha de R$3 mil a R$8 mil."
   keywords: ["poupar dinheiro dicas","finanças pessoais","economia","dinheiro"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo convertir la hipoteca de tu casa en tranquilidad financiera en 2026"
+title: "Cómo convertir la hipoteca de tu casa en tranquilidad financiera en 2027"
 description: "Descubre, en lenguaje sencillo, cómo organizar tu hipoteca, evitar sorpresas y usar FinMoovi para controlar tus gastos."
 tickerHeadline: "El truco que simplifica tu hipoteca"
 image: "/images/posts/como-transformar-o-financiamento-da-casa-em-tranquilidade.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-transformar-o-financiamento-da-casa-em-tranquilidade"
 scope: "universal"
 seo:
-  metaTitle: "Cómo convertir la hipoteca de tu casa en tranquilidad financiera en 2026"
+  metaTitle: "Cómo convertir la hipoteca de tu casa en tranquilidad financiera en 2027"
   metaDescription: "Descubre, en lenguaje sencillo, cómo organizar tu hipoteca, evitar sorpresas y usar FinMoovi para controlar tus gastos."
   keywords: ["hipoteca","finanzas personales","economía","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo simplificar el registro de gastos sin usar hojas de cálculo en 2026"
+title: "Cómo simplificar el registro de gastos sin usar hojas de cálculo en 2027"
 description: "Descubre cómo eliminar horas en hojas de cálculo y registrar tus gastos al instante con la captura de voz de FinMoovi."
 tickerHeadline: "Adiós a las hojas de cálculo eternas"
 image: "/images/posts/como-simplificar-o-registro-de-despesas-sem-abrir-planilhas.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-simplificar-o-registro-de-despesas-sem-abrir-planilhas"
 scope: "universal"
 seo:
-  metaTitle: "Cómo simplificar el registro de gastos sin usar hojas de cálculo en 2026"
+  metaTitle: "Cómo simplificar el registro de gastos sin usar hojas de cálculo en 2027"
   metaDescription: "Descubre cómo eliminar horas en hojas de cálculo y registrar tus gastos al instante con la captura de voz de FinMoovi."
   keywords: ["registro de gastos","captura por voz","FinMoivi","control financiero offline","automatización de gastos","hoja de cálculo desactualizada","sustituir hoja de cálculo","app financiera","gestión de gastos","finmoovi","finanzas personales"]
 ---

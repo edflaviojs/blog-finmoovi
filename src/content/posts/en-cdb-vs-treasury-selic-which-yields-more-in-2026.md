@@ -1,6 +1,6 @@
 ---
-title: "CDB vs Treasury Selic: Which Yields More in 2026"
-description: "Discover which investment option is more profitable between CDB and Treasury Selic in 2026, considering risks and benefits."
+title: "CDB vs Treasury Selic: Which Yields More in 2027"
+description: "Discover which investment option is more profitable between CDB and Treasury Selic in 2027, considering risks and benefits."
 image: "/images/posts/cdb-vs-tesouro-selic-qual-rende-mais-em-2026.webp"
 imageAlt: "Two yellow crescent shapes on dark blue background with thin green line."
 category: "investimentos"
@@ -12,8 +12,8 @@ readingTime: 4
 featured: false
 translationKey: "cdb-vs-tesouro-selic-qual-rende-mais-em-2026"
 seo:
-  metaTitle: "CDB vs Treasury Selic: Which Yields More in 2026"
-  metaDescription: "Discover which investment option is more profitable between CDB and Treasury Selic in 2026, considering risks and benefits."
+  metaTitle: "CDB vs Treasury Selic: Which Yields More in 2027"
+  metaDescription: "Discover which investment option is more profitable between CDB and Treasury Selic in 2027, considering risks and benefits."
   keywords: ["CDB","Treasury Selic","investments","fixed income","risks","benefits","cdb vs treasury selic","which yields more","fixed income comparison"]
 ---
 

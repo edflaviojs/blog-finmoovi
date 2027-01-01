@@ -1,5 +1,5 @@
 ---
-title: "Cómo crear un presupuesto gratuito y eficaz en 2026"
+title: "Cómo crear un presupuesto gratuito y eficaz en 2027"
 description: "Aprende a crear un presupuesto sin costos usando herramientas digitales y la captura inteligente de FinMoovi. Paso a paso práctico para organizar tu dinero."
 tickerHeadline: "El truco que simplifica tu dinero"
 image: "/images/posts/como-montar-um-orcamento-gratuito-e-eficaz-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-montar-um-orcamento-gratuito-e-eficaz-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo crear un presupuesto gratuito y eficaz en 2026"
+  metaTitle: "Cómo crear un presupuesto gratuito y eficaz en 2027"
   metaDescription: "Aprende a crear un presupuesto sin costos usando herramientas digitales y la captura inteligente de FinMoovi. Paso a paso práctico para organizar tu dinero."
   keywords: ["presupuesto gratis","finanzas personales","economía","dinero"]
 ---

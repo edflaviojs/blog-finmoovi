@@ -1,5 +1,5 @@
 ---
-title: "Como usar o câmbio a seu favor e evitar perdas – guia 2026"
+title: "Como usar o câmbio a seu favor e evitar perdas – guia 2027"
 description: "Descubra como o câmbio impacta seu dia a dia, aprenda a usar ferramentas multimoeda e organize suas finanças sem complicação. Dicas práticas e passo a passo."
 tickerHeadline: "Câmbio que não suga seu bolso"
 image: "/images/posts/como-usar-o-cambio-a-seu-favor-e-evitar-perdas-guia-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-usar-o-cambio-a-seu-favor-e-evitar-perdas-guia-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como usar o câmbio a seu favor e evitar perdas – guia 2026"
+  metaTitle: "Como usar o câmbio a seu favor e evitar perdas – guia 2027"
   metaDescription: "Descubra como o câmbio impacta seu dia a dia, aprenda a usar ferramentas multimoeda e organize suas finanças sem complicação. Dicas práticas e passo a passo."
   keywords: ["foreign exchange","finanças pessoais","economia","dinheiro"]
 ---

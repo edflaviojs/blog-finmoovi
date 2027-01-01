@@ -1,5 +1,5 @@
 ---
-title: "Cobros recurrentes: cómo domar el gasto invisible en 2026"
+title: "Cobros recurrentes: cómo domar el gasto invisible en 2027"
 description: "Descubre qué son los cobros recurrentes, cómo agotan tu presupuesto y aprende a usar FinMoovi para identificarlos y eliminarlos sin esfuerzo."
 tickerHeadline: "El gasto que ni notas"
 image: "/images/posts/cobrancas-recorrentes-como-domar-o-gasto-invisivel-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "cobrancas-recorrentes-como-domar-o-gasto-invisivel-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cobros recurrentes: cómo domar el gasto invisible en 2026"
+  metaTitle: "Cobros recurrentes: cómo domar el gasto invisible en 2027"
   metaDescription: "Descubre qué son los cobros recurrentes, cómo agotan tu presupuesto y aprende a usar FinMoovi para identificarlos y eliminarlos sin esfuerzo."
   keywords: ["definición de cobro recurrente","finanzas personales","economía","dinero"]
 ---

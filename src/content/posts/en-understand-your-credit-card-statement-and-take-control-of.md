@@ -1,5 +1,5 @@
 ---
-title: "Understand Your Credit Card Statement and Take Control of Your Money in 2026"
+title: "Understand Your Credit Card Statement and Take Control of Your Money in 2027"
 description: "Learn what a credit‑card statement is, how it works, and how FinMoovi can help you organize expenses in just minutes."
 tickerHeadline: "The statement that can change your walle"
 image: "/images/posts/entenda-a-fatura-do-cartao-e-tome-o-controle-do-seu-dinheiro.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "entenda-a-fatura-do-cartao-e-tome-o-controle-do-seu-dinheiro"
 scope: "universal"
 seo:
-  metaTitle: "Understand Your Credit Card Statement and Take Control of Your Money in 2026"
+  metaTitle: "Understand Your Credit Card Statement and Take Control of Your Money in 2027"
   metaDescription: "Learn what a credit‑card statement is, how it works, and how FinMoovi can help you organize expenses in just minutes."
   keywords: ["credit card statement","personal finance","budgeting","money management","FinMoovi"]
 ---

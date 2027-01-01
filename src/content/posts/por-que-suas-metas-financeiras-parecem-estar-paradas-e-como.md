@@ -1,5 +1,5 @@
 ---
-title: "Por que suas metas financeiras parecem estar paradas e como ver o avanço de verdade em 2026?"
+title: "Por que suas metas financeiras parecem estar paradas e como ver o avanço de verdade em 2027?"
 description: "Descubra como transformar metas vagas em progresso visível com relatórios inteligentes do FinMoovi. Veja o passo a passo e comece hoje."
 tickerHeadline: "Meta invisível, progresso à vista"
 image: "/images/posts/por-que-suas-metas-financeiras-parecem-estar-paradas-e-como.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "por-que-suas-metas-financeiras-parecem-estar-paradas-e-como"
 scope: "universal"
 seo:
-  metaTitle: "Por que suas metas financeiras parecem estar paradas e como ver o avanço de verdade em 2026?"
+  metaTitle: "Por que suas metas financeiras parecem estar paradas e como ver o avanço de verdade em 2027?"
   metaDescription: "Descubra como transformar metas vagas em progresso visível com relatórios inteligentes do FinMoovi. Veja o passo a passo e comece hoje."
   keywords: ["metas financeiras","acompanhamento de metas","relatórios inteligentes","FinMoovi","planejamento financeiro","controle de gastos","progresso visual","metas","progresso","acompanhamento","relatórios","finmoovi","finanças pessoais"]
 ---

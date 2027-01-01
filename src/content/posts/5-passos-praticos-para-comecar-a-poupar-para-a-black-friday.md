@@ -1,5 +1,5 @@
 ---
-title: "5 passos práticos para começar a poupar para a Black Friday 2026"
+title: "5 passos práticos para começar a poupar para a Black Friday 2027"
 description: "Descubra como organizar seu dinheiro agora e garantir descontos na Black Friday 2026 sem apertar o orçamento."
 tickerHeadline: "O plano que salva seu bolso"
 image: "/images/posts/5-passos-praticos-para-comecar-a-poupar-para-a-black-friday-.webp"
@@ -14,7 +14,7 @@ readingTime: 7
 featured: false
 translationKey: "5-passos-praticos-para-comecar-a-poupar-para-a-black-friday"
 seo:
-  metaTitle: "5 passos práticos para começar a poupar para a Black Friday 2026"
+  metaTitle: "5 passos práticos para começar a poupar para a Black Friday 2027"
   metaDescription: "Descubra como organizar seu dinheiro agora e garantir descontos na Black Friday 2026 sem apertar o orçamento."
   keywords: ["black friday 2026","poupar dinheiro","finanças pessoais","FinMoovi","orçamento","consumo consciente","dicas de economia","poupar black friday","preparar black friday antecipado"]
 ---

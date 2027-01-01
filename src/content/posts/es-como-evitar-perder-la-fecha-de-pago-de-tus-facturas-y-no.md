@@ -1,5 +1,5 @@
 ---
-title: "Cómo evitar perder la fecha de pago de tus facturas y no quedar sin dinero? 2026"
+title: "Cómo evitar perder la fecha de pago de tus facturas y no quedar sin dinero? 2027"
 description: "Descubre cómo los alertas inteligentes y los recordatorios por voz de FinMoovi evitan que se te olvide una factura. Solución en 5 min."
 tickerHeadline: "¡Adiós a las facturas olvidadas!"
 image: "/images/posts/como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto-202.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-evitar-perder-o-prazo-das-contas-e-acabar-no-aperto"
 scope: "universal"
 seo:
-  metaTitle: "Cómo evitar perder la fecha de pago de tus facturas y no quedar sin dinero? 2026"
+  metaTitle: "Cómo evitar perder la fecha de pago de tus facturas y no quedar sin dinero? 2027"
   metaDescription: "Descubre cómo los alertas inteligentes y los recordatorios por voz de FinMoovi evitan que se te olvide una factura. Solución en 5 min."
   keywords: ["alertas de pago","recordatorio de facturas","FinMoovi","notificaciones push","Smart Capture","gestión de gastos","control financiero","alertas","cuentas por pagar","recordatorio","financiero","finmoovi","finanzas personales"]
 ---

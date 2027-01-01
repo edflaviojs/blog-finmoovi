@@ -1,5 +1,5 @@
 ---
-title: "Por que você ainda esquece a data de vencimento das contas e paga atrasado em 2026?"
+title: "Por que você ainda esquece a data de vencimento das contas e paga atrasado em 2027?"
 description: "Descubra como eliminar atrasos de pagamento com alertas inteligentes do FinMoovi. Solução prática em poucos minutos."
 tickerHeadline: "O truque que impede atrasos"
 image: "/images/posts/por-que-voce-ainda-esquece-a-data-de-vencimento-das-contas-e.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "por-que-voce-ainda-esquece-a-data-de-vencimento-das-contas-e"
 scope: "universal"
 seo:
-  metaTitle: "Por que você ainda esquece a data de vencimento das contas e paga atrasado em 2026?"
+  metaTitle: "Por que você ainda esquece a data de vencimento das contas e paga atrasado em 2027?"
   metaDescription: "Descubra como eliminar atrasos de pagamento com alertas inteligentes do FinMoovi. Solução prática em poucos minutos."
   keywords: ["esquecer vencimento","alertas inteligentes","FinMoovi","pagamento pontual","controle de contas","lembrete por voz","captura OCR","alertas","contas a pagar","vencimento","organização","finmoovi","finanças pessoais"]
 ---

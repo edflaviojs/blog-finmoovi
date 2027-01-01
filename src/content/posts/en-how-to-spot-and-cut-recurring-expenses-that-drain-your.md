@@ -1,5 +1,5 @@
 ---
-title: "How to Spot and Cut Recurring Expenses That Drain Your Budget in 2026"
+title: "How to Spot and Cut Recurring Expenses That Drain Your Budget in 2027"
 description: "Learn to map automatic bills, avoid surprises, and use FinMoovi to regain financial control in minutes."
 tickerHeadline: "The expense that sucks your paycheck"
 image: "/images/posts/como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu"
 scope: "universal"
 seo:
-  metaTitle: "How to Spot and Cut Recurring Expenses That Drain Your Budget in 2026"
+  metaTitle: "How to Spot and Cut Recurring Expenses That Drain Your Budget in 2027"
   metaDescription: "Learn to map automatic bills, avoid surprises, and use FinMoovi to regain financial control in minutes."
   keywords: ["recurring expenses","automatic bills","account control","FinMoovi","personal budget","household savings","financial alerts","recurring spend"]
 ---

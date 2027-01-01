@@ -1,5 +1,5 @@
 ---
-title: "Cobranças recorrentes: como domar o gasto invisível em 2026"
+title: "Cobranças recorrentes: como domar o gasto invisível em 2027"
 description: "Descubra o que são cobranças recorrentes, como elas drenam seu orçamento e aprenda a usar o FinMoovi para identificar e cortar esses gastos sem esforço."
 tickerHeadline: "O gasto que você nem percebe"
 image: "/images/posts/cobrancas-recorrentes-como-domar-o-gasto-invisivel-em-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "cobrancas-recorrentes-como-domar-o-gasto-invisivel-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cobranças recorrentes: como domar o gasto invisível em 2026"
+  metaTitle: "Cobranças recorrentes: como domar o gasto invisível em 2027"
   metaDescription: "Descubra o que são cobranças recorrentes, como elas drenam seu orçamento e aprenda a usar o FinMoovi para identificar e cortar esses gastos sem esforço."
   keywords: ["recurring fee definition","finanças pessoais","economia","dinheiro"]
 ---

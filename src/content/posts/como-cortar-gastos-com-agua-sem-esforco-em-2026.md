@@ -1,5 +1,5 @@
 ---
-title: "Como cortar gastos com água sem esforço em 2026"
+title: "Como cortar gastos com água sem esforço em 2027"
 description: "Descubra estratégias práticas para reduzir a conta de água, evitar desperdícios e usar a tecnologia a seu favor. Dicas simples que cabem no bolso e trazem tranquilidade financeira."
 tickerHeadline: "A conta de água que incomoda"
 image: "/images/posts/como-cortar-gastos-com-agua-sem-esforco-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-cortar-gastos-com-agua-sem-esforco-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como cortar gastos com água sem esforço em 2026"
+  metaTitle: "Como cortar gastos com água sem esforço em 2027"
   metaDescription: "Descubra estratégias práticas para reduzir a conta de água, evitar desperdícios e usar a tecnologia a seu favor. Dicas simples que cabem no bolso e trazem tranquilidade financeira."
   keywords: ["economia de água","redução de conta","consumo consciente","finanças domésticas","app financeiro","de economizar água"]
 ---

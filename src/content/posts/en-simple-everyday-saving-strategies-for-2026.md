@@ -1,5 +1,5 @@
 ---
-title: "Simple Everyday Saving Strategies for 2026"
+title: "Simple Everyday Saving Strategies for 2027"
 description: "Turn daily habits into big savings with practical tips and the FinMoovi app that tracks every cent."
 tickerHeadline: "A tip that multiplies your savings"
 image: "/images/posts/estrategias-simples-para-economizar-no-dia-a-dia-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "estrategias-simples-para-economizar-no-dia-a-dia-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Simple Everyday Saving Strategies for 2026"
+  metaTitle: "Simple Everyday Saving Strategies for 2027"
   metaDescription: "Turn daily habits into big savings with practical tips and the FinMoovi app that tracks every cent."
   keywords: ["how to save money tips","personal finance","budgeting","money"]
 ---

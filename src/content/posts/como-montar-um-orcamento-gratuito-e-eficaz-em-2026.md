@@ -1,5 +1,5 @@
 ---
-title: "Como montar um orçamento gratuito e eficaz em 2026"
+title: "Como montar um orçamento gratuito e eficaz em 2027"
 description: "Aprenda a criar um orçamento sem custos usando ferramentas digitais e a captura inteligente do FinMoovi. Passo a passo prático para organizar seu dinheiro."
 tickerHeadline: "O truque que simplifica seu dinheiro"
 image: "/images/posts/como-montar-um-orcamento-gratuito-e-eficaz-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-montar-um-orcamento-gratuito-e-eficaz-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como montar um orçamento gratuito e eficaz em 2026"
+  metaTitle: "Como montar um orçamento gratuito e eficaz em 2027"
   metaDescription: "Aprenda a criar um orçamento sem custos usando ferramentas digitais e a captura inteligente do FinMoovi. Passo a passo prático para organizar seu dinheiro."
   keywords: ["orçamento gratis","finanças pessoais","economia","dinheiro"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Use a Compound Interest Calculator in 2026 to Boost Your Savings"
+title: "How to Use a Compound Interest Calculator in 2027 to Boost Your Savings"
 description: "Discover in plain language how a compound interest calculator can transform your financial planning with a practical step‑by‑step guide using FinMoovi."
 tickerHeadline: "The formula that makes your money work"
 image: "/images/posts/como-usar-a-calculadora-de-juros-compostos-em-2026-e-acelera.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-calculadora-de-juros-compostos-em-2026-e"
 scope: "universal"
 seo:
-  metaTitle: "How to Use a Compound Interest Calculator in 2026 to Boost Your Savings"
+  metaTitle: "How to Use a Compound Interest Calculator in 2027 to Boost Your Savings"
   metaDescription: "Discover in plain language how a compound interest calculator can transform your financial planning with a practical step‑by‑step guide using FinMoovi."
   keywords: ["compound interest calculator","personal finance","economics","money"]
 ---

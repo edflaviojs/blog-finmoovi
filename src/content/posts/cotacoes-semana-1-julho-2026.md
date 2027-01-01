@@ -14,7 +14,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-1-julho-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 1 julho 2026: Dólar R$ 5.18"
+  metaTitle: "Cotações Semana 1 julho 2027: Dólar R$ 5.18"
   metaDescription: "Resumo semanal: dólar a R$ 5.18, euro a R$ 5.92. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

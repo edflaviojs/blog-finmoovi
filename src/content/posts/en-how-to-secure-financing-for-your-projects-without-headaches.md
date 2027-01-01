@@ -1,5 +1,5 @@
 ---
-title: How to Secure Financing for Your Projects Without Headaches in 2026
+title: How to Secure Financing for Your Projects Without Headaches in 2027
 description: >-
   Discover simple steps to organize your money and get financing easily with
   FinMoovi.
@@ -25,7 +25,7 @@ featured: false
 translationKey: como-garantir-financiamento-para-seus-projetos-sem-dor-de
 scope: universal
 seo:
-  metaTitle: How to Secure Financing for Your Projects Without Headaches in 2026
+  metaTitle: How to Secure Financing for Your Projects Without Headaches in 2027
   metaDescription: >-
     Discover simple steps to organize your money and get financing easily with
     FinMoovi.

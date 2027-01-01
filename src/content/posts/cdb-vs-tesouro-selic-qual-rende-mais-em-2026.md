@@ -1,6 +1,6 @@
 ---
-title: "CDB vs Tesouro Selic: Qual Rende Mais em 2026"
-description: "Descubra qual opção de investimento é mais rentável entre CDB e Tesouro Selic em 2026, considerando riscos e benefícios."
+title: "CDB vs Tesouro Selic: Qual Rende Mais em 2027"
+description: "Descubra qual opção de investimento é mais rentável entre CDB e Tesouro Selic em 2027, considerando riscos e benefícios."
 image: "/images/posts/cdb-vs-tesouro-selic-qual-rende-mais-em-2026.webp"
 imageAlt: "Ilustração com formas geométricas em tons de azul e amarelo."
 category: "investimentos"
@@ -14,8 +14,8 @@ featured: false
 translationKey: "cdb-vs-tesouro-selic-qual-rende-mais-em-2026"
 scope: "br-only"
 seo:
-  metaTitle: "CDB vs Tesouro Selic: Qual Rende Mais em 2026"
-  metaDescription: "Descubra qual opção de investimento é mais rentável entre CDB e Tesouro Selic em 2026, considerando riscos e benefícios."
+  metaTitle: "CDB vs Tesouro Selic: Qual Rende Mais em 2027"
+  metaDescription: "Descubra qual opção de investimento é mais rentável entre CDB e Tesouro Selic em 2027, considerando riscos e benefícios."
   keywords: ["CDB","Tesouro Selic","investimentos","renda fixa","riscos","benefícios","cdb vs tesouro selic","qual rende mais","renda fixa comparação"]
 ---
 

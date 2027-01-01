@@ -1,5 +1,5 @@
 ---
-title: "FinMoovi Cost of Living Index — September/2026"
+title: "FinMoovi Cost of Living Index — September/2027"
 description: "CPI for September/2026 by expense group: overall index at 0.82% monthly and 4.58% yearly. Exchange rates and budget protection tips."
 image: "/images/posts/indice-finmoovi-custo-de-vida-setembro-2026.webp"
 imageAlt: "Smiling couple in blue shirts viewing a white smartphone together."
@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "indice-finmoovi-custo-de-vida-setembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "FinMoovi Cost of Living Index — September/2026"
+  metaTitle: "FinMoovi Cost of Living Index — September/2027"
   metaDescription: "IPCA for September/2026 by expense group: overall index at 0.82% in the month and 4.58% over 12 months. Month-close exchange rates and tips to protect your budget."
   keywords: ["ipca september 2026","cost of living index brazil","inflation by expense group","dollar closing rate"]
 ---

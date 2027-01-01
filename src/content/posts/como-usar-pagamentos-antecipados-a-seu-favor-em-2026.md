@@ -1,5 +1,5 @@
 ---
-title: "Como usar pagamentos antecipados a seu favor em 2026"
+title: "Como usar pagamentos antecipados a seu favor em 2027"
 description: "Descubra como pagamentos antecipados podem melhorar seu orçamento, reduzir juros e trazer tranquilidade financeira usando o FinMoovi."
 tickerHeadline: "O truque que corta despesas antes de apa"
 image: "/images/posts/como-usar-pagamentos-antecipados-a-seu-favor-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-usar-pagamentos-antecipados-a-seu-favor-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como usar pagamentos antecipados a seu favor em 2026"
+  metaTitle: "Como usar pagamentos antecipados a seu favor em 2027"
   metaDescription: "Descubra como pagamentos antecipados podem melhorar seu orçamento, reduzir juros e trazer tranquilidade financeira usando o FinMoovi."
   keywords: ["pagos anticipados","finanças pessoais","economia","dinheiro"]
 ---

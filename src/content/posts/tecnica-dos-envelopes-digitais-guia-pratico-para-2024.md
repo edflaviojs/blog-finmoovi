@@ -1,5 +1,5 @@
 ---
-title: 'Técnica dos Envelopes Digitais: Guia Prático para 2026'
+title: 'Técnica dos Envelopes Digitais: Guia Prático para 2027'
 description: >-
   Aprenda a usar a técnica dos envelopes digitais para controlar gastos, montar
   orçamento e economizar, mesmo com salário de R$2.000 a R$8.000. Passo a passo
@@ -24,7 +24,7 @@ readingTime: 4
 featured: false
 translationKey: tecnica-dos-envelopes-digitais-guia-pratico-para-2024
 seo:
-  metaTitle: 'Técnica dos Envelopes Digitais: Guia Prático para 2026'
+  metaTitle: 'Técnica dos Envelopes Digitais: Guia Prático para 2027'
   metaDescription: >-
     Aprenda a usar a técnica dos envelopes digitais para controlar gastos,
     montar orçamento e economizar, mesmo com salário de R$2.000 a R$8.000. Passo

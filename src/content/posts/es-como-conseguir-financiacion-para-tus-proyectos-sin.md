@@ -1,5 +1,5 @@
 ---
-title: Cómo conseguir financiación para tus proyectos sin complicaciones en 2026
+title: Cómo conseguir financiación para tus proyectos sin complicaciones en 2027
 description: >-
   Descubre paso a paso cómo organizar tu dinero y obtener financiación de forma
   práctica con FinMoovi.
@@ -25,7 +25,7 @@ featured: false
 translationKey: como-garantir-financiamento-para-seus-projetos-sem-dor-de
 scope: universal
 seo:
-  metaTitle: Cómo conseguir financiación para tus proyectos sin complicaciones en 2026
+  metaTitle: Cómo conseguir financiación para tus proyectos sin complicaciones en 2027
   metaDescription: >-
     Descubre paso a paso cómo organizar tu dinero y obtener financiación de
     forma práctica con FinMoovi.

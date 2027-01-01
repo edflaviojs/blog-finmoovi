@@ -1,5 +1,5 @@
 ---
-title: "Cómo identificar y eliminar los gastos recurrentes que agotan tu presupuesto en 2026"
+title: "Cómo identificar y eliminar los gastos recurrentes que agotan tu presupuesto en 2027"
 description: "Aprende a mapear gastos automáticos, evitar sorpresas y usar FinMoovi para controlar tus finanzas en minutos."
 tickerHeadline: "El gasto que chupa tu salario"
 image: "/images/posts/como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-identificar-e-cortar-gastos-recorrentes-que-drenam-seu"
 scope: "universal"
 seo:
-  metaTitle: "Cómo identificar y eliminar los gastos recurrentes que agotan tu presupuesto en 2026"
+  metaTitle: "Cómo identificar y eliminar los gastos recurrentes que agotan tu presupuesto en 2027"
   metaDescription: "Aprende a mapear gastos automáticos, evitar sorpresas y usar FinMoovi para controlar tus finanzas en minutos."
   keywords: ["gastos recurrentes","gastos automáticos","control de cuentas","FinMoovi","presupuesto personal","economía doméstica","alertas financieras","gasto recurrente"]
 ---

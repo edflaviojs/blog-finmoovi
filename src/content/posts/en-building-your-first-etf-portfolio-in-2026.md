@@ -1,5 +1,5 @@
 ---
-title: "Building Your First ETF Portfolio in 2026"
+title: "Building Your First ETF Portfolio in 2027"
 description: "Start investing in ETFs today with a diversified portfolio and low costs."
 tickerHeadline: "Invest in ETFs Now"
 image: "/images/posts/montar-sua-primeira-carteira-de-etfs-em-2026.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Building Your First ETF Portfolio in 2026"
+  metaTitle: "Building Your First ETF Portfolio in 2027"
   metaDescription: "Start investing in ETFs today with a diversified portfolio and low costs."
   keywords: ["ETFs","investing","portfolio","diversification","low cost","finance"]
 ---

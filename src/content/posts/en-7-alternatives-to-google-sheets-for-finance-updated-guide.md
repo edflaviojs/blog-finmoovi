@@ -1,5 +1,5 @@
 ---
-title: "7 Alternatives to Google Sheets for Finance – Updated Guide 2026"
+title: "7 Alternatives to Google Sheets for Finance – Updated Guide 2027"
 description: "Discover 5 real apps (including FinMoovi) that replace Google Sheets. Comparison, pros, cons, and profile‑based recommendation."
 tickerHeadline: "The spreadsheet that no longer works"
 image: "/images/posts/7-alternativas-a-planilha-google-para-financas-guia-atualiza.webp"
@@ -13,7 +13,7 @@ readingTime: 7
 featured: false
 translationKey: "7-alternativas-a-planilha-google-para-financas-guia"
 seo:
-  metaTitle: "7 Alternatives to Google Sheets for Finance – Updated Guide 2026"
+  metaTitle: "7 Alternatives to Google Sheets for Finance – Updated Guide 2027"
   metaDescription: "Discover 5 real apps (including FinMoovi) that replace Google Sheets. Comparison, pros, cons, and profile‑based recommendation."
   keywords: ["alternatives google sheets","finance apps 2026","FinMoovi review","expense tracking","offline finance app","google sheets alternative","expense tracking without sheets","finance app vs spreadsheet"]
 ---

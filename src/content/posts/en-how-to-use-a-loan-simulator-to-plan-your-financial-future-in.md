@@ -1,5 +1,5 @@
 ---
-title: "How to Use a Loan Simulator to Plan Your Financial Future in 2026"
+title: "How to Use a Loan Simulator to Plan Your Financial Future in 2027"
 description: "Learn in plain language how a SAC/PRICE loan simulator can help you organize finances and avoid payment surprises."
 tickerHeadline: "The spreadsheet that speaks your languag"
 image: "/images/posts/como-usar-um-simulador-de-emprestimo-para-planejar-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-um-simulador-de-emprestimo-para-planejar-seu"
 scope: "universal"
 seo:
-  metaTitle: "How to Use a Loan Simulator to Plan Your Financial Future in 2026"
+  metaTitle: "How to Use a Loan Simulator to Plan Your Financial Future in 2027"
   metaDescription: "Learn in plain language how a SAC/PRICE loan simulator can help you organize finances and avoid payment surprises."
   keywords: ["loan simulator","personal finance","budgeting","SAC","PRICE","amortization"]
 ---

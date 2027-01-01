@@ -1,5 +1,5 @@
 ---
-title: "Best Time to Shower to Save Energy: Simple Tips for 2026"
+title: "Best Time to Shower to Save Energy: Simple Tips for 2027"
 description: "Learn the optimal shower schedule and three easy adjustments that cut your water‑heating bill this year—save money and reduce your carbon footprint."
 tickerHeadline: "The trick that slashes your electricity "
 image: "/images/posts/horario-ideal-para-banho-e-economia-de-energia-em-2026.webp"
@@ -15,7 +15,7 @@ featured: false
 translationKey: "horario-ideal-para-banho-e-economia-de-energia-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Best Time to Shower to Save Energy: Simple Tips for 2026"
+  metaTitle: "Best Time to Shower to Save Energy: Simple Tips for 2027"
   metaDescription: "Learn the optimal shower schedule and three easy adjustments that cut your water‑heating bill this year—save money and reduce your carbon footprint."
   keywords: ["best time to shower to save energy","personal finance","savings","money"]
 ---

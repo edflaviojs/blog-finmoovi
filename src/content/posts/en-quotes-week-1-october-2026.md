@@ -13,7 +13,7 @@ locale: "en"
 translationKey: "cotacoes-semana-1-outubro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Quotes Week 1 october 2026: Dollar R$ 5.22"
+  metaTitle: "Quotes Week 1 october 2027: Dollar R$ 5.22"
   metaDescription: "Weekly summary: dollar at R$ 5.22, euro at R$ 5.88. Analysis and tips for investors."
   keywords: ["dollar quote today", "euro quote", "financial market summary", "selic"]
 ---

@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "cotacoes-semana-1-outubro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotizaciones Semana 1 octubre 2026: Dólar R$ 5.22"
+  metaTitle: "Cotizaciones Semana 1 octubre 2027: Dólar R$ 5.22"
   metaDescription: "Resumen semanal: dólar a R$ 5.22, euro a R$ 5.88. Análisis y consejos para inversores."
   keywords: ["cotización dólar hoy", "cotización euro", "resumen mercado financiero", "selic"]
 ---

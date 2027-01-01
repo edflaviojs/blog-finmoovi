@@ -1,5 +1,5 @@
 ---
-title: "How to Use the PRICE Formula to Split Purchases Without Surprises in 2026"
+title: "How to Use the PRICE Formula to Split Purchases Without Surprises in 2027"
 description: "Learn step‑by‑step how to calculate monthly installments with the PRICE formula and avoid debt, using FinMoovi’s calculator in minutes."
 tickerHeadline: "The formula that protects your wallet"
 image: "/images/posts/como-usar-a-formula-price-para-parcelar-compras-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-formula-price-para-parcelar-compras-sem"
 scope: "universal"
 seo:
-  metaTitle: "How to Use the PRICE Formula to Split Purchases Without Surprises in 2026"
+  metaTitle: "How to Use the PRICE Formula to Split Purchases Without Surprises in 2027"
   metaDescription: "Learn step‑by‑step how to calculate monthly installments with the PRICE formula and avoid debt, using FinMoovi’s calculator in minutes."
   keywords: ["PRICE calculator","installment planning","PRICE formula","control installments","FinMoovi","personal finance","installment calculator"]
 ---

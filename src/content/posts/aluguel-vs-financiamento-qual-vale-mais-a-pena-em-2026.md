@@ -1,5 +1,5 @@
 ---
-title: "Aluguel vs Financiamento: qual vale mais a pena em 2026?"
+title: "Aluguel vs Financiamento: qual vale mais a pena em 2027?"
 description: "Descubra prós e contras de alugar ou financiar sua casa, com dicas práticas e a ajuda do app FinMoovi."
 tickerHeadline: "Aluguel ou financiamento: a escolha cert"
 image: "/images/posts/aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "aluguel-vs-financiamento-qual-vale-mais-a-pena-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Aluguel vs Financiamento: qual vale mais a pena em 2026?"
+  metaTitle: "Aluguel vs Financiamento: qual vale mais a pena em 2027?"
   metaDescription: "Descubra prós e contras de alugar ou financiar sua casa, com dicas práticas e a ajuda do app FinMoovi."
   keywords: ["aluguel","financiamento","moradia","FinMoovi","fluxo de caixa","decisão financeira","comparativo","alugar ou financiar"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Descubre una app sencilla para organizar tus finanzas en 2026"
+title: "Descubre una app sencilla para organizar tus finanzas en 2027"
 description: "Una alternativa práctica al típico gestor de gastos: controla, recibe reportes automáticos y funciona sin conexión."
 tickerHeadline: "La solución que faltaba en tu bolsillo"
 image: "/images/posts/descubra-um-app-simples-para-organizar-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "descubra-um-app-simples-para-organizar-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Descubre una app sencilla para organizar tus finanzas en 2026"
+  metaTitle: "Descubre una app sencilla para organizar tus finanzas en 2027"
   metaDescription: "Una alternativa práctica al típico gestor de gastos: controla, recibe reportes automáticos y funciona sin conexión."
   keywords: ["alternativa a apps de finanzas","app financiera","control de gastos","planificación mensual","finanzas personales","app de control de gastos"]
 ---

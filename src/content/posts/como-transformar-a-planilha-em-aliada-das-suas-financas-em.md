@@ -1,5 +1,5 @@
 ---
-title: "Como transformar a planilha em aliada das suas finanças em 2026"
+title: "Como transformar a planilha em aliada das suas finanças em 2027"
 description: "Descubra como usar Excel para controlar despesas mensais de forma simples, visual e sem dor de cabeça, e veja como a captura inteligente do FinMoovi pode acelerar o processo."
 tickerHeadline: "A planilha que realmente funciona"
 image: "/images/posts/como-transformar-a-planilha-em-aliada-das-suas-financas-em.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-transformar-a-planilha-em-aliada-das-suas-financas-em"
 scope: "universal"
 seo:
-  metaTitle: "Como transformar a planilha em aliada das suas finanças em 2026"
+  metaTitle: "Como transformar a planilha em aliada das suas finanças em 2027"
   metaDescription: "Descubra como usar Excel para controlar despesas mensais de forma simples, visual e sem dor de cabeça, e veja como a captura inteligente do FinMoovi pode acelerar o processo."
   keywords: ["excel para despesas mensais","finanças pessoais","economia","dinheiro"]
 ---

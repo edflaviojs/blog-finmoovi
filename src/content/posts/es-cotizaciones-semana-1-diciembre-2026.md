@@ -13,7 +13,7 @@ locale: "es"
 translationKey: "cotacoes-semana-1-dezembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotizaciones Semana 1 diciembre 2026: Dólar R$ 5.70"
+  metaTitle: "Cotizaciones Semana 1 diciembre 2027: Dólar R$ 5.70"
   metaDescription: "Resumen semanal: dólar a R$ 5.70, euro a R$ 6.17. Análisis y consejos para inversores."
   keywords: ["cotización dólar hoy", "cotización euro", "resumen mercado financiero", "selic"]
 ---

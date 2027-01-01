@@ -1,5 +1,5 @@
 ---
-title: "How freelancers can organize their finances in 2026"
+title: "How freelancers can organize their finances in 2027"
 description: "Learn a simple method for freelancers to track income, expenses and goals with an app that takes just minutes each day."
 tickerHeadline: "The trick that saves your cash"
 image: "/images/posts/como-freelancers-podem-organizar-as-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-freelancers-podem-organizar-as-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How freelancers can organize their finances in 2026"
+  metaTitle: "How freelancers can organize their finances in 2027"
   metaDescription: "Learn a simple method for freelancers to track income, expenses and goals with an app that takes just minutes each day."
   keywords: ["freelancer","personal finance","expense tracking","financial organization","finance app","monthly goals","smart capture","how freelancers organize finances"]
 ---

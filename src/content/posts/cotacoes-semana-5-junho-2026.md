@@ -21,7 +21,7 @@ locale: pt
 translationKey: cotacoes-semana-5-junho-2026
 scope: br-only
 seo:
-  metaTitle: 'Cotações Semana 5 junho 2026: Dólar R$ 5.17'
+  metaTitle: 'Cotações Semana 5 junho 2027: Dólar R$ 5.17'
   metaDescription: >-
     Resumo semanal: dólar a R$ 5.17, euro a R$ 5.89. Análise e dicas para
     investidores.

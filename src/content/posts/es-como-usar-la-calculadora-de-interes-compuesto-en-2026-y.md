@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar la calculadora de interés compuesto en 2026 y acelerar tu ahorro"
+title: "Cómo usar la calculadora de interés compuesto en 2027 y acelerar tu ahorro"
 description: "Descubre, en lenguaje simple, cómo la calculadora de interés compuesto puede transformar tu planificación financiera y ve un paso a paso práctico con FinMoovi."
 tickerHeadline: "La fórmula que hace trabajar tu dinero"
 image: "/images/posts/como-usar-a-calculadora-de-juros-compostos-em-2026-e-acelera.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-a-calculadora-de-juros-compostos-em-2026-e"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar la calculadora de interés compuesto en 2026 y acelerar tu ahorro"
+  metaTitle: "Cómo usar la calculadora de interés compuesto en 2027 y acelerar tu ahorro"
   metaDescription: "Descubre, en lenguaje simple, cómo la calculadora de interés compuesto puede transformar tu planificación financiera y ve un paso a paso práctico con FinMoovi."
   keywords: ["calculadora interés compuesto","finanzas personales","ahorro","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo usar debentures para dar más tranquilidad a tu bolsillo en 2026"
+title: "Cómo usar debentures para dar más tranquilidad a tu bolsillo en 2027"
 description: "Descubre, en lenguaje sencillo, cómo las debentures pueden reforzar tu planificación financiera y prueba FinMoovi."
 tickerHeadline: "La inversión que puede cambiar tu día"
 image: "/images/posts/como-usar-debentures-para-dar-mais-tranquilidade-ao-seu.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-usar-debentures-para-dar-mais-tranquilidade-ao-seu"
 scope: "universal"
 seo:
-  metaTitle: "Cómo usar debentures para dar más tranquilidad a tu bolsillo en 2026"
+  metaTitle: "Cómo usar debentures para dar más tranquilidad a tu bolsillo en 2027"
   metaDescription: "Descubre, en lenguaje sencillo, cómo las debentures pueden reforzar tu planificación financiera y prueba FinMoovi."
   keywords: ["debentures","finanzas personales","economía","dinero","inversión","planificación financiera"]
 ---

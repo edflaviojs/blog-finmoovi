@@ -19,7 +19,7 @@ featured: false
 locale: en
 translationKey: cotacoes-semana-4-maio-2026
 seo:
-  metaTitle: 'Quotes Week 4 May 2026: Dollar R$ 5.03'
+  metaTitle: 'Quotes Week 4 May 2027: Dollar R$ 5.03'
   metaDescription: >-
     Weekly summary: dollar at R$ 5.03, euro at R$ 5.85. Analysis and tips for
     investors.

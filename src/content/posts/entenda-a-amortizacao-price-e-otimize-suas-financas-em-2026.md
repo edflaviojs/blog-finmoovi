@@ -1,5 +1,5 @@
 ---
-title: "Entenda a amortização PRICE e otimize suas finanças em 2026"
+title: "Entenda a amortização PRICE e otimize suas finanças em 2027"
 description: "Descubra como a amortização PRICE pode transformar o pagamento de empréstimos, com dicas práticas e como usar o FinMoovi para controlar tudo em poucos minutos."
 tickerHeadline: "O truque que reduz sua dívida"
 image: "/images/posts/entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "entenda-a-amortizacao-price-e-otimize-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Entenda a amortização PRICE e otimize suas finanças em 2026"
+  metaTitle: "Entenda a amortização PRICE e otimize suas finanças em 2027"
   metaDescription: "Descubra como a amortização PRICE pode transformar o pagamento de empréstimos, com dicas práticas e como usar o FinMoovi para controlar tudo em poucos minutos."
   keywords: ["amortização price","finanças pessoais","economia","dinheiro"]
 ---

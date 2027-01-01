@@ -1,5 +1,5 @@
 ---
-title: "Gestão inteligente da água em casa: dicas práticas para 2026"
+title: "Gestão inteligente da água em casa: dicas práticas para 2027"
 description: "Descubra como cortar o desperdício de água em casa com ações simples, usando o app FinMoovi para monitorar gastos e transformar sua conta em economia real."
 tickerHeadline: "A água que sai do seu bolso"
 image: "/images/posts/gestao-inteligente-da-agua-em-casa-dicas-praticas-para-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "gestao-inteligente-da-agua-em-casa-dicas-praticas-para-2026"
 scope: "universal"
 seo:
-  metaTitle: "Gestão inteligente da água em casa: dicas práticas para 2026"
+  metaTitle: "Gestão inteligente da água em casa: dicas práticas para 2027"
   metaDescription: "Descubra como cortar o desperdício de água em casa com ações simples, usando o app FinMoovi para monitorar gastos e transformar sua conta em economia real."
   keywords: ["de como economizar água","finanças pessoais","economia","dinheiro"]
 ---

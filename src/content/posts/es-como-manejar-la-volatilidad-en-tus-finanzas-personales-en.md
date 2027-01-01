@@ -1,5 +1,5 @@
 ---
-title: "Cómo manejar la volatilidad en tus finanzas personales en 2026"
+title: "Cómo manejar la volatilidad en tus finanzas personales en 2027"
 description: "Descubre en lenguaje sencillo cómo la volatilidad afecta tu bolsillo y aprende acciones prácticas con FinMoovi para tomar el control."
 tickerHeadline: "Cuando el dinero tiembla"
 image: "/images/posts/como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-lidar-com-a-volatilidade-nas-financas-pessoais-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Cómo manejar la volatilidad en tus finanzas personales en 2026"
+  metaTitle: "Cómo manejar la volatilidad en tus finanzas personales en 2027"
   metaDescription: "Descubre en lenguaje sencillo cómo la volatilidad afecta tu bolsillo y aprende acciones prácticas con FinMoovi para tomar el control."
   keywords: ["volatilidad","finanzas personales","economía","dinero"]
 ---

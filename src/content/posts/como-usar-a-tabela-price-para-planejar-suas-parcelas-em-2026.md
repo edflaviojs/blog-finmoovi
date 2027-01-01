@@ -1,5 +1,5 @@
 ---
-title: "Como usar a tabela Price para planejar suas parcelas em 2026"
+title: "Como usar a tabela Price para planejar suas parcelas em 2027"
 description: "Descubra, em linguagem simples, como a tabela Price funciona e como o FinMoovi ajuda a simular parcelas sem complicação."
 tickerHeadline: "A fórmula que simplifica suas prestações"
 image: "/images/posts/como-usar-a-tabela-price-para-planejar-suas-parcelas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "como-usar-a-tabela-price-para-planejar-suas-parcelas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Como usar a tabela Price para planejar suas parcelas em 2026"
+  metaTitle: "Como usar a tabela Price para planejar suas parcelas em 2027"
   metaDescription: "Descubra, em linguagem simples, como a tabela Price funciona e como o FinMoovi ajuda a simular parcelas sem complicação."
   keywords: ["calculadora tabela price","finanças pessoais","economia","dinheiro"]
 ---

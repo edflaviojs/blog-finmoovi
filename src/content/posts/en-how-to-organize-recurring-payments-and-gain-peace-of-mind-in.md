@@ -1,5 +1,5 @@
 ---
-title: "How to Organize Recurring Payments and Gain Peace of Mind in 2026"
+title: "How to Organize Recurring Payments and Gain Peace of Mind in 2027"
 description: "Discover in under 5 minutes how to manage subscriptions and automatic expenses with FinMoovi and avoid end‑of‑month surprises."
 tickerHeadline: "The detail that drains your budget"
 image: "/images/posts/como-organizar-pagamentos-recorrentes-e-ganhar-tranquilidade.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-organizar-pagamentos-recorrentes-e-ganhar-tranquilidade"
 scope: "universal"
 seo:
-  metaTitle: "How to Organize Recurring Payments and Gain Peace of Mind in 2026"
+  metaTitle: "How to Organize Recurring Payments and Gain Peace of Mind in 2027"
   metaDescription: "Discover in under 5 minutes how to manage subscriptions and automatic expenses with FinMoovi and avoid end‑of‑month surprises."
   keywords: ["recurring payments","financial planning","personal finance","economy","money"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Como evitar que a conta pendente atrapalhe seu orçamento em 2026"
+title: "Como evitar que a conta pendente atrapalhe seu orçamento em 2027"
 description: "Descubra, em linguagem simples, como identificar e controlar o saldo pendente que suga seu dinheiro e use o FinMoovi para transformar dívidas em tranquilidade."
 tickerHeadline: "O saldo que suga seu salário"
 image: "/images/posts/como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em"
 scope: "universal"
 seo:
-  metaTitle: "Como evitar que a conta pendente atrapalhe seu orçamento em 2026"
+  metaTitle: "Como evitar que a conta pendente atrapalhe seu orçamento em 2027"
   metaDescription: "Descubra, em linguagem simples, como identificar e controlar o saldo pendente que suga seu dinheiro e use o FinMoovi para transformar dívidas em tranquilidade."
   keywords: ["outstanding balance","finanças pessoais","economia","dinheiro"]
 ---

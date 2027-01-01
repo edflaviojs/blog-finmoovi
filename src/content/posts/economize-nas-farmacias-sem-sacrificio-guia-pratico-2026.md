@@ -1,5 +1,5 @@
 ---
-title: "Economize nas Farmácias sem Sacrifício: Guia Prático 2026"
+title: "Economize nas Farmácias sem Sacrifício: Guia Prático 2027"
 description: "Descubra estratégias simples para gastar menos em farmácias, manter a saúde em dia e usar o FinMoovi para controlar tudo em poucos minutos."
 tickerHeadline: "A tática que corta o gasto na farmácia"
 image: "/images/posts/economize-nas-farmacias-sem-sacrificio-guia-pratico-2026.webp"
@@ -15,7 +15,7 @@ featured: true
 translationKey: "economize-nas-farmacias-sem-sacrificio-guia-pratico-2026"
 scope: "universal"
 seo:
-  metaTitle: "Economize nas Farmácias sem Sacrifício: Guia Prático 2026"
+  metaTitle: "Economize nas Farmácias sem Sacrifício: Guia Prático 2027"
   metaDescription: "Descubra estratégias simples para gastar menos em farmácias, manter a saúde em dia e usar o FinMoovi para controlar tudo em poucos minutos."
   keywords: ["farmácias economizar","finanças pessoais","economia","dinheiro"]
 ---

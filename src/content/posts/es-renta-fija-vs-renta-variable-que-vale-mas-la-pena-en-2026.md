@@ -1,6 +1,6 @@
 ---
-title: "Renta fija vs renta variable: ¿qué vale más la pena en 2026?"
-description: "Descubre las diferencias entre renta fija y variable, pros, contras y cómo elegir la mejor opción para tu perfil financiero en 2026."
+title: "Renta fija vs renta variable: ¿qué vale más la pena en 2027?"
+description: "Descubre las diferencias entre renta fija y variable, pros, contras y cómo elegir la mejor opción para tu perfil financiero en 2027."
 tickerHeadline: "¿Qué inversión rinde más?"
 image: "/images/posts/renda-fixa-vs-renda-variavel-qual-vale-mais-a-pena-em-2026.webp"
 imageAlt: "Un cuaderno marrón, calculadoras y monedas sobre una superficie de mármol blanco."
@@ -13,8 +13,8 @@ readingTime: 8
 featured: false
 translationKey: "renda-fixa-vs-renda-variavel-qual-vale-mais-a-pena-em-2026"
 seo:
-  metaTitle: "Renta fija vs renta variable: ¿qué vale más la pena en 2026?"
-  metaDescription: "Descubre las diferencias entre renta fija y variable, pros, contras y cómo elegir la mejor opción para tu perfil financiero en 2026."
+  metaTitle: "Renta fija vs renta variable: ¿qué vale más la pena en 2027?"
+  metaDescription: "Descubre las diferencias entre renta fija y variable, pros, contras y cómo elegir la mejor opción para tu perfil financiero en 2027."
   keywords: ["renta fija","renta variable","inversión 2026","perfil de inversor","finmoovi","renta fija vs variable"]
 ---
 

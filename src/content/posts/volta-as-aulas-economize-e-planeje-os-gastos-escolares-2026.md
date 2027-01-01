@@ -1,5 +1,5 @@
 ---
-title: "Volta às aulas: economize e planeje os gastos escolares 2026"
+title: "Volta às aulas: economize e planeje os gastos escolares 2027"
 description: "Descubra estratégias práticas para reduzir custos e organizar o orçamento da volta às aulas, usando o FinMoovi para controlar despesas sem complicação."
 tickerHeadline: "O truque que salva o bolso"
 image: "/images/posts/volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026.webp"
@@ -15,7 +15,7 @@ featured: false
 translationKey: "volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026"
 scope: "universal"
 seo:
-  metaTitle: "Volta às aulas: economize e planeje os gastos escolares 2026"
+  metaTitle: "Volta às aulas: economize e planeje os gastos escolares 2027"
   metaDescription: "Descubra estratégias práticas para reduzir custos e organizar o orçamento da volta às aulas, usando o FinMoovi para controlar despesas sem complicação."
   keywords: ["volta às aulas","material escolar barato","back to school budget"]
 ---

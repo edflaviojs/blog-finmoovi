@@ -1,5 +1,5 @@
 ---
-title: "Cómo evitar que el saldo pendiente arruine tu presupuesto en 2026"
+title: "Cómo evitar que el saldo pendiente arruine tu presupuesto en 2027"
 description: "Descubre en lenguaje sencillo cómo identificar y controlar el saldo pendiente que consume tu dinero y usa FinMoovi para transformar deudas en tranquilidad."
 tickerHeadline: "El saldo que absorbe tu salario"
 image: "/images/posts/como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-evitar-que-a-conta-pendente-atrapalhe-seu-orcamento-em"
 scope: "universal"
 seo:
-  metaTitle: "Cómo evitar que el saldo pendiente arruine tu presupuesto en 2026"
+  metaTitle: "Cómo evitar que el saldo pendiente arruine tu presupuesto en 2027"
   metaDescription: "Descubre en lenguaje sencillo cómo identificar y controlar el saldo pendiente que consume tu dinero y usa FinMoovi para transformar deudas en tranquilidad."
   keywords: ["saldo pendiente","finanzas personales","economía","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: How to Turn a Mess of Bills into a Visual Control System in 2026
+title: How to Turn a Mess of Bills into a Visual Control System in 2027
 description: >-
   Learn a practical method to organize personal finances with visual tools and
   automation—no confusing numbers. Start now and see the difference.
@@ -21,7 +21,7 @@ featured: false
 translationKey: como-transformar-a-bagunca-das-contas-em-controle-visual-em
 scope: universal
 seo:
-  metaTitle: How to Turn a Mess of Bills into a Visual Control System in 2026
+  metaTitle: How to Turn a Mess of Bills into a Visual Control System in 2027
   metaDescription: >-
     Learn a practical method to organize personal finances with visual tools and
     automation—no confusing numbers. Start now and see the difference.

@@ -1,5 +1,5 @@
 ---
-title: "Parcelamento inteligente: controle seu orçamento em 2026"
+title: "Parcelamento inteligente: controle seu orçamento em 2027"
 description: "Descubra como transformar compras parceladas em aliadas do seu orçamento, com dicas práticas e o app FinMoovi para organizar tudo em poucos minutos."
 tickerHeadline: "Parcelamento que não pesa no bolso"
 image: "/images/posts/parcelamento-inteligente-controle-seu-orcamento-em-2026.webp"
@@ -14,7 +14,7 @@ featured: true
 translationKey: "parcelamento-inteligente-controle-seu-orcamento-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Parcelamento inteligente: controle seu orçamento em 2026"
+  metaTitle: "Parcelamento inteligente: controle seu orçamento em 2027"
   metaDescription: "Descubra como transformar compras parceladas em aliadas do seu orçamento, com dicas práticas e o app FinMoovi para organizar tudo em poucos minutos."
   keywords: ["installments","finanças pessoais","economia","dinheiro"]
 ---

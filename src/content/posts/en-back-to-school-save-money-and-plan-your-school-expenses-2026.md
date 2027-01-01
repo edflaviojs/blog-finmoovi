@@ -1,5 +1,5 @@
 ---
-title: "Back to School: Save Money and Plan Your School Expenses 2026"
+title: "Back to School: Save Money and Plan Your School Expenses 2027"
 description: "Practical tips to cut costs and organize your back‑to‑school budget using FinMoovi to track expenses effortlessly."
 tickerHeadline: "The trick that saves your wallet"
 image: "/images/posts/volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "volta-as-aulas-economize-e-planeje-os-gastos-escolares-2026"
 scope: "universal"
 seo:
-  metaTitle: "Back to School: Save Money and Plan Your School Expenses 2026"
+  metaTitle: "Back to School: Save Money and Plan Your School Expenses 2027"
   metaDescription: "Practical tips to cut costs and organize your back‑to‑school budget using FinMoovi to track expenses effortlessly."
   keywords: ["back to school","cheap school supplies","back to school budget"]
 ---

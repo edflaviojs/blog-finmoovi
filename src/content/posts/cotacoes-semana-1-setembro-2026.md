@@ -13,7 +13,7 @@ locale: "pt"
 translationKey: "cotacoes-semana-1-setembro-2026"
 scope: "br-only"
 seo:
-  metaTitle: "Cotações Semana 1 setembro 2026: Dólar R$ 5.12"
+  metaTitle: "Cotações Semana 1 setembro 2027: Dólar R$ 5.12"
   metaDescription: "Resumo semanal: dólar a R$ 5.12, euro a R$ 5.95. Análise e dicas para investidores."
   keywords: ["cotação dólar hoje", "cotação euro", "resumo mercado financeiro", "selic"]
 ---

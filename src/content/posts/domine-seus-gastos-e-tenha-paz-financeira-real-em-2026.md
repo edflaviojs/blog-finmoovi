@@ -1,5 +1,5 @@
 ---
-title: Domine seus gastos e tenha paz financeira real em 2026
+title: Domine seus gastos e tenha paz financeira real em 2027
 description: >-
   Descubra como controlar despesas de forma prática, usando captura inteligente
   e metas mensais. Transforme o caos em tranquilidade com FinMoovi.
@@ -20,7 +20,7 @@ featured: true
 translationKey: domine-seus-gastos-e-tenha-paz-financeira-real-em-2026
 scope: universal
 seo:
-  metaTitle: Domine seus gastos e tenha paz financeira real em 2026
+  metaTitle: Domine seus gastos e tenha paz financeira real em 2027
   metaDescription: >-
     Descubra como controlar despesas de forma prática, usando captura
     inteligente e metas mensais. Transforme o caos em tranquilidade com

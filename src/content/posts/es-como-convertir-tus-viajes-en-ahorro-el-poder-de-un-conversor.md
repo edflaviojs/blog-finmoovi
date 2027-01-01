@@ -1,5 +1,5 @@
 ---
-title: "Cómo convertir tus viajes en ahorro: el poder de un conversor de divisas digital en 2026"
+title: "Cómo convertir tus viajes en ahorro: el poder de un conversor de divisas digital en 2027"
 description: "Descubre cómo usar un conversor de divisas online para evitar sorpresas, optimizar gastos y ganar tranquilidad financiera."
 tickerHeadline: "La herramienta que simplifica tu bolsill"
 image: "/images/posts/como-transformar-viagens-em-economia-o-poder-de-um-conversor.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-transformar-viagens-em-economia-o-poder-de-um-conversor"
 scope: "universal"
 seo:
-  metaTitle: "Cómo convertir tus viajes en ahorro: el poder de un conversor de divisas digital en 2026"
+  metaTitle: "Cómo convertir tus viajes en ahorro: el poder de un conversor de divisas digital en 2027"
   metaDescription: "Descubre cómo usar un conversor de divisas online para evitar sorpresas, optimizar gastos y ganar tranquilidad financiera."
   keywords: ["conversor de divisas online","finanzas personales","ahorro","dinero"]
 ---

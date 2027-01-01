@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Budget That Actually Works in 2026"
+title: "How to Build a Budget That Actually Works in 2027"
 description: "Discover in minutes how to organize your money each month and gain financial peace of mind with FinMoovi."
 tickerHeadline: "The trick that saves your paycheck"
 image: "/images/posts/como-montar-um-orcamento-que-realmente-funciona-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-montar-um-orcamento-que-realmente-funciona-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "How to Build a Budget That Actually Works in 2026"
+  metaTitle: "How to Build a Budget That Actually Works in 2027"
   metaDescription: "Discover in minutes how to organize your money each month and gain financial peace of mind with FinMoovi."
   keywords: ["monthly personal budget","personal finance","saving","money"]
 ---

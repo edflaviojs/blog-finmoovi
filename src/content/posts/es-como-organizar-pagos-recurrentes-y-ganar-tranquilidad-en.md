@@ -1,5 +1,5 @@
 ---
-title: "Cómo organizar pagos recurrentes y ganar tranquilidad en 2026"
+title: "Cómo organizar pagos recurrentes y ganar tranquilidad en 2027"
 description: "Descubre en menos de 5 minutos cómo controlar suscripciones y gastos automáticos con FinMoovi y evitar sorpresas al final del mes."
 tickerHeadline: "El detalle que drena tu presupuesto"
 image: "/images/posts/como-organizar-pagamentos-recorrentes-e-ganhar-tranquilidade.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-organizar-pagamentos-recorrentes-e-ganhar-tranquilidade"
 scope: "universal"
 seo:
-  metaTitle: "Cómo organizar pagos recurrentes y ganar tranquilidad en 2026"
+  metaTitle: "Cómo organizar pagos recurrentes y ganar tranquilidad en 2027"
   metaDescription: "Descubre en menos de 5 minutos cómo controlar suscripciones y gastos automáticos con FinMoovi y evitar sorpresas al final del mes."
   keywords: ["pagos recurrentes","planificación financiera","finanzas personales","economía","dinero"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Master Your Spending and Achieve Real Financial Peace in 2026
+title: Master Your Spending and Achieve Real Financial Peace in 2027
 description: >-
   Learn practical ways to control expenses with smart capture and monthly goals.
   Turn chaos into calm with FinMoovi.
@@ -20,7 +20,7 @@ featured: false
 translationKey: domine-seus-gastos-e-tenha-paz-financeira-real-em-2026
 scope: universal
 seo:
-  metaTitle: Master Your Spending and Achieve Real Financial Peace in 2026
+  metaTitle: Master Your Spending and Achieve Real Financial Peace in 2027
   metaDescription: >-
     Learn practical ways to control expenses with smart capture and monthly
     goals. Turn chaos into calm with FinMoovi.

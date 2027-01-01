@@ -1,5 +1,5 @@
 ---
-title: "Guia definitivo da Black Friday 2026: como comprar sem estourar o orçamento"
+title: "Guia definitivo da Black Friday 2027: como comprar sem estourar o orçamento"
 description: "Descubra passo a passo como aproveitar a Black Friday 2026 sem comprometer suas finanças e use o FinMoovi para controlar tudo."
 tickerHeadline: "O truque que salva seu bolso"
 image: "/images/posts/guia-definitivo-da-black-friday-2026-como-comprar-sem.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "guia-definitivo-da-black-friday-2026-como-comprar-sem"
 scope: "universal"
 seo:
-  metaTitle: "Guia definitivo da Black Friday 2026: como comprar sem estourar o orçamento"
+  metaTitle: "Guia definitivo da Black Friday 2027: como comprar sem estourar o orçamento"
   metaDescription: "Descubra passo a passo como aproveitar a Black Friday 2026 sem comprometer suas finanças e use o FinMoovi para controlar tudo."
   keywords: ["Black Friday","controle de gastos","FinMoovi","compras inteligentes","planejamento financeiro","compras por impulso","black friday","ofertas"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Why Your Financial Goals Feel Stuck and How to See Real Progress in 2026"
+title: "Why Your Financial Goals Feel Stuck and How to See Real Progress in 2027"
 description: "Turn vague savings goals into visible progress with FinMoovi’s smart reports. Follow the step‑by‑step guide and start today."
 tickerHeadline: "Invisible goal, visible progress"
 image: "/images/posts/por-que-suas-metas-financeiras-parecem-estar-paradas-e-como.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "por-que-suas-metas-financeiras-parecem-estar-paradas-e-como"
 scope: "universal"
 seo:
-  metaTitle: "Why Your Financial Goals Feel Stuck and How to See Real Progress in 2026"
+  metaTitle: "Why Your Financial Goals Feel Stuck and How to See Real Progress in 2027"
   metaDescription: "Turn vague savings goals into visible progress with FinMoovi’s smart reports. Follow the step‑by‑step guide and start today."
   keywords: ["financial goals","goal tracking","smart reports","FinMoovi","personal finance","expense control","visual progress","budgeting","tracking","reports","finance app","personal finance tips"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Cómo reducir el peso de tu préstamo en 2026 con amortización inteligente"
+title: "Cómo reducir el peso de tu préstamo en 2027 con amortización inteligente"
 description: "Descubre cómo usar la amortización para pagar menos intereses y acortar tu préstamo. Guía práctica paso a paso con FinMoovi."
 tickerHeadline: "El truco que alivia tu deuda"
 image: "/images/posts/como-reduzir-o-peso-do-seu-financiamento-em-2026-com-amortiz.webp"
@@ -21,7 +21,7 @@ featured: false
 draft: false
 translate: true
 seo:
-  metaTitle: "Cómo reducir el peso de tu préstamo en 2026 con amortización inteligente"
+  metaTitle: "Cómo reducir el peso de tu préstamo en 2027 con amortización inteligente"
   metaDescription: "Descubre cómo usar la amortización para pagar menos intereses y acortar tu préstamo. Guía práctica paso a paso con FinMoovi."
   keywords: ["amortización","préstamo","finanzas personales","ahorro","FinMoovi","cálculo de intereses","disciplina financiera"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Domina tus gastos y consigue paz financiera real en 2026
+title: Domina tus gastos y consigue paz financiera real en 2027
 description: >-
   Descubre cómo controlar tus gastos de forma práctica, usando captura
   inteligente y metas mensuales. Transforma el caos en tranquilidad con
@@ -21,7 +21,7 @@ featured: false
 translationKey: domine-seus-gastos-e-tenha-paz-financeira-real-em-2026
 scope: universal
 seo:
-  metaTitle: Domina tus gastos y consigue paz financiera real en 2026
+  metaTitle: Domina tus gastos y consigue paz financiera real en 2027
   metaDescription: >-
     Descubre cómo controlar tus gastos de forma práctica, usando captura
     inteligente y metas mensuales. Transforma el caos en tranquilidad con

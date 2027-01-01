@@ -1,5 +1,5 @@
 ---
-title: "Fraccionamiento inteligente: controla tu presupuesto en 2026"
+title: "Fraccionamiento inteligente: controla tu presupuesto en 2027"
 description: "Descubre cómo convertir los pagos a plazos en aliados de tu presupuesto con consejos prácticos y la app FinMoovi en solo minutos."
 tickerHeadline: "Fraccionamiento que no pesa"
 image: "/images/posts/parcelamento-inteligente-controle-seu-orcamento-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "parcelamento-inteligente-controle-seu-orcamento-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Fraccionamiento inteligente: controla tu presupuesto en 2026"
+  metaTitle: "Fraccionamiento inteligente: controla tu presupuesto en 2027"
   metaDescription: "Descubre cómo convertir los pagos a plazos en aliados de tu presupuesto con consejos prácticos y la app FinMoovi en solo minutos."
   keywords: ["fraccionamiento","finanzas personales","economía","dinero"]
 ---

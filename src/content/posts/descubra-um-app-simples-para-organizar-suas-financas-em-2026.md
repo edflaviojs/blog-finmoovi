@@ -1,5 +1,5 @@
 ---
-title: "Descubra um app simples para organizar suas finanças em 2026"
+title: "Descubra um app simples para organizar suas finanças em 2027"
 description: "Encontre uma alternativa prática ao Mobills que simplifica o controle de gastos, oferece relatórios automáticos e funciona offline."
 tickerHeadline: "A solução que faltava no seu bolso"
 image: "/images/posts/descubra-um-app-simples-para-organizar-suas-financas-em-2026.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "descubra-um-app-simples-para-organizar-suas-financas-em-2026"
 scope: "universal"
 seo:
-  metaTitle: "Descubra um app simples para organizar suas finanças em 2026"
+  metaTitle: "Descubra um app simples para organizar suas finanças em 2027"
   metaDescription: "Encontre uma alternativa prática ao Mobills que simplifica o controle de gastos, oferece relatórios automáticos e funciona offline."
   keywords: ["alternativa ao Mobills","app financeiro","controle de gastos","planejamento mensal","finanças pessoais","mobills alternative"]
 ---

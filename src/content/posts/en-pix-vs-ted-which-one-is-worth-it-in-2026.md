@@ -1,5 +1,5 @@
 ---
-title: "TED vs PIX: Which Transfer Is Faster and Cheaper in 2026"
+title: "TED vs PIX: Which Transfer Is Faster and Cheaper in 2027"
 description: "Find the exact fees, processing times and best use cases for TED and PIX transfers, plus real‑world examples and a quick checklist to pick the right option."
 tickerHeadline: "The choice that transforms your money"
 image: "/images/posts/pix-vs-ted-qual-vale-mais-a-pena-em-2026.webp"
@@ -14,7 +14,7 @@ readingTime: 5
 featured: false
 translationKey: "pix-vs-ted-qual-vale-mais-a-pena-em-2026"
 seo:
-  metaTitle: "TED vs PIX: Which Transfer Is Faster and Cheaper in 2026"
+  metaTitle: "TED vs PIX: Which Transfer Is Faster and Cheaper in 2027"
   metaDescription: "Find the exact fees, processing times and best use cases for TED and PIX transfers, plus real‑world examples and a quick checklist to pick the right option."
   keywords: ["PIX","TED","bank transfer","banking fees","FinMoovi","2026","personal finance","pix vs ted"]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Como simplificar o registro de despesas sem abrir planilhas em 2026?"
+title: "Como simplificar o registro de despesas sem abrir planilhas em 2027?"
 description: "Descubra como eliminar horas gastas em planilhas e registrar gastos na hora, usando a captura por voz do FinMoovi."
 tickerHeadline: "O fim das planilhas eternas"
 image: "/images/posts/como-simplificar-o-registro-de-despesas-sem-abrir-planilhas.webp"
@@ -14,7 +14,7 @@ featured: false
 translationKey: "como-simplificar-o-registro-de-despesas-sem-abrir-planilhas"
 scope: "universal"
 seo:
-  metaTitle: "Como simplificar o registro de despesas sem abrir planilhas em 2026?"
+  metaTitle: "Como simplificar o registro de despesas sem abrir planilhas em 2027?"
   metaDescription: "Descubra como eliminar horas gastas em planilhas e registrar gastos na hora, usando a captura por voz do FinMoovi."
   keywords: ["registro de despesas","captura por voz","FinMoovi","controle financeiro offline","automação de gastos","planilha desatualizada","substituir planilha","app financeiro","gestão de despesas","finmoovi","finanças pessoais"]
 ---
