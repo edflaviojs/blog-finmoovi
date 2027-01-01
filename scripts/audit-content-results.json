@@ -1032,6 +1032,21 @@
     }
   },
   {
+    "file": "en-5-alternatives-to-guiabolso-in-2026-find-the-right-finance.md",
+    "dir": "posts",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
     "file": "en-5-alternatives-to-mobills-in-2026.md",
     "dir": "posts",
     "severity": 0,
@@ -6644,6 +6659,21 @@
   {
     "file": "en-zero-coupon.md",
     "dir": "glossario",
+    "severity": 0,
+    "issues": {
+      "currency": 0,
+      "brInstitutions": [],
+      "brProducts": [],
+      "geoRefs": [],
+      "ptWordsCount": 0,
+      "brBrands": [],
+      "brAcronyms": [],
+      "ptLeftovers": []
+    }
+  },
+  {
+    "file": "es-5-alternativas-a-finmoovi-en-2026-encuentra-la-app-perfecta.md",
+    "dir": "posts",
     "severity": 0,
     "issues": {
       "currency": 0,
