@@ -34,5 +34,11 @@
     "runId": "53156803429",
     "producedAt": "2027-01-01T15:18:32.306Z",
     "artifact": "short-kw-como-cortar-r-200-na-sua-lista-de-supermercado"
+  },
+  {
+    "fileSlug": "uptick",
+    "runId": "53306865950",
+    "producedAt": "2027-01-02T14:00:41.629Z",
+    "artifact": "short-uptick"
   }
 ]
