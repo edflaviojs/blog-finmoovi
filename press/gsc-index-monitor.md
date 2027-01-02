@@ -1,14 +1,14 @@
 # GSC — Monitor de Indexação
 
-Gerado em: 2027-01-01T16:29:31.862Z
+Gerado em: 2027-01-02T15:06:05.695Z
 Propriedade: https://blog.finmoovi.com/
 
 ## Resumo
 
-- **708/1271** URLs indexadas
-- **563** não indexadas
-- **0** com erro na inspeção
-- **461** página(s) de conteúdo fora do índice há ≥7 dias
+- **387/1271** URLs indexadas
+- **343** não indexadas
+- **541** com erro na inspeção
+- **274** página(s) de conteúdo fora do índice há ≥7 dias
 
 ## Sitemap
 
@@ -16,8 +16,7 @@ Propriedade: https://blog.finmoovi.com/
 
 ## Por motivo (não indexadas)
 
-- Crawled - currently not indexed: 560
-- Discovered - currently not indexed: 2
+- Crawled - currently not indexed: 342
 - URL is unknown to Google: 1
 
 ## Páginas de conteúdo há mais tempo fora do índice
@@ -33,6 +32,7 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/en/categorias/orcamento/` — Crawled - currently not indexed (desde 2026-10-21)
 - `https://blog.finmoovi.com/es/categorias/dicas/` — Crawled - currently not indexed (desde 2026-11-14)
 - `https://blog.finmoovi.com/es/categorias/orcamento/` — Crawled - currently not indexed (desde 2026-11-06)
+- `https://blog.finmoovi.com/posts/5-alternativas-ao-organizze-em-2026-opcoes-para-gerenciar/` — Crawled - currently not indexed (desde 2026-12-26)
 - `https://blog.finmoovi.com/posts/5-dicas-para-reorganizar-suas-financas-nas-ferias/` — Crawled - currently not indexed (desde 2026-10-28)
 - `https://blog.finmoovi.com/posts/7-erros-financeiros-iniciante/` — Crawled - currently not indexed (desde 2026-11-06)
 - `https://blog.finmoovi.com/posts/cansado-de-anotar-cada-gasto-a-mao-e-perder-a-nocao-do-seu/` — Crawled - currently not indexed (desde 2026-11-16)
@@ -71,4 +71,3 @@ Propriedade: https://blog.finmoovi.com/
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-junho-2026/` — Crawled - currently not indexed (desde 2026-12-24)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-4-maio-2026/` — Crawled - currently not indexed (desde 2026-10-27)
 - `https://blog.finmoovi.com/posts/cotacoes-semana-5-junho-2026/` — Crawled - currently not indexed (desde 2026-12-22)
-- `https://blog.finmoovi.com/posts/dia-dos-pais-planeje-gastos-sem-apertar-o-orcamento/` — Crawled - currently not indexed (desde 2026-11-08)
