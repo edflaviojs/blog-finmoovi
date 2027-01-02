@@ -1,0 +1,118 @@
+{
+  "slug": "loop-guardar-salario-curto-se-parar",
+  "formato": "loop16",
+  "term": "Guardar com salário curto",
+  "category": "vida",
+  "keyword": "GUARDAR",
+  "valor": "R$ 50",
+  "situacao": "guardar-salario-curto",
+  "gancho": "se-parar",
+  "ganchoFamilia": "e se parar",
+  "turno": "manha",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "balde-furado",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "O que acontece se você parar de guardar? Comigo, o envelope ficou vazio.",
+      "durationSec": 4.7,
+      "shots": [
+        {
+          "anchor": "acontece",
+          "visual": {
+            "type": "statement",
+            "text": "Parei de guardar"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "parar",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Na primeira semana, separei só cinquenta reais O resto escorreu pelo mercado.",
+      "durationSec": 4.34,
+      "shots": [
+        {
+          "anchor": "primeira",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "semana",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 50 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Percebi. O dinheiro entrava e saía caladinho.",
+      "durationSec": 2.53,
+      "shots": [
+        {
+          "anchor": "Percebi",
+          "visual": {
+            "type": "statement",
+            "text": "Entrava e saía caladinho"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "balde-furado"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Quem parou de guardar fui eu, e o envelope sabe.",
+      "durationSec": 3.62,
+      "shots": [
+        {
+          "anchor": "parou",
+          "visual": {
+            "type": "statement",
+            "text": "O envelope esvaziou"
+          }
+        },
+        {
+          "anchor": "guardar",
+          "visual": {
+            "type": "statement",
+            "text": "Parei de guardar"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.19
+}

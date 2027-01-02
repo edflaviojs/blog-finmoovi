@@ -1702,5 +1702,11 @@
     "gancho": "nunca-faca",
     "turno": "noite",
     "em": "2027-01-01T13:06:44.987Z"
+  },
+  {
+    "situacao": "guardar-salario-curto",
+    "gancho": "se-parar",
+    "turno": "manha",
+    "em": "2027-01-02T11:41:05.821Z"
   }
 ]
