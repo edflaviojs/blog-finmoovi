@@ -1,0 +1,213 @@
+{
+  "slug": "uptick",
+  "term": "uptick",
+  "category": "basico",
+  "keyword": "uptick",
+  "nextVideoTitle": "",
+  "intro": {
+    "style": "pergunta",
+    "frase": "Você já reparou que seu *mercado fica mais caro*, sem você comprar nada a mais?"
+  },
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ralo",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Você já reparou que seu mercado fica mais caro, sem você comprar nada a mais? É o uptick. O preço sobe um pouquinho, e ninguém avisa.",
+      "durationSec": 10,
+      "shots": [
+        {
+          "anchor": "mercado",
+          "visual": {
+            "type": "icon",
+            "icon": "wallet"
+          }
+        },
+        {
+          "anchor": "nada",
+          "visual": {
+            "type": "statement",
+            "text": "Sem comprar mais nada"
+          },
+          "sfx": "alert"
+        },
+        {
+          "anchor": "sobe",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Uptick é quando um preço sobe um tiquinho. O arroz, o café, o combustível. Você nem percebe na hora.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "Uptick",
+          "visual": {
+            "type": "statement",
+            "text": "Uptick = alta pequena"
+          }
+        },
+        {
+          "anchor": "arroz",
+          "visual": {
+            "type": "list",
+            "text": "Arroz · Café · Combustível"
+          },
+          "sfx": "pop"
+        },
+        {
+          "anchor": "percebe",
+          "visual": {
+            "type": "icon",
+            "icon": "question"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "E esse tiquinho se repete todo mês. Meu mercado era trezentos reais. Agora já passou de trezentos e quarenta.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "todo",
+          "visual": {
+            "type": "statement",
+            "text": "Todo mês, de novo"
+          }
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "number",
+            "text": "R$ 300"
+          }
+        },
+        {
+          "anchor": "trezentos",
+          "visual": {
+            "type": "counter",
+            "from": 300,
+            "to": 340,
+            "prefix": "R$"
+          },
+          "sfx": "kaching"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "beat",
+      "narration": "Aí eu lancei as compras no FinMoovi e ele juntou item por item. Ele me mostrou o arroz e o café subindo, mês após mês.",
+      "durationSec": 9.6,
+      "shots": [
+        {
+          "anchor": "lancei",
+          "visual": {
+            "type": "app",
+            "app": "compras",
+            "note": "Compras lançadas, item por item"
+          },
+          "sfx": "keyboard"
+        },
+        {
+          "anchor": "arroz",
+          "visual": {
+            "type": "icon",
+            "icon": "chart-down"
+          }
+        },
+        {
+          "anchor": "subindo",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "cta",
+      "narration": "Quer ver o que subiu no seu mercado? Procura FinMoovi. São sete dias grátis.",
+      "durationSec": 5.4,
+      "shots": [
+        {
+          "anchor": "subiu",
+          "visual": {
+            "type": "statement",
+            "text": "O que subiu?"
+          }
+        },
+        {
+          "anchor": "sete",
+          "visual": {
+            "type": "statement",
+            "text": "7 dias grátis"
+          },
+          "sfx": "ding"
+        },
+        {
+          "anchor": "grátis",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "clique-link"
+          },
+          "sfx": "click"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "outro",
+      "narration": "Então o uptick faz o seu mercado custar mais sem você ver. Dinheiro sem controle é dinheiro dos outros.",
+      "durationSec": 7.3,
+      "shots": [
+        {
+          "anchor": "uptick",
+          "visual": {
+            "type": "icon",
+            "icon": "warning"
+          }
+        },
+        {
+          "anchor": "mais",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ralo"
+          }
+        },
+        {
+          "anchor": "controle",
+          "visual": {
+            "type": "statement",
+            "text": "Controle é tudo"
+          },
+          "sfx": "thud"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "text": "Veja o que subiu no seu mercado",
+    "target": "app"
+  },
+  "totalDurationSec": 46.9
+}
