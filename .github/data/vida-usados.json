@@ -1708,5 +1708,11 @@
     "gancho": "se-parar",
     "turno": "manha",
     "em": "2027-01-02T11:41:05.821Z"
+  },
+  {
+    "situacao": "saque-no-cartao",
+    "gancho": "e-serio-que",
+    "turno": "noite",
+    "em": "2027-01-02T11:44:20.352Z"
   }
 ]

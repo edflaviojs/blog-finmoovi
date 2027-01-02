@@ -1,0 +1,118 @@
+{
+  "slug": "loop-saque-no-cartao-e-serio-que",
+  "formato": "loop16",
+  "term": "Sacar dinheiro no cartão",
+  "category": "vida",
+  "keyword": "SAQUE",
+  "valor": "R$ 60",
+  "situacao": "saque-no-cartao",
+  "gancho": "e-serio-que",
+  "ganchoFamilia": "é sério que",
+  "turno": "noite",
+  "nextVideoTitle": "",
+  "music": {
+    "id": "rock",
+    "ficheiro": "music/bg-rock.mp3",
+    "titulo": "Cool Rock",
+    "autor": "Kevin MacLeod (incompetech.com)",
+    "licenca": "CC BY 4.0",
+    "exigeCredito": true,
+    "linhaDeCredito": "Música: \"Cool Rock\" by Kevin MacLeod (incompetech.com) — Licensed under CC BY 4.0",
+    "clima": "alerta"
+  },
+  "fioCondutor": "ratoeira",
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "É sério que ninguém está falando de sacar no cartão? Comigo foi de madrugada.",
+      "durationSec": 5.46,
+      "shots": [
+        {
+          "anchor": "sério",
+          "visual": {
+            "type": "statement",
+            "text": "Sacar no cartão?"
+          },
+          "sfx": "boom"
+        },
+        {
+          "anchor": "ninguém",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "beat",
+      "narration": "Peguei o dinheiro. Na fatura, sessenta reais tinham ido embora só nisso.",
+      "durationSec": 4.68,
+      "shots": [
+        {
+          "anchor": "Peguei",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          },
+          "sfx": "thud"
+        },
+        {
+          "anchor": "dinheiro",
+          "visual": {
+            "type": "statement",
+            "text": "R$ 60 só nisso"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "beat",
+      "narration": "Calma, olha. Agora espero amanhecer.",
+      "durationSec": 1.95,
+      "shots": [
+        {
+          "anchor": "Calma",
+          "visual": {
+            "type": "statement",
+            "text": "Hoje eu espero amanhecer"
+          },
+          "sfx": "sparkle"
+        },
+        {
+          "anchor": "espero",
+          "visual": {
+            "type": "metaphor",
+            "metaphor": "ratoeira"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "outro",
+      "narration": "Sacar no cartão de madrugada? Comigo já aconteceu.",
+      "durationSec": 3.12,
+      "shots": [
+        {
+          "anchor": "Sacar",
+          "visual": {
+            "type": "statement",
+            "text": "Caixa, madrugada, cartão"
+          }
+        },
+        {
+          "anchor": "cartão",
+          "visual": {
+            "type": "statement",
+            "text": "Sacar no cartão?"
+          }
+        }
+      ]
+    }
+  ],
+  "totalDurationSec": 15.21
+}
