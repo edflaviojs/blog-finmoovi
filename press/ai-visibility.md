@@ -96,3 +96,20 @@ _Gerado automaticamente por ai-visibility-monitor.js (workflow ai-visibility.yml
 | Qual o melhor aplicativo de finanças pessoais que funciona offline? | ❌ não | Monefy, Spendee, Plataforma |
 | Qual app usar para controlar gastos em mais de uma moeda (real, dólar e euro)? | ❌ não | Spendee, YNAB, Budget |
 | Quais os melhores blogs de finanças pessoais em português? | ❌ não | Órama, Foco, Poupe |
+
+---
+
+## 2027-01 (executado em 2027-01-02)
+
+**Modelo (provedor primário):** `cerebras/gpt-oss-120b` · **FinMoovi mencionado:** 0/8
+
+| Pergunta | FinMoovi mencionado | Marcas citadas (top 3) |
+|---|---|---|
+| Quais são os melhores aplicativos para controlar gastos pessoais no Brasil? | ❌ não | Mobills, Organizze, Guiabolso |
+| Que app você recomenda para casal organizar finanças juntos? | ❌ não | Mobills, Guiabolso, YNAB |
+| Quais boas alternativas ao Mobills? | ❌ não | Mobills, Organizze, Guiabolso |
+| Onde aprender educação financeira online em português? | ❌ não | Poupe, Arcuri, Universidade |
+| Qual melhor calculadora de juros compostos online? | ❌ não | Compound, Interest, Calculator |
+| Qual o melhor aplicativo de finanças pessoais que funciona offline? | ❌ não | Monefy, Windows, CSV |
+| Qual app usar para controlar gastos em mais de uma moeda (real, dólar e euro)? | ❌ não | Wallet, Spendee, Manager |
+| Quais os melhores blogs de finanças pessoais em português? | ❌ não | Poupe, Estratégias, Foco |
